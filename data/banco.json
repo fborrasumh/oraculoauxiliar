@@ -3264,6 +3264,198 @@
 "correcta": 1,
 "cita": "la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
 "desde": "19781229"
+},
+{
+"id": "q-L4026-4ed",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "26",
+"enunciado": "Las disposiciones sancionadoras producirán efecto retroactivo:",
+"opciones": [
+"En cuanto favorezcan al presunto infractor o al infractor",
+"En ningún caso",
+"Siempre, sin excepción",
+"Solo si las infracciones son muy graves"
+],
+"correcta": 1,
+"cita": "Las disposiciones sancionadoras producirán efecto retroactivo en cuanto favorezcan al presunto infractor o al infractor",
+"desde": "20161002"
+},
+{
+"id": "q-L4029-b864",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "29",
+"enunciado": "Según la Ley 40/2015, las sanciones administrativas en ningún caso podrán implicar:",
+"opciones": [
+"Privación de libertad",
+"Una multa pecuniaria",
+"La reposición de la situación alterada",
+"Una indemnización por daños"
+],
+"correcta": 1,
+"cita": "en ningún caso podrán implicar, directa o subsidiariamente, privación de libertad",
+"desde": "20161002"
+},
+{
+"id": "q-L4030-f7da",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "30",
+"enunciado": "Si la ley que las establece no fija plazo, las infracciones graves prescribirán a los:",
+"opciones": [
+"Dos años",
+"Tres años",
+"Seis meses",
+"Cinco años"
+],
+"correcta": 1,
+"cita": "las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses",
+"desde": "20161002"
+},
+{
+"id": "q-L4030-11623",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "30",
+"enunciado": "Si la ley que las establece no fija plazo, las sanciones impuestas por faltas leves prescribirán:",
+"opciones": [
+"Al año",
+"A los seis meses",
+"A los dos años",
+"A los tres meses"
+],
+"correcta": 1,
+"cita": "las impuestas por faltas leves al año",
+"desde": "20161002"
+},
+{
+"id": "q-L4032-17a74",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "32",
+"enunciado": "En la responsabilidad patrimonial, los particulares NO serán indemnizados cuando la lesión se deba a:",
+"opciones": [
+"Fuerza mayor",
+"El funcionamiento normal de los servicios públicos",
+"El funcionamiento anormal de los servicios públicos",
+"Una actuación material de la Administración"
+],
+"correcta": 1,
+"cita": "salvo en los casos de fuerza mayor",
+"desde": "20161002"
+},
+{
+"id": "q-L4032-d964",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "32",
+"enunciado": "Para que haya responsabilidad patrimonial, el daño alegado habrá de ser:",
+"opciones": [
+"Efectivo, evaluable económicamente e individualizado",
+"Futuro, previsible y colectivo",
+"Moral, simbólico y general",
+"Intencionado, grave y continuado"
+],
+"correcta": 1,
+"cita": "el daño alegado habrá de ser efectivo, evaluable económicamente e individualizado",
+"desde": "20161002"
+},
+{
+"id": "q-L4036-c5a6",
+"tema": "sancionadora",
+"ley": "L40",
+"art": "36",
+"enunciado": "Los particulares exigirán las indemnizaciones por daños causados por el personal al servicio de la Administración:",
+"opciones": [
+"Directamente a la Administración Pública correspondiente",
+"Directamente al empleado causante",
+"Al Defensor del Pueblo",
+"A la aseguradora del empleado"
+],
+"correcta": 1,
+"cita": "los particulares exigirán directamente a la Administración Pública correspondiente las indemnizaciones",
+"desde": "20161002"
+},
+{
+"id": "q-LGS2-14224",
+"tema": "subvenciones",
+"ley": "LGS",
+"art": "2",
+"enunciado": "Según la Ley 38/2003, la entrega de una subvención se realiza:",
+"opciones": [
+"Sin contraprestación directa de los beneficiarios",
+"A cambio de un precio público",
+"Como anticipo de un contrato",
+"Con obligación general de devolución"
+],
+"correcta": 1,
+"cita": "Que la entrega se realice sin contraprestación directa de los beneficiarios",
+"desde": "20261023"
+},
+{
+"id": "q-LGS18-8c5a",
+"tema": "subvenciones",
+"ley": "LGS",
+"art": "18",
+"enunciado": "El sistema nacional de publicidad de subvenciones es:",
+"opciones": [
+"La Base de Datos Nacional de Subvenciones",
+"El Registro Civil",
+"La Plataforma de Contratación del Sector Público",
+"El Inventario General de Bienes"
+],
+"correcta": 1,
+"cita": "La Base de Datos Nacional de Subvenciones operará como sistema nacional de publicidad de subvenciones",
+"desde": "20141217"
+},
+{
+"id": "q-LGS22-d163",
+"tema": "subvenciones",
+"ley": "LGS",
+"art": "22",
+"enunciado": "El procedimiento ordinario de concesión de subvenciones se tramitará en régimen de:",
+"opciones": [
+"Concurrencia competitiva",
+"Concesión directa",
+"Subasta",
+"Sorteo público"
+],
+"correcta": 1,
+"cita": "El procedimiento ordinario de concesión de subvenciones se tramitará en régimen de concurrencia competitiva",
+"desde": "20130101"
+},
+{
+"id": "q-LGS30-b5d2",
+"tema": "subvenciones",
+"ley": "LGS",
+"art": "30",
+"enunciado": "La rendición de la cuenta justificativa de una subvención constituye:",
+"opciones": [
+"Un acto obligatorio del beneficiario o de la entidad colaboradora",
+"Un acto voluntario del beneficiario",
+"Una facultad del órgano concedente",
+"Una obligación solo si hay requerimiento judicial"
+],
+"correcta": 1,
+"cita": "La rendición de la cuenta justificativa constituye un acto obligatorio del beneficiario o de la entidad colaboradora",
+"desde": "20040218"
+},
+{
+"id": "q-LGS39-b13a",
+"tema": "subvenciones",
+"ley": "LGS",
+"art": "39",
+"enunciado": "El derecho de la Administración a reconocer o liquidar el reintegro de una subvención prescribirá a los:",
+"opciones": [
+"Cuatro años",
+"Tres años",
+"Cinco años",
+"Dos años"
+],
+"correcta": 1,
+"cita": "Prescribirá a los cuatro años el derecho de la Administración a reconocer o liquidar el reintegro",
+"desde": "20040218"
 }
 ]
 }

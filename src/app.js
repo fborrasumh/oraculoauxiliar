@@ -13,7 +13,7 @@ const urlLey = (ley, b) => `https://www.boe.es/buscar/act.php?id=${D.leyes[ley].
 /* ── catálogo de oposiciones ── */
 const OPS = (() => {
   const o = [{id: 'age', nombre: 'Administración del Estado', nivel: 'Estatal', tem: 'age', conv: []}, {id: 'gva', nombre: 'Generalitat Valenciana', nivel: 'Autonómica', tem: 'gva', conv: []}];
-  for (const m of D.municipios) o.push({id: 'm' + m.id, nombre: m.nombre, nivel: 'Municipal', tem: m.nombre === 'Crevillent' ? 'crevillent' : 'local', conv: D.conv.anuncios.filter(a => a.mun === m.id)});
+  for (const m of D.municipios) o.push({id: 'm' + m.id, nombre: m.nombre, nivel: 'Municipal', tem: D.temarios[norm(m.nombre)] ? norm(m.nombre) : 'local', conv: D.conv.anuncios.filter(a => a.mun === m.id)});
   const otros = {};
   for (const a of D.conv.anuncios.filter(x => !x.mun)) { const n = a.organismo.replace('Diputacion', 'Diputación').replace('/Alacant', ''); (otros[n] = otros[n] || []).push(a); }
   for (const n in otros) o.push({id: 'o' + norm(n).replace(/ /g, '-'), nombre: n, nivel: 'Provincial', tem: 'local', conv: otros[n]});
@@ -83,7 +83,7 @@ const VISTAS = {
     if (!sel().length) return sinSel();
     return `<h1>Temario</h1><p class="oa-lede">El programa de cada oposición y los temas en los que se estudia aquí.</p>${sel().map((o, i) => { const x = D.temarios[o.tem]; return `<details class="card"${i ? '' : ' open'}><summary><b>${esc(o.nombre)}</b> ${etiqueta(o)}</summary>
       <p class="oa-mini">Fuente: ${x.fuente.url ? `<a href="${x.fuente.url}" target="_blank" rel="noopener">${esc(x.fuente.txt)}</a>` : esc(x.fuente.txt)}</p>
-      ${x.temas.map(z => `<div class="oa-tema" style="grid-template-columns:minmax(0,1fr)"><div><b>${esc(z.num)}. ${esc(z.texto)}</b>${z.falta ? `<p class="oa-mini"><span class="oa-tag or">Estudia aparte: ${esc(z.falta)}</span> No está en el texto consolidado del BOE; búscala en el DOGV.</p>` : ''}<p class="oa-mini">${z.comunes.map(c => `<button class="oa-link" type="button" data-tema="${c}">${esc(TEMA[c].nombre)}</button>`).join(' · ')}</p></div></div>`).join('')}</details>`; }).join('')}`;
+      ${x.temas.map(z => `<div class="oa-tema" style="grid-template-columns:minmax(0,1fr)"><div><b>${esc(z.num)}. ${esc(z.texto)}</b>${z.falta ? `<p class="oa-mini"><span class="oa-tag or">Estudia aparte: ${esc(z.falta)}</span> No está en el texto consolidado del BOE; búscala en la web o el boletín de quien convoca.</p>` : ''}<p class="oa-mini">${z.comunes.map(c => `<button class="oa-link" type="button" data-tema="${c}">${esc(TEMA[c].nombre)}</button>`).join(' · ')}</p></div></div>`).join('')}</details>`; }).join('')}`;
   },
 
   practica: () => {
@@ -120,7 +120,7 @@ const VISTAS = {
     <p class="oa-mini">Preguntas distintas respondidas: ${Object.keys(S.hist).length}. Simulacros: ${S.examenes.length}. Preguntas generadas: ${S.gen.length}. La copia no incluye tu clave de IA.</p>`,
 
   metodo: () => `<h1>Cómo se hace y qué no garantiza</h1><div class="card" style="max-width:820px">
-    <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV) y Crevillent (BOP de Alicante). Los demás municipios usan un temario orientativo de elaboración propia hasta que se incorporen sus bases.</p>
+    <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV), Crevillent, Petrer y Torrevieja (sus bases municipales). Los demás municipios usan un temario orientativo de elaboración propia hasta que se incorporen sus bases.</p>
     <h3>Convocatorias</h3><p>Se rastrean en el BOE los anuncios de la provincia de Alicante desde el ${fecha(D.conv.desde)} hasta el ${fecha(D.conv.hasta)}. Puede faltar alguna que no se anunciara allí, como las bolsas de empleo.</p>
     <h3>Preguntas</h3><p>${D.preguntas.filter(q => q.origen.tipo === 'age').length} son de exámenes oficiales del Estado de 2022 a 2026, con la respuesta de la plantilla publicada. Una ley o un programa pueden haber cambiado desde entonces.</p>
     <p>${D.preguntas.filter(q => q.origen.tipo === 'ley').length} están redactadas con IA y contrastadas automáticamente: un programa comprueba que la frase de la ley que justifica cada respuesta sigue, literal, en el texto vigente del BOE. Último contraste: ${fecha(D.contrastado)}. No las ha revisado una persona experta, y el control no detecta una pregunta mal planteada.</p>

@@ -17,6 +17,8 @@ Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxili
 | Estado | Oficial (títulos resumidos) | BOE-A-2025-26262 |
 | Generalitat, C2-01 | Oficial | DOGV 10331, de 27.03.2026 |
 | Crevillent | Oficial | BOP de Alicante 19, de 29/01/2025 |
+| Petrer (6 plazas, 2024) | Oficial | [Bases municipales](https://petrer.es/wp-content/uploads/2024/05/20240304_Otros_BASES-AAG-OEP-2021-Y-2022-TL-Y-TDF.pdf) |
+| Torrevieja (13 + 3 plazas, 2026) | Oficial | [Bases municipales](https://torrevieja.es/sites/default/files/repositorio-archivos/basestreceauxiliares.pdf) |
 | Resto de municipios, Diputación y entidades | **Orientativo**, elaboración propia | — |
 
 Las preguntas marcadas como «contrastadas» se redactaron con IA. El programa comprueba que la cita que las justifica figura literalmente en el texto vigente del BOE. **No las ha revisado una persona experta** y el control no detecta un enunciado mal planteado. Las oficiales son de los exámenes del Estado de 2022 a 2026 y proceden de [OráculoOposiciones](https://github.com/fborrasumh/oraculooposiciones).
@@ -24,8 +26,8 @@ Las preguntas marcadas como «contrastadas» se redactaron con IA. El programa c
 ## Cómo añadir el temario oficial de un municipio
 1. Guarda el programa en `data/temarios/<nombre>.txt`, un tema por línea: `número|texto`.
 2. En `scripts/define_temas.py`, añade la lista de temas comunes de cada uno (como `CREV`) y su entrada en `tem`, con fuente y formato del examen.
-3. En `src/app.js`, asigna ese temario al municipio en `OPS`.
-4. Ejecuta los comandos de abajo. Si falta la correspondencia de algún tema, el script se detiene.
+   El nombre de la entrada debe ser el del municipio en minúsculas y sin tildes: la app lo asigna sola.
+3. Ejecuta los comandos de abajo. Si falta la correspondencia de algún tema, el script se detiene.
 
 ## Regenerar y probar
 ```bash

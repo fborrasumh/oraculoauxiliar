@@ -23,7 +23,8 @@ const srv = http.createServer((q, r) => { const f = path.join(R, decodeURICompon
   await p.reload(); await nav('Practicar'); assert.equal(await p.locator('.oa-exp').count(), 1, 'la sesión sobrevive a recargar');
   await p.click('#salir');
   // simulacros: tamaño exacto y respuestas aciertas/falladas
-  await nav('Simulacro'); const esperado = {age: 110, gva: 95, m03059: 50};
+  await p.evaluate(() => { S.ops.push('m03104', 'm03133'); });
+  await nav('Simulacro'); const esperado = {age: 110, gva: 95, m03059: 50, m03104: 40, m03133: 50};
   for (const [id, n] of Object.entries(esperado)) {
     await nav('Simulacro'); if (await p.locator('#otro').count()) await p.click('#otro');
     await p.click(`[data-sim=${id}] >> nth=0`); const k = await p.locator('.oa-mapa button').count(); console.log('simulacro', id, k, 'de', n); assert.equal(k, n);

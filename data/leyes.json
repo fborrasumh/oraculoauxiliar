@@ -98,5 +98,10 @@
   "boe": "BOE-A-1997-25336",
   "nombre": "Ley 50/1997, del Gobierno",
   "corto": "Ley 50/1997"
+ },
+ "LGS": {
+  "boe": "BOE-A-2003-20977",
+  "nombre": "Ley 38/2003, General de Subvenciones",
+  "corto": "Ley 38/2003"
  }
 }

@@ -19,6 +19,8 @@ lpac-actos|Derecho administrativo|Actividad administrativa, plazos y actos admin
 lpac-procedimiento|Derecho administrativo|El procedimiento administrativo común y sus fases|L39:53-105
 lpac-recursos|Derecho administrativo|La revisión de oficio y los recursos administrativos|L39:106-126
 lrjsp|Derecho administrativo|Órganos, competencia y relaciones entre Administraciones (Ley 40/2015)|L40:1-24,140-142
+sancionadora|Derecho administrativo|La potestad sancionadora y la responsabilidad patrimonial|L40:25-37
+subvenciones|Derecho administrativo|Las subvenciones públicas|LGS:1-3,8-19,22-31,36-40
 contratos|Derecho administrativo|Los contratos del sector público|LCSP:1-3,12-18,24-29,116-120,131,156,159
 ebep|Empleo público|El personal al servicio de las Administraciones (TREBEP)|EBEP:1-14,47-56,59-68,74,76,85-98
 funcion-publica-cv|Empleo público|La función pública valenciana (Ley 4/2021)|LFPV:1-24,43-47,68-105,166-180
@@ -78,6 +80,10 @@ GVA = ['ce-derechos ce-territorial', 'ce-corona ce-cortes', 'ce-gobierno ce-judi
        'windows', 'correo-internet', 'word excel', 'informatica']
 CREV = ['ce-derechos ce-corona', 'ce-cortes', 'ce-gobierno', 'ce-territorial eacv', 'lrjsp ce-gobierno', 'fuentes', 'transparencia datos', 'lpac-interesados', 'lpac-actos', 'lpac-procedimiento', 'lpac-recursos fuentes', 'lrjsp', 'municipio',
         'municipio', 'org-municipal', 'organos-locales', 'organos-locales', 'ebep', 'contratos', 'bienes-servicios', 'haciendas', 'haciendas', 'bienes-servicios', 'igualdad', 'admin-electronica lrjsp', 'atencion', 'word excel correo-internet admin-electronica']
+PETRER = ['ce-derechos', 'ce-territorial eacv', 'municipio', 'org-municipal organos-locales', 'fuentes organos-locales', 'lpac-interesados', 'lpac-actos', 'lpac-interesados lpac-procedimiento', 'lpac-procedimiento', 'lpac-actos lpac-recursos',
+          'haciendas', 'ebep', 'bienes-servicios', 'transparencia datos', 'prl', 'igualdad', 'atencion', 'word excel correo-internet admin-electronica', 'subvenciones', 'contratos']
+TORREVIEJA = ['ce-derechos ce-corona', 'ce-corona ce-cortes', 'ce-gobierno ce-judicial', 'ce-territorial', 'fuentes', 'eacv', 'eacv', 'ue', 'lpac-interesados', 'lpac-actos', 'lpac-actos', 'lpac-actos lpac-recursos', 'lpac-procedimiento', 'lpac-recursos',
+              'admin-electronica', 'sancionadora', 'sancionadora', 'municipio', 'municipio', 'org-municipal', 'organos-locales', 'organos-locales', 'archivo', 'ebep', 'ebep', 'bienes-servicios', 'contratos', 'contratos', 'haciendas', 'haciendas', 'datos', 'transparencia', 'igualdad']
 LOCAL = '''La Constitución Española de 1978: principios generales, derechos y deberes fundamentales|ce-derechos
 La Corona, las Cortes Generales, el Gobierno y el Poder Judicial|ce-corona ce-cortes ce-gobierno ce-judicial
 La organización territorial del Estado. El Estatut d'Autonomia de la Comunitat Valenciana|ce-territorial eacv
@@ -113,7 +119,9 @@ def oficiales(nombre, mapa):
 cfg = json.loads((R/'data'/'age'/'config.json').read_text(encoding='utf-8'))
 age = [{'id': t['id'], 'num': ('Ps.' if t['bloque'] == 'psico' else 'II.' if t['bloque'] == 'b2' else 'I.') + str(t.get('num') or i), 'texto': t['nombre'], 'comunes': AGE[t['id']].split(), 'bloque': {'b1': 0, 'psico': 1, 'b2': 2}[t['bloque']]}
        for i, t in enumerate(cfg['temas'], 1)]
-gva, crev = oficiales('gva', GVA), oficiales('crevillent', CREV)
+gva, crev, petrer, torrevieja = oficiales('gva', GVA), oficiales('crevillent', CREV), oficiales('petrer', PETRER), oficiales('torrevieja', TORREVIEJA)
+petrer[13]['falta'] = 'Ley 1/2022, de Transparencia y Buen Gobierno de la Comunitat Valenciana'
+petrer[15]['falta'] = 'I Plan de Igualdad del Ayuntamiento de Petrer'
 for k, t in enumerate(gva):
     t['bloque'] = 0 if k < 10 else 1 if k < 18 else 2 if k < 20 else 3
 # normas de la Generalitat que el BOE no publica consolidadas: la app avisa de que hay que estudiarlas en el DOGV
@@ -121,7 +129,7 @@ for k, norma in {15: 'Decreto 42/2019', 17: 'Ley de Presupuestos de la Generalit
     gva[k]['falta'] = norma
 gva[7]['falta'] = 'Ley 9/2003, de la Generalitat'
 local = [{'num': str(i), 'texto': l.split('|')[0], 'comunes': l.split('|')[1].split(), 'bloque': 0} for i, l in enumerate(LOCAL.split('\n'), 1)]
-for t in crev:
+for t in crev + petrer + torrevieja:
     t['bloque'] = 0
 B = lambda n, k: {'nombre': n, 'n': k}
 tem = {
@@ -131,6 +139,10 @@ tem = {
          'examen': {'minutos': 95, 'penal': 1/3, 'bloques': [B('Parte general', 30), B('Parte especial · Derecho, función pública y presupuesto', 45), B('Atención a la ciudadanía', 10), B('Informática y ofimática', 10)], 'nota': 'La duración la fija el tribunal: nunca menos de 60 segundos por pregunta. Se aprueba con el 50 % de respuestas netas.'}, 'temas': gva},
  'crevillent': {'oficial': True, 'nombre': 'Auxiliar Administrativo de Crevillent', 'fuente': {'txt': 'BOP de Alicante núm. 19, de 29/01/2025 (edicto 556)', 'url': 'https://crevillent.es/wp-content/uploads/2025/01/bop-publicacion-bases-29-01-25.pdf'}, 'fecha': '2025-01-29',
          'examen': {'minutos': 60, 'penal': 1/3, 'bloques': [B('Primer ejercicio · Test', 50)], 'nota': 'Es solo el primer ejercicio. El proceso incluye también ejercicio teórico-práctico, prueba situacional, valenciano y concurso.'}, 'temas': crev},
+ 'petrer': {'oficial': True, 'nombre': 'Auxiliar de Administración General de Petrer', 'fuente': {'txt': 'Bases específicas del Ayuntamiento de Petrer (6 plazas, OEP 2021 y 2022)', 'url': 'https://petrer.es/wp-content/uploads/2024/05/20240304_Otros_BASES-AAG-OEP-2021-Y-2022-TL-Y-TDF.pdf'}, 'fecha': '2024-03-08',
+         'examen': {'minutos': 50, 'penal': 1/3, 'bloques': [B('Primer ejercicio · Test', 40)], 'nota': 'Es solo el primer ejercicio, sin las 5 preguntas de reserva. El segundo incluye supuestos prácticos y una prueba de competencias.'}, 'temas': petrer},
+ 'torrevieja': {'oficial': True, 'nombre': 'Auxiliar de Administración General de Torrevieja', 'fuente': {'txt': 'Bases del Ayuntamiento de Torrevieja (13 plazas libres y 3 reservadas; BOP de Alicante núm. 171, de 9/9/2026)', 'url': 'https://torrevieja.es/sites/default/files/repositorio-archivos/basestreceauxiliares.pdf'}, 'fecha': '2026-09-09',
+         'examen': {'minutos': 90, 'penal': 1/3, 'bloques': [B('Primer ejercicio, parte I · Test', 50)], 'nota': 'Son los máximos de las bases para la parte I. Hay además preguntas cortas y supuestos prácticos. La promoción interna de 2026 tiene otro temario.'}, 'temas': torrevieja},
  'local': {'oficial': False, 'nombre': 'Temario local orientativo', 'fuente': {'txt': 'Elaboración propia a partir de los contenidos habituales en la Administración local. No es oficial.', 'url': None}, 'fecha': None,
          'examen': {'minutos': 60, 'penal': 1/3, 'bloques': [B('Test', 50)], 'nota': 'Formato supuesto (50 preguntas, 60 minutos, un tercio de penalización). Comprueba siempre las bases.'}, 'temas': local},
 }
