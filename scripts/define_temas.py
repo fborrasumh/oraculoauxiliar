@@ -20,6 +20,7 @@ lpac-procedimiento|Derecho administrativo|El procedimiento administrativo común
 lpac-recursos|Derecho administrativo|La revisión de oficio y los recursos administrativos|L39:106-126
 lrjsp|Derecho administrativo|Órganos, competencia y relaciones entre Administraciones (Ley 40/2015)|L40:1-24,140-142
 sancionadora|Derecho administrativo|La potestad sancionadora y la responsabilidad patrimonial|L40:25-37
+contencioso|Derecho administrativo|El recurso contencioso-administrativo (Ley 29/1998)|LJCA:1-3,6-10,18-20,23,25-30,43-47,51-56,60,67-72,78,103-104
 subvenciones|Derecho administrativo|Las subvenciones públicas|LGS:1-3,8-19,22-31,36-40
 contratos|Derecho administrativo|Los contratos del sector público|LCSP:1-3,12-18,24-29,116-120,131,156,159
 ebep|Empleo público|El personal al servicio de las Administraciones (TREBEP)|EBEP:1-14,47-56,59-68,74,76,85-98
@@ -29,6 +30,10 @@ org-municipal|Administración local|La organización y las competencias municipa
 organos-locales|Administración local|Órganos colegiados locales, ordenanzas y acuerdos|LBRL:46-54,65-70
 haciendas|Administración local|Haciendas locales y presupuesto municipal|LRHL:1-3,15-27,56-59,162-193,208-212
 bienes-servicios|Administración local|Bienes, licencias y servicios públicos locales|LBRL:79-87
+otras-entidades|Administración local|La provincia, las mancomunidades y otras entidades locales|LBRL:3,31-44;L40:118-127;LMCV:1-5,9-11,18-20
+control-tesoreria|Administración local|Tesorería, contabilidad y control interno local|LRHL:194-223;RCIL:1-4,7,10-12,15,29,37,38
+urbanismo|Administración local|Urbanismo: planes, licencias y disciplina|LOTUP:2,14,20,28,40,61,85,114-115,186-187,232-235,238-241,244,252,255-257,264-266,270-271,286
+licencias-ambientales|Administración local|Licencias y declaraciones ambientales (Ley 6/2014)|LPCA:1-4,13,50-53,55,58-61,65-73
 presupuesto-gva|Presupuestos|El presupuesto de la Generalitat|LHPCV:25-51,56-65
 presupuesto-estado|Presupuestos|El presupuesto del Estado|CE:133-136
 age-organizacion|Administración del Estado|La Administración General del Estado|L40:54-80;LGOB:1-13
@@ -78,7 +83,7 @@ AGE = {'b1-01': 'ce-derechos', 'b1-02': 'ce-corona', 'b1-03': 'ce-cortes ce-coro
 GVA = ['ce-derechos ce-territorial', 'ce-corona ce-cortes', 'ce-gobierno ce-judicial', 'eacv', 'consell', 'consell', 'ue', 'igualdad', 'transparencia datos', 'prl',
        'lpac-interesados lpac-actos', 'lpac-procedimiento lpac-recursos', 'lrjsp', 'contratos', 'funcion-publica-cv', 'funcion-publica-cv', 'presupuesto-gva', 'presupuesto-gva', 'admin-electronica', 'atencion',
        'windows', 'correo-internet', 'word excel', 'informatica']
-CREV = ['ce-derechos ce-corona', 'ce-cortes', 'ce-gobierno', 'ce-territorial eacv', 'lrjsp ce-gobierno', 'fuentes', 'transparencia datos', 'lpac-interesados', 'lpac-actos', 'lpac-procedimiento', 'lpac-recursos fuentes', 'lrjsp', 'municipio',
+CREV = ['ce-derechos ce-corona', 'ce-cortes', 'ce-gobierno', 'ce-territorial eacv', 'lrjsp ce-gobierno', 'fuentes', 'transparencia datos', 'lpac-interesados', 'lpac-actos', 'lpac-procedimiento', 'lpac-recursos fuentes contencioso', 'lrjsp', 'municipio',
         'municipio', 'org-municipal', 'organos-locales', 'organos-locales', 'ebep', 'contratos', 'bienes-servicios', 'haciendas', 'haciendas', 'bienes-servicios', 'igualdad', 'admin-electronica lrjsp', 'atencion', 'word excel correo-internet admin-electronica']
 PETRER = ['ce-derechos', 'ce-territorial eacv', 'municipio', 'org-municipal organos-locales', 'fuentes organos-locales', 'lpac-interesados', 'lpac-actos', 'lpac-interesados lpac-procedimiento', 'lpac-procedimiento', 'lpac-actos lpac-recursos',
           'haciendas', 'ebep', 'bienes-servicios', 'transparencia datos', 'prl', 'igualdad', 'atencion', 'word excel correo-internet admin-electronica', 'subvenciones', 'contratos']
@@ -223,22 +228,44 @@ tem = {
  'local': {'oficial': False, 'nombre': 'Temario local orientativo', 'fuente': {'txt': 'Elaboración propia a partir de los contenidos habituales en la Administración local. No es oficial.', 'url': None}, 'fecha': None,
          'examen': {'minutos': 60, 'penal': 1/3, 'bloques': [B('Test', 50)], 'nota': 'Formato supuesto (50 preguntas, 60 minutos, un tercio de penalización). Comprueba siempre las bases.'}, 'temas': local},
 }
-for l in BOP.split('\n'):
-    clave, archivo, nombre, bop, edicto, bloques, minutos, penal, nota = l.split('|')
-    ts, (f, n), bs = oficiales(archivo), bop.split('_'), []
+def anade(clave, archivo, nombre, bloques, minutos, penal, nota, fecha, fuente):
+    ts, bs = oficiales(archivo), []
     nums = [t['num'] for t in ts]
     for i, b in enumerate(bloques.split(',')):
         k, _, r = b.partition(':')
         de, a = (nums.index(x) for x in r.split('-')) if r else (0, len(ts) - 1)
         for t in ts[de:a + 1]:
             t['bloque'] = i
-        bs.append(B(f'Temas {r.replace("-", " a ")}' if r else 'Ejercicio único · Test' if nota.startswith('Ejercicio único') else 'Primer ejercicio · Test', int(k)))
+        bs.append(B((f'Temas {r.replace("-", " a ")}' if r.split('-')[0] != r.split('-')[1] else f'Tema {r.split("-")[0]}') if r else 'Ejercicio único · Test' if nota.startswith('Ejercicio único') else 'Primer ejercicio · Test', int(k)))
     for t in ts:
         if not t['comunes']:
             t['falta'] = 'materia sin preguntas en la app'
     q, _, d = penal.partition('/')
-    tem[clave] = {'oficial': True, 'nombre': f'Auxiliar Administrativo de {nombre}'.replace(' de el ', ' del '), 'fuente': {'txt': f'BOP de Alicante núm. {n}, de {"/".join(str(int(x)) for x in f.split("-")[::-1])} (edicto {edicto})', 'url': f'https://www.dip-alicante.es/bop2/pdftotal/{f[:4]}/{f[5:7]}/{f[8:]}_{n}/bop.pdf'}, 'fecha': f,
+    assert clave not in tem, clave
+    tem[clave] = {'oficial': True, 'nombre': f'Auxiliar Administrativo de {nombre}'.replace(' de el ', ' del '), 'fuente': fuente, 'fecha': fecha,
                   'examen': {'minutos': int(minutos), 'penal': float(q) / float(d or 1), 'bloques': bs, 'nota': (('' if len(bs) > 1 or nota.startswith('Ejercicio único') else 'Es solo el primer ejercicio, sin las preguntas de reserva. ') + nota).strip()}, 'temas': ts}
+
+
+dia = lambda f: '/'.join(str(int(x)) for x in f.split('-')[::-1])
+for l in BOP.split('\n'):
+    clave, archivo, nombre, bop, edicto, bloques, minutos, penal, nota = l.split('|')
+    f, n = bop.split('_')
+    anade(clave, archivo, nombre, bloques, minutos, penal, nota, f, {'txt': f'BOP de Alicante núm. {n}, de {dia(f)} (edicto {edicto})', 'url': f'https://www.dip-alicante.es/bop2/pdftotal/{f[:4]}/{f[5:7]}/{f[8:]}_{n}/bop.pdf'})
+# Valencia y Castellón: data/bop_46.txt y data/bop_12.txt. Una línea por temario:
+#   clave|archivo|nombre|fecha_número|anuncio|preguntas por bloque|minutos|penalización|marcas|nota|enlace a las bases, si no es el del BOP
+#   marcas: i = solo promoción interna · r = el examen real no es tipo test · n = entidad que no sale en el BOE (la app la añade a la lista)
+for cod, prov in (('46', 'Valencia'), ('12', 'Castellón')):
+    for l in (R/'data'/f'bop_{cod}.txt').read_text(encoding='utf-8').splitlines():
+        clave, archivo, nombre, bop, anuncio, bloques, minutos, penal, marcas, nota, *url = l.split('|')
+        f, n = bop.split('_')
+        txt = f'BOP de {prov} núm. {n}, de {dia(f)}' + (f' (anuncio {anuncio})' if anuncio else '')
+        anade(clave, archivo, nombre, bloques, minutos, penal, nota, f, {'txt': txt + ', copia en la web municipal' if cod == '12' else 'Bases íntegras de la entidad. Extracto en el ' + txt, 'url': url[0]} if url else {'txt': txt, 'url': f'https://bop.dival.es/bop/downloads?anuncioNumReg={anuncio}&lang=es'})
+        if 'i' in marcas:
+            INTERNA.add(clave)
+        if 'r' in marcas:
+            SIN_TEST.add(clave)
+        if 'n' in marcas:
+            tem[clave]['entidad'], tem[clave]['prov'] = nombre, cod
 for clave, url in BASES.items():
     f = tem[clave]['fuente']
     f['txt'], f['url'] = 'Bases íntegras del ayuntamiento. Extracto en el ' + f['txt'], url

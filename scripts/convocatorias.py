@@ -1,4 +1,4 @@
-"""Rastrea en el sumario diario del BOE (sección II.B) las plazas de auxiliar administrativo de la provincia de Alicante.
+"""Rastrea en el sumario diario del BOE (sección II.B) las plazas de auxiliar administrativo de las provincias de Alicante, Castellón y Valencia.
 Uso: python3 scripts/convocatorias.py   → continúa desde la última fecha guardada en data/convocatorias.json."""
 import datetime, html, json, pathlib, re, time, unicodedata
 from leyes import descarga
@@ -7,12 +7,24 @@ R = pathlib.Path(__file__).resolve().parent.parent
 F = R/'data'/'convocatorias.json'
 MUN = json.loads((R/'data'/'municipios.json').read_text(encoding='utf-8'))
 clave = lambda s: re.sub(r'[^a-z]', '', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode())
+PROV = {'03': r'Alicante|Alacant', '12': r'Castell[oó]n?', '46': r'Val[eè]ncia'}      # como las escribe el BOE
+EN_TITULO = re.compile(r'\((' + '|'.join(PROV.values()) + r')(?:/[^)]*)?\)')
+
+
+def provincia(t):
+    """'03', '12' o '46' según el título del anuncio; None si es de otra provincia."""
+    m = EN_TITULO.search(t)
+    if m:
+        return next(k for k, rx in PROV.items() if re.search(rx, m[0]))
+    return next((k for k, rx in PROV.items() if re.search(r'\b(?:' + rx + r')\b(?! d(?!e la Plana))', t)), None)      # Diputaciones y capitales, sin paréntesis
+
+
 ALIAS = {}
 for m in MUN:
     for v in m['nombre'].split('/'):
-        ALIAS[clave(v)] = m['id']
+        ALIAS[m['id'][:2], clave(v)] = m['id']
         if ', ' in v:
-            a, b = v.split(', '); ALIAS[clave(b + a)] = m['id']
+            a, b = v.split(', '); ALIAS[m['id'][:2], clave(b + a)] = m['id']
 AUX = re.compile(r'\baux(?:iliar(?:es)?|\.)(?:[ -]+de)?[ -]+(?:administrativ|administraci[oó]n general|gesti[oó]n)|plazas? de auxiliar, perten', re.I)
 NO = re.compile(r'biblioteca|ordenanza|edificio|inform[aá]tica|polic', re.I)
 
@@ -33,13 +45,14 @@ def anuncio(boe, fecha, titulo, xml):
     ls = [l.strip() for l in x.split('\n') if AUX.search(l) and not NO.search(l.split('perten')[0])]
     if not ls:
         return None
-    org = re.sub(r'\s*\((?:Alicante|Alicante/Alacant)\)', '', re.sub(r'^Resolución de .*?, de(?:l| la| los)? ', '', titulo).split(', referente')[0])
+    pr = provincia(titulo)
+    org = re.sub(r'\s*' + EN_TITULO.pattern, '', re.sub(r'^Resolución de .*?, de(?:l| la| los)? ', '', titulo).split(', referente')[0])
     mun = None
     if org.startswith('Ayuntamiento'):
         c = re.sub(r'^Ayuntamiento de(l)? ', '', org).split(',')[0]
-        mun = next((ALIAS[clave(v)] for v in [c] + c.split('/') if clave(v) in ALIAS), None)
-    bop = re.findall(r'Alicante»?[^\n]{0,15}n[uú]mero (\d+), de (?:fecha )?(\d+ de \w+ de \d{4})', x)
-    return {'boe': boe, 'fecha': fecha, 'organismo': org, 'mun': mun, 'bop': [{'num': n, 'fecha': iso(f)} for n, f in bop], 'detalle': ls}
+        mun = next((ALIAS[pr, clave(v)] for v in [c] + c.split('/') if (pr, clave(v)) in ALIAS), None)
+    bop = re.findall(r'(?:' + PROV[pr] + r')»?[^\n]{0,15}n[uú]mero (\d+), de (?:fecha )?(\d+ de \w+ de \d{4})', x)
+    return {'boe': boe, 'fecha': fecha, 'prov': pr, 'organismo': org, 'mun': mun, 'bop': [{'num': n, 'fecha': iso(f)} for n, f in bop], 'detalle': ls}
 
 
 def dia(d):
@@ -48,7 +61,7 @@ def dia(d):
     def baja(o):
         if isinstance(o, dict):
             t = o.get('titulo', '')
-            if 'identificador' in o and re.search(r'Alicante|Alacant', t) and re.search('convocatoria', t, re.I):
+            if 'identificador' in o and provincia(t) and re.search('convocatoria', t, re.I):
                 out.append((o['identificador'], t))
             for v in o.values():
                 baja(v)
