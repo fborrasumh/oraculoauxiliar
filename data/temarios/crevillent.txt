@@ -1,0 +1,27 @@
+1|La Constitución Española de 1978. Estructura y contenido. Principios generales. Derechos y deberes fundamentales de los españoles. Sus garantías y suspensión. El Defensor del Pueblo. El Tribunal Constitucional. La Reforma de la Constitución.
+2|Las Cortes Generales: Composición, atribuciones y funcionamiento. Procedimiento de elaboración de las Leyes.
+3|El Gobierno: Composición, nombramiento, cese y funciones. Relaciones entre el Gobierno y las Cortes Generales.
+4|Organización Territorial del Estado. Los Estatutos de Autonomía: Especial referencia al Estatuto de Autonomía de la Comunidad Valenciana.
+5|La Administración Pública en el ordenamiento jurídico español. Administración del Estado. Administraciones Autónomas. Administración Local. Administración Institucional. Principios de actuación de la Administración Pública. Otros principios de la actuación administrativa.
+6|Sometimiento de la Administración a la Ley y al Derecho. Las fuentes del Derecho Administrativo. La jerarquía normativa. La Constitución. La Ley. Disposiciones normativas con fuerza de Ley. Los reglamentos y las ordenanzas locales.
+7|La transparencia de la actividad pública. Publicidad activa: concepto, principios, objeto, Portal de Transparencia y control. El derecho de acceso a la información pública. La protección de los datos de carácter personal.
+8|La Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas. Disposiciones generales. Los interesados en el procedimiento administrativo: concepto de interesado y capacidad de obrar. Sistemas de identificación y firma. Uso de medios electrónicos. Derechos y obligaciones de las personas en sus relaciones con la administración.
+9|De la actividad de las Administraciones Públicas. Normas generales de actuación. Términos y plazos. De los actos administrativos: Requisitos, Eficacia, Nulidad y anulabilidad.
+10|Disposiciones sobre el procedimiento administrativo común. Derechos del interesado en el procedimiento administrativo. Fases del procedimiento administrativo común: Iniciación, ordenación, instrucción, finalización y ejecución. Tramitación simplificada del procedimiento administrativo común.
+11|Revisión de los actos administrativos. Revisión de oficio. Los recursos administrativos. El recurso contencioso-administrativo. Iniciativa legislativa y la potestad para dictar reglamentos y otras disposiciones
+12|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. La organización administrativa. Principios. Competencia. Jerarquía y coordinación. Descentralización. Desconcentración. Delegación. Avocación
+13|El régimen local español. Principios constitucionales. Regulación jurídica. Tipos de entidades locales..
+14|El Municipio: concepto y elementos. El Término municipal. La población y el empadronamiento. Derechos y deberes de los vecinos. Información y participación ciudadana.
+15|La Organización Municipal. Competencias municipales. Atribuciones. El Alcalde. El Pleno. La Junta de Gobierno Local. Las Comisiones Informativas. Otros órganos de gobierno municipales.
+16|Ordenanzas y Reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación.
+17|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y Orden del Día. Régimen de sesiones y acuerdos. Votaciones. Actas y certificados de acuerdos.
+18|Personal al servicio de las Entidades Locales. La Función Pública Local. Clases y régimen jurídico. Derechos y deberes de los funcionarios públicos locales. Incompatibilidades. Régimen disciplinario. Los instrumentos de organización del personal: plantillas y relaciones de puestos de trabajo.
+19|Los contratos administrativos en la esfera local. Disposiciones generales: objeto y ámbito de aplicación de la Ley. Clasificación de los contratos administrativos. Procedimientos de selección del contratista. Prerrogativas de la administración.
+20|Procedimiento de otorgamiento de licencias. El servicio público en la esfera local. Los modos de gestión de los servicios públicos.
+21|Haciendas Locales. Clasificación de los ingresos. Las ordenanzas fiscales.
+22|Los presupuestos de las Entidades Locales. Definición y principios presupuestarios. Contenido, elaboración y aprobación. Modificaciones presupuestarias.
+23|Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.
+24|Políticas de Igualdad de Género. La Ley Orgánica para la igualdad efectiva de Mujeres y Hombres: principios generales. Acción administrativa para la igualdad. Igualdad de trato y de oportunidades en el ámbito laboral. El principio de igualdad en el empleo público
+25|La Administración electrónica. Funcionamiento electrónico del sector publico. Los Convenios. Las relaciones interadministrativas. Relaciones electrónicas entre Administraciones.
+26|Atención al público: acogida e información al ciudadano. Las funciones de información administrativa y de atención al ciudadano. Habilidades de comunicación. El trabajo en equipo. La integración en un equipo de trabajo. Administración del tiempo. Gestión y resolución de conflictos.
+27|Actividad administrativa y ofimática: Procesadores de texto y hojas de cálculo (nivel usuario): principales funciones y utilidades. Correo electrónico. Red Internet. Sede electrónica del Ayuntamiento de Crevillent (información y procedimientos relacionados con el ciudadano).

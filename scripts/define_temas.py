@@ -1,0 +1,142 @@
+"""Genera data/temas.json (temas comunes) y data/oposiciones.json (temarios oficiales y su correspondencia con los temas comunes).
+Los textos oficiales de Generalitat y Crevillent se leen de data/temarios/*.txt, copiados de sus boletines."""
+import json, pathlib, re
+R = pathlib.Path(__file__).resolve().parent.parent
+
+# id | área | nombre | preceptos que se muestran para estudiar
+T = '''ce-derechos|Constitución|Constitución: principios, derechos y deberes|CE:1-55
+ce-corona|Constitución|La Corona, el Tribunal Constitucional, el Defensor del Pueblo y la reforma|CE:56-65,159-169;LODP:1-9
+ce-cortes|Constitución|Las Cortes Generales y la elaboración de las leyes|CE:66-96
+ce-gobierno|Constitución|El Gobierno y su relación con las Cortes|CE:97-116
+ce-judicial|Constitución|El Poder Judicial|CE:117-127
+ce-territorial|Constitución|La organización territorial del Estado|CE:137-158
+ue|Constitución|La Unión Europea|
+eacv|Comunitat Valenciana|El Estatut d'Autonomia|EACV:1-61
+consell|Comunitat Valenciana|El Consell y el President (Ley 5/1983)|LCONSELL:1-78
+fuentes|Derecho administrativo|Las fuentes del Derecho Administrativo y la potestad reglamentaria|CE:9,103,105,106;L39:127-133
+lpac-interesados|Derecho administrativo|Los interesados: capacidad, representación, identificación y firma|L39:1-12,28
+lpac-actos|Derecho administrativo|Actividad administrativa, plazos y actos administrativos|L39:13-52
+lpac-procedimiento|Derecho administrativo|El procedimiento administrativo común y sus fases|L39:53-105
+lpac-recursos|Derecho administrativo|La revisión de oficio y los recursos administrativos|L39:106-126
+lrjsp|Derecho administrativo|Órganos, competencia y relaciones entre Administraciones (Ley 40/2015)|L40:1-24,140-142
+contratos|Derecho administrativo|Los contratos del sector público|LCSP:1-3,12-18,24-29,116-120,131,156,159
+ebep|Empleo público|El personal al servicio de las Administraciones (TREBEP)|EBEP:1-14,47-56,59-68,74,76,85-98
+funcion-publica-cv|Empleo público|La función pública valenciana (Ley 4/2021)|LFPV:1-24,43-47,68-105,166-180
+municipio|Administración local|El municipio: territorio, población y padrón|LBRL:1-18
+org-municipal|Administración local|La organización y las competencias municipales|LBRL:19-28,31-36;LRLCV:26-38
+organos-locales|Administración local|Órganos colegiados locales, ordenanzas y acuerdos|LBRL:46-54,65-70
+haciendas|Administración local|Haciendas locales y presupuesto municipal|LRHL:1-3,15-27,56-59,162-193,208-212
+bienes-servicios|Administración local|Bienes, licencias y servicios públicos locales|LBRL:79-87
+presupuesto-gva|Presupuestos|El presupuesto de la Generalitat|LHPCV:25-51,56-65
+presupuesto-estado|Presupuestos|El presupuesto del Estado|CE:133-136
+age-organizacion|Administración del Estado|La Administración General del Estado|L40:54-80;LGOB:1-13
+gobierno-abierto|Administración del Estado|Gobierno Abierto y Agenda 2030|
+transparencia|Derechos y prevención|Transparencia y acceso a la información|LTBG:1-24
+datos|Derechos y prevención|La protección de datos personales|LOPD:1-18
+igualdad|Derechos y prevención|Igualdad, violencia de género y no discriminación|LOI:1-22,51;LOVG:1-3,17-27;LTRANS:1-16
+prl|Derechos y prevención|La prevención de riesgos laborales|LPRL:1-4,14-29,33-40
+admin-electronica|Oficina y atención|Administración electrónica, registro y sede|L39:16,31,41,43,70;L40:38-46
+atencion|Oficina y atención|La atención al público y la información administrativa|
+archivo|Oficina y atención|Documento, registro y archivo|L39:16,17,26,27
+informatica|Informática|Informática básica y seguridad digital|
+windows|Informática|Windows 11 y gestión de archivos|
+word|Informática|Procesador de textos: Word|
+excel|Informática|Hoja de cálculo: Excel|
+access|Informática|Bases de datos: Access|
+correo-internet|Informática|Correo, Teams e Internet|
+psicotecnicos|Psicotécnicos|Pruebas psicotécnicas|'''
+
+# Ideas clave de los temas que no se estudian en una ley (elaboración propia, sin valor oficial)
+IDEAS = {
+ 'ue': ['Instituciones (art. 13 TUE): Parlamento Europeo, Consejo Europeo, Consejo, Comisión, Tribunal de Justicia, Banco Central Europeo y Tribunal de Cuentas.',
+        'Actos jurídicos (art. 288 TFUE): reglamento (obligatorio y directamente aplicable), directiva (obliga al resultado), decisión (obligatoria para sus destinatarios), recomendación y dictamen (no vinculantes).',
+        'Procedimiento legislativo ordinario: el Parlamento Europeo y el Consejo adoptan conjuntamente el acto a propuesta de la Comisión.'],
+ 'gobierno-abierto': ['Pilares del Gobierno Abierto: transparencia, participación, rendición de cuentas y colaboración.', 'La Agenda 2030 de Naciones Unidas (2015) tiene 17 Objetivos de Desarrollo Sostenible.'],
+ 'atencion': ['Fases de la atención: acogida, escucha, respuesta y despedida.', 'Escucha activa: atender, no interrumpir, reformular y confirmar lo entendido.', 'Ante una queja: calma, sin discutir, explicar los cauces formales y dejar constancia.', 'Trato a personas con discapacidad: dirigirse a la persona, no a su acompañante, y ofrecer ayuda antes de darla.'],
+ 'informatica': ['Hardware es la parte física; software, los programas.', '1 byte = 8 bits. La memoria RAM es volátil; el disco conserva los datos.', 'Phishing: suplantación para robar datos. No abras enlaces inesperados y comprueba el remitente.', 'Contraseñas largas, únicas y con doble factor.'],
+ 'windows': ['Windows + E abre el Explorador de archivos; Windows + L bloquea el equipo; Windows + D muestra el escritorio.', 'Ctrl + C copia, Ctrl + X corta, Ctrl + V pega y Ctrl + Z deshace.', 'Mayús + Supr borra sin pasar por la Papelera.', 'F2 cambia el nombre del archivo seleccionado.', 'Windows + Mayús + S abre el recorte de pantalla.'],
+ 'word': ['En español: Ctrl + N negrita, Ctrl + K cursiva, Ctrl + S subrayado, Ctrl + G guardar.', 'Combinar correspondencia está en la ficha Correspondencia.', 'Los saltos de sección permiten cambiar márgenes, orientación o encabezados en parte del documento.', 'Los estilos permiten generar la tabla de contenido.'],
+ 'excel': ['Toda fórmula empieza por =.', 'Referencia relativa: A1. Absoluta: $A$1. F4 alterna entre ellas.', 'Funciones básicas: SUMA, PROMEDIO, CONTAR, CONTARA, MAX, MIN, SI, BUSCARV.', 'Errores: #¡DIV/0! (división por cero), #¿NOMBRE? (nombre no reconocido), #¡REF! (referencia no válida).'],
+ 'access': ['Objetos: tablas, consultas, formularios, informes, macros y módulos.', 'La clave principal identifica cada registro sin repeticiones.', 'Las relaciones pueden ser de uno a uno, de uno a varios o de varios a varios.'],
+ 'correo-internet': ['CC envía copia visible; CCO, copia oculta a los demás destinatarios.', 'Responder a todos escribe al remitente y al resto de destinatarios visibles.', 'HTTPS cifra la comunicación entre el navegador y el sitio web.', 'En Teams, @mención avisa a una persona o a un canal.'],
+ 'psicotecnicos': ['Practica con tiempo: no te atasques en una pregunta.', 'Series: prueba diferencias, multiplicaciones y series intercaladas.', 'Orden alfabético: compara letra a letra; lo más corto va antes si es igual hasta ahí.'],
+ 'presupuesto-estado': ['Elaboración: el Gobierno. Examen, enmienda y aprobación: las Cortes Generales (art. 134 CE).', 'Fases del gasto: aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material.'],
+ 'archivo': ['Por su etapa: archivo de gestión, archivo intermedio y archivo histórico.', 'Sistemas de ordenación habituales: alfabético, numérico, cronológico, geográfico y por materias.'],
+}
+temas = []
+for l in T.split('\n'):
+    i, area, nombre, pre = l.split('|')
+    temas.append({'id': i, 'area': area, 'nombre': nombre, 'preceptos': [dict(zip(('ley', 'arts'), p.split(':'))) for p in pre.split(';') if p], 'ideas': IDEAS.get(i, [])})
+IDS = {t['id'] for t in temas}
+
+AGE = {'b1-01': 'ce-derechos', 'b1-02': 'ce-corona', 'b1-03': 'ce-cortes ce-corona', 'b1-04': 'ce-judicial', 'b1-05': 'ce-gobierno', 'b1-06': 'gobierno-abierto', 'b1-07': 'transparencia', 'b1-08': 'age-organizacion',
+       'b1-09': 'ce-territorial', 'b1-10': 'ue', 'b1-11': 'lpac-interesados lpac-actos lpac-procedimiento lpac-recursos lrjsp', 'b1-12': 'datos', 'b1-13': 'ebep', 'b1-14': 'ebep', 'b1-15': 'presupuesto-estado', 'b1-16': 'igualdad',
+       'psico-admin': 'psicotecnicos', 'psico-num': 'psicotecnicos', 'psico-verbal': 'psicotecnicos', 'b2-01': 'atencion', 'b2-02': 'atencion', 'b2-03': 'archivo', 'b2-04': 'admin-electronica', 'b2-05': 'informatica',
+       'b2-06': 'windows', 'b2-07': 'windows', 'b2-08': 'word', 'b2-09': 'excel', 'b2-10': 'access', 'b2-11': 'correo-internet', 'b2-12': 'correo-internet'}
+GVA = ['ce-derechos ce-territorial', 'ce-corona ce-cortes', 'ce-gobierno ce-judicial', 'eacv', 'consell', 'consell', 'ue', 'igualdad', 'transparencia datos', 'prl',
+       'lpac-interesados lpac-actos', 'lpac-procedimiento lpac-recursos', 'lrjsp', 'contratos', 'funcion-publica-cv', 'funcion-publica-cv', 'presupuesto-gva', 'presupuesto-gva', 'admin-electronica', 'atencion',
+       'windows', 'correo-internet', 'word excel', 'informatica']
+CREV = ['ce-derechos ce-corona', 'ce-cortes', 'ce-gobierno', 'ce-territorial eacv', 'lrjsp ce-gobierno', 'fuentes', 'transparencia datos', 'lpac-interesados', 'lpac-actos', 'lpac-procedimiento', 'lpac-recursos fuentes', 'lrjsp', 'municipio',
+        'municipio', 'org-municipal', 'organos-locales', 'organos-locales', 'ebep', 'contratos', 'bienes-servicios', 'haciendas', 'haciendas', 'bienes-servicios', 'igualdad', 'admin-electronica lrjsp', 'atencion', 'word excel correo-internet admin-electronica']
+LOCAL = '''La Constitución Española de 1978: principios generales, derechos y deberes fundamentales|ce-derechos
+La Corona, las Cortes Generales, el Gobierno y el Poder Judicial|ce-corona ce-cortes ce-gobierno ce-judicial
+La organización territorial del Estado. El Estatut d'Autonomia de la Comunitat Valenciana|ce-territorial eacv
+Las fuentes del Derecho Administrativo. La potestad reglamentaria|fuentes
+Los interesados en el procedimiento administrativo|lpac-interesados
+Los actos administrativos. Términos y plazos. La notificación|lpac-actos
+El procedimiento administrativo común: fases|lpac-procedimiento
+La revisión de oficio y los recursos administrativos|lpac-recursos
+Los órganos administrativos y la competencia|lrjsp
+El municipio: término municipal, población y padrón|municipio
+La organización y las competencias municipales|org-municipal
+Funcionamiento de los órganos colegiados locales. Ordenanzas y reglamentos|organos-locales
+El personal al servicio de las entidades locales|ebep
+Los contratos del sector público|contratos
+Los bienes y los servicios públicos locales|bienes-servicios
+Las haciendas locales y el presupuesto municipal|haciendas
+Transparencia y protección de datos personales|transparencia datos
+Igualdad entre mujeres y hombres. Prevención de riesgos laborales|igualdad prl
+Administración electrónica, registro y atención al público|admin-electronica atencion archivo
+Informática: Windows, Word, Excel, correo electrónico e Internet|windows word excel correo-internet'''
+
+
+def oficiales(nombre, mapa):
+    ls = [l for l in (R/'data'/'temarios'/f'{nombre}.txt').read_text(encoding='utf-8').splitlines() if l.strip()]
+    assert len(ls) == len(mapa), (nombre, len(ls), len(mapa))
+    out = []
+    for l, m in zip(ls, mapa):
+        num, txt = l.split('|', 1)
+        out.append({'num': num, 'texto': txt, 'comunes': m.split()})
+    return out
+
+
+cfg = json.loads((R/'data'/'age'/'config.json').read_text(encoding='utf-8'))
+age = [{'id': t['id'], 'num': ('Ps.' if t['bloque'] == 'psico' else 'II.' if t['bloque'] == 'b2' else 'I.') + str(t.get('num') or i), 'texto': t['nombre'], 'comunes': AGE[t['id']].split(), 'bloque': {'b1': 0, 'psico': 1, 'b2': 2}[t['bloque']]}
+       for i, t in enumerate(cfg['temas'], 1)]
+gva, crev = oficiales('gva', GVA), oficiales('crevillent', CREV)
+for k, t in enumerate(gva):
+    t['bloque'] = 0 if k < 10 else 1 if k < 18 else 2 if k < 20 else 3
+# normas de la Generalitat que el BOE no publica consolidadas: la app avisa de que hay que estudiarlas en el DOGV
+for k, norma in {15: 'Decreto 42/2019', 17: 'Ley de Presupuestos de la Generalitat vigente', 18: 'Decreto 54/2025', 19: 'Decreto 30/2025', 23: 'Orden 19/2013'}.items():
+    gva[k]['falta'] = norma
+gva[7]['falta'] = 'Ley 9/2003, de la Generalitat'
+local = [{'num': str(i), 'texto': l.split('|')[0], 'comunes': l.split('|')[1].split(), 'bloque': 0} for i, l in enumerate(LOCAL.split('\n'), 1)]
+for t in crev:
+    t['bloque'] = 0
+B = lambda n, k: {'nombre': n, 'n': k}
+tem = {
+ 'age': {'oficial': True, 'nombre': 'Auxiliar Administrativo del Estado (C2)', 'fuente': {'txt': 'BOE-A-2025-26262, anexo I (títulos resumidos)', 'url': cfg['convocatoria']['url']},
+         'examen': {'minutos': 90, 'penal': 1/3, 'bloques': [B('Bloque I · Organización pública', 30), B('Psicotécnicos', 30), B('Bloque II · Actividad administrativa y ofimática', 50)], 'nota': 'Ejercicio único con dos partes eliminatorias. Cada fallo resta un tercio de acierto.'}, 'temas': age},
+ 'gva': {'oficial': True, 'nombre': 'Auxiliar de la Generalitat (C2-01)', 'fuente': {'txt': 'DOGV núm. 10331, de 27.03.2026 (Orden 9/2026, convocatoria 70/26, anexo IV)', 'url': 'https://dogv.gva.es/datos/2026/03/27/pdf/2026_8071_es.pdf'}, 'fecha': '2026-03-27',
+         'examen': {'minutos': 95, 'penal': 1/3, 'bloques': [B('Parte general', 30), B('Parte especial · Derecho, función pública y presupuesto', 45), B('Atención a la ciudadanía', 10), B('Informática y ofimática', 10)], 'nota': 'La duración la fija el tribunal: nunca menos de 60 segundos por pregunta. Se aprueba con el 50 % de respuestas netas.'}, 'temas': gva},
+ 'crevillent': {'oficial': True, 'nombre': 'Auxiliar Administrativo de Crevillent', 'fuente': {'txt': 'BOP de Alicante núm. 19, de 29/01/2025 (edicto 556)', 'url': 'https://crevillent.es/wp-content/uploads/2025/01/bop-publicacion-bases-29-01-25.pdf'}, 'fecha': '2025-01-29',
+         'examen': {'minutos': 60, 'penal': 1/3, 'bloques': [B('Primer ejercicio · Test', 50)], 'nota': 'Es solo el primer ejercicio. El proceso incluye también ejercicio teórico-práctico, prueba situacional, valenciano y concurso.'}, 'temas': crev},
+ 'local': {'oficial': False, 'nombre': 'Temario local orientativo', 'fuente': {'txt': 'Elaboración propia a partir de los contenidos habituales en la Administración local. No es oficial.', 'url': None}, 'fecha': None,
+         'examen': {'minutos': 60, 'penal': 1/3, 'bloques': [B('Test', 50)], 'nota': 'Formato supuesto (50 preguntas, 60 minutos, un tercio de penalización). Comprueba siempre las bases.'}, 'temas': local},
+}
+usados = {c for o in tem.values() for t in o['temas'] for c in t['comunes']}
+assert usados <= IDS, usados - IDS
+assert IDS <= usados, IDS - usados
+(R/'data'/'temas.json').write_text(json.dumps(temas, ensure_ascii=False, indent=1), encoding='utf-8')
+(R/'data'/'temarios.json').write_text(json.dumps(tem, ensure_ascii=False, indent=1), encoding='utf-8')
+print(len(temas), 'temas comunes;', {k: len(v['temas']) for k, v in tem.items()})

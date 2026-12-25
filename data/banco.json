@@ -1,0 +1,3269 @@
+{
+"contrastado": "2026-12-25",
+"preguntas": [
+{
+"id": "q-CE1-8d82",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "1",
+"enunciado": "Según el artículo 1.3 de la Constitución, la forma política del Estado español es:",
+"opciones": [
+"La Monarquía parlamentaria",
+"La Monarquía constitucional",
+"El Estado federal",
+"La República parlamentaria"
+],
+"correcta": 1,
+"cita": "La forma política del Estado español es la Monarquía parlamentaria",
+"desde": "19781229"
+},
+{
+"id": "q-CE1-8637",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "1",
+"enunciado": "¿Cuál de los siguientes es un valor superior del ordenamiento jurídico según el artículo 1.1 de la Constitución?",
+"opciones": [
+"El pluralismo político",
+"La seguridad jurídica",
+"La solidaridad",
+"La jerarquía normativa"
+],
+"correcta": 1,
+"cita": "la libertad, la justicia, la igualdad y el pluralismo político",
+"desde": "19781229"
+},
+{
+"id": "q-CE1-c9de",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "1",
+"enunciado": "Según la Constitución, la soberanía nacional reside en:",
+"opciones": [
+"El pueblo español",
+"Las Cortes Generales",
+"La Corona",
+"Las Comunidades Autónomas"
+],
+"correcta": 1,
+"cita": "La soberanía nacional reside en el pueblo español",
+"desde": "19781229"
+},
+{
+"id": "q-CE9-13a23",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "9",
+"enunciado": "¿Qué principio garantiza el artículo 9.3 de la Constitución?",
+"opciones": [
+"La publicidad de las normas",
+"El pluralismo político",
+"La autonomía municipal",
+"La libertad de empresa"
+],
+"correcta": 1,
+"cita": "la publicidad de las normas",
+"desde": "19781229"
+},
+{
+"id": "q-CE12-16609",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "12",
+"enunciado": "Según la Constitución, los españoles son mayores de edad a los:",
+"opciones": [
+"Dieciocho años",
+"Dieciséis años",
+"Veintiún años",
+"Veinte años"
+],
+"correcta": 1,
+"cita": "Los españoles son mayores de edad a los dieciocho años",
+"desde": "19781229"
+},
+{
+"id": "q-CE17-c0e1",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "17",
+"enunciado": "La detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, el detenido deberá ser puesto en libertad o a disposición judicial en el plazo máximo de:",
+"opciones": [
+"Setenta y dos horas",
+"Veinticuatro horas",
+"Cuarenta y ocho horas",
+"Noventa y seis horas"
+],
+"correcta": 1,
+"cita": "en el plazo máximo de setenta y dos horas",
+"desde": "19781229"
+},
+{
+"id": "q-CE21-12310",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "21",
+"enunciado": "Según el artículo 21 de la Constitución, el ejercicio del derecho de reunión pacífica y sin armas:",
+"opciones": [
+"No necesitará autorización previa",
+"Necesitará autorización de la autoridad gubernativa",
+"Necesitará autorización judicial",
+"Solo podrá ejercerse en lugares cerrados"
+],
+"correcta": 1,
+"cita": "El ejercicio de este derecho no necesitará autorización previa",
+"desde": "19781229"
+},
+{
+"id": "q-CE22-146ec",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "22",
+"enunciado": "Las asociaciones solo podrán ser disueltas o suspendidas en sus actividades en virtud de:",
+"opciones": [
+"Resolución judicial motivada",
+"Acuerdo del Consejo de Ministros",
+"Resolución del Ministerio del Interior",
+"Acuerdo de las Cortes Generales"
+],
+"correcta": 1,
+"cita": "en virtud de resolución judicial motivada",
+"desde": "19781229"
+},
+{
+"id": "q-CE53-14604",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "53",
+"enunciado": "Según el artículo 53.2, el recurso de amparo ante el Tribunal Constitucional es aplicable también a:",
+"opciones": [
+"La objeción de conciencia reconocida en el artículo 30",
+"El derecho a la propiedad privada",
+"El derecho al trabajo",
+"La libertad de empresa"
+],
+"correcta": 1,
+"cita": "Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30",
+"desde": "19781229"
+},
+{
+"id": "q-CE53-67f0",
+"tema": "ce-derechos",
+"ley": "CE",
+"art": "53",
+"enunciado": "El ejercicio de los derechos y libertades del Capítulo segundo del Título I de la Constitución solo podrá regularse por:",
+"opciones": [
+"Ley",
+"Real decreto",
+"Decreto-ley",
+"Orden ministerial"
+],
+"correcta": 1,
+"cita": "Sólo por ley, que en todo caso deberá respetar su contenido esencial, podrá regularse el ejercicio de tales derechos y libertades",
+"desde": "19781229"
+},
+{
+"id": "q-CE56-16b9c",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "56",
+"enunciado": "Según la Constitución, el Rey es el Jefe del Estado, símbolo de:",
+"opciones": [
+"Su unidad y permanencia",
+"Su soberanía",
+"Su independencia y justicia",
+"La división de poderes"
+],
+"correcta": 1,
+"cita": "símbolo de su unidad y permanencia",
+"desde": "19781229"
+},
+{
+"id": "q-CE57-10e49",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "57",
+"enunciado": "Extinguidas todas las líneas llamadas en Derecho, proveerán a la sucesión en la Corona:",
+"opciones": [
+"Las Cortes Generales",
+"El Gobierno",
+"El Tribunal Constitucional",
+"El Consejo de Estado"
+],
+"correcta": 1,
+"cita": "las Cortes Generales proveerán a la sucesión en la Corona en la forma que más convenga a los intereses de España",
+"desde": "19781229"
+},
+{
+"id": "q-CE59-17c7",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "59",
+"enunciado": "Si no hubiere persona a quien corresponda la Regencia, será nombrada por las Cortes Generales y se compondrá de:",
+"opciones": [
+"Una, tres o cinco personas",
+"Una sola persona",
+"Dos o cuatro personas",
+"Siete personas"
+],
+"correcta": 1,
+"cita": "se compondrá de una, tres o cinco personas",
+"desde": "19781229"
+},
+{
+"id": "q-CE64-141f4",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "64",
+"enunciado": "De los actos del Rey serán responsables:",
+"opciones": [
+"Las personas que los refrenden",
+"El propio Rey",
+"Las Cortes Generales",
+"El Presidente del Congreso, en todo caso"
+],
+"correcta": 1,
+"cita": "De los actos del Rey serán responsables las personas que los refrenden",
+"desde": "19781229"
+},
+{
+"id": "q-CE159-13daa",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "159",
+"enunciado": "El Tribunal Constitucional se compone de:",
+"opciones": [
+"Doce miembros",
+"Diez miembros",
+"Quince miembros",
+"Veinte miembros"
+],
+"correcta": 1,
+"cita": "El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey",
+"desde": "19781229"
+},
+{
+"id": "q-CE159-11cad",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "159",
+"enunciado": "Los miembros del Tribunal Constitucional son designados por un período de:",
+"opciones": [
+"Nueve años",
+"Cinco años",
+"Seis años",
+"Doce años"
+],
+"correcta": 1,
+"cita": "serán designados por un período de nueve años",
+"desde": "19781229"
+},
+{
+"id": "q-CE159-ca4d",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "159",
+"enunciado": "Los miembros del Tribunal Constitucional se renovarán:",
+"opciones": [
+"Por terceras partes cada tres años",
+"Por mitades cada cuatro años",
+"En su totalidad cada nueve años",
+"Por cuartas partes cada dos años"
+],
+"correcta": 1,
+"cita": "se renovarán por terceras partes cada tres",
+"desde": "19781229"
+},
+{
+"id": "q-CE167-327a",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "167",
+"enunciado": "Con carácter general, los proyectos de reforma constitucional del artículo 167 deberán ser aprobados por una mayoría de:",
+"opciones": [
+"Tres quintos de cada una de las Cámaras",
+"Dos tercios del Congreso",
+"Mayoría absoluta de cada Cámara",
+"Tres cuartos de cada Cámara"
+],
+"correcta": 1,
+"cita": "una mayoría de tres quintos de cada una de las Cámaras",
+"desde": "19781229"
+},
+{
+"id": "q-CE168-12ef7",
+"tema": "ce-corona",
+"ley": "CE",
+"art": "168",
+"enunciado": "La revisión total de la Constitución exige la aprobación del principio por mayoría de:",
+"opciones": [
+"Dos tercios de cada Cámara",
+"Tres quintos de cada Cámara",
+"Mayoría absoluta del Congreso",
+"Mayoría simple de ambas Cámaras"
+],
+"correcta": 1,
+"cita": "mayoría de dos tercios de cada Cámara, y a la disolución inmediata de las Cortes",
+"desde": "19781229"
+},
+{
+"id": "q-LODP2-2fbb",
+"tema": "ce-corona",
+"ley": "LODP",
+"art": "2",
+"enunciado": "El Defensor del Pueblo será elegido por las Cortes Generales para un período de:",
+"opciones": [
+"Cinco años",
+"Cuatro años",
+"Seis años",
+"Nueve años"
+],
+"correcta": 1,
+"cita": "para un periodo de cinco años",
+"desde": "19920326"
+},
+{
+"id": "q-CE66-13d8a",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "66",
+"enunciado": "Las Cortes Generales están formadas por:",
+"opciones": [
+"El Congreso de los Diputados y el Senado",
+"El Congreso y el Gobierno",
+"El Congreso, el Senado y la Corona",
+"El Senado y los parlamentos autonómicos"
+],
+"correcta": 1,
+"cita": "están formadas por el Congreso de los Diputados y el Senado",
+"desde": "19781229"
+},
+{
+"id": "q-CE68-6722",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "68",
+"enunciado": "El Congreso se compone, según la Constitución, de:",
+"opciones": [
+"Un mínimo de 300 y un máximo de 400 Diputados",
+"Un mínimo de 350 y un máximo de 400 Diputados",
+"350 Diputados en todo caso",
+"Un mínimo de 200 y un máximo de 300 Diputados"
+],
+"correcta": 1,
+"cita": "un mínimo de 300 y un máximo de 400 Diputados",
+"desde": "19781229"
+},
+{
+"id": "q-CE69-156e9",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "69",
+"enunciado": "En cada provincia, los votantes elegirán:",
+"opciones": [
+"Cuatro Senadores",
+"Dos Senadores",
+"Tres Senadores",
+"Cinco Senadores"
+],
+"correcta": 1,
+"cita": "En cada provincia se elegirán cuatro Senadores",
+"desde": "20260520"
+},
+{
+"id": "q-CE73-1329d",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "73",
+"enunciado": "Las Cámaras se reunirán anualmente en dos períodos ordinarios de sesiones:",
+"opciones": [
+"De septiembre a diciembre y de febrero a junio",
+"De octubre a diciembre y de enero a julio",
+"De septiembre a enero y de marzo a julio",
+"De enero a junio y de julio a diciembre"
+],
+"correcta": 1,
+"cita": "el primero, de septiembre a diciembre, y el segundo, de febrero a junio",
+"desde": "19781229"
+},
+{
+"id": "q-CE81-12af8",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "81",
+"enunciado": "La aprobación, modificación o derogación de las leyes orgánicas exigirá:",
+"opciones": [
+"Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto",
+"Mayoría simple de ambas Cámaras",
+"Mayoría de tres quintos del Congreso",
+"Mayoría absoluta del Senado"
+],
+"correcta": 1,
+"cita": "exigirá mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto",
+"desde": "19781229"
+},
+{
+"id": "q-CE86-2514",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "86",
+"enunciado": "Los Decretos-leyes deberán ser sometidos a debate y votación de totalidad en el Congreso en el plazo de:",
+"opciones": [
+"Los treinta días siguientes a su promulgación",
+"Los quince días siguientes a su promulgación",
+"Los dos meses siguientes a su promulgación",
+"Los veinte días siguientes a su publicación"
+],
+"correcta": 1,
+"cita": "en el plazo de los treinta días siguientes a su promulgación",
+"desde": "19781229"
+},
+{
+"id": "q-CE87-151de",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "87",
+"enunciado": "Para la iniciativa legislativa popular se exigirán, en todo caso, no menos de:",
+"opciones": [
+"500.000 firmas acreditadas",
+"100.000 firmas acreditadas",
+"250.000 firmas acreditadas",
+"1.000.000 de firmas acreditadas"
+],
+"correcta": 1,
+"cita": "no menos de 500.000 firmas acreditadas",
+"desde": "19781229"
+},
+{
+"id": "q-CE91-149f9",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "91",
+"enunciado": "El Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:",
+"opciones": [
+"Quince días",
+"Diez días",
+"Veinte días",
+"Un mes"
+],
+"correcta": 1,
+"cita": "El Rey sancionará en el plazo de quince días las leyes aprobadas por las Cortes Generales",
+"desde": "19781229"
+},
+{
+"id": "q-CE90-d278",
+"tema": "ce-cortes",
+"ley": "CE",
+"art": "90",
+"enunciado": "El Senado, para oponer su veto o introducir enmiendas a un proyecto de ley ordinaria, dispone de un plazo de:",
+"opciones": [
+"Dos meses",
+"Un mes",
+"Veinte días",
+"Tres meses"
+],
+"correcta": 1,
+"cita": "El Senado en el plazo de dos meses",
+"desde": "19781229"
+},
+{
+"id": "q-CE98-3c45",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "98",
+"enunciado": "Según la Constitución, el Gobierno se compone de:",
+"opciones": [
+"El Presidente, los Vicepresidentes, en su caso, los Ministros y los demás miembros que establezca la ley",
+"El Presidente y los Secretarios de Estado",
+"El Presidente, los Ministros y los Delegados del Gobierno",
+"El Presidente y los Ministros, exclusivamente"
+],
+"correcta": 1,
+"cita": "se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley",
+"desde": "19781229"
+},
+{
+"id": "q-CE99-16135",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "99",
+"enunciado": "Si transcurrido cierto plazo desde la primera votación de investidura ningún candidato obtiene la confianza del Congreso, el Rey disolverá ambas Cámaras. Ese plazo es de:",
+"opciones": [
+"Dos meses",
+"Un mes",
+"Tres meses",
+"Cuarenta y ocho horas"
+],
+"correcta": 1,
+"cita": "Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura",
+"desde": "19781229"
+},
+{
+"id": "q-CE113-c297",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "113",
+"enunciado": "La moción de censura deberá ser propuesta al menos por:",
+"opciones": [
+"La décima parte de los Diputados",
+"La cuarta parte de los Diputados",
+"Un tercio de los Diputados",
+"Dos grupos parlamentarios"
+],
+"correcta": 1,
+"cita": "deberá ser propuesta al menos por la décima parte de los Diputados",
+"desde": "19781229"
+},
+{
+"id": "q-CE113-10e40",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "113",
+"enunciado": "La moción de censura no podrá ser votada hasta que transcurran desde su presentación:",
+"opciones": [
+"Cinco días",
+"Dos días",
+"Diez días",
+"Cuarenta y ocho horas"
+],
+"correcta": 1,
+"cita": "no podrá ser votada hasta que transcurran cinco días desde su presentación",
+"desde": "19781229"
+},
+{
+"id": "q-CE112-cc27",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "112",
+"enunciado": "La confianza planteada por el Presidente del Gobierno se entenderá otorgada cuando vote a favor de la misma:",
+"opciones": [
+"La mayoría simple de los Diputados",
+"La mayoría absoluta de los Diputados",
+"Tres quintos de los Diputados",
+"La mayoría absoluta de ambas Cámaras"
+],
+"correcta": 1,
+"cita": "la mayoría simple de los Diputados",
+"desde": "19781229"
+},
+{
+"id": "q-CE116-132e",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "116",
+"enunciado": "El estado de alarma será declarado por el Gobierno mediante decreto por un plazo máximo de:",
+"opciones": [
+"Quince días",
+"Treinta días",
+"Diez días",
+"Dos meses"
+],
+"correcta": 1,
+"cita": "por un plazo máximo de quince días",
+"desde": "19781229"
+},
+{
+"id": "q-CE116-11a2e",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "116",
+"enunciado": "El estado de sitio será declarado por:",
+"opciones": [
+"La mayoría absoluta del Congreso, a propuesta exclusiva del Gobierno",
+"El Gobierno, mediante decreto",
+"El Rey, previo dictamen del Consejo de Estado",
+"El Senado, por mayoría absoluta"
+],
+"correcta": 1,
+"cita": "El estado de sitio será declarado por la mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno",
+"desde": "19781229"
+},
+{
+"id": "q-CE103-ff76",
+"tema": "ce-gobierno",
+"ley": "CE",
+"art": "103",
+"enunciado": "Según el artículo 103.1, la Administración Pública sirve con objetividad:",
+"opciones": [
+"Los intereses generales",
+"Los intereses del Gobierno",
+"Los intereses de los funcionarios",
+"Los intereses de las Cortes Generales"
+],
+"correcta": 1,
+"cita": "La Administración Pública sirve con objetividad los intereses generales",
+"desde": "19781229"
+},
+{
+"id": "q-CE117-14670",
+"tema": "ce-judicial",
+"ley": "CE",
+"art": "117",
+"enunciado": "Según la Constitución, la justicia emana:",
+"opciones": [
+"Del pueblo",
+"Del Rey",
+"De las Cortes Generales",
+"Del Consejo General del Poder Judicial"
+],
+"correcta": 1,
+"cita": "La justicia emana del pueblo y se administra en nombre del Rey",
+"desde": "19781229"
+},
+{
+"id": "q-CE122-1330b",
+"tema": "ce-judicial",
+"ley": "CE",
+"art": "122",
+"enunciado": "El Consejo General del Poder Judicial estará integrado por el Presidente del Tribunal Supremo y por:",
+"opciones": [
+"Veinte miembros",
+"Doce miembros",
+"Diez miembros",
+"Quince miembros"
+],
+"correcta": 1,
+"cita": "por veinte miembros nombrados por el Rey por un período de cinco años",
+"desde": "19781229"
+},
+{
+"id": "q-CE123-10f7a",
+"tema": "ce-judicial",
+"ley": "CE",
+"art": "123",
+"enunciado": "El órgano jurisdiccional superior en todos los órdenes, salvo en materia de garantías constitucionales, es:",
+"opciones": [
+"El Tribunal Supremo",
+"El Tribunal Constitucional",
+"La Audiencia Nacional",
+"El Consejo General del Poder Judicial"
+],
+"correcta": 1,
+"cita": "es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías constitucionales",
+"desde": "19781229"
+},
+{
+"id": "q-CE124-30fd",
+"tema": "ce-judicial",
+"ley": "CE",
+"art": "124",
+"enunciado": "El Fiscal General del Estado será nombrado por el Rey, a propuesta:",
+"opciones": [
+"Del Gobierno, oído el Consejo General del Poder Judicial",
+"Del Congreso de los Diputados",
+"Del Tribunal Supremo",
+"Del Ministro de Justicia, oído el Senado"
+],
+"correcta": 1,
+"cita": "a propuesta del Gobierno, oído el Consejo General del Poder Judicial",
+"desde": "19781229"
+},
+{
+"id": "q-CE137-131d",
+"tema": "ce-territorial",
+"ley": "CE",
+"art": "137",
+"enunciado": "Según el artículo 137, el Estado se organiza territorialmente en:",
+"opciones": [
+"Municipios, provincias y Comunidades Autónomas que se constituyan",
+"Regiones, provincias y comarcas",
+"Comunidades Autónomas y Estado federal",
+"Municipios, islas y mancomunidades"
+],
+"correcta": 1,
+"cita": "en municipios, en provincias y en las Comunidades Autónomas que se constituyan",
+"desde": "19781229"
+},
+{
+"id": "q-CE140-d0d7",
+"tema": "ce-territorial",
+"ley": "CE",
+"art": "140",
+"enunciado": "Según la Constitución, los Alcaldes serán elegidos por:",
+"opciones": [
+"Los Concejales o por los vecinos",
+"Los Concejales, en todo caso",
+"Los vecinos, en todo caso",
+"La Diputación Provincial"
+],
+"correcta": 1,
+"cita": "Los Alcaldes serán elegidos por los Concejales o por los vecinos",
+"desde": "19781229"
+},
+{
+"id": "q-CE141-13fdb",
+"tema": "ce-territorial",
+"ley": "CE",
+"art": "141",
+"enunciado": "Cualquier alteración de los límites provinciales habrá de ser aprobada por:",
+"opciones": [
+"Las Cortes Generales mediante ley orgánica",
+"El Consejo de Ministros mediante real decreto",
+"La Comunidad Autónoma mediante ley",
+"La Diputación por mayoría absoluta"
+],
+"correcta": 1,
+"cita": "habrá de ser aprobada por las Cortes Generales mediante ley orgánica",
+"desde": "19781229"
+},
+{
+"id": "q-CE147-137c4",
+"tema": "ce-territorial",
+"ley": "CE",
+"art": "147",
+"enunciado": "La norma institucional básica de cada Comunidad Autónoma es:",
+"opciones": [
+"El Estatuto de Autonomía",
+"La Constitución",
+"La ley de bases autonómica",
+"El reglamento de su asamblea"
+],
+"correcta": 1,
+"cita": "los Estatutos serán la norma institucional básica de cada Comunidad Autónoma",
+"desde": "19781229"
+},
+{
+"id": "q-CE155-34e5",
+"tema": "ce-territorial",
+"ley": "CE",
+"art": "155",
+"enunciado": "Para adoptar las medidas del artículo 155, el Gobierno necesita la aprobación por mayoría absoluta de:",
+"opciones": [
+"El Senado",
+"El Congreso de los Diputados",
+"El Tribunal Constitucional",
+"El Consejo de Estado"
+],
+"correcta": 1,
+"cita": "con la aprobación por mayoría absoluta del Senado",
+"desde": "19781229"
+},
+{
+"id": "q-EACV1-c3ac",
+"tema": "eacv",
+"ley": "EACV",
+"art": "1",
+"enunciado": "Según el Estatut, el pueblo valenciano, históricamente organizado como Reino de Valencia, se constituye en:",
+"opciones": [
+"Comunidad Autónoma",
+"Región histórica",
+"Territorio foral",
+"Mancomunidad de provincias"
+],
+"correcta": 1,
+"cita": "se constituye en Comunidad Autónoma",
+"desde": "20060411"
+},
+{
+"id": "q-EACV20-9998",
+"tema": "eacv",
+"ley": "EACV",
+"art": "20",
+"enunciado": "Según el Estatut, el conjunto de las instituciones de autogobierno de la Comunitat Valenciana constituye:",
+"opciones": [
+"La Generalitat",
+"El Consell",
+"Les Corts",
+"La Sindicatura"
+],
+"correcta": 1,
+"cita": "El conjunto de las instituciones de autogobierno de la Comunitat Valenciana constituye la Generalitat",
+"desde": "20060411"
+},
+{
+"id": "q-EACV23-1325",
+"tema": "eacv",
+"ley": "EACV",
+"art": "23",
+"enunciado": "Según el Estatut, Les Corts estarán constituidas por un número de Diputados y Diputadas no inferior a:",
+"opciones": [
+"Noventa y nueve",
+"Ochenta y nueve",
+"Setenta y cinco",
+"Ciento veinte"
+],
+"correcta": 1,
+"cita": "un número de Diputados y Diputadas no inferior a noventa y nueve",
+"desde": "20060411"
+},
+{
+"id": "q-EACV6-17efd",
+"tema": "eacv",
+"ley": "EACV",
+"art": "6",
+"enunciado": "Según el Estatut, la lengua propia de la Comunitat Valenciana es:",
+"opciones": [
+"El valenciano",
+"El castellano",
+"El castellano y el valenciano por igual",
+"El aragonés"
+],
+"correcta": 1,
+"cita": "La lengua propia de la Comunitat Valenciana es el valenciano",
+"desde": "20060411"
+},
+{
+"id": "q-EACV38-75d9",
+"tema": "eacv",
+"ley": "EACV",
+"art": "38",
+"enunciado": "Según el Estatut, el Alto Comisionado de Les Corts que vela por la defensa de los derechos y libertades es:",
+"opciones": [
+"El Síndic de Greuges",
+"La Sindicatura de Comptes",
+"El Consell Jurídic Consultiu",
+"El Consell Valencià de Cultura"
+],
+"correcta": 1,
+"cita": "El Síndic de Greuges es el Alto Comisionado de Les Corts",
+"desde": "20060411"
+},
+{
+"id": "q-EACV20-3711",
+"tema": "eacv",
+"ley": "EACV",
+"art": "20",
+"enunciado": "Según el Estatut, forman parte de la Generalitat:",
+"opciones": [
+"Les Corts, el President y el Consell",
+"Les Corts y las Diputaciones",
+"El Consell y el Tribunal Superior de Justicia",
+"El President, el Consell y los Ayuntamientos"
+],
+"correcta": 1,
+"cita": "Forman parte de la Generalitat les Corts Valencianes o les Corts, el President y el Consell",
+"desde": "20060411"
+},
+{
+"id": "q-EACV27-3897",
+"tema": "eacv",
+"ley": "EACV",
+"art": "27",
+"enunciado": "El President de la Generalitat será elegido por:",
+"opciones": [
+"Les Corts de entre sus miembros y nombrado por el Rey",
+"Los ciudadanos en elección directa",
+"El Consell y nombrado por Les Corts",
+"El Presidente del Gobierno y nombrado por el Rey"
+],
+"correcta": 1,
+"cita": "será elegido por Les Corts de entre sus miembros y nombrado por el Rey",
+"desde": "20060411"
+},
+{
+"id": "q-EACV28-7aea",
+"tema": "eacv",
+"ley": "EACV",
+"art": "28",
+"enunciado": "La moción de censura al Consell debe ser propuesta, como mínimo, por:",
+"opciones": [
+"La quinta parte de los Diputados y Diputadas",
+"La décima parte de los Diputados y Diputadas",
+"Un tercio de los Diputados y Diputadas",
+"Dos grupos parlamentarios"
+],
+"correcta": 1,
+"cita": "propuesta como mínimo por la quinta parte de los Diputados y Diputadas",
+"desde": "20060411"
+},
+{
+"id": "q-EACV39-7e0b",
+"tema": "eacv",
+"ley": "EACV",
+"art": "39",
+"enunciado": "El control externo económico y presupuestario de la actividad financiera de la Generalitat corresponde a:",
+"opciones": [
+"La Sindicatura de Comptes",
+"El Síndic de Greuges",
+"El Consell Jurídic Consultiu",
+"La Intervención General"
+],
+"correcta": 1,
+"cita": "La Sindicatura de Comptes es el órgano al que corresponde el control externo económico y presupuestario",
+"desde": "20060411"
+},
+{
+"id": "q-LCONSELL14-167c5",
+"tema": "consell",
+"ley": "LCONSELL",
+"art": "14",
+"enunciado": "Según la Ley 5/1983, el Consell se compone de:",
+"opciones": [
+"El President, el Vicepresidente o Vicepresidentes, en su caso, y los Consellers",
+"El President, los Consellers y los Secretarios Autonómicos",
+"El President y los Directores Generales",
+"Los Consellers y los Subsecretarios"
+],
+"correcta": 1,
+"cita": "se compone del President de la Generalitat, del Vicepresidente o Vicepresidentes, en su caso, y de los Consellers",
+"desde": "20070324"
+},
+{
+"id": "q-LCONSELL9-10743",
+"tema": "consell",
+"ley": "LCONSELL",
+"art": "9",
+"enunciado": "Según la Ley 5/1983, el President de la Generalitat tiene el tratamiento de:",
+"opciones": [
+"Muy honorable",
+"Excelentísimo",
+"Ilustrísimo",
+"Honorable"
+],
+"correcta": 1,
+"cita": "Tratamiento de muy honorable",
+"desde": "20070324"
+},
+{
+"id": "q-LCONSELL12-12860",
+"tema": "consell",
+"ley": "LCONSELL",
+"art": "12",
+"enunciado": "Crear, modificar y suprimir las Consellerías corresponde a:",
+"opciones": [
+"El President de la Generalitat",
+"El Consell en pleno",
+"Les Corts",
+"El Conseller de Hacienda"
+],
+"correcta": 1,
+"cita": "Crear, modificar y suprimir las Consellerías",
+"desde": "20070324"
+},
+{
+"id": "q-EACV29-2c62",
+"tema": "consell",
+"ley": "EACV",
+"art": "29",
+"enunciado": "El órgano colegiado de gobierno de la Generalitat que ostenta la potestad ejecutiva y reglamentaria es:",
+"opciones": [
+"El Consell",
+"Les Corts",
+"El President",
+"El Síndic de Greuges"
+],
+"correcta": 1,
+"cita": "El Consell es el órgano colegiado de gobierno de la Generalitat, que ostenta la potestad ejecutiva y reglamentaria",
+"desde": "20060411"
+},
+{
+"id": "q-L394-6818",
+"tema": "lpac-interesados",
+"ley": "L39",
+"art": "4",
+"enunciado": "No es necesario haber iniciado el procedimiento para ser interesado. Lo son también quienes, sin haberlo iniciado:",
+"opciones": [
+"Tengan derechos que puedan resultar afectados por la decisión que se adopte",
+"Tengan cualquier interés, aunque no se vean afectados",
+"Sean vecinos del municipio",
+"Lo soliciten verbalmente"
+],
+"correcta": 1,
+"cita": "sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión que en el mismo se adopte",
+"desde": "20161002"
+},
+{
+"id": "q-L3914-6f1c",
+"tema": "lpac-interesados",
+"ley": "L39",
+"art": "14",
+"enunciado": "¿Quién está obligado, en todo caso, a relacionarse electrónicamente con las Administraciones Públicas?",
+"opciones": [
+"Las personas jurídicas",
+"Las personas físicas",
+"Los mayores de edad",
+"Los extranjeros"
+],
+"correcta": 1,
+"cita": "estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo, al menos, los siguientes sujetos: a) Las personas jurídicas",
+"desde": "20161002"
+},
+{
+"id": "q-L395-15b57",
+"tema": "lpac-interesados",
+"ley": "L39",
+"art": "5",
+"enunciado": "Según el artículo 5 de la Ley 39/2015, para los actos y gestiones de mero trámite la representación:",
+"opciones": [
+"Se presumirá",
+"Deberá acreditarse siempre",
+"Requerirá poder notarial",
+"No está permitida"
+],
+"correcta": 1,
+"cita": "Para los actos y gestiones de mero trámite se presumirá aquella representación",
+"desde": "20161002"
+},
+{
+"id": "q-L395-8005",
+"tema": "lpac-interesados",
+"ley": "L39",
+"art": "5",
+"enunciado": "Para subsanar la falta o insuficiente acreditación de la representación, el órgano administrativo concederá un plazo de:",
+"opciones": [
+"Diez días",
+"Cinco días",
+"Quince días",
+"Un mes"
+],
+"correcta": 1,
+"cita": "dentro del plazo de diez días que deberá conceder al efecto el órgano administrativo",
+"desde": "20161002"
+},
+{
+"id": "q-L3928-11156",
+"tema": "lpac-interesados",
+"ley": "L39",
+"art": "28",
+"enunciado": "Los interesados tienen derecho a no aportar documentos que:",
+"opciones": [
+"Ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración",
+"Contengan datos personales",
+"Hayan sido expedidos hace más de un año",
+"Consideren innecesarios"
+],
+"correcta": 1,
+"cita": "Los interesados tienen derecho a no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración",
+"desde": "20181207"
+},
+{
+"id": "q-L3921-f3bd",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "21",
+"enunciado": "Cuando las normas reguladoras no fijen el plazo máximo para notificar la resolución expresa, este será de:",
+"opciones": [
+"Tres meses",
+"Un mes",
+"Seis meses",
+"Dos meses"
+],
+"correcta": 1,
+"cita": "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de tres meses",
+"desde": "20161002"
+},
+{
+"id": "q-L3921-a4ce",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "21",
+"enunciado": "El plazo máximo para notificar la resolución expresa no podrá exceder de cierto tiempo, salvo que una norma con rango de ley o de la Unión Europea lo prevea. Ese límite es de:",
+"opciones": [
+"Seis meses",
+"Tres meses",
+"Nueve meses",
+"Un año"
+],
+"correcta": 1,
+"cita": "Este plazo no podrá exceder de seis meses salvo que una norma con rango de Ley establezca uno mayor",
+"desde": "20161002"
+},
+{
+"id": "q-L3930-138b1",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "30",
+"enunciado": "Cuando los plazos se señalen por días y no se exprese otro cómputo, se entiende que son:",
+"opciones": [
+"Hábiles, excluyéndose los sábados, los domingos y los declarados festivos",
+"Naturales",
+"Hábiles, excluyéndose solo los domingos",
+"Hábiles, incluidos los sábados"
+],
+"correcta": 1,
+"cita": "excluyéndose del cómputo los sábados, los domingos y los declarados festivos",
+"desde": "20161002"
+},
+{
+"id": "q-L3930-351e",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "30",
+"enunciado": "Si en el mes de vencimiento no hay día equivalente a aquel en que comienza el cómputo de un plazo fijado en meses, el plazo expira:",
+"opciones": [
+"El último día del mes",
+"El primer día hábil del mes siguiente",
+"El día 30",
+"Un día antes del fin de mes"
+],
+"correcta": 1,
+"cita": "se entenderá que el plazo expira el último día del mes",
+"desde": "20161002"
+},
+{
+"id": "q-L3930-f797",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "30",
+"enunciado": "Los plazos expresados por horas no podrán tener una duración superior a:",
+"opciones": [
+"Veinticuatro horas",
+"Cuarenta y ocho horas",
+"Doce horas",
+"Setenta y dos horas"
+],
+"correcta": 1,
+"cita": "no podrán tener una duración superior a veinticuatro horas",
+"desde": "20161002"
+},
+{
+"id": "q-L3932-14c94",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "32",
+"enunciado": "La ampliación de los plazos establecidos no podrá exceder de:",
+"opciones": [
+"La mitad de los mismos",
+"Un tercio de los mismos",
+"El doble de los mismos",
+"Diez días en todo caso"
+],
+"correcta": 1,
+"cita": "que no exceda de la mitad de los mismos",
+"desde": "20220331"
+},
+{
+"id": "q-L3933-540",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "33",
+"enunciado": "La tramitación de urgencia reduce los plazos establecidos para el procedimiento ordinario:",
+"opciones": [
+"A la mitad, salvo los relativos a la presentación de solicitudes y recursos",
+"A la mitad, sin excepciones",
+"A un tercio, salvo los recursos",
+"A diez días en todo caso"
+],
+"correcta": 1,
+"cita": "se reducirán a la mitad los plazos establecidos para el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos",
+"desde": "20161002"
+},
+{
+"id": "q-L3936-26c",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "36",
+"enunciado": "Con carácter general, los actos administrativos se producirán:",
+"opciones": [
+"Por escrito a través de medios electrónicos",
+"Verbalmente",
+"En papel, con firma manuscrita",
+"Mediante publicación en el BOE"
+],
+"correcta": 1,
+"cita": "Los actos administrativos se producirán por escrito a través de medios electrónicos",
+"desde": "20161002"
+},
+{
+"id": "q-L3939-b1ed",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "39",
+"enunciado": "Los actos de las Administraciones Públicas sujetos al Derecho Administrativo se presumirán válidos y producirán efectos, salvo que dispongan otra cosa:",
+"opciones": [
+"Desde la fecha en que se dicten",
+"Desde el día siguiente a su notificación",
+"A los veinte días de su publicación",
+"Desde que sean firmes"
+],
+"correcta": 1,
+"cita": "se presumirán válidos y producirán efectos desde la fecha en que se dicten",
+"desde": "20161002"
+},
+{
+"id": "q-L3940-e50f",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "40",
+"enunciado": "Toda notificación deberá ser cursada dentro del plazo de:",
+"opciones": [
+"Diez días a partir de la fecha en que el acto haya sido dictado",
+"Quince días a partir de la fecha en que el acto haya sido dictado",
+"Cinco días a partir de la fecha en que el acto haya sido dictado",
+"Un mes a partir de la fecha en que el acto haya sido dictado"
+],
+"correcta": 1,
+"cita": "dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado",
+"desde": "20161002"
+},
+{
+"id": "q-L3942-12b46",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "42",
+"enunciado": "En la notificación en papel en el domicilio, si el interesado no está presente podrá hacerse cargo de ella cualquier persona que se encuentre en él y sea mayor de:",
+"opciones": [
+"Catorce años",
+"Dieciséis años",
+"Dieciocho años",
+"Doce años"
+],
+"correcta": 1,
+"cita": "cualquier persona mayor de catorce años que se encuentre en el domicilio",
+"desde": "20161002"
+},
+{
+"id": "q-L3942-4cbd",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "42",
+"enunciado": "Si nadie se hace cargo de la notificación en papel, el segundo intento se realizará, por una sola vez y en hora distinta, dentro de:",
+"opciones": [
+"Los tres días siguientes",
+"Los cinco días siguientes",
+"Los diez días siguientes",
+"Las veinticuatro horas siguientes"
+],
+"correcta": 1,
+"cita": "intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes",
+"desde": "20161002"
+},
+{
+"id": "q-L3943-109ed",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "43",
+"enunciado": "Una notificación electrónica obligatoria se entenderá rechazada si no se accede a su contenido una vez transcurridos desde su puesta a disposición:",
+"opciones": [
+"Diez días naturales",
+"Diez días hábiles",
+"Quince días naturales",
+"Cinco días hábiles"
+],
+"correcta": 1,
+"cita": "diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido",
+"desde": "20161002"
+},
+{
+"id": "q-L3947-83bc",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "47",
+"enunciado": "Los actos dictados por órgano manifiestamente incompetente por razón de la materia o del territorio son:",
+"opciones": [
+"Nulos de pleno derecho",
+"Anulables",
+"Válidos hasta su revocación",
+"Irregulares no invalidantes"
+],
+"correcta": 1,
+"cita": "Los dictados por órgano manifiestamente incompetente por razón de la materia o del territorio",
+"desde": "20161002"
+},
+{
+"id": "q-L3948-5dad",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "48",
+"enunciado": "Los actos que incurran en desviación de poder son:",
+"opciones": [
+"Anulables",
+"Nulos de pleno derecho",
+"Inexistentes",
+"Plenamente válidos"
+],
+"correcta": 1,
+"cita": "Son anulables los actos de la Administración que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder",
+"desde": "20161002"
+},
+{
+"id": "q-L3952-10517",
+"tema": "lpac-actos",
+"ley": "L39",
+"art": "52",
+"enunciado": "La Administración podrá convalidar:",
+"opciones": [
+"Los actos anulables, subsanando los vicios de que adolezcan",
+"Los actos nulos de pleno derecho",
+"Cualquier acto, sin excepción",
+"Solo los actos firmes"
+],
+"correcta": 1,
+"cita": "La Administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan",
+"desde": "20161002"
+},
+{
+"id": "q-L3954-10293",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "54",
+"enunciado": "Según la Ley 39/2015, los procedimientos podrán iniciarse:",
+"opciones": [
+"De oficio o a solicitud del interesado",
+"Solo de oficio",
+"Solo a solicitud del interesado",
+"Únicamente por denuncia"
+],
+"correcta": 1,
+"cita": "Los procedimientos podrán iniciarse de oficio o a solicitud del interesado",
+"desde": "20161002"
+},
+{
+"id": "q-L3968-fab7",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "68",
+"enunciado": "Si la solicitud de iniciación no reúne los requisitos exigidos, se requerirá al interesado para que la subsane en un plazo de:",
+"opciones": [
+"Diez días",
+"Cinco días",
+"Quince días",
+"Veinte días"
+],
+"correcta": 1,
+"cita": "en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos",
+"desde": "20161002"
+},
+{
+"id": "q-L3968-17c2f",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "68",
+"enunciado": "Si el interesado no subsana su solicitud tras el requerimiento:",
+"opciones": [
+"Se le tendrá por desistido de su petición, previa resolución",
+"Se declarará la caducidad sin resolución",
+"Se entenderá estimada",
+"Continuará el procedimiento de oficio"
+],
+"correcta": 1,
+"cita": "se le tendrá por desistido de su petición, previa resolución",
+"desde": "20161002"
+},
+{
+"id": "q-L3977-177bc",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "77",
+"enunciado": "El período de prueba se abrirá por un plazo:",
+"opciones": [
+"No superior a treinta días ni inferior a diez",
+"No superior a veinte días ni inferior a cinco",
+"No superior a quince días ni inferior a diez",
+"De un mes en todo caso"
+],
+"correcta": 1,
+"cita": "por un plazo no superior a treinta días ni inferior a diez",
+"desde": "20220714"
+},
+{
+"id": "q-L3980-1359d",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "80",
+"enunciado": "Salvo disposición expresa en contrario, los informes serán:",
+"opciones": [
+"Facultativos y no vinculantes",
+"Preceptivos y vinculantes",
+"Preceptivos y no vinculantes",
+"Facultativos y vinculantes"
+],
+"correcta": 1,
+"cita": "los informes serán facultativos y no vinculantes",
+"desde": "20161002"
+},
+{
+"id": "q-L3982-9cf4",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "82",
+"enunciado": "En el trámite de audiencia, los interesados podrán alegar en un plazo:",
+"opciones": [
+"No inferior a diez días ni superior a quince",
+"No inferior a cinco días ni superior a diez",
+"No inferior a quince días ni superior a treinta",
+"De veinte días en todo caso"
+],
+"correcta": 1,
+"cita": "en un plazo no inferior a diez días ni superior a quince",
+"desde": "20161002"
+},
+{
+"id": "q-L3983-1110b",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "83",
+"enunciado": "El plazo para formular alegaciones en el período de información pública no podrá ser inferior a:",
+"opciones": [
+"Veinte días",
+"Diez días",
+"Quince días",
+"Treinta días"
+],
+"correcta": 1,
+"cita": "en ningún caso podrá ser inferior a veinte días",
+"desde": "20161002"
+},
+{
+"id": "q-L3984-3545",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "84",
+"enunciado": "¿Cuál de las siguientes pone fin al procedimiento administrativo?",
+"opciones": [
+"El desistimiento",
+"La propuesta de resolución",
+"El trámite de audiencia",
+"El informe preceptivo"
+],
+"correcta": 1,
+"cita": "Pondrán fin al procedimiento la resolución, el desistimiento, la renuncia al derecho en que se funde la solicitud",
+"desde": "20161002"
+},
+{
+"id": "q-L3995-178c6",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "95",
+"enunciado": "Paralizado por causa imputable al interesado un procedimiento iniciado a su solicitud, se producirá la caducidad transcurridos:",
+"opciones": [
+"Tres meses",
+"Un mes",
+"Seis meses",
+"Treinta días"
+],
+"correcta": 1,
+"cita": "transcurridos tres meses, se producirá la caducidad del procedimiento",
+"desde": "20161002"
+},
+{
+"id": "q-L3996-d42c",
+"tema": "lpac-procedimiento",
+"ley": "L39",
+"art": "96",
+"enunciado": "Salvo que reste menos para su tramitación ordinaria, los procedimientos tramitados de manera simplificada deberán ser resueltos en:",
+"opciones": [
+"Treinta días",
+"Quince días",
+"Veinte días",
+"Dos meses"
+],
+"correcta": 1,
+"cita": "deberán ser resueltos en treinta días",
+"desde": "20161002"
+},
+{
+"id": "q-L39107-ec1d",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "107",
+"enunciado": "La declaración de lesividad no podrá adoptarse una vez transcurridos, desde que se dictó el acto:",
+"opciones": [
+"Cuatro años",
+"Dos años",
+"Un año",
+"Cinco años"
+],
+"correcta": 1,
+"cita": "una vez transcurridos cuatro años desde que se dictó el acto administrativo",
+"desde": "20161002"
+},
+{
+"id": "q-L39109-4cff",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "109",
+"enunciado": "Los errores materiales, de hecho o aritméticos existentes en los actos podrán rectificarse:",
+"opciones": [
+"En cualquier momento, de oficio o a instancia de los interesados",
+"Solo en el plazo de un mes",
+"Solo a instancia de los interesados",
+"Dentro de los cuatro años siguientes"
+],
+"correcta": 1,
+"cita": "rectificar en cualquier momento, de oficio o a instancia de los interesados, los errores materiales, de hecho o aritméticos",
+"desde": "20161002"
+},
+{
+"id": "q-L39114-919f",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "114",
+"enunciado": "¿Qué resoluciones ponen fin a la vía administrativa?",
+"opciones": [
+"Las resoluciones de los recursos de alzada",
+"Las propuestas de resolución",
+"Los actos de trámite",
+"Los informes vinculantes"
+],
+"correcta": 1,
+"cita": "Ponen fin a la vía administrativa: a) Las resoluciones de los recursos de alzada",
+"desde": "20161002"
+},
+{
+"id": "q-L39115-235c",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "115",
+"enunciado": "El error en la calificación del recurso por parte del recurrente:",
+"opciones": [
+"No será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter",
+"Determina su inadmisión",
+"Obliga a presentar un nuevo recurso",
+"Produce la nulidad del recurso"
+],
+"correcta": 1,
+"cita": "no será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter",
+"desde": "20161002"
+},
+{
+"id": "q-L39121-6481",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "121",
+"enunciado": "El recurso de alzada se interpone contra actos que:",
+"opciones": [
+"No pongan fin a la vía administrativa",
+"Pongan fin a la vía administrativa",
+"Sean firmes",
+"Hayan sido dictados por el Pleno"
+],
+"correcta": 1,
+"cita": "cuando no pongan fin a la vía administrativa, podrán ser recurridos en alzada",
+"desde": "20161002"
+},
+{
+"id": "q-L39122-fa80",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "122",
+"enunciado": "El plazo para interponer el recurso de alzada contra un acto expreso es de:",
+"opciones": [
+"Un mes",
+"Dos meses",
+"Quince días",
+"Tres meses"
+],
+"correcta": 1,
+"cita": "El plazo para la interposición del recurso de alzada será de un mes, si el acto fuera expreso",
+"desde": "20161002"
+},
+{
+"id": "q-L39122-561e",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "122",
+"enunciado": "El plazo máximo para dictar y notificar la resolución del recurso de alzada es de:",
+"opciones": [
+"Tres meses",
+"Un mes",
+"Dos meses",
+"Seis meses"
+],
+"correcta": 1,
+"cita": "El plazo máximo para dictar y notificar la resolución será de tres meses",
+"desde": "20161002"
+},
+{
+"id": "q-L39123-d2f2",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "123",
+"enunciado": "El recurso potestativo de reposición se interpone ante:",
+"opciones": [
+"El mismo órgano que dictó el acto",
+"El superior jerárquico",
+"El juzgado de lo contencioso-administrativo",
+"El Consejo de Estado"
+],
+"correcta": 1,
+"cita": "podrán ser recurridos potestativamente en reposición ante el mismo órgano que los hubiera dictado",
+"desde": "20161002"
+},
+{
+"id": "q-L39124-11210",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "124",
+"enunciado": "El plazo máximo para dictar y notificar la resolución del recurso de reposición es de:",
+"opciones": [
+"Un mes",
+"Tres meses",
+"Dos meses",
+"Quince días"
+],
+"correcta": 1,
+"cita": "El plazo máximo para dictar y notificar la resolución del recurso será de un mes",
+"desde": "20161002"
+},
+{
+"id": "q-L39125-18257",
+"tema": "lpac-recursos",
+"ley": "L39",
+"art": "125",
+"enunciado": "Cuando se funde en error de hecho que resulte de los propios documentos del expediente, el recurso extraordinario de revisión se interpondrá en el plazo de:",
+"opciones": [
+"Cuatro años desde la notificación de la resolución impugnada",
+"Tres meses desde la notificación",
+"Un año desde la notificación",
+"Dos años desde la notificación"
+],
+"correcta": 1,
+"cita": "dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada",
+"desde": "20161002"
+},
+{
+"id": "q-L403-5d07",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "3",
+"enunciado": "¿Cuál es un principio de actuación de las Administraciones Públicas según el artículo 3.1 de la Ley 40/2015?",
+"opciones": [
+"Desconcentración",
+"Avocación",
+"Discrecionalidad",
+"Irretroactividad"
+],
+"correcta": 1,
+"cita": "eficacia, jerarquía, descentralización, desconcentración y coordinación",
+"desde": "20161002"
+},
+{
+"id": "q-L408-10c97",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "8",
+"enunciado": "Según la Ley 40/2015, la competencia es:",
+"opciones": [
+"Irrenunciable",
+"Renunciable por el titular",
+"Transferible libremente",
+"Disponible por acuerdo entre órganos"
+],
+"correcta": 1,
+"cita": "La competencia es irrenunciable",
+"desde": "20161002"
+},
+{
+"id": "q-L409-101a8",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "9",
+"enunciado": "Salvo autorización expresa de una Ley, las competencias que se ejerzan por delegación:",
+"opciones": [
+"No podrán delegarse",
+"Podrán delegarse una sola vez",
+"Podrán delegarse con publicación",
+"Podrán delegarse en órganos inferiores"
+],
+"correcta": 1,
+"cita": "Salvo autorización expresa de una Ley, no podrán delegarse las competencias que se ejerzan por delegación",
+"desde": "20161002"
+},
+{
+"id": "q-L4010-9546",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "10",
+"enunciado": "La avocación se realizará:",
+"opciones": [
+"Mediante acuerdo motivado, notificado a los interesados en el procedimiento",
+"Verbalmente",
+"Mediante ley",
+"Sin necesidad de motivación"
+],
+"correcta": 1,
+"cita": "la avocación se realizará mediante acuerdo motivado que deberá ser notificado a los interesados en el procedimiento",
+"desde": "20161002"
+},
+{
+"id": "q-L4012-68a6",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "12",
+"enunciado": "La delegación de firma:",
+"opciones": [
+"No alterará la competencia del órgano delegante",
+"Supone la transferencia de la competencia",
+"Debe publicarse para ser válida",
+"Solo cabe entre Administraciones distintas"
+],
+"correcta": 1,
+"cita": "La delegación de firma no alterará la competencia del órgano delegante y para su validez no será necesaria su publicación",
+"desde": "20161002"
+},
+{
+"id": "q-L4011-7ef",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "11",
+"enunciado": "Las encomiendas de gestión tienen por objeto:",
+"opciones": [
+"Actividades de carácter material o técnico",
+"La resolución de recursos",
+"La aprobación de reglamentos",
+"El ejercicio de la potestad sancionadora"
+],
+"correcta": 1,
+"cita": "La realización de actividades de carácter material o técnico de la competencia de los órganos administrativos",
+"desde": "20161002"
+},
+{
+"id": "q-L4018-c70",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "18",
+"enunciado": "El acta de cada sesión de un órgano colegiado se levantará por:",
+"opciones": [
+"El Secretario",
+"El Presidente",
+"El vocal de menor edad",
+"El interventor"
+],
+"correcta": 1,
+"cita": "se levantará acta por el Secretario",
+"desde": "20161002"
+},
+{
+"id": "q-L4024-884a",
+"tema": "lrjsp",
+"ley": "L40",
+"art": "24",
+"enunciado": "La recusación podrá promoverse por los interesados:",
+"opciones": [
+"En cualquier momento de la tramitación del procedimiento",
+"Solo al inicio del procedimiento",
+"Solo en el trámite de audiencia",
+"Una vez dictada la resolución"
+],
+"correcta": 1,
+"cita": "podrá promoverse recusación por los interesados en cualquier momento de la tramitación del procedimiento",
+"desde": "20161002"
+},
+{
+"id": "q-LCSP13-b710",
+"tema": "contratos",
+"ley": "LCSP",
+"art": "13",
+"enunciado": "La ejecución de una obra, aislada o conjuntamente con la redacción del proyecto, es objeto del contrato de:",
+"opciones": [
+"Obras",
+"Servicios",
+"Suministro",
+"Concesión de servicios"
+],
+"correcta": 1,
+"cita": "La ejecución de una obra, aislada o conjuntamente con la redacción del proyecto",
+"desde": "20180309"
+},
+{
+"id": "q-LCSP16-153bf",
+"tema": "contratos",
+"ley": "LCSP",
+"art": "16",
+"enunciado": "La adquisición o el arrendamiento de productos o bienes muebles es objeto del contrato de:",
+"opciones": [
+"Suministro",
+"Servicios",
+"Obras",
+"Concesión de obras"
+],
+"correcta": 1,
+"cita": "la adquisición, el arrendamiento financiero, o el arrendamiento, con o sin opción de compra, de productos o bienes muebles",
+"desde": "20180309"
+},
+{
+"id": "q-LCSP118-5eba",
+"tema": "contratos",
+"ley": "LCSP",
+"art": "118",
+"enunciado": "Se consideran contratos menores de suministro o de servicios los de valor estimado inferior a:",
+"opciones": [
+"15.000 euros",
+"40.000 euros",
+"18.000 euros",
+"50.000 euros"
+],
+"correcta": 1,
+"cita": "a 15.000 euros, cuando se trate de contratos de suministro o de servicios",
+"desde": "20200206"
+},
+{
+"id": "q-LCSP118-f079",
+"tema": "contratos",
+"ley": "LCSP",
+"art": "118",
+"enunciado": "Se consideran contratos menores de obras los de valor estimado inferior a:",
+"opciones": [
+"40.000 euros",
+"15.000 euros",
+"50.000 euros",
+"60.000 euros"
+],
+"correcta": 1,
+"cita": "inferior a 40.000 euros, cuando se trate de contratos de obras",
+"desde": "20200206"
+},
+{
+"id": "q-LCSP156-9b91",
+"tema": "contratos",
+"ley": "LCSP",
+"art": "156",
+"enunciado": "En el procedimiento abierto:",
+"opciones": [
+"Queda excluida toda negociación de los términos del contrato con los licitadores",
+"Solo pueden participar los empresarios invitados",
+"Se negocian los términos del contrato",
+"Solo se presentan empresas del municipio"
+],
+"correcta": 1,
+"cita": "todo empresario interesado podrá presentar una proposición, quedando excluida toda negociación de los términos del contrato con los licitadores",
+"desde": "20180309"
+},
+{
+"id": "q-LCSP17-1205",
+"tema": "contratos",
+"ley": "LCSP",
+"art": "17",
+"enunciado": "No podrán ser objeto de contrato de servicios:",
+"opciones": [
+"Los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos",
+"Los servicios de limpieza",
+"Los servicios informáticos",
+"Los servicios de consultoría"
+],
+"correcta": 1,
+"cita": "No podrán ser objeto de estos contratos los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos",
+"desde": "20180309"
+},
+{
+"id": "q-EBEP8-afbb",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "8",
+"enunciado": "¿Cuál es una clase de empleado público según el TREBEP?",
+"opciones": [
+"El personal eventual",
+"El personal voluntario",
+"Los concejales",
+"El personal de contratas"
+],
+"correcta": 1,
+"cita": "Personal eventual",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP9-b7b2",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "9",
+"enunciado": "Los funcionarios de carrera están vinculados a la Administración por una relación:",
+"opciones": [
+"Estatutaria regulada por el Derecho Administrativo",
+"Laboral regulada por el Estatuto de los Trabajadores",
+"Mercantil",
+"Civil"
+],
+"correcta": 1,
+"cita": "una relación estatutaria regulada por el Derecho Administrativo",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP10-d5b5",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "10",
+"enunciado": "Los funcionarios interinos nombrados para plazas vacantes lo serán por un máximo de:",
+"opciones": [
+"Tres años",
+"Un año",
+"Dos años",
+"Cuatro años"
+],
+"correcta": 1,
+"cita": "por un máximo de tres años",
+"desde": "20211230"
+},
+{
+"id": "q-EBEP12-3b0b",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "12",
+"enunciado": "El personal que solo realiza funciones expresamente calificadas como de confianza o asesoramiento especial es el:",
+"opciones": [
+"Personal eventual",
+"Personal interino",
+"Personal laboral temporal",
+"Personal directivo"
+],
+"correcta": 1,
+"cita": "sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP50-2203",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "50",
+"enunciado": "Los funcionarios públicos tendrán derecho, durante cada año natural, a unas vacaciones retribuidas de:",
+"opciones": [
+"Veintidós días hábiles",
+"Treinta días hábiles",
+"Veinte días hábiles",
+"Veinticinco días naturales"
+],
+"correcta": 1,
+"cita": "unas vacaciones retribuidas de veintidós días hábiles",
+"desde": "20210101"
+},
+{
+"id": "q-EBEP55-1386e",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "55",
+"enunciado": "El acceso al empleo público se rige por los principios constitucionales de:",
+"opciones": [
+"Igualdad, mérito y capacidad",
+"Antigüedad, mérito y confianza",
+"Igualdad, jerarquía y eficacia",
+"Publicidad, antigüedad y capacidad"
+],
+"correcta": 1,
+"cita": "de acuerdo con los principios constitucionales de igualdad, mérito y capacidad",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP56-e0b8",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "56",
+"enunciado": "Para participar en los procesos selectivos es necesario tener cumplidos:",
+"opciones": [
+"Dieciséis años",
+"Dieciocho años",
+"Veintiún años",
+"Catorce años"
+],
+"correcta": 1,
+"cita": "Tener cumplidos dieciséis años",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP59-14b76",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "59",
+"enunciado": "En las ofertas de empleo público se reservará para personas con discapacidad un cupo no inferior al:",
+"opciones": [
+"Siete por ciento",
+"Cinco por ciento",
+"Tres por ciento",
+"Diez por ciento"
+],
+"correcta": 1,
+"cita": "un cupo no inferior al siete por ciento de las vacantes",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP62-12eb4",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "62",
+"enunciado": "¿Cuál es un requisito para adquirir la condición de funcionario de carrera?",
+"opciones": [
+"La toma de posesión dentro del plazo que se establezca",
+"La firma de un contrato de trabajo",
+"La colegiación profesional",
+"El juramento ante el juez"
+],
+"correcta": 1,
+"cita": "Toma de posesión dentro del plazo que se establezca",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP85-8d89",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "85",
+"enunciado": "¿Cuál es una situación administrativa de los funcionarios de carrera?",
+"opciones": [
+"Servicios especiales",
+"Servicio a prueba",
+"Jubilación parcial",
+"Permiso retribuido"
+],
+"correcta": 1,
+"cita": "Servicios especiales",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP96-2732",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "96",
+"enunciado": "La suspensión firme de funciones tendrá una duración máxima de:",
+"opciones": [
+"Seis años",
+"Tres años",
+"Dos años",
+"Diez años"
+],
+"correcta": 1,
+"cita": "con una duración máxima de 6 años",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP97-17459",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "97",
+"enunciado": "Las infracciones disciplinarias muy graves prescribirán a los:",
+"opciones": [
+"Tres años",
+"Dos años",
+"Seis meses",
+"Cinco años"
+],
+"correcta": 1,
+"cita": "Las infracciones muy graves prescribirán a los tres años",
+"desde": "20151101"
+},
+{
+"id": "q-EBEP97-100f0",
+"tema": "ebep",
+"ley": "EBEP",
+"art": "97",
+"enunciado": "Las infracciones disciplinarias leves prescribirán a los:",
+"opciones": [
+"Seis meses",
+"Tres meses",
+"Un año",
+"Dos años"
+],
+"correcta": 1,
+"cita": "las leves a los seis meses",
+"desde": "20151101"
+},
+{
+"id": "q-LBRL11-9a8a",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "11",
+"enunciado": "Son elementos del municipio:",
+"opciones": [
+"El territorio, la población y la organización",
+"El territorio, la población y el presupuesto",
+"El Alcalde, el Pleno y los vecinos",
+"El término, la comarca y la provincia"
+],
+"correcta": 1,
+"cita": "Son elementos del Municipio el territorio, la población y la organización",
+"desde": "19850423"
+},
+{
+"id": "q-LBRL12-4ea9",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "12",
+"enunciado": "Según la Ley 7/1985, cada municipio pertenecerá a:",
+"opciones": [
+"Una sola provincia",
+"Una o varias provincias",
+"Una sola comarca",
+"Una mancomunidad"
+],
+"correcta": 1,
+"cita": "Cada municipio pertenecerá a una sola provincia",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL15-22ac",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "15",
+"enunciado": "Quien viva en varios municipios deberá inscribirse en el Padrón:",
+"opciones": [
+"Únicamente en el que habite durante más tiempo al año",
+"En todos ellos",
+"En el que elija libremente",
+"En el que tenga su puesto de trabajo"
+],
+"correcta": 1,
+"cita": "deberá inscribirse únicamente en el que habite durante más tiempo al año",
+"desde": "19960113"
+},
+{
+"id": "q-LBRL15-eccf",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "15",
+"enunciado": "La condición de vecino se adquiere:",
+"opciones": [
+"En el mismo momento de la inscripción en el Padrón",
+"A los tres meses de la inscripción",
+"Al cumplir un año de residencia",
+"Con la compra de una vivienda"
+],
+"correcta": 1,
+"cita": "La condición de vecino se adquiere en el mismo momento de su inscripción en el Padrón",
+"desde": "19960113"
+},
+{
+"id": "q-LBRL16-c4f8",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "16",
+"enunciado": "El registro administrativo donde constan los vecinos de un municipio es:",
+"opciones": [
+"El Padrón municipal",
+"El Censo electoral",
+"El Registro Civil",
+"El Catastro"
+],
+"correcta": 1,
+"cita": "El Padrón municipal es el registro administrativo donde constan los vecinos de un municipio",
+"desde": "20231221"
+},
+{
+"id": "q-LBRL16-dcd8",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "16",
+"enunciado": "La inscripción en el Padrón de extranjeros no comunitarios sin autorización de residencia de larga duración deberá renovarse cada:",
+"opciones": [
+"Dos años",
+"Un año",
+"Cinco años",
+"Tres años"
+],
+"correcta": 1,
+"cita": "renovación periódica cada dos años",
+"desde": "20231221"
+},
+{
+"id": "q-LBRL4-8c10",
+"tema": "municipio",
+"ley": "LBRL",
+"art": "4",
+"enunciado": "¿Qué potestad corresponde en todo caso a los municipios, las provincias y las islas?",
+"opciones": [
+"La reglamentaria y de autoorganización",
+"La legislativa",
+"La jurisdiccional",
+"La de dictar decretos-leyes"
+],
+"correcta": 1,
+"cita": "Las potestades reglamentaria y de autoorganización",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL20-4764",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "20",
+"enunciado": "¿Qué órganos existen en todos los ayuntamientos?",
+"opciones": [
+"El Alcalde, los Tenientes de Alcalde y el Pleno",
+"El Alcalde, el Pleno y la Junta de Gobierno Local",
+"El Pleno y las Comisiones Informativas",
+"El Alcalde y la Junta de Distrito"
+],
+"correcta": 1,
+"cita": "El Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL20-a431",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "20",
+"enunciado": "La Junta de Gobierno Local existe en todos los municipios con población superior a:",
+"opciones": [
+"5.000 habitantes",
+"10.000 habitantes",
+"20.000 habitantes",
+"1.000 habitantes"
+],
+"correcta": 1,
+"cita": "La Junta de Gobierno Local existe en todos los municipios con población superior a 5.000 habitantes",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL21-95d6",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "21",
+"enunciado": "Dictar bandos corresponde a:",
+"opciones": [
+"El Alcalde",
+"El Pleno",
+"La Junta de Gobierno Local",
+"El Secretario"
+],
+"correcta": 1,
+"cita": "Dictar bandos",
+"desde": "20080430"
+},
+{
+"id": "q-LBRL22-c828",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "22",
+"enunciado": "El control y la fiscalización de los órganos de gobierno corresponde a:",
+"opciones": [
+"El Pleno",
+"El Alcalde",
+"La Junta de Gobierno Local",
+"El Interventor"
+],
+"correcta": 1,
+"cita": "El control y la fiscalización de los órganos de gobierno",
+"desde": "20151031"
+},
+{
+"id": "q-LBRL23-d2b8",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "23",
+"enunciado": "El número de Concejales de la Junta de Gobierno Local no será superior a:",
+"opciones": [
+"Un tercio del número legal de los mismos",
+"La mitad del número legal de los mismos",
+"Un cuarto del número legal de los mismos",
+"Dos tercios del número legal de los mismos"
+],
+"correcta": 1,
+"cita": "un número de Concejales no superior al tercio del número legal de los mismos",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL26-9c2b",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "26",
+"enunciado": "¿Qué servicio debe prestarse en todos los municipios?",
+"opciones": [
+"Alumbrado público",
+"Transporte colectivo urbano de viajeros",
+"Biblioteca pública",
+"Protección civil"
+],
+"correcta": 1,
+"cita": "En todos los Municipios: alumbrado público, cementerio, recogida de residuos, limpieza viaria",
+"desde": "20160715"
+},
+{
+"id": "q-LBRL26-5fb5",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "26",
+"enunciado": "El servicio de biblioteca pública es obligatorio en los municipios con población superior a:",
+"opciones": [
+"5.000 habitantes",
+"20.000 habitantes",
+"50.000 habitantes",
+"10.000 habitantes"
+],
+"correcta": 1,
+"cita": "En los Municipios con población superior a 5.000 habitantes, además: parque público, biblioteca pública y tratamiento de residuos",
+"desde": "20160715"
+},
+{
+"id": "q-LBRL7-15e35",
+"tema": "org-municipal",
+"ley": "LBRL",
+"art": "7",
+"enunciado": "Las competencias propias de los municipios solo podrán ser determinadas por:",
+"opciones": [
+"Ley",
+"Ordenanza municipal",
+"Real decreto",
+"Acuerdo del Pleno"
+],
+"correcta": 1,
+"cita": "solo podrán ser determinadas por Ley",
+"desde": "20131231"
+},
+{
+"id": "q-LBRL46-10289",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "46",
+"enunciado": "En los municipios de más de 20.000 habitantes, el Pleno celebra sesión ordinaria como mínimo cada:",
+"opciones": [
+"Mes",
+"Dos meses",
+"Tres meses",
+"Quince días"
+],
+"correcta": 1,
+"cita": "El Pleno celebra sesión ordinaria como mínimo cada mes en los Ayuntamientos de municipios de más de 20.000 habitantes",
+"desde": "20200402"
+},
+{
+"id": "q-LBRL46-bc10",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "46",
+"enunciado": "En los municipios de hasta 5.000 habitantes, el Pleno celebra sesión ordinaria como mínimo cada:",
+"opciones": [
+"Tres meses",
+"Mes",
+"Dos meses",
+"Seis meses"
+],
+"correcta": 1,
+"cita": "y cada tres en los municipios de hasta 5.000 habitantes",
+"desde": "20200402"
+},
+{
+"id": "q-LBRL46-116f7",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "46",
+"enunciado": "Las sesiones plenarias, salvo las extraordinarias urgentes, han de convocarse con una antelación mínima de:",
+"opciones": [
+"Dos días hábiles",
+"Veinticuatro horas",
+"Tres días naturales",
+"Cinco días hábiles"
+],
+"correcta": 1,
+"cita": "al menos, con dos días hábiles de antelación",
+"desde": "20200402"
+},
+{
+"id": "q-LBRL46-d177",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "46",
+"enunciado": "El Pleno se constituye válidamente con la asistencia de:",
+"opciones": [
+"Un tercio del número legal de miembros, que nunca podrá ser inferior a tres",
+"La mayoría absoluta de sus miembros",
+"La mitad de sus miembros",
+"Un cuarto del número legal de miembros"
+],
+"correcta": 1,
+"cita": "El Pleno se constituye válidamente con la asistencia de un tercio del",
+"desde": "20200402"
+},
+{
+"id": "q-LBRL47-14b90",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "47",
+"enunciado": "Como regla general, los acuerdos de las corporaciones locales se adoptan por:",
+"opciones": [
+"Mayoría simple de los miembros presentes",
+"Mayoría absoluta del número legal de miembros",
+"Mayoría de dos tercios",
+"Unanimidad"
+],
+"correcta": 1,
+"cita": "como regla general, por mayoría simple de los miembros presentes",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL47-11579",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "47",
+"enunciado": "Requiere mayoría absoluta del número legal de miembros de la corporación:",
+"opciones": [
+"La aprobación del reglamento orgánico propio de la corporación",
+"La aprobación del presupuesto",
+"La aprobación del acta anterior",
+"Un bando de la Alcaldía"
+],
+"correcta": 1,
+"cita": "Aprobación y modificación del reglamento orgánico propio de la corporación",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL49-9b8a",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "49",
+"enunciado": "En la aprobación de ordenanzas locales, la información pública y audiencia será por un plazo mínimo de:",
+"opciones": [
+"Treinta días",
+"Quince días",
+"Veinte días",
+"Diez días"
+],
+"correcta": 1,
+"cita": "por el plazo mínimo de treinta días para la presentación de reclamaciones y sugerencias",
+"desde": "19990512"
+},
+{
+"id": "q-LBRL49-12213",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "49",
+"enunciado": "La aprobación inicial y definitiva de las ordenanzas locales corresponde a:",
+"opciones": [
+"El Pleno",
+"El Alcalde",
+"La Junta de Gobierno Local",
+"La Diputación Provincial"
+],
+"correcta": 1,
+"cita": "Aprobación inicial por el Pleno",
+"desde": "19990512"
+},
+{
+"id": "q-LBRL70-14b2a",
+"tema": "organos-locales",
+"ley": "LBRL",
+"art": "70",
+"enunciado": "Las sesiones de la Junta de Gobierno Local:",
+"opciones": [
+"No son públicas",
+"Son siempre públicas",
+"Son públicas si lo decide el Alcalde",
+"Se retransmiten obligatoriamente"
+],
+"correcta": 1,
+"cita": "No son públicas las sesiones de la Junta de Gobierno Local",
+"desde": "20131023"
+},
+{
+"id": "q-LRHL59-13c68",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "59",
+"enunciado": "¿Cuál de estos impuestos es de exigencia obligatoria por los ayuntamientos?",
+"opciones": [
+"Impuesto sobre Bienes Inmuebles",
+"Impuesto sobre Construcciones, Instalaciones y Obras",
+"Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana",
+"Impuesto sobre el Valor Añadido"
+],
+"correcta": 1,
+"cita": "Los ayuntamientos exigirán, de acuerdo con esta ley y las disposiciones que la desarrollan, los siguientes impuestos: a) Impuesto sobre Bienes Inmuebles",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL59-1718e",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "59",
+"enunciado": "El Impuesto sobre Construcciones, Instalaciones y Obras es de establecimiento:",
+"opciones": [
+"Potestativo por los ayuntamientos",
+"Obligatorio para todos los ayuntamientos",
+"Exclusivo de la Diputación",
+"Exclusivo de la Comunidad Autónoma"
+],
+"correcta": 1,
+"cita": "los ayuntamientos podrán establecer y exigir el Impuesto sobre Construcciones, Instalaciones y Obras",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL2-15bce",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "2",
+"enunciado": "Los tributos propios de las entidades locales se clasifican en:",
+"opciones": [
+"Tasas, contribuciones especiales e impuestos",
+"Tasas, precios públicos e impuestos",
+"Impuestos, multas y recargos",
+"Tasas, subvenciones e impuestos"
+],
+"correcta": 1,
+"cita": "Los tributos propios clasificados en tasas, contribuciones especiales e impuestos",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL163-80ce",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "163",
+"enunciado": "El ejercicio presupuestario de las entidades locales coincidirá con:",
+"opciones": [
+"El año natural",
+"El mandato de la corporación",
+"El curso académico",
+"El período de septiembre a agosto"
+],
+"correcta": 1,
+"cita": "El ejercicio presupuestario coincidirá con el año natural",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL168-7dc9",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "168",
+"enunciado": "El presupuesto de la Entidad Local será formado por:",
+"opciones": [
+"Su Presidente",
+"El Pleno",
+"El Interventor",
+"El Tesorero"
+],
+"correcta": 1,
+"cita": "El presupuesto de la Entidad Local será formado por su Presidente",
+"desde": "20141231"
+},
+{
+"id": "q-LRHL169-118bb",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "169",
+"enunciado": "Aprobado inicialmente el presupuesto general, se expondrá al público por:",
+"opciones": [
+"15 días",
+"30 días",
+"10 días",
+"20 días"
+],
+"correcta": 1,
+"cita": "por 15 días, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL172-13d92",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "172",
+"enunciado": "Los créditos autorizados en el presupuesto tienen carácter:",
+"opciones": [
+"Limitativo y vinculante",
+"Orientativo",
+"Estimativo",
+"Ampliable en todo caso"
+],
+"correcta": 1,
+"cita": "Los créditos autorizados tienen carácter limitativo y vinculante",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL191-7ac8",
+"tema": "haciendas",
+"ley": "LRHL",
+"art": "191",
+"enunciado": "El presupuesto de cada ejercicio se liquidará, en cuanto a la recaudación de derechos y al pago de obligaciones, el:",
+"opciones": [
+"31 de diciembre",
+"30 de junio",
+"1 de marzo",
+"15 de mayo"
+],
+"correcta": 1,
+"cita": "el 31 de diciembre del año natural correspondiente",
+"desde": "20040310"
+},
+{
+"id": "q-LBRL79-1416b",
+"tema": "bienes-servicios",
+"ley": "LBRL",
+"art": "79",
+"enunciado": "El patrimonio de las Entidades locales está constituido por:",
+"opciones": [
+"El conjunto de bienes, derechos y acciones que les pertenezcan",
+"Los bienes inmuebles exclusivamente",
+"Los bienes de dominio público exclusivamente",
+"Los tributos propios"
+],
+"correcta": 1,
+"cita": "el conjunto de bienes, derechos y acciones que les pertenezcan",
+"desde": "19850423"
+},
+{
+"id": "q-LBRL79-12aaa",
+"tema": "bienes-servicios",
+"ley": "LBRL",
+"art": "79",
+"enunciado": "Los bienes de las Entidades locales son:",
+"opciones": [
+"De dominio público o patrimoniales",
+"Demaniales o privados de los vecinos",
+"Muebles o fiscales",
+"Comunales o estatales"
+],
+"correcta": 1,
+"cita": "Los bienes de las Entidades locales son de dominio público o patrimoniales",
+"desde": "19850423"
+},
+{
+"id": "q-LBRL80-12be3",
+"tema": "bienes-servicios",
+"ley": "LBRL",
+"art": "80",
+"enunciado": "Los bienes comunales y demás bienes de dominio público son:",
+"opciones": [
+"Inalienables, inembargables e imprescriptibles",
+"Alienables con autorización",
+"Embargables por la Hacienda estatal",
+"Prescriptibles a los treinta años"
+],
+"correcta": 1,
+"cita": "son inalienables, inembargables e imprescriptibles",
+"desde": "19850423"
+},
+{
+"id": "q-LBRL85-fc43",
+"tema": "bienes-servicios",
+"ley": "LBRL",
+"art": "85",
+"enunciado": "¿Cuál es una forma de gestión directa de los servicios públicos locales?",
+"opciones": [
+"Organismo autónomo local",
+"Contrato de concesión de servicios",
+"Contrato de suministro",
+"Convenio con una empresa privada"
+],
+"correcta": 1,
+"cita": "Organismo autónomo local",
+"desde": "20131231"
+},
+{
+"id": "q-LBRL85-12ae2",
+"tema": "bienes-servicios",
+"ley": "LBRL",
+"art": "85",
+"enunciado": "Son servicios públicos locales los que:",
+"opciones": [
+"Prestan las entidades locales en el ámbito de sus competencias",
+"Presta cualquier empresa en el municipio",
+"Presta el Estado en el municipio",
+"Se financian solo con tasas"
+],
+"correcta": 1,
+"cita": "Son servicios públicos locales los que prestan las entidades locales en el ámbito de sus competencias",
+"desde": "20131231"
+},
+{
+"id": "q-LTBG12-d546",
+"tema": "transparencia",
+"ley": "LTBG",
+"art": "12",
+"enunciado": "Según la Ley 19/2013, tienen derecho a acceder a la información pública:",
+"opciones": [
+"Todas las personas",
+"Solo los ciudadanos españoles",
+"Solo los interesados en el procedimiento",
+"Solo los mayores de edad empadronados"
+],
+"correcta": 1,
+"cita": "Todas las personas tienen derecho a acceder a la información pública",
+"desde": "20141210"
+},
+{
+"id": "q-LTBG17-488c",
+"tema": "transparencia",
+"ley": "LTBG",
+"art": "17",
+"enunciado": "Para ejercer el derecho de acceso, el solicitante:",
+"opciones": [
+"No está obligado a motivar su solicitud",
+"Debe motivar siempre su solicitud",
+"Debe acreditar un interés legítimo",
+"Debe actuar mediante abogado"
+],
+"correcta": 1,
+"cita": "El solicitante no está obligado a motivar su solicitud de acceso a la información",
+"desde": "20141210"
+},
+{
+"id": "q-LTBG20-15d6f",
+"tema": "transparencia",
+"ley": "LTBG",
+"art": "20",
+"enunciado": "La resolución sobre el acceso a la información deberá notificarse en el plazo máximo de:",
+"opciones": [
+"Un mes desde la recepción de la solicitud por el órgano competente para resolver",
+"Diez días desde la solicitud",
+"Tres meses desde la solicitud",
+"Veinte días desde la solicitud"
+],
+"correcta": 1,
+"cita": "en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver",
+"desde": "20141210"
+},
+{
+"id": "q-LTBG20-7454",
+"tema": "transparencia",
+"ley": "LTBG",
+"art": "20",
+"enunciado": "Transcurrido el plazo máximo sin resolución expresa sobre el acceso a la información, la solicitud se entenderá:",
+"opciones": [
+"Desestimada",
+"Estimada",
+"Caducada",
+"Archivada"
+],
+"correcta": 1,
+"cita": "se entenderá que la solicitud ha sido desestimada",
+"desde": "20141210"
+},
+{
+"id": "q-LTBG24-1b8c",
+"tema": "transparencia",
+"ley": "LTBG",
+"art": "24",
+"enunciado": "La reclamación ante el Consejo de Transparencia y Buen Gobierno tiene carácter:",
+"opciones": [
+"Potestativo y previo a la impugnación contencioso-administrativa",
+"Obligatorio y previo a la vía judicial",
+"Posterior a la sentencia",
+"Sustitutivo de la vía judicial"
+],
+"correcta": 1,
+"cita": "con carácter potestativo y previo a su impugnación en vía contencioso-administrativa",
+"desde": "20141210"
+},
+{
+"id": "q-LOPD7-23cb",
+"tema": "datos",
+"ley": "LOPD",
+"art": "7",
+"enunciado": "El tratamiento de datos de un menor podrá fundarse en su consentimiento cuando sea mayor de:",
+"opciones": [
+"Catorce años",
+"Dieciséis años",
+"Doce años",
+"Trece años"
+],
+"correcta": 1,
+"cita": "únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años",
+"desde": "20181207"
+},
+{
+"id": "q-LOPD6-12955",
+"tema": "datos",
+"ley": "LOPD",
+"art": "6",
+"enunciado": "El consentimiento del afectado debe ser:",
+"opciones": [
+"Libre, específico, informado e inequívoco",
+"Escrito y notarial",
+"Tácito",
+"Presunto y general"
+],
+"correcta": 1,
+"cita": "toda manifestación de voluntad libre, específica, informada e inequívoca",
+"desde": "20181207"
+},
+{
+"id": "q-LOPD5-a2a9",
+"tema": "datos",
+"ley": "LOPD",
+"art": "5",
+"enunciado": "El deber de confidencialidad:",
+"opciones": [
+"Se mantiene aun cuando hubiese finalizado la relación con el responsable o encargado",
+"Termina al acabar la relación laboral",
+"Solo obliga a los funcionarios",
+"Dura cinco años"
+],
+"correcta": 1,
+"cita": "se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento",
+"desde": "20181207"
+},
+{
+"id": "q-LOPD12-169d",
+"tema": "datos",
+"ley": "LOPD",
+"art": "12",
+"enunciado": "Los derechos de los artículos 15 a 22 del Reglamento (UE) 2016/679 podrán ejercerse:",
+"opciones": [
+"Directamente o por medio de representante legal o voluntario",
+"Solo personalmente",
+"Solo ante notario",
+"Solo por representante legal"
+],
+"correcta": 1,
+"cita": "podrán ejercerse directamente o por medio de representante legal o voluntario",
+"desde": "20181207"
+},
+{
+"id": "q-LOI3-14c4",
+"tema": "igualdad",
+"ley": "LOI",
+"art": "3",
+"enunciado": "El principio de igualdad de trato entre mujeres y hombres supone:",
+"opciones": [
+"La ausencia de toda discriminación, directa o indirecta, por razón de sexo",
+"La paridad exacta en todos los órganos",
+"La igualdad de resultados",
+"La ausencia de discriminación directa únicamente"
+],
+"correcta": 1,
+"cita": "supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo",
+"desde": "20070324"
+},
+{
+"id": "q-LOI6-489d",
+"tema": "igualdad",
+"ley": "LOI",
+"art": "6",
+"enunciado": "La situación en que una disposición aparentemente neutra pone a personas de un sexo en desventaja particular respecto del otro es:",
+"opciones": [
+"Discriminación indirecta",
+"Discriminación directa",
+"Acoso por razón de sexo",
+"Acción positiva"
+],
+"correcta": 1,
+"cita": "Se considera discriminación indirecta por razón de sexo la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular",
+"desde": "20070324"
+},
+{
+"id": "q-LOI8-4b6d",
+"tema": "igualdad",
+"ley": "LOI",
+"art": "8",
+"enunciado": "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+"opciones": [
+"Discriminación directa por razón de sexo",
+"Discriminación indirecta por razón de sexo",
+"Acoso sexual",
+"Una falta leve"
+],
+"correcta": 1,
+"cita": "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad",
+"desde": "20070324"
+},
+{
+"id": "q-LOI11-16a97",
+"tema": "igualdad",
+"ley": "LOI",
+"art": "11",
+"enunciado": "Las medidas específicas en favor de las mujeres para corregir desigualdades de hecho (acciones positivas) habrán de ser:",
+"opciones": [
+"Razonables y proporcionadas en relación con el objetivo perseguido",
+"Permanentes",
+"Exclusivas del sector privado",
+"Autorizadas por un juez"
+],
+"correcta": 1,
+"cita": "habrán de ser razonables y proporcionadas en relación con el objetivo perseguido en cada caso",
+"desde": "20070324"
+},
+{
+"id": "q-LOVG1-14b5",
+"tema": "igualdad",
+"ley": "LOVG",
+"art": "1",
+"enunciado": "La Ley Orgánica 1/2004 se aplica a la violencia ejercida por cónyuges o personas ligadas por relaciones similares de afectividad:",
+"opciones": [
+"Aun sin convivencia",
+"Solo si hay convivencia",
+"Solo si hay matrimonio",
+"Solo si hay hijos en común"
+],
+"correcta": 1,
+"cita": "relaciones similares de afectividad, aun sin convivencia",
+"desde": "20210625"
+},
+{
+"id": "q-LPRL4-e73c",
+"tema": "prl",
+"ley": "LPRL",
+"art": "4",
+"enunciado": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo es:",
+"opciones": [
+"Riesgo laboral",
+"Accidente de trabajo",
+"Prevención",
+"Daño profesional"
+],
+"correcta": 1,
+"cita": "la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo",
+"desde": "19960210"
+},
+{
+"id": "q-LPRL15-16bdb",
+"tema": "prl",
+"ley": "LPRL",
+"art": "15",
+"enunciado": "¿Cuál es el primero de los principios de la acción preventiva?",
+"opciones": [
+"Evitar los riesgos",
+"Evaluar los riesgos que no se puedan evitar",
+"Combatir los riesgos en su origen",
+"Dar las debidas instrucciones a los trabajadores"
+],
+"correcta": 1,
+"cita": "a) Evitar los riesgos",
+"desde": "19960210"
+},
+{
+"id": "q-LPRL22-54ec",
+"tema": "prl",
+"ley": "LPRL",
+"art": "22",
+"enunciado": "Con carácter general, la vigilancia de la salud solo podrá llevarse a cabo cuando:",
+"opciones": [
+"El trabajador preste su consentimiento",
+"Lo ordene el empresario",
+"Lo solicite el Comité de Empresa",
+"Lo autorice la Inspección de Trabajo"
+],
+"correcta": 1,
+"cita": "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento",
+"desde": "19960210"
+},
+{
+"id": "q-LPRL38-fbaa",
+"tema": "prl",
+"ley": "LPRL",
+"art": "38",
+"enunciado": "Se constituirá un Comité de Seguridad y Salud en las empresas o centros de trabajo que cuenten con:",
+"opciones": [
+"50 o más trabajadores",
+"30 o más trabajadores",
+"100 o más trabajadores",
+"10 o más trabajadores"
+],
+"correcta": 1,
+"cita": "que cuenten con 50 o más trabajadores",
+"desde": "19960210"
+},
+{
+"id": "q-LPRL35-eef2",
+"tema": "prl",
+"ley": "LPRL",
+"art": "35",
+"enunciado": "En una empresa de 50 a 100 trabajadores, el número de Delegados de Prevención será de:",
+"opciones": [
+"2",
+"1",
+"3",
+"4"
+],
+"correcta": 1,
+"cita": "De 50 a 100 trabajadores: 2 Delegados de Prevención",
+"desde": "19960210"
+},
+{
+"id": "q-L3931-206b",
+"tema": "admin-electronica",
+"ley": "L39",
+"art": "31",
+"enunciado": "El Registro Electrónico de cada Administración u Organismo permitirá la presentación de documentos:",
+"opciones": [
+"Todos los días del año durante las veinticuatro horas",
+"Los días hábiles de 9 a 14 horas",
+"Todos los días hábiles, las veinticuatro horas",
+"De lunes a sábado"
+],
+"correcta": 1,
+"cita": "Permitirá la presentación de documentos todos los días del año durante las veinticuatro horas",
+"desde": "20161002"
+},
+{
+"id": "q-L3931-b9cc",
+"tema": "admin-electronica",
+"ley": "L39",
+"art": "31",
+"enunciado": "La presentación de un documento en un día inhábil en el registro electrónico se entenderá realizada, salvo norma que permita lo contrario:",
+"opciones": [
+"En la primera hora del primer día hábil siguiente",
+"El mismo día inhábil",
+"El último día hábil anterior",
+"A los dos días hábiles"
+],
+"correcta": 1,
+"cita": "se entenderá realizada en la primera hora del primer día hábil siguiente",
+"desde": "20161002"
+},
+{
+"id": "q-L4038-6c4e",
+"tema": "admin-electronica",
+"ley": "L40",
+"art": "38",
+"enunciado": "La sede electrónica es:",
+"opciones": [
+"La dirección electrónica disponible para los ciudadanos cuya titularidad corresponde a una Administración Pública",
+"El correo electrónico oficial del funcionario",
+"El edificio principal del organismo",
+"Una aplicación móvil privada"
+],
+"correcta": 1,
+"cita": "es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública",
+"desde": "20161002"
+},
+{
+"id": "q-L3970-927f",
+"tema": "admin-electronica",
+"ley": "L39",
+"art": "70",
+"enunciado": "El conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa es:",
+"opciones": [
+"El expediente administrativo",
+"El registro electrónico",
+"El archivo histórico",
+"La propuesta de resolución"
+],
+"correcta": 1,
+"cita": "el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa",
+"desde": "20161002"
+},
+{
+"id": "q-LFPV20-16ea6",
+"tema": "funcion-publica-cv",
+"ley": "LFPV",
+"art": "20",
+"enunciado": "Según la Ley 4/2021, el personal que solo lleva a cabo funciones definidas como de confianza o asesoramiento especial es:",
+"opciones": [
+"Personal eventual",
+"Personal funcionario interino",
+"Personal laboral temporal",
+"Personal directivo público profesional"
+],
+"correcta": 1,
+"cita": "solo lleva a cabo funciones expresamente definidas como de confianza o asesoramiento especial",
+"desde": "20220101"
+},
+{
+"id": "q-LFPV43-842b",
+"tema": "funcion-publica-cv",
+"ley": "LFPV",
+"art": "43",
+"enunciado": "Según la Ley 4/2021, los puestos de trabajo se clasificarán exclusivamente como de naturaleza:",
+"opciones": [
+"Funcionarial, laboral o eventual",
+"Funcionarial o estatutaria",
+"Fija o temporal",
+"Directiva, técnica o auxiliar"
+],
+"correcta": 1,
+"cita": "se clasificarán exclusivamente como puestos de naturaleza funcionarial, laboral o eventual",
+"desde": "20210520"
+},
+{
+"id": "q-LFPV47-608e",
+"tema": "funcion-publica-cv",
+"ley": "LFPV",
+"art": "47",
+"enunciado": "El instrumento técnico con el que las Administraciones organizan, racionalizan y ordenan su personal es:",
+"opciones": [
+"La relación de puestos de trabajo",
+"La oferta de empleo público",
+"El registro de personal",
+"La plantilla presupuestaria"
+],
+"correcta": 1,
+"cita": "La relación de puestos de trabajo es el instrumento técnico",
+"desde": "20210520"
+},
+{
+"id": "q-LFPV82-b548",
+"tema": "funcion-publica-cv",
+"ley": "LFPV",
+"art": "82",
+"enunciado": "Según la Ley 4/2021, el personal funcionario tiene derecho cada año natural a unas vacaciones de:",
+"opciones": [
+"22 días hábiles",
+"30 días hábiles",
+"20 días hábiles",
+"25 días naturales"
+],
+"correcta": 1,
+"cita": "unas vacaciones retribuidas de 22 días hábiles",
+"desde": "20210520"
+},
+{
+"id": "q-LFPV85-d423",
+"tema": "funcion-publica-cv",
+"ley": "LFPV",
+"art": "85",
+"enunciado": "Según la Ley 4/2021, las retribuciones de los funcionarios de carrera se clasifican en:",
+"opciones": [
+"Básicas y complementarias",
+"Fijas y variables",
+"Ordinarias y extraordinarias",
+"Salariales y extrasalariales"
+],
+"correcta": 1,
+"cita": "se clasifican en básicas y complementarias",
+"desde": "20210520"
+},
+{
+"id": "q-LFPV175-2064",
+"tema": "funcion-publica-cv",
+"ley": "LFPV",
+"art": "175",
+"enunciado": "Según la Ley 4/2021, las infracciones disciplinarias graves prescribirán a los:",
+"opciones": [
+"2 años",
+"3 años",
+"1 año",
+"6 meses"
+],
+"correcta": 1,
+"cita": "las graves a los 2 años",
+"desde": "20210520"
+},
+{
+"id": "q-LHPCV35-3830",
+"tema": "presupuesto-gva",
+"ley": "LHPCV",
+"art": "35",
+"enunciado": "Si Les Corts no aprueban el presupuesto antes del primer día del ejercicio correspondiente:",
+"opciones": [
+"Se entenderá prorrogado el del ejercicio anterior",
+"Se aprobará por decreto del Consell",
+"Se aplicará el presupuesto del Estado",
+"Quedará suspendido todo gasto"
+],
+"correcta": 1,
+"cita": "se entenderá prorrogado el del ejercicio anterior hasta la aprobación y publicación del nuevo",
+"desde": "20150312"
+},
+{
+"id": "q-LHPCV37-17b44",
+"tema": "presupuesto-gva",
+"ley": "LHPCV",
+"art": "37",
+"enunciado": "La clasificación que agrupa los créditos por secciones y servicios presupuestarios es la:",
+"opciones": [
+"Orgánica",
+"Económica",
+"Por programas",
+"Territorial"
+],
+"correcta": 1,
+"cita": "La clasificación orgánica que agrupará por secciones y servicios presupuestarios los créditos asignados",
+"desde": "20150312"
+},
+{
+"id": "q-LHPCV39-11e5e",
+"tema": "presupuesto-gva",
+"ley": "LHPCV",
+"art": "39",
+"enunciado": "Según la Ley 1/2015, los créditos consignados en los estados de gastos tienen carácter:",
+"opciones": [
+"Limitativo",
+"Estimativo",
+"Orientativo",
+"Indefinido"
+],
+"correcta": 1,
+"cita": "Los créditos consignados en los estados de gastos del presupuesto tienen carácter limitativo",
+"desde": "20230101"
+},
+{
+"id": "q-LHPCV58-5c27",
+"tema": "presupuesto-gva",
+"ley": "LHPCV",
+"art": "58",
+"enunciado": "El acto por el que se autoriza la realización de un gasto por cuantía cierta o aproximada es:",
+"opciones": [
+"La aprobación del gasto",
+"El compromiso de gasto",
+"El reconocimiento de la obligación",
+"La propuesta de pago"
+],
+"correcta": 1,
+"cita": "Aprobación del gasto. Es el acto por el cual se autoriza la realización de un gasto por cuantía cierta o aproximada",
+"desde": "20230101"
+},
+{
+"id": "q-LHPCV63-743a",
+"tema": "presupuesto-gva",
+"ley": "LHPCV",
+"art": "63",
+"enunciado": "Las provisiones de fondos extrapresupuestarias y permanentes para gastos periódicos o repetitivos son:",
+"opciones": [
+"Los anticipos de caja fija",
+"Los pagos a justificar",
+"Los créditos extraordinarios",
+"Los anticipos de tesorería"
+],
+"correcta": 1,
+"cita": "Los anticipos de caja fija son provisiones de fondos de carácter extrapresupuestario y permanente",
+"desde": "20180101"
+},
+{
+"id": "q-LHPCV64-a3fb",
+"tema": "presupuesto-gva",
+"ley": "LHPCV",
+"art": "64",
+"enunciado": "Las órdenes de pago que excepcionalmente no puedan ir acompañadas de los documentos acreditativos tendrán el carácter de:",
+"opciones": [
+"A justificar",
+"En firme",
+"De caja fija",
+"Plurianual"
+],
+"correcta": 1,
+"cita": "tendrán el carácter de «a justificar»",
+"desde": "20150312"
+},
+{
+"id": "q-L39128-e22b",
+"tema": "fuentes",
+"ley": "L39",
+"art": "128",
+"enunciado": "Según la Ley 39/2015, el ejercicio de la potestad reglamentaria en el ámbito estatal corresponde:",
+"opciones": [
+"Al Gobierno de la Nación",
+"A las Cortes Generales",
+"Al Tribunal Supremo",
+"Al Consejo de Estado"
+],
+"correcta": 1,
+"cita": "El ejercicio de la potestad reglamentaria corresponde al Gobierno de la Nación",
+"desde": "20161002"
+},
+{
+"id": "q-L39128-9d4f",
+"tema": "fuentes",
+"ley": "L39",
+"art": "128",
+"enunciado": "Según la Ley 39/2015, las disposiciones administrativas se ajustarán:",
+"opciones": [
+"Al orden de jerarquía que establezcan las leyes",
+"Al orden cronológico de su aprobación",
+"Al criterio del órgano que las aplique",
+"Al dictamen del Defensor del Pueblo"
+],
+"correcta": 1,
+"cita": "se ajustarán al orden de jerarquía que establezcan las leyes",
+"desde": "20161002"
+},
+{
+"id": "q-L39131-9ac7",
+"tema": "fuentes",
+"ley": "L39",
+"art": "131",
+"enunciado": "Para que entren en vigor y produzcan efectos jurídicos, los reglamentos habrán de:",
+"opciones": [
+"Publicarse en el diario oficial correspondiente",
+"Notificarse a cada ciudadano",
+"Ratificarse por las Cortes Generales",
+"Inscribirse en el Registro Civil"
+],
+"correcta": 1,
+"cita": "habrán de publicarse en el diario oficial correspondiente para que entren en vigor y produzcan efectos jurídicos",
+"desde": "20161002"
+},
+{
+"id": "q-CE106-58cb",
+"tema": "fuentes",
+"ley": "CE",
+"art": "106",
+"enunciado": "Según el artículo 106 de la Constitución, la potestad reglamentaria la controlan:",
+"opciones": [
+"Los Tribunales",
+"Las Cortes Generales",
+"El Defensor del Pueblo",
+"El Tribunal de Cuentas"
+],
+"correcta": 1,
+"cita": "Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa",
+"desde": "19781229"
+},
+{
+"id": "q-CE9-56ba",
+"tema": "fuentes",
+"ley": "CE",
+"art": "9",
+"enunciado": "Según el artículo 9.3 de la Constitución, esta garantiza la irretroactividad de las disposiciones sancionadoras:",
+"opciones": [
+"No favorables o restrictivas de derechos individuales",
+"Favorables al interesado",
+"De cualquier clase, sin excepción",
+"De rango reglamentario únicamente"
+],
+"correcta": 1,
+"cita": "la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
+"desde": "19781229"
+}
+]
+}

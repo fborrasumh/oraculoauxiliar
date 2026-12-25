@@ -1,0 +1,524 @@
+[
+ {
+  "id": "ce-derechos",
+  "area": "Constitución",
+  "nombre": "Constitución: principios, derechos y deberes",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "1-55"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ce-corona",
+  "area": "Constitución",
+  "nombre": "La Corona, el Tribunal Constitucional, el Defensor del Pueblo y la reforma",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "56-65,159-169"
+   },
+   {
+    "ley": "LODP",
+    "arts": "1-9"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ce-cortes",
+  "area": "Constitución",
+  "nombre": "Las Cortes Generales y la elaboración de las leyes",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "66-96"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ce-gobierno",
+  "area": "Constitución",
+  "nombre": "El Gobierno y su relación con las Cortes",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "97-116"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ce-judicial",
+  "area": "Constitución",
+  "nombre": "El Poder Judicial",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "117-127"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ce-territorial",
+  "area": "Constitución",
+  "nombre": "La organización territorial del Estado",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "137-158"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ue",
+  "area": "Constitución",
+  "nombre": "La Unión Europea",
+  "preceptos": [],
+  "ideas": [
+   "Instituciones (art. 13 TUE): Parlamento Europeo, Consejo Europeo, Consejo, Comisión, Tribunal de Justicia, Banco Central Europeo y Tribunal de Cuentas.",
+   "Actos jurídicos (art. 288 TFUE): reglamento (obligatorio y directamente aplicable), directiva (obliga al resultado), decisión (obligatoria para sus destinatarios), recomendación y dictamen (no vinculantes).",
+   "Procedimiento legislativo ordinario: el Parlamento Europeo y el Consejo adoptan conjuntamente el acto a propuesta de la Comisión."
+  ]
+ },
+ {
+  "id": "eacv",
+  "area": "Comunitat Valenciana",
+  "nombre": "El Estatut d'Autonomia",
+  "preceptos": [
+   {
+    "ley": "EACV",
+    "arts": "1-61"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "consell",
+  "area": "Comunitat Valenciana",
+  "nombre": "El Consell y el President (Ley 5/1983)",
+  "preceptos": [
+   {
+    "ley": "LCONSELL",
+    "arts": "1-78"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "fuentes",
+  "area": "Derecho administrativo",
+  "nombre": "Las fuentes del Derecho Administrativo y la potestad reglamentaria",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "9,103,105,106"
+   },
+   {
+    "ley": "L39",
+    "arts": "127-133"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "lpac-interesados",
+  "area": "Derecho administrativo",
+  "nombre": "Los interesados: capacidad, representación, identificación y firma",
+  "preceptos": [
+   {
+    "ley": "L39",
+    "arts": "1-12,28"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "lpac-actos",
+  "area": "Derecho administrativo",
+  "nombre": "Actividad administrativa, plazos y actos administrativos",
+  "preceptos": [
+   {
+    "ley": "L39",
+    "arts": "13-52"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "lpac-procedimiento",
+  "area": "Derecho administrativo",
+  "nombre": "El procedimiento administrativo común y sus fases",
+  "preceptos": [
+   {
+    "ley": "L39",
+    "arts": "53-105"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "lpac-recursos",
+  "area": "Derecho administrativo",
+  "nombre": "La revisión de oficio y los recursos administrativos",
+  "preceptos": [
+   {
+    "ley": "L39",
+    "arts": "106-126"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "lrjsp",
+  "area": "Derecho administrativo",
+  "nombre": "Órganos, competencia y relaciones entre Administraciones (Ley 40/2015)",
+  "preceptos": [
+   {
+    "ley": "L40",
+    "arts": "1-24,140-142"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "contratos",
+  "area": "Derecho administrativo",
+  "nombre": "Los contratos del sector público",
+  "preceptos": [
+   {
+    "ley": "LCSP",
+    "arts": "1-3,12-18,24-29,116-120,131,156,159"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "ebep",
+  "area": "Empleo público",
+  "nombre": "El personal al servicio de las Administraciones (TREBEP)",
+  "preceptos": [
+   {
+    "ley": "EBEP",
+    "arts": "1-14,47-56,59-68,74,76,85-98"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "funcion-publica-cv",
+  "area": "Empleo público",
+  "nombre": "La función pública valenciana (Ley 4/2021)",
+  "preceptos": [
+   {
+    "ley": "LFPV",
+    "arts": "1-24,43-47,68-105,166-180"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "municipio",
+  "area": "Administración local",
+  "nombre": "El municipio: territorio, población y padrón",
+  "preceptos": [
+   {
+    "ley": "LBRL",
+    "arts": "1-18"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "org-municipal",
+  "area": "Administración local",
+  "nombre": "La organización y las competencias municipales",
+  "preceptos": [
+   {
+    "ley": "LBRL",
+    "arts": "19-28,31-36"
+   },
+   {
+    "ley": "LRLCV",
+    "arts": "26-38"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "organos-locales",
+  "area": "Administración local",
+  "nombre": "Órganos colegiados locales, ordenanzas y acuerdos",
+  "preceptos": [
+   {
+    "ley": "LBRL",
+    "arts": "46-54,65-70"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "haciendas",
+  "area": "Administración local",
+  "nombre": "Haciendas locales y presupuesto municipal",
+  "preceptos": [
+   {
+    "ley": "LRHL",
+    "arts": "1-3,15-27,56-59,162-193,208-212"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "bienes-servicios",
+  "area": "Administración local",
+  "nombre": "Bienes, licencias y servicios públicos locales",
+  "preceptos": [
+   {
+    "ley": "LBRL",
+    "arts": "79-87"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "presupuesto-gva",
+  "area": "Presupuestos",
+  "nombre": "El presupuesto de la Generalitat",
+  "preceptos": [
+   {
+    "ley": "LHPCV",
+    "arts": "25-51,56-65"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "presupuesto-estado",
+  "area": "Presupuestos",
+  "nombre": "El presupuesto del Estado",
+  "preceptos": [
+   {
+    "ley": "CE",
+    "arts": "133-136"
+   }
+  ],
+  "ideas": [
+   "Elaboración: el Gobierno. Examen, enmienda y aprobación: las Cortes Generales (art. 134 CE).",
+   "Fases del gasto: aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material."
+  ]
+ },
+ {
+  "id": "age-organizacion",
+  "area": "Administración del Estado",
+  "nombre": "La Administración General del Estado",
+  "preceptos": [
+   {
+    "ley": "L40",
+    "arts": "54-80"
+   },
+   {
+    "ley": "LGOB",
+    "arts": "1-13"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "gobierno-abierto",
+  "area": "Administración del Estado",
+  "nombre": "Gobierno Abierto y Agenda 2030",
+  "preceptos": [],
+  "ideas": [
+   "Pilares del Gobierno Abierto: transparencia, participación, rendición de cuentas y colaboración.",
+   "La Agenda 2030 de Naciones Unidas (2015) tiene 17 Objetivos de Desarrollo Sostenible."
+  ]
+ },
+ {
+  "id": "transparencia",
+  "area": "Derechos y prevención",
+  "nombre": "Transparencia y acceso a la información",
+  "preceptos": [
+   {
+    "ley": "LTBG",
+    "arts": "1-24"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "datos",
+  "area": "Derechos y prevención",
+  "nombre": "La protección de datos personales",
+  "preceptos": [
+   {
+    "ley": "LOPD",
+    "arts": "1-18"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "igualdad",
+  "area": "Derechos y prevención",
+  "nombre": "Igualdad, violencia de género y no discriminación",
+  "preceptos": [
+   {
+    "ley": "LOI",
+    "arts": "1-22,51"
+   },
+   {
+    "ley": "LOVG",
+    "arts": "1-3,17-27"
+   },
+   {
+    "ley": "LTRANS",
+    "arts": "1-16"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "prl",
+  "area": "Derechos y prevención",
+  "nombre": "La prevención de riesgos laborales",
+  "preceptos": [
+   {
+    "ley": "LPRL",
+    "arts": "1-4,14-29,33-40"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "admin-electronica",
+  "area": "Oficina y atención",
+  "nombre": "Administración electrónica, registro y sede",
+  "preceptos": [
+   {
+    "ley": "L39",
+    "arts": "16,31,41,43,70"
+   },
+   {
+    "ley": "L40",
+    "arts": "38-46"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "atencion",
+  "area": "Oficina y atención",
+  "nombre": "La atención al público y la información administrativa",
+  "preceptos": [],
+  "ideas": [
+   "Fases de la atención: acogida, escucha, respuesta y despedida.",
+   "Escucha activa: atender, no interrumpir, reformular y confirmar lo entendido.",
+   "Ante una queja: calma, sin discutir, explicar los cauces formales y dejar constancia.",
+   "Trato a personas con discapacidad: dirigirse a la persona, no a su acompañante, y ofrecer ayuda antes de darla."
+  ]
+ },
+ {
+  "id": "archivo",
+  "area": "Oficina y atención",
+  "nombre": "Documento, registro y archivo",
+  "preceptos": [
+   {
+    "ley": "L39",
+    "arts": "16,17,26,27"
+   }
+  ],
+  "ideas": [
+   "Por su etapa: archivo de gestión, archivo intermedio y archivo histórico.",
+   "Sistemas de ordenación habituales: alfabético, numérico, cronológico, geográfico y por materias."
+  ]
+ },
+ {
+  "id": "informatica",
+  "area": "Informática",
+  "nombre": "Informática básica y seguridad digital",
+  "preceptos": [],
+  "ideas": [
+   "Hardware es la parte física; software, los programas.",
+   "1 byte = 8 bits. La memoria RAM es volátil; el disco conserva los datos.",
+   "Phishing: suplantación para robar datos. No abras enlaces inesperados y comprueba el remitente.",
+   "Contraseñas largas, únicas y con doble factor."
+  ]
+ },
+ {
+  "id": "windows",
+  "area": "Informática",
+  "nombre": "Windows 11 y gestión de archivos",
+  "preceptos": [],
+  "ideas": [
+   "Windows + E abre el Explorador de archivos; Windows + L bloquea el equipo; Windows + D muestra el escritorio.",
+   "Ctrl + C copia, Ctrl + X corta, Ctrl + V pega y Ctrl + Z deshace.",
+   "Mayús + Supr borra sin pasar por la Papelera.",
+   "F2 cambia el nombre del archivo seleccionado.",
+   "Windows + Mayús + S abre el recorte de pantalla."
+  ]
+ },
+ {
+  "id": "word",
+  "area": "Informática",
+  "nombre": "Procesador de textos: Word",
+  "preceptos": [],
+  "ideas": [
+   "En español: Ctrl + N negrita, Ctrl + K cursiva, Ctrl + S subrayado, Ctrl + G guardar.",
+   "Combinar correspondencia está en la ficha Correspondencia.",
+   "Los saltos de sección permiten cambiar márgenes, orientación o encabezados en parte del documento.",
+   "Los estilos permiten generar la tabla de contenido."
+  ]
+ },
+ {
+  "id": "excel",
+  "area": "Informática",
+  "nombre": "Hoja de cálculo: Excel",
+  "preceptos": [],
+  "ideas": [
+   "Toda fórmula empieza por =.",
+   "Referencia relativa: A1. Absoluta: $A$1. F4 alterna entre ellas.",
+   "Funciones básicas: SUMA, PROMEDIO, CONTAR, CONTARA, MAX, MIN, SI, BUSCARV.",
+   "Errores: #¡DIV/0! (división por cero), #¿NOMBRE? (nombre no reconocido), #¡REF! (referencia no válida)."
+  ]
+ },
+ {
+  "id": "access",
+  "area": "Informática",
+  "nombre": "Bases de datos: Access",
+  "preceptos": [],
+  "ideas": [
+   "Objetos: tablas, consultas, formularios, informes, macros y módulos.",
+   "La clave principal identifica cada registro sin repeticiones.",
+   "Las relaciones pueden ser de uno a uno, de uno a varios o de varios a varios."
+  ]
+ },
+ {
+  "id": "correo-internet",
+  "area": "Informática",
+  "nombre": "Correo, Teams e Internet",
+  "preceptos": [],
+  "ideas": [
+   "CC envía copia visible; CCO, copia oculta a los demás destinatarios.",
+   "Responder a todos escribe al remitente y al resto de destinatarios visibles.",
+   "HTTPS cifra la comunicación entre el navegador y el sitio web.",
+   "En Teams, @mención avisa a una persona o a un canal."
+  ]
+ },
+ {
+  "id": "psicotecnicos",
+  "area": "Psicotécnicos",
+  "nombre": "Pruebas psicotécnicas",
+  "preceptos": [],
+  "ideas": [
+   "Practica con tiempo: no te atasques en una pregunta.",
+   "Series: prueba diferencias, multiplicaciones y series intercaladas.",
+   "Orden alfabético: compara letra a letra; lo más corto va antes si es igual hasta ahí."
+  ]
+ }
+]

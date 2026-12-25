@@ -1,0 +1,102 @@
+{
+ "CE": {
+  "boe": "BOE-A-1978-31229",
+  "nombre": "Constitución Española",
+  "corto": "CE"
+ },
+ "EACV": {
+  "boe": "BOE-A-1982-17235",
+  "nombre": "Estatuto de Autonomía de la Comunitat Valenciana",
+  "corto": "Estatut"
+ },
+ "L39": {
+  "boe": "BOE-A-2015-10565",
+  "nombre": "Ley 39/2015, del Procedimiento Administrativo Común",
+  "corto": "Ley 39/2015"
+ },
+ "L40": {
+  "boe": "BOE-A-2015-10566",
+  "nombre": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+  "corto": "Ley 40/2015"
+ },
+ "EBEP": {
+  "boe": "BOE-A-2015-11719",
+  "nombre": "Estatuto Básico del Empleado Público (RDL 5/2015)",
+  "corto": "TREBEP"
+ },
+ "LBRL": {
+  "boe": "BOE-A-1985-5392",
+  "nombre": "Ley 7/1985, Reguladora de las Bases del Régimen Local",
+  "corto": "Ley 7/1985"
+ },
+ "LRHL": {
+  "boe": "BOE-A-2004-4214",
+  "nombre": "Ley Reguladora de las Haciendas Locales (RDL 2/2004)",
+  "corto": "TRLRHL"
+ },
+ "LCSP": {
+  "boe": "BOE-A-2017-12902",
+  "nombre": "Ley 9/2017, de Contratos del Sector Público",
+  "corto": "Ley 9/2017"
+ },
+ "LOPD": {
+  "boe": "BOE-A-2018-16673",
+  "nombre": "Ley Orgánica 3/2018, de Protección de Datos Personales",
+  "corto": "LO 3/2018"
+ },
+ "LTBG": {
+  "boe": "BOE-A-2013-12887",
+  "nombre": "Ley 19/2013, de transparencia",
+  "corto": "Ley 19/2013"
+ },
+ "LOI": {
+  "boe": "BOE-A-2007-6115",
+  "nombre": "Ley Orgánica 3/2007, de igualdad",
+  "corto": "LO 3/2007"
+ },
+ "LOVG": {
+  "boe": "BOE-A-2004-21760",
+  "nombre": "Ley Orgánica 1/2004, contra la Violencia de Género",
+  "corto": "LO 1/2004"
+ },
+ "LTRANS": {
+  "boe": "BOE-A-2023-5366",
+  "nombre": "Ley 4/2023, igualdad de las personas trans y LGTBI",
+  "corto": "Ley 4/2023"
+ },
+ "LPRL": {
+  "boe": "BOE-A-1995-24292",
+  "nombre": "Ley 31/1995, de Prevención de Riesgos Laborales",
+  "corto": "Ley 31/1995"
+ },
+ "LRLCV": {
+  "boe": "BOE-A-2010-11729",
+  "nombre": "Ley 8/2010, de régimen local de la Comunitat Valenciana",
+  "corto": "Ley 8/2010"
+ },
+ "LFPV": {
+  "boe": "BOE-A-2021-8880",
+  "nombre": "Ley 4/2021, de la Función Pública Valenciana",
+  "corto": "Ley 4/2021"
+ },
+ "LCONSELL": {
+  "boe": "BOE-A-1984-3460",
+  "nombre": "Ley 5/1983, del Consell",
+  "corto": "Ley 5/1983"
+ },
+ "LHPCV": {
+  "boe": "BOE-A-2015-1952",
+  "nombre": "Ley 1/2015, de Hacienda Pública de la Generalitat",
+  "corto": "Ley 1/2015"
+ },
+ "LODP": {
+  "boe": "BOE-A-1981-10325",
+  "nombre": "Ley Orgánica 3/1981, del Defensor del Pueblo",
+  "corto": "LO 3/1981"
+ },
+ "LGOB": {
+  "boe": "BOE-A-1997-25336",
+  "nombre": "Ley 50/1997, del Gobierno",
+  "corto": "Ley 50/1997"
+ }
+}

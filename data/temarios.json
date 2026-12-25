@@ -1,0 +1,994 @@
+{
+ "age": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo del Estado (C2)",
+  "fuente": {
+   "txt": "BOE-A-2025-26262, anexo I (títulos resumidos)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262"
+  },
+  "examen": {
+   "minutos": 90,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Bloque I · Organización pública",
+     "n": 30
+    },
+    {
+     "nombre": "Psicotécnicos",
+     "n": 30
+    },
+    {
+     "nombre": "Bloque II · Actividad administrativa y ofimática",
+     "n": 50
+    }
+   ],
+   "nota": "Ejercicio único con dos partes eliminatorias. Cada fallo resta un tercio de acierto."
+  },
+  "temas": [
+   {
+    "id": "b1-01",
+    "num": "I.1",
+    "texto": "La Constitución Española de 1978: principios generales, derechos y deberes fundamentales",
+    "comunes": [
+     "ce-derechos"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-02",
+    "num": "I.2",
+    "texto": "El Tribunal Constitucional, la reforma de la Constitución y la Corona",
+    "comunes": [
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-03",
+    "num": "I.3",
+    "texto": "Las Cortes Generales y el Defensor del Pueblo",
+    "comunes": [
+     "ce-cortes",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-04",
+    "num": "I.4",
+    "texto": "El Poder Judicial y la organización judicial",
+    "comunes": [
+     "ce-judicial"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-05",
+    "num": "I.5",
+    "texto": "El Gobierno y la Administración",
+    "comunes": [
+     "ce-gobierno"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-06",
+    "num": "I.6",
+    "texto": "Gobierno Abierto y Agenda 2030",
+    "comunes": [
+     "gobierno-abierto"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-07",
+    "num": "I.7",
+    "texto": "La Ley 19/2013 de transparencia, acceso a la información pública y buen gobierno",
+    "comunes": [
+     "transparencia"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-08",
+    "num": "I.8",
+    "texto": "La Administración General del Estado: órganos centrales, territoriales y en el exterior",
+    "comunes": [
+     "age-organizacion"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-09",
+    "num": "I.9",
+    "texto": "La organización territorial del Estado: comunidades autónomas y Administración local",
+    "comunes": [
+     "ce-territorial"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-10",
+    "num": "I.10",
+    "texto": "La organización de la Unión Europea",
+    "comunes": [
+     "ue"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-11",
+    "num": "I.11",
+    "texto": "Procedimiento administrativo común, régimen jurídico del sector público y recurso contencioso-administrativo",
+    "comunes": [
+     "lpac-interesados",
+     "lpac-actos",
+     "lpac-procedimiento",
+     "lpac-recursos",
+     "lrjsp"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-12",
+    "num": "I.12",
+    "texto": "La protección de datos personales",
+    "comunes": [
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-13",
+    "num": "I.13",
+    "texto": "El personal funcionario: Registro Central de Personal, oferta de empleo público, selección y provisión de puestos",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-14",
+    "num": "I.14",
+    "texto": "Derechos y deberes del funcionario, carrera, retribuciones, régimen disciplinario y Seguridad Social",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-15",
+    "num": "I.15",
+    "texto": "El presupuesto del Estado",
+    "comunes": [
+     "presupuesto-estado"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "b1-16",
+    "num": "I.16",
+    "texto": "Igualdad, violencia de género, no discriminación LGTBI, discapacidad y dependencia",
+    "comunes": [
+     "igualdad"
+    ],
+    "bloque": 0
+   },
+   {
+    "id": "psico-admin",
+    "num": "Ps.1",
+    "texto": "Aptitud administrativa: tablas, clasificación, ordenación y comprobación de datos",
+    "comunes": [
+     "psicotecnicos"
+    ],
+    "bloque": 1
+   },
+   {
+    "id": "psico-num",
+    "num": "Ps.2",
+    "texto": "Aptitud numérica: series, cálculo y problemas",
+    "comunes": [
+     "psicotecnicos"
+    ],
+    "bloque": 1
+   },
+   {
+    "id": "psico-verbal",
+    "num": "Ps.3",
+    "texto": "Aptitud verbal: sinónimos, antónimos, ortografía y razonamiento verbal",
+    "comunes": [
+     "psicotecnicos"
+    ],
+    "bloque": 1
+   },
+   {
+    "id": "b2-01",
+    "num": "II.1",
+    "texto": "Atención al público: acogida e información, y atención a personas con discapacidad",
+    "comunes": [
+     "atencion"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-02",
+    "num": "II.2",
+    "texto": "Los servicios de información administrativa, quejas y sugerencias, y peticiones",
+    "comunes": [
+     "atencion"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-03",
+    "num": "II.3",
+    "texto": "Documento, registro y archivo",
+    "comunes": [
+     "archivo"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-04",
+    "num": "II.4",
+    "texto": "Administración electrónica, servicios al ciudadano y Punto de Acceso General",
+    "comunes": [
+     "admin-electronica"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-05",
+    "num": "II.5",
+    "texto": "Informática básica: hardware, software, sistemas operativos y seguridad",
+    "comunes": [
+     "informatica"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-06",
+    "num": "II.6",
+    "texto": "El entorno Windows: ventanas, iconos, menús y configuración",
+    "comunes": [
+     "windows"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-07",
+    "num": "II.7",
+    "texto": "El Explorador de archivos y las herramientas del sistema",
+    "comunes": [
+     "windows"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-08",
+    "num": "II.8",
+    "texto": "Procesador de textos: Word 365",
+    "comunes": [
+     "word"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-09",
+    "num": "II.9",
+    "texto": "Hoja de cálculo: Excel 365",
+    "comunes": [
+     "excel"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-10",
+    "num": "II.10",
+    "texto": "Bases de datos: Access 365",
+    "comunes": [
+     "access"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-11",
+    "num": "II.11",
+    "texto": "Correo electrónico: Outlook 365",
+    "comunes": [
+     "correo-internet"
+    ],
+    "bloque": 2
+   },
+   {
+    "id": "b2-12",
+    "num": "II.12",
+    "texto": "La red Internet: protocolos, servicios y navegadores",
+    "comunes": [
+     "correo-internet"
+    ],
+    "bloque": 2
+   }
+  ]
+ },
+ "gva": {
+  "oficial": true,
+  "nombre": "Auxiliar de la Generalitat (C2-01)",
+  "fuente": {
+   "txt": "DOGV núm. 10331, de 27.03.2026 (Orden 9/2026, convocatoria 70/26, anexo IV)",
+   "url": "https://dogv.gva.es/datos/2026/03/27/pdf/2026_8071_es.pdf"
+  },
+  "fecha": "2026-03-27",
+  "examen": {
+   "minutos": 95,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Parte general",
+     "n": 30
+    },
+    {
+     "nombre": "Parte especial · Derecho, función pública y presupuesto",
+     "n": 45
+    },
+    {
+     "nombre": "Atención a la ciudadanía",
+     "n": 10
+    },
+    {
+     "nombre": "Informática y ofimática",
+     "n": 10
+    }
+   ],
+   "nota": "La duración la fija el tribunal: nunca menos de 60 segundos por pregunta. Se aprueba con el 50 % de respuestas netas."
+  },
+  "temas": [
+   {
+    "num": "Gen.1",
+    "texto": "La Constitución Española de 1978: Título Preliminar; Título I, De los derechos y deberes fundamentales; Título VIII, De la organización territorial del Estado.",
+    "comunes": [
+     "ce-derechos",
+     "ce-territorial"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.2",
+    "texto": "La Constitución Española de 1978: Título II, La Corona; Título III, De las Cortes Generales: Capítulo I, De las cámaras; Capítulo II, De la elaboración de las leyes.",
+    "comunes": [
+     "ce-corona",
+     "ce-cortes"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.3",
+    "texto": "La Constitución Española de 1978: Título IV, Del Gobierno y de la Administración; Título V, De las relaciones entre el Gobierno y las Cortes Generales; Título VI, Del Poder Judicial.",
+    "comunes": [
+     "ce-gobierno",
+     "ce-judicial"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.4",
+    "texto": "El Estatuto de Autonomía de la Comunitat Valenciana: Título I, La Comunitat Valenciana; Título II, De los derechos de los valencianos y valencianas; Título III, La Generalitat; Título IV, Las Competencias.",
+    "comunes": [
+     "eacv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.5",
+    "texto": "La Ley 5/1983, de 30 de diciembre, del Consell: Título I, Del President de la Generalitat; Título II, Del Consell.",
+    "comunes": [
+     "consell"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.6",
+    "texto": "La Ley 5/1983, de 30 de diciembre, del Consell: Título III, De las relaciones entre el Consell y Les Corts; Título IV, De la Administración Pública de la Generalitat; Título V, De la responsabilidad de los miembros del Consell y de la Administración Pública de la Generalitat.",
+    "comunes": [
+     "consell"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.7",
+    "texto": "El Tratado de la Unión Europea: Disposiciones comunes. El Tratado de Funcionamiento de la Unión Europea: actos jurídicos de la Unión, procedimientos de adopción y otras disposiciones.",
+    "comunes": [
+     "ue"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.8",
+    "texto": "La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título preliminar, Objeto y ámbito de la Ley; Título I, El principio de igualdad y la tutela contra la discriminación. La Ley 9/2003, de 2 de abril, de la Generalitat, para la igualdad de mujeres y hombres. Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI: Deber de protección; Medidas en el ámbito administrativo. La Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género: Título preliminar.",
+    "comunes": [
+     "igualdad"
+    ],
+    "bloque": 0,
+    "falta": "Ley 9/2003, de la Generalitat"
+   },
+   {
+    "num": "Gen.9",
+    "texto": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno: Título I, Transparencia de la actividad pública: Capítulo III, Derecho de acceso a la información pública. Ley orgánica 3/2018, de 5 de diciembre, de protección de datos personales y garantía de los derechos digitales: Título I, Disposiciones generales; Título II, Principios de protección de datos; Título III, Derechos de las personas.",
+    "comunes": [
+     "transparencia",
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Gen.10",
+    "texto": "La Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales: Capítulo I, Objeto, ámbito de aplicación y definiciones; Capítulo III, Derechos y obligaciones.",
+    "comunes": [
+     "prl"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "Esp.1",
+    "texto": "La Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas: Título Preliminar, Disposiciones generales; Título I, De los interesados en el procedimiento; Título II, De la actividad de las Administraciones Públicas; Título III, De los actos administrativos.",
+    "comunes": [
+     "lpac-interesados",
+     "lpac-actos"
+    ],
+    "bloque": 1
+   },
+   {
+    "num": "Esp.2",
+    "texto": "La Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas: Título IV, De las disposiciones sobre el procedimiento administrativo común; Título V, De la revisión de los actos en vía administrativa: Capítulo II, Recursos administrativos.",
+    "comunes": [
+     "lpac-procedimiento",
+     "lpac-recursos"
+    ],
+    "bloque": 1
+   },
+   {
+    "num": "Esp.3",
+    "texto": "La Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público: Título Preliminar: Capítulo I, Disposiciones generales; Capítulo II, De los órganos de las Administraciones Públicas (excepto los artículos 19 a 22); Título III, Relaciones interadministrativas: Capítulo I, Principios generales de las relaciones interadministrativas; Capítulo II, Deber de colaboración.",
+    "comunes": [
+     "lrjsp"
+    ],
+    "bloque": 1
+   },
+   {
+    "num": "Esp.4",
+    "texto": "La Ley 9/2017, de 8 de noviembre, de contratos del sector público: Título preliminar: Capítulo I: Sección 1ª, Objeto y ámbito de aplicación; Capítulo II: Sección 1ª, Delimitación de los tipos contractuales; Sección 3ª, Contratos administrativos y contratos privados; Libro II: Título I: Capítulo I: Sección 1ª: Subsección 1ª, Expediente de contratación.",
+    "comunes": [
+     "contratos"
+    ],
+    "bloque": 1
+   },
+   {
+    "num": "Esp.5",
+    "texto": "La Ley 4/2021, de 16 de abril, de la Función Pública Valenciana: Título I, Objeto, principios y ámbito de aplicación de la Ley; Título III, Personal al servicio de las administraciones públicas; Título V, Nacimiento y extinción de la relación de servicio; Título VI, Derechos, deberes e incompatibilidades del personal empleado público; Título X, Régimen disciplinario: Capítulo I, Disposiciones generales; Capítulo II, Infracciones y sanciones disciplinarias.",
+    "comunes": [
+     "funcion-publica-cv"
+    ],
+    "bloque": 1
+   },
+   {
+    "num": "Esp.6",
+    "texto": "Decreto 42/2019, de 22 de marzo, del Consell, de regulación de las condiciones de trabajo del personal funcionario de la Administración de la Generalitat.",
+    "comunes": [
+     "funcion-publica-cv"
+    ],
+    "bloque": 1,
+    "falta": "Decreto 42/2019"
+   },
+   {
+    "num": "Esp.7",
+    "texto": "El presupuesto de la Generalitat (I). La Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones: Título II, De los presupuestos de la Generalitat: Capítulo I, Principios y reglas de programación y gestión presupuestaria; Capítulo III, Contenido, elaboración y estructura; Capítulo IV, De los créditos presupuestarios y sus modificaciones.",
+    "comunes": [
+     "presupuesto-gva"
+    ],
+    "bloque": 1
+   },
+   {
+    "num": "Esp.8",
+    "texto": "El presupuesto de la Generalitat (II). La Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones: Título II, De los presupuestos de la Generalitat: Capítulo VI, De la gestión presupuestaria. La gestión presupuestaria de los gastos en la Ley de Presupuestos de la Generalitat vigente: Normas generales de la gestión; Normas para la modificación de los presupuestos. Gestión de créditos presupuestarios: Créditos iniciales; Procedimiento general de las modificaciones de los créditos. Procedimiento general de ejecución del gasto público: Proceso de ejecución del gasto; Pagos a justificar; Anticipos de caja fija; Tramitación anticipada de los gastos.",
+    "comunes": [
+     "presupuesto-gva"
+    ],
+    "bloque": 1,
+    "falta": "Ley de Presupuestos de la Generalitat vigente"
+   },
+   {
+    "num": "Esp.9",
+    "texto": "La Administración electrónica en la Comunitat Valenciana: Decreto 54/2025, de 15 de abril, del Consell, de simplificación administrativa y transformación digital: Título II, Instrumentos de la transformación digital: Capítulo I, Vías de acceso electrónico; Capítulo II, Registro electrónico de la Generalitat; Capítulo III, Formas de comunicación.",
+    "comunes": [
+     "admin-electronica"
+    ],
+    "bloque": 2,
+    "falta": "Decreto 54/2025"
+   },
+   {
+    "num": "Esp.10",
+    "texto": "Atención a la ciudadanía y las oficinas de asistencia en materia de registro en la Administración y el sector público instrumental de la Generalitat: Decreto 30/2025, de 25 de febrero, del Consell: Título I, Disposiciones generales; Título II, Sistema de atención a la ciudadanía; Título III, Información administrativa; Titulo IV, Canales para la atención y asistencia a la ciudadanía: Capítulo III, Atención telefónica; Capítulo IV, Canales digitales de atención e información.",
+    "comunes": [
+     "atencion"
+    ],
+    "bloque": 2,
+    "falta": "Decreto 30/2025"
+   },
+   {
+    "num": "Esp.11",
+    "texto": "Buscar y organizar información: Entorno de Windows 11: identificación y manejo del escritorio, ventanas, menú inicio y barra de tareas. Utilización de herramientas básicas del sistema (calculadora, el bloc de notas y la herramienta de recortes) para realizar operaciones sencillas y apoyar las tareas administrativas. Crear, copiar, mover, eliminar y cambiar el nombre de archivos y carpetas. Búsqueda de elementos en el equipo, utilización de la carpeta Descargas y creación de accesos directos para facilitar el acceso a documentos y ubicaciones de uso frecuente. Uso básico del navegador web para la búsqueda de información y la descarga de documentos. Gestión de pestañas, marcadores e historial para optimizar el acceso y la recuperación de contenidos necesarios para el desempeño del puesto. Conceptos esenciales de almacenamiento y sincronización de archivos en la nube. Acceso, organización y recuperación de documentos desde OneDrive como apoyo a la gestión diaria y al trabajo colaborativo.",
+    "comunes": [
+     "windows"
+    ],
+    "bloque": 3
+   },
+   {
+    "num": "Esp.12",
+    "texto": "Comunicación y colaboración: Interacción digital en el entorno de trabajo. Outlook: redacción, envío y recepción de mensajes; respuesta y reenvío; inserción de archivos adjuntos; uso de la firma básica. Calendario de Outlook: creación, modificación y aceptación de citas y reuniones. Chat y llamadas básicas en Teams. Compartir archivos desde OneDrive/Teams con permisos básicos; participación en equipos y canales (lectura, publicaciones y @menciones).",
+    "comunes": [
+     "correo-internet"
+    ],
+    "bloque": 3
+   },
+   {
+    "num": "Esp.13",
+    "texto": "Creación de contenidos digitales: Procesador de textos (Word): creación, edición y guardado de documentos; aplicación del formato básico de texto y párrafo; inserción de tablas e imágenes sencillas; utilización de plantillas básicas; opciones elementales de impresión. Hojas de cálculo (Excel): conceptos de libro, hoja y celda; introducción y edición de datos; fórmulas sencillas; ordenación y filtrado simple; uso de Excel para listados y controles básicos. Herramientas basadas en inteligencia artificial (nivel de usuario): apoyo en la elaboración de borradores de documentos y textos, con revisión, validación y ajuste por parte de la persona usuaria.",
+    "comunes": [
+     "word",
+     "excel"
+    ],
+    "bloque": 3
+   },
+   {
+    "num": "Esp.14",
+    "texto": "Seguridad digital: Orden 19/2013, de 3 de diciembre, de la Conselleria de Hacienda y Administración Pública, por la que se establece las normas sobre el uso seguro de medios tecnológicos en la Administración de la Generalitat: Capítulo III, Medios tecnológicos; Anexo, Glosario de términos. Uso responsable de herramientas de IA.",
+    "comunes": [
+     "informatica"
+    ],
+    "bloque": 3,
+    "falta": "Orden 19/2013"
+   }
+  ]
+ },
+ "crevillent": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo de Crevillent",
+  "fuente": {
+   "txt": "BOP de Alicante núm. 19, de 29/01/2025 (edicto 556)",
+   "url": "https://crevillent.es/wp-content/uploads/2025/01/bop-publicacion-bases-29-01-25.pdf"
+  },
+  "fecha": "2025-01-29",
+  "examen": {
+   "minutos": 60,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Primer ejercicio · Test",
+     "n": 50
+    }
+   ],
+   "nota": "Es solo el primer ejercicio. El proceso incluye también ejercicio teórico-práctico, prueba situacional, valenciano y concurso."
+  },
+  "temas": [
+   {
+    "num": "1",
+    "texto": "La Constitución Española de 1978. Estructura y contenido. Principios generales. Derechos y deberes fundamentales de los españoles. Sus garantías y suspensión. El Defensor del Pueblo. El Tribunal Constitucional. La Reforma de la Constitución.",
+    "comunes": [
+     "ce-derechos",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "2",
+    "texto": "Las Cortes Generales: Composición, atribuciones y funcionamiento. Procedimiento de elaboración de las Leyes.",
+    "comunes": [
+     "ce-cortes"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "3",
+    "texto": "El Gobierno: Composición, nombramiento, cese y funciones. Relaciones entre el Gobierno y las Cortes Generales.",
+    "comunes": [
+     "ce-gobierno"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "4",
+    "texto": "Organización Territorial del Estado. Los Estatutos de Autonomía: Especial referencia al Estatuto de Autonomía de la Comunidad Valenciana.",
+    "comunes": [
+     "ce-territorial",
+     "eacv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "5",
+    "texto": "La Administración Pública en el ordenamiento jurídico español. Administración del Estado. Administraciones Autónomas. Administración Local. Administración Institucional. Principios de actuación de la Administración Pública. Otros principios de la actuación administrativa.",
+    "comunes": [
+     "lrjsp",
+     "ce-gobierno"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "6",
+    "texto": "Sometimiento de la Administración a la Ley y al Derecho. Las fuentes del Derecho Administrativo. La jerarquía normativa. La Constitución. La Ley. Disposiciones normativas con fuerza de Ley. Los reglamentos y las ordenanzas locales.",
+    "comunes": [
+     "fuentes"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "7",
+    "texto": "La transparencia de la actividad pública. Publicidad activa: concepto, principios, objeto, Portal de Transparencia y control. El derecho de acceso a la información pública. La protección de los datos de carácter personal.",
+    "comunes": [
+     "transparencia",
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "8",
+    "texto": "La Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas. Disposiciones generales. Los interesados en el procedimiento administrativo: concepto de interesado y capacidad de obrar. Sistemas de identificación y firma. Uso de medios electrónicos. Derechos y obligaciones de las personas en sus relaciones con la administración.",
+    "comunes": [
+     "lpac-interesados"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "9",
+    "texto": "De la actividad de las Administraciones Públicas. Normas generales de actuación. Términos y plazos. De los actos administrativos: Requisitos, Eficacia, Nulidad y anulabilidad.",
+    "comunes": [
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "10",
+    "texto": "Disposiciones sobre el procedimiento administrativo común. Derechos del interesado en el procedimiento administrativo. Fases del procedimiento administrativo común: Iniciación, ordenación, instrucción, finalización y ejecución. Tramitación simplificada del procedimiento administrativo común.",
+    "comunes": [
+     "lpac-procedimiento"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "11",
+    "texto": "Revisión de los actos administrativos. Revisión de oficio. Los recursos administrativos. El recurso contencioso-administrativo. Iniciativa legislativa y la potestad para dictar reglamentos y otras disposiciones",
+    "comunes": [
+     "lpac-recursos",
+     "fuentes"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "12",
+    "texto": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. La organización administrativa. Principios. Competencia. Jerarquía y coordinación. Descentralización. Desconcentración. Delegación. Avocación",
+    "comunes": [
+     "lrjsp"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "13",
+    "texto": "El régimen local español. Principios constitucionales. Regulación jurídica. Tipos de entidades locales..",
+    "comunes": [
+     "municipio"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "14",
+    "texto": "El Municipio: concepto y elementos. El Término municipal. La población y el empadronamiento. Derechos y deberes de los vecinos. Información y participación ciudadana.",
+    "comunes": [
+     "municipio"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "15",
+    "texto": "La Organización Municipal. Competencias municipales. Atribuciones. El Alcalde. El Pleno. La Junta de Gobierno Local. Las Comisiones Informativas. Otros órganos de gobierno municipales.",
+    "comunes": [
+     "org-municipal"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "16",
+    "texto": "Ordenanzas y Reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación.",
+    "comunes": [
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "17",
+    "texto": "Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y Orden del Día. Régimen de sesiones y acuerdos. Votaciones. Actas y certificados de acuerdos.",
+    "comunes": [
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "18",
+    "texto": "Personal al servicio de las Entidades Locales. La Función Pública Local. Clases y régimen jurídico. Derechos y deberes de los funcionarios públicos locales. Incompatibilidades. Régimen disciplinario. Los instrumentos de organización del personal: plantillas y relaciones de puestos de trabajo.",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "19",
+    "texto": "Los contratos administrativos en la esfera local. Disposiciones generales: objeto y ámbito de aplicación de la Ley. Clasificación de los contratos administrativos. Procedimientos de selección del contratista. Prerrogativas de la administración.",
+    "comunes": [
+     "contratos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "20",
+    "texto": "Procedimiento de otorgamiento de licencias. El servicio público en la esfera local. Los modos de gestión de los servicios públicos.",
+    "comunes": [
+     "bienes-servicios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "21",
+    "texto": "Haciendas Locales. Clasificación de los ingresos. Las ordenanzas fiscales.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "22",
+    "texto": "Los presupuestos de las Entidades Locales. Definición y principios presupuestarios. Contenido, elaboración y aprobación. Modificaciones presupuestarias.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "23",
+    "texto": "Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.",
+    "comunes": [
+     "bienes-servicios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "24",
+    "texto": "Políticas de Igualdad de Género. La Ley Orgánica para la igualdad efectiva de Mujeres y Hombres: principios generales. Acción administrativa para la igualdad. Igualdad de trato y de oportunidades en el ámbito laboral. El principio de igualdad en el empleo público",
+    "comunes": [
+     "igualdad"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "25",
+    "texto": "La Administración electrónica. Funcionamiento electrónico del sector publico. Los Convenios. Las relaciones interadministrativas. Relaciones electrónicas entre Administraciones.",
+    "comunes": [
+     "admin-electronica",
+     "lrjsp"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "26",
+    "texto": "Atención al público: acogida e información al ciudadano. Las funciones de información administrativa y de atención al ciudadano. Habilidades de comunicación. El trabajo en equipo. La integración en un equipo de trabajo. Administración del tiempo. Gestión y resolución de conflictos.",
+    "comunes": [
+     "atencion"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "27",
+    "texto": "Actividad administrativa y ofimática: Procesadores de texto y hojas de cálculo (nivel usuario): principales funciones y utilidades. Correo electrónico. Red Internet. Sede electrónica del Ayuntamiento de Crevillent (información y procedimientos relacionados con el ciudadano).",
+    "comunes": [
+     "word",
+     "excel",
+     "correo-internet",
+     "admin-electronica"
+    ],
+    "bloque": 0
+   }
+  ]
+ },
+ "local": {
+  "oficial": false,
+  "nombre": "Temario local orientativo",
+  "fuente": {
+   "txt": "Elaboración propia a partir de los contenidos habituales en la Administración local. No es oficial.",
+   "url": null
+  },
+  "fecha": null,
+  "examen": {
+   "minutos": 60,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Test",
+     "n": 50
+    }
+   ],
+   "nota": "Formato supuesto (50 preguntas, 60 minutos, un tercio de penalización). Comprueba siempre las bases."
+  },
+  "temas": [
+   {
+    "num": "1",
+    "texto": "La Constitución Española de 1978: principios generales, derechos y deberes fundamentales",
+    "comunes": [
+     "ce-derechos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "2",
+    "texto": "La Corona, las Cortes Generales, el Gobierno y el Poder Judicial",
+    "comunes": [
+     "ce-corona",
+     "ce-cortes",
+     "ce-gobierno",
+     "ce-judicial"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "3",
+    "texto": "La organización territorial del Estado. El Estatut d'Autonomia de la Comunitat Valenciana",
+    "comunes": [
+     "ce-territorial",
+     "eacv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "4",
+    "texto": "Las fuentes del Derecho Administrativo. La potestad reglamentaria",
+    "comunes": [
+     "fuentes"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "5",
+    "texto": "Los interesados en el procedimiento administrativo",
+    "comunes": [
+     "lpac-interesados"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "6",
+    "texto": "Los actos administrativos. Términos y plazos. La notificación",
+    "comunes": [
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "7",
+    "texto": "El procedimiento administrativo común: fases",
+    "comunes": [
+     "lpac-procedimiento"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "8",
+    "texto": "La revisión de oficio y los recursos administrativos",
+    "comunes": [
+     "lpac-recursos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "9",
+    "texto": "Los órganos administrativos y la competencia",
+    "comunes": [
+     "lrjsp"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "10",
+    "texto": "El municipio: término municipal, población y padrón",
+    "comunes": [
+     "municipio"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "11",
+    "texto": "La organización y las competencias municipales",
+    "comunes": [
+     "org-municipal"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "12",
+    "texto": "Funcionamiento de los órganos colegiados locales. Ordenanzas y reglamentos",
+    "comunes": [
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "13",
+    "texto": "El personal al servicio de las entidades locales",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "14",
+    "texto": "Los contratos del sector público",
+    "comunes": [
+     "contratos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "15",
+    "texto": "Los bienes y los servicios públicos locales",
+    "comunes": [
+     "bienes-servicios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "16",
+    "texto": "Las haciendas locales y el presupuesto municipal",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "17",
+    "texto": "Transparencia y protección de datos personales",
+    "comunes": [
+     "transparencia",
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "18",
+    "texto": "Igualdad entre mujeres y hombres. Prevención de riesgos laborales",
+    "comunes": [
+     "igualdad",
+     "prl"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "19",
+    "texto": "Administración electrónica, registro y atención al público",
+    "comunes": [
+     "admin-electronica",
+     "atencion",
+     "archivo"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "20",
+    "texto": "Informática: Windows, Word, Excel, correo electrónico e Internet",
+    "comunes": [
+     "windows",
+     "word",
+     "excel",
+     "correo-internet"
+    ],
+    "bloque": 0
+   }
+  ]
+ }
+}

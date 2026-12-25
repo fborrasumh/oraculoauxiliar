@@ -1,0 +1,566 @@
+[
+{
+"id": "03002",
+"nombre": "Agost"
+},
+{
+"id": "03003",
+"nombre": "Agres"
+},
+{
+"id": "03004",
+"nombre": "Aigües"
+},
+{
+"id": "03014",
+"nombre": "Alacant/Alicante"
+},
+{
+"id": "03005",
+"nombre": "Albatera"
+},
+{
+"id": "03006",
+"nombre": "Alcalalí"
+},
+{
+"id": "03009",
+"nombre": "Alcoi/Alcoy"
+},
+{
+"id": "03008",
+"nombre": "Alcoleja"
+},
+{
+"id": "03007",
+"nombre": "Alcosser"
+},
+{
+"id": "03010",
+"nombre": "Alfafara"
+},
+{
+"id": "03011",
+"nombre": "Alfàs del Pi, l'"
+},
+{
+"id": "03012",
+"nombre": "Algorfa"
+},
+{
+"id": "03013",
+"nombre": "Algueña"
+},
+{
+"id": "03015",
+"nombre": "Almoradí"
+},
+{
+"id": "03016",
+"nombre": "Almudaina"
+},
+{
+"id": "03017",
+"nombre": "Alqueria d'Asnar, l'"
+},
+{
+"id": "03018",
+"nombre": "Altea"
+},
+{
+"id": "03019",
+"nombre": "Aspe"
+},
+{
+"id": "03001",
+"nombre": "Atzúbia, l'"
+},
+{
+"id": "03020",
+"nombre": "Balones"
+},
+{
+"id": "03021",
+"nombre": "Banyeres de Mariola"
+},
+{
+"id": "03022",
+"nombre": "Benasau"
+},
+{
+"id": "03023",
+"nombre": "Beneixama"
+},
+{
+"id": "03024",
+"nombre": "Benejúzar"
+},
+{
+"id": "03025",
+"nombre": "Benferri"
+},
+{
+"id": "03026",
+"nombre": "Beniarbeig"
+},
+{
+"id": "03027",
+"nombre": "Beniardà"
+},
+{
+"id": "03028",
+"nombre": "Beniarrés"
+},
+{
+"id": "03030",
+"nombre": "Benidoleig"
+},
+{
+"id": "03031",
+"nombre": "Benidorm"
+},
+{
+"id": "03032",
+"nombre": "Benifallim"
+},
+{
+"id": "03033",
+"nombre": "Benifato"
+},
+{
+"id": "03029",
+"nombre": "Benigembla"
+},
+{
+"id": "03034",
+"nombre": "Benijófar"
+},
+{
+"id": "03035",
+"nombre": "Benilloba"
+},
+{
+"id": "03036",
+"nombre": "Benillup"
+},
+{
+"id": "03037",
+"nombre": "Benimantell"
+},
+{
+"id": "03038",
+"nombre": "Benimarfull"
+},
+{
+"id": "03039",
+"nombre": "Benimassot"
+},
+{
+"id": "03040",
+"nombre": "Benimeli"
+},
+{
+"id": "03041",
+"nombre": "Benissa"
+},
+{
+"id": "03043",
+"nombre": "Biar"
+},
+{
+"id": "03044",
+"nombre": "Bigastro"
+},
+{
+"id": "03045",
+"nombre": "Bolulla"
+},
+{
+"id": "03046",
+"nombre": "Busot"
+},
+{
+"id": "03049",
+"nombre": "Callosa de Segura"
+},
+{
+"id": "03048",
+"nombre": "Callosa d'en Sarrià"
+},
+{
+"id": "03047",
+"nombre": "Calp"
+},
+{
+"id": "03051",
+"nombre": "Camp de Mirra, el/Campo de Mirra"
+},
+{
+"id": "03050",
+"nombre": "Campello, el"
+},
+{
+"id": "03052",
+"nombre": "Cañada"
+},
+{
+"id": "03053",
+"nombre": "Castalla"
+},
+{
+"id": "03054",
+"nombre": "Castell de Castells"
+},
+{
+"id": "03075",
+"nombre": "Castell de Guadalest, el"
+},
+{
+"id": "03055",
+"nombre": "Catral"
+},
+{
+"id": "03056",
+"nombre": "Cocentaina"
+},
+{
+"id": "03057",
+"nombre": "Confrides"
+},
+{
+"id": "03058",
+"nombre": "Cox"
+},
+{
+"id": "03059",
+"nombre": "Crevillent"
+},
+{
+"id": "03061",
+"nombre": "Daya Nueva"
+},
+{
+"id": "03062",
+"nombre": "Daya Vieja"
+},
+{
+"id": "03063",
+"nombre": "Dénia"
+},
+{
+"id": "03064",
+"nombre": "Dolores"
+},
+{
+"id": "03066",
+"nombre": "Elda"
+},
+{
+"id": "03065",
+"nombre": "Elx/Elche"
+},
+{
+"id": "03067",
+"nombre": "Fageca"
+},
+{
+"id": "03068",
+"nombre": "Famorca"
+},
+{
+"id": "03069",
+"nombre": "Finestrat"
+},
+{
+"id": "03077",
+"nombre": "Fondó de les Neus, el/Hondón de las Nieves"
+},
+{
+"id": "03070",
+"nombre": "Formentera del Segura"
+},
+{
+"id": "03072",
+"nombre": "Gaianes"
+},
+{
+"id": "03071",
+"nombre": "Gata de Gorgos"
+},
+{
+"id": "03073",
+"nombre": "Gorga"
+},
+{
+"id": "03074",
+"nombre": "Granja de Rocamora"
+},
+{
+"id": "03076",
+"nombre": "Guardamar del Segura"
+},
+{
+"id": "03078",
+"nombre": "Hondón de los Frailes"
+},
+{
+"id": "03079",
+"nombre": "Ibi"
+},
+{
+"id": "03080",
+"nombre": "Jacarilla"
+},
+{
+"id": "03085",
+"nombre": "Llíber"
+},
+{
+"id": "03086",
+"nombre": "Millena"
+},
+{
+"id": "03088",
+"nombre": "Monforte del Cid"
+},
+{
+"id": "03089",
+"nombre": "Monòver/Monóvar"
+},
+{
+"id": "03903",
+"nombre": "Montesinos, Los"
+},
+{
+"id": "03091",
+"nombre": "Murla"
+},
+{
+"id": "03092",
+"nombre": "Muro de Alcoy"
+},
+{
+"id": "03090",
+"nombre": "Mutxamel"
+},
+{
+"id": "03093",
+"nombre": "Novelda"
+},
+{
+"id": "03094",
+"nombre": "Nucia, la"
+},
+{
+"id": "03095",
+"nombre": "Ondara"
+},
+{
+"id": "03096",
+"nombre": "Onil"
+},
+{
+"id": "03097",
+"nombre": "Orba"
+},
+{
+"id": "03099",
+"nombre": "Orihuela"
+},
+{
+"id": "03084",
+"nombre": "Orxa, l'/Lorcha"
+},
+{
+"id": "03098",
+"nombre": "Orxeta"
+},
+{
+"id": "03100",
+"nombre": "Parcent"
+},
+{
+"id": "03101",
+"nombre": "Pedreguer"
+},
+{
+"id": "03102",
+"nombre": "Pego"
+},
+{
+"id": "03103",
+"nombre": "Penàguila"
+},
+{
+"id": "03104",
+"nombre": "Petrer"
+},
+{
+"id": "03902",
+"nombre": "Pilar de la Horadada"
+},
+{
+"id": "03105",
+"nombre": "Pinós, el/Pinoso"
+},
+{
+"id": "03106",
+"nombre": "Planes"
+},
+{
+"id": "03042",
+"nombre": "Poble Nou de Benitatxell, el/Benitachell"
+},
+{
+"id": "03901",
+"nombre": "Poblets, els"
+},
+{
+"id": "03107",
+"nombre": "Polop"
+},
+{
+"id": "03060",
+"nombre": "Quatretondeta"
+},
+{
+"id": "03109",
+"nombre": "Rafal"
+},
+{
+"id": "03110",
+"nombre": "Ràfol d'Almúnia, el"
+},
+{
+"id": "03111",
+"nombre": "Redován"
+},
+{
+"id": "03112",
+"nombre": "Relleu"
+},
+{
+"id": "03113",
+"nombre": "Rojales"
+},
+{
+"id": "03114",
+"nombre": "Romana, la"
+},
+{
+"id": "03115",
+"nombre": "Sagra"
+},
+{
+"id": "03116",
+"nombre": "Salinas"
+},
+{
+"id": "03118",
+"nombre": "San Fulgencio"
+},
+{
+"id": "03904",
+"nombre": "San Isidro"
+},
+{
+"id": "03120",
+"nombre": "San Miguel de Salinas"
+},
+{
+"id": "03117",
+"nombre": "Sanet y Negrals"
+},
+{
+"id": "03119",
+"nombre": "Sant Joan d'Alacant"
+},
+{
+"id": "03122",
+"nombre": "Sant Vicent del Raspeig/San Vicente del Raspeig"
+},
+{
+"id": "03121",
+"nombre": "Santa Pola"
+},
+{
+"id": "03123",
+"nombre": "Sax"
+},
+{
+"id": "03124",
+"nombre": "Sella"
+},
+{
+"id": "03125",
+"nombre": "Senija"
+},
+{
+"id": "03127",
+"nombre": "Tàrbena"
+},
+{
+"id": "03128",
+"nombre": "Teulada"
+},
+{
+"id": "03129",
+"nombre": "Tibi"
+},
+{
+"id": "03130",
+"nombre": "Tollos"
+},
+{
+"id": "03131",
+"nombre": "Tormos"
+},
+{
+"id": "03132",
+"nombre": "Torre de les Maçanes, la/Torremanzanas"
+},
+{
+"id": "03133",
+"nombre": "Torrevieja"
+},
+{
+"id": "03134",
+"nombre": "Vall d'Alcalà, la"
+},
+{
+"id": "03136",
+"nombre": "Vall de Gallinera, la"
+},
+{
+"id": "03137",
+"nombre": "Vall de Laguar, la"
+},
+{
+"id": "03135",
+"nombre": "Vall d'Ebo, la"
+},
+{
+"id": "03138",
+"nombre": "Verger, el"
+},
+{
+"id": "03139",
+"nombre": "Vila Joiosa, la/Villajoyosa"
+},
+{
+"id": "03140",
+"nombre": "Villena"
+},
+{
+"id": "03082",
+"nombre": "Xàbia/Jávea"
+},
+{
+"id": "03081",
+"nombre": "Xaló"
+},
+{
+"id": "03083",
+"nombre": "Xixona/Jijona"
+}
+]
