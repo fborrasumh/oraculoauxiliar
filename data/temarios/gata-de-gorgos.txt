@@ -1,0 +1,14 @@
+1|L'organització territorial de l'Estat en la Constitució. comunitats autònomes: antecedents i concepte, constitució, competències i organització. Estatuts d'autonomia: concepte, contingut, procés d'elaboració i reforma.|ce-territorial
+2|L'acte administratiu: característiques generals. Requisits. Eficàcia. Actes nuls i anul·lables. La revisió dels actes administratius. Els recursos administratius: concepte i classes.|lpac-actos lpac-recursos
+3|El procediment administratiu: Contingut i àmbit d'aplicació. Fases: iniciació, ordenació, instrucció i terminació. El Règim Jurídic del Sector Públic: disposicions generals.|lpac-procedimiento lrjsp
+4|L'Administració Local: entitats que comprèn. Règim local espanyol: evolució històrica. Principis constitucionals i regulació jurídica.|municipio
+5|El Municipi. El terme municipal. La població i l'empadronament. Competències.|municipio org-municipal
+6|Organització municipal.|org-municipal
+7|Funcionament dels Òrgans Col·legiats Locals. Convocatòria i orde del dia. Actes i certificats d'acords.|organos-locales
+8|Ordenances, Reglaments i Bans de les Entitats locals. Classes. Procediment d'elaboració i aprovació.|fuentes organos-locales
+9|Adquisició i pèrdua de la condició de funcionari i funcions públiques. Drets i deures dels funcionaris.|ebep
+10|Les Hisendes locals. Impostos locals. Impost sobre béns immobles. Impost Activitats Econòmiques. Impost sobre Construccions, Instal·lacions i Obres. Impost sobre vehicles de tracció mecànica. Impost sobre l’Increment del Valor del Terrenys Urbans.|haciendas
+11|Registre d'entrada i eixida de documents. Comunicacions i notificacions.|archivo lpac-actos
+12|Responsabilitat Patrimonial de les administracions públiques.|sancionadora
+13|Els interessats en el procediment administratiu. Capacitat d’obrar. Drets de l’interessat en el procediment administratiu. Dret i obligació de relacionar-se electrònicament amb les Administracions Públiques.|lpac-interesados
+14|La igualtat de gènere en l’Administració Pública. Polítiques d’igualtat de gènere.|igualdad

@@ -1,0 +1,15 @@
+1|Título VIII de la Constitución Española. Organización Territorial del Estado. Principios Generales. Administración Local. Comunidades Autónomas.|ce-territorial
+2|El municipio: concepto y elementos. El término municipal. La población y el empadronamiento. Derechos y deberes de los vecinos.|municipio
+3|La organización municipal: Organización de los municipios de régimen ordinario: El Alcalde, el Pleno, la Junta de Gobierno Local. Otros órganos de gobierno municipales.|org-municipal
+4|Disposiciones generales sobre el procedimiento administrativo. Los medios electrónicos aplicados al procedimiento administrativo común. Los registros administrativos. Términos y plazos: cómputo, ampliación y tramitación de urgencia.|lpac-procedimiento admin-electronica
+5|Instrucción: intervención de los interesados, prueba e informes. Singularidades del procedimiento administrativo de las entidades locales. Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa: principios de congruencia y de no agravación de la situación inicial.|lpac-procedimiento
+6|La terminación convencional. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.|lpac-procedimiento lpac-actos
+7|Recursos administrativos: principios generales. Actos susceptibles de recursos administrativos. Reglas de tramitación de los recursos administrativos. Clases de recursos.|lpac-recursos
+8|Personal al servicio de las Entidades Locales. Disposiciones Generales. Clases y régimen jurídico. Los instrumentos de organización del personal: Plantillas y Relaciones de Puestos de Trabajo. La Oferta de Empleo Público.|ebep
+9|Los derechos de los funcionarios locales. Derechos individuales. Especial referencia a la carrera administrativa y a las retribuciones. El régimen de Seguridad Social. Los deberes de los funcionarios locales. El régimen disciplinario. El régimen de incompatibilidades.|ebep
+10|Ordenanzas y Reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+11|Las Haciendas Locales: concepto y regulación. Clasificación de los ingresos. Las ordenanzas fiscales.|haciendas
+12|Los Presupuestos locales: concepto, principios y estructura. Elaboración del Presupuesto. Su liquidación.|haciendas
+13|Los contratos administrativos en la esfera local: Concepto y clases de contratos. Estudio de sus elementos. Disposiciones generales: objeto y ámbito de aplicación de la ley.|contratos
+14|La prevención de riesgos laborales en la Administración: objeto y ámbito de aplicación. Nociones básicas de seguridad e higiene en el trabajo. Derechos y obligaciones.|prl
+15|Ley 9/2003 de 2 de abril de la Generalitat, para la Igualdad entre Mujeres y Hombres.|igualdad

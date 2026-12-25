@@ -32,7 +32,7 @@ function dominio() {   // por tema: aciertos/respuestas, solo con 5 respuestas o
   return a;
 }
 const planActual = () => { const d = dominio(); return planSeleccion(sel().map(o => ({id: o.id, pesos: PESOS[o.tem]})), Object.fromEntries(Object.entries(d).filter(([, e]) => e.v >= 5).map(([k, e]) => [k, e.ok / e.v]))); };
-const etiqueta = o => D.temarios[o.tem].oficial ? '<span class="oa-tag of">Temario oficial</span>' : '<span class="oa-tag or">Temario orientativo, no oficial</span>';
+const etiqueta = o => D.temarios[o.tem].oficial ? '<span class="oa-tag of">Temario oficial</span>' + (D.temarios[o.tem].interna ? ' <span class="oa-tag or">Solo promoción interna</span>' : '') : '<span class="oa-tag or">Temario orientativo, no oficial</span>';
 
 /* ── navegación ── */
 function ir(v, a = null) { clearInterval(reloj); vista = v; arg = a; pinta(); scrollTo(0, 0); }

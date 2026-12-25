@@ -140,7 +140,12 @@ polop|polop|Polop|2024-06-05_107|4350|80|100|1/4|100 minutos es el mínimo que f
 albatera|albatera|Albatera|2024-03-20_56|1712|75|85|1/3|
 pilar de la horadada|pilar-de-la-horadada|Pilar de la Horadada|2026-04-20_72|2512|50|70|1/3|
 campello el|el-campello|El Campello|2026-08-27_162|6378|50|60|1/3|Las bases permiten hasta 180 minutos: 60 es un supuesto de esta app. El segundo ejercicio incluye 10 supuestos tipo test y competencias digitales.
-denia|denia|Dénia|2025-12-22_243|9139|40:1-10|60|1/4|60 minutos es el mínimo que fijan las bases. El test cubre los temas 1 a 10; la segunda prueba, supuestos sobre los temas 11 a 24.'''
+denia|denia|Dénia|2025-12-22_243|9139|40:1-10|60|1/4|60 minutos es el mínimo que fijan las bases. El test cubre los temas 1 a 10; la segunda prueba, supuestos sobre los temas 11 a 24.
+benidorm|benidorm|Benidorm|2025-06-04_105|3988|25:1-7|45|1/4|25 preguntas y 45 minutos son los máximos que fijan las bases. El test cubre los temas 1 a 7; el segundo ejercicio es un supuesto práctico.
+gata de gorgos|gata-de-gorgos|Gata de Gorgos|2026-03-27_59|2036|50|60|1/3|El examen real no es tipo test: se desarrolla un tema por escrito y se resuelve un supuesto práctico. Este simulacro solo sirve de repaso.
+teulada|teulada|Teulada|2024-08-22_161|6488|50|60|1/3|El examen real no es tipo test: son 10 preguntas escritas y dos supuestos prácticos. Este simulacro solo sirve de repaso.'''
+# Temarios que solo valen para promoción interna, y los que no tienen examen tipo test
+INTERNA, SIN_TEST = {'benidorm', 'gata de gorgos', 'teulada'}, {'gata de gorgos', 'teulada'}
 # El BOP solo publica el extracto: el temario procede de las bases íntegras que enlaza el ayuntamiento
 BASES = {'pilar de la horadada': 'https://sede.pilardelahoradada.org/portal/gdConecta/CUD:16343026033152073126.pdf',
          'campello el': 'https://www.elcampello.es/upload/convocatorias_ficheros/20260813_publicacin_edictos_20260071_anuncio_312026_bases_especificas_3_plazas_de_auxiliar_administrativo_1.pdf',
@@ -208,6 +213,12 @@ for l in BOP.split('\n'):
 for clave, url in BASES.items():
     f = tem[clave]['fuente']
     f['txt'], f['url'] = 'Bases íntegras del ayuntamiento. Extracto en el ' + f['txt'], url
+for clave in INTERNA:
+    tem[clave]['interna'] = True
+for clave in SIN_TEST:
+    e = tem[clave]['examen']
+    e['bloques'][0]['nombre'], e['nota'] = 'Test de repaso', e['nota'].replace('Es solo el primer ejercicio, sin las preguntas de reserva. ', '')
+tem['teulada']['temas'][14]['falta'] = 'Ley 9/2003, de la Generalitat'
 usados = {c for o in tem.values() for t in o['temas'] for c in t['comunes']}
 assert usados <= IDS, usados - IDS
 assert IDS <= usados, IDS - usados
