@@ -9,8 +9,8 @@ II.2|El presupuesto general de las entidades locales: concepto y contenido. La e
 II.3|La estructura presupuestaria. Los créditos del presupuesto de gastos: delimitación, situación y niveles de vinculación jurídica. Las modificaciones de crédito: clases, concepto, financiación y tramitación.|haciendas
 II.4|La ejecución del presupuesto de gastos y de ingresos: sus fases. Los pagos a justificar. Los anticipos de caja fija. Los gastos de carácter plurianual. Los proyectos de gasto. Los gastos con financiación afectada y las desviaciones de financiación.|haciendas
 II.5|La liquidación del presupuesto. Tramitación. Los remanentes de crédito. El resultado presupuestario. El remanente de tesorería: remanente de tesorería para gastos con financiación afectada y remanente de tesorería para gastos generales.|haciendas
-II.6|El sistema de contabilidad de la Administración local: principios, competencias y fines de la contabilidad. Las Instrucciones de contabilidad. Documentos contables y libros de contabilidad.|haciendas
-II.7|La tesorería de las entidades locales. Régimen jurídico. La realización de pagos: prelación, procedimientos y medios de pago. El cumplimiento del plazo en los pagos: el período medio de pago. El estado de conciliación.|haciendas
+II.6|El sistema de contabilidad de la Administración local: principios, competencias y fines de la contabilidad. Las Instrucciones de contabilidad. Documentos contables y libros de contabilidad.|haciendas control-tesoreria
+II.7|La tesorería de las entidades locales. Régimen jurídico. La realización de pagos: prelación, procedimientos y medios de pago. El cumplimiento del plazo en los pagos: el período medio de pago. El estado de conciliación.|haciendas control-tesoreria
 II.8|Los recursos de las Haciendas Locales. La potestad reglamentaria de las entidades locales en materia tributaria: ordenanzas fiscales. El establecimiento de recursos tributarios.|haciendas
 II.9|La gestión, inspección y recaudación de los recursos de las haciendas locales.|haciendas
 II.10|La revisión en vía administrativa de los actos de gestión tributaria dictados por las entidades locales.|haciendas

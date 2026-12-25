@@ -1,0 +1,20 @@
+1|La Constitució Espanyola de 1978: estructura i contingut. Principis generals de la Constitució. Drets i deures fonamentals.|ce-derechos
+2|L'estatut d'autonomia de la Comunitat Valenciana.|eacv
+3|Llei 7/1985, de 2 d'abril, reguladora de les Bases de Règim Local: El municipi. El terme municipal i la seua població. L'empadronament. Consideració especial de veí. Informació i participació ciutadana. Òrgans de Govern, Àrees municipals. Corporació local.|municipio
+4|L'organització municipal. Els òrgans complementaris i necessaris. Comissions informatives i altres òrgans.|org-municipal
+5|Competències municipals.|org-municipal
+6|Règim de sessions i acords de les Corporacions Locals. Estatut dels membres de les Corporacions Locals. Els Grups polítics. La participació municipal.|organos-locales
+7|Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques: Els interessats en el procediment. L'activitat de les Administracions Públiques.|lpac-interesados lpac-actos lpac-procedimiento
+8|L'eficàcia dels actes administratius, Pràctica de les notificacions electròniques i en paper. Notificació infructuosa.|lpac-actos
+9|De les persones interessades en el procediment administratiu, De l'activitat de les administracions Públiques. Registres. Còmput de terminis. Recepció de sol·licituds, escrits i comunicacions.|lpac-interesados lpac-procedimiento
+10|Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques: De les disposicions sobre el procediment administratiu comú.|lpac-procedimiento
+11|Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques: Dels actes administratius. De la revisió dels actes administratius.|lpac-actos lpac-procedimiento lpac-recursos
+12|Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic. Funcionament dels òrgans de les Administracions Públiques. Òrgans col·legiats. Òrgans consultius: Abstenció i recusació.|lrjsp
+13|Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic: Principis de la potestat sancionadora. La responsabilitat patrimonial de les Administracions Públiques. Ajuntament d' Agullent.|sancionadora
+14|Reial decret legislatiu 5/2015, de 30 d'octubre pel qual s'aprova el text Refós de la Llei de l'Estatut Bàsic de l'Empleat públic. Personal al servici de les Administracions Públiques. Drets i deures. Dret a la carrera professional i a la promoció interna.|ebep
+15|Codi de conducta dels empleats públics. Adquisició i pèrdua de la relació del servici. Situacions administratives, Règim disciplinari.|ebep
+16|Reial decret legislatiu 2/2004, de 5 de març, pel qual s'aprova el text Refós de la Llei Reguladora de les Hisendes Locals. Recursos dels Municipis: conceptes de taxes, contribucions especials, impostos i preus públics. El pressupost de les Entitats Locals. Aprovació. Fase del gasto. Modificacions pressupostaries.|haciendas
+17|La contractació administrativa. Naturalesa jurídica dels contractes públics. Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic i àmbit d'aplicació. Tipus de contractes. Preparació i adjudicació. Parts en el contracte. Objecte, pressupost de base de licitació, valor estimat i preu del contracte. Compliment. Extinció i efectes. Els contractes menors.|contratos haciendas
+18|Els béns de les Entitats Locals: concepte, classes. Béns de domini públic local, Béns patrimonials locals, alienació, cessió i utilització,.|bienes-servicios
+19|Llei orgànica 3/2007, de 22 de març per a la igualtat efectiva de dones i hòmens: El principi d'igualtat i la tutela contra la discriminació.|igualdad
+20|Llei 31/1995, de 8 de novembre, de Prevenció de Riscos Laborals. Drets i obligacions. Consulta i participació dels treballadors.|prl

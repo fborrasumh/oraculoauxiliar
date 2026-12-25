@@ -5,8 +5,8 @@ I.4|El Gobierno y la Administración. Principios de actuación de la Administrac
 I.5|La ley 19/2013, de 9 de diciembre, de transparencia, Acceso a la Información Pública y Buen Gobierno.|transparencia
 I.6|El Régimen Local español: principios constitucionales y regulación jurídica. Relaciones entre Entes territoriales. La Autonomía local.|municipio
 I.7|El municipio: concepto y elementos. El término municipal. La población municipal:especial referencia al empadronamiento. La organización. Competencias municipales.|municipio org-municipal
-I.8|La provincia. Organización Provincial. Competencias.|org-municipal
-I.9|Otras Entidades Locales. Mancomunidades, Comarcas u otras entidades que agrupen varios Municipios. Las Áreas Metropolitanas. Las Entidades de ámbito territorial inferior al municipal.|municipio
+I.8|La provincia. Organización Provincial. Competencias.|org-municipal otras-entidades
+I.9|Otras Entidades Locales. Mancomunidades, Comarcas u otras entidades que agrupen varios Municipios. Las Áreas Metropolitanas. Las Entidades de ámbito territorial inferior al municipal.|municipio otras-entidades
 I.10|Sometimiento de la Administración a la Ley y al Derecho. Fuentes del Derecho Administrativo: especial referencia a la Ley y a los Reglamentos. La potestad reglamentaria en la esfera local; Ordenanzas, Reglamentos y Bandos, procedimiento de elaboración y aprobación e infracciones.|fuentes organos-locales
 I.11|El procedimiento administrativo: consideraciones generales. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Dimensión temporal del procedimiento. Referencia a los procedimientos especiales.|lpac-procedimiento
 I.12|Especialidades del procedimiento administrativo local. El Registro de entrada y salida de documentos. Funcionamiento de los órganos colegiados locales; régimen de sesiones y acuerdos. Actas y certificaciones de acuerdos. Las resoluciones del Presidente de la Corporación.|lpac-procedimiento organos-locales

@@ -1,0 +1,20 @@
+1|Constitución Española de 1978. Estructura y principios generales. Los derechos fundamentales en la Constitución Española. La reforma de la Constitución.|ce-derechos ce-corona
+2|Organización territorial del Estado. De la Administración Local. De las Comunidades Autónomas. Estatutos de autonomía.|ce-territorial
+3|El Municipio: concepto y elementos. El Término municipal. La población: empadronamiento, derechos y deberes.|municipio
+4|La Organización Municipal. El Alcalde, el Pleno, los Tenientes Alcalde, La Junta de Gobierno Local y las Comisiones Informativas. Regímenes Especiales.|org-municipal
+5|El personal al servicio de las Entidades Locales: conceptos y clases. Especial referencia a las retribuciones de los empleados públicos.|ebep
+6|Adquisición y pérdida de la relación de servicio. Principios rectores. Órganos de selección. Sistemas Selectivos. Causas.|ebep
+7|Régimen disciplinario. Responsabilidad, faltas y sanciones. Prescripción. Procedimiento disciplinario.|ebep
+8|Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.|bienes-servicios
+9|Los interesados en el procedimiento administrativo: concepto y capacidad de obrar. Sistemas de identificación y firma. Uso de medios electrónicos. Derechos y obligaciones de las personas en sus relaciones con la administración.|lpac-interesados
+10|Iniciación del procedimiento administrativo. Disposiciones generales. Iniciación del procedimiento de oficio y a solicitud por el interesado. Declaración responsable y comunicación.|lpac-interesados lpac-procedimiento municipio
+11|Ordenación del procedimiento administrativo, expediente administrativo, trámites. Instrucción del procedimiento administrativo, prueba, informes, participación de los interesados. Finalización del procedimiento administrativo, resolución, desestimiento, renuncia y caducidad.|lpac-interesados lpac-procedimiento archivo
+12|Validez de actos administrativos. Actos nulos de pleno derecho y anulables. Convalidación de actos administrativos. Revisión de oficio. Lesividad. Recursos administrativos: clases.|lpac-actos lpac-recursos
+13|Términos y plazos. Tramitación simplificada del procedimiento administrativo común y de urgencia. Lengua de los procedimientos. Registros.|lpac-procedimiento
+14|Notificación y publicación. Condiciones generales, práctica y notificaciones infructuosas.|lpac-actos
+15|Procedimiento de responsabilidad patrimonial. Especialidades del procedimiento administrativo en materia de responsabilidad. La responsabilidad patrimonial de las autoridades y personal al servicio de las administraciones públicas.|lpac-procedimiento sancionadora ebep
+16|La ejecutividad de los actos administrativos. Ejecución forzosa, medios. Prohibición de acciones posesorias.|lpac-actos
+17|Transparencia: sujetos obligados. Derecho de acceso a la información pública. Protección de datos: derechos y deberes del ciudadano. Consejo de Transparencia y Buen Gobierno.|transparencia datos
+18|Nociones básicas de seguridad y salud. Principios de acción preventiva. Obligaciones del empresario y trabajador. Responsabilidades y sanciones.|prl
+19|Plan de Igualdad Interno y Protocolo contra Violencia de Género del Ayuntamiento de Alboraya.|igualdad
+20|Actividad administrativa y ofimática: Procesadores de texto y hojas de cálculo nivel usuario: principales funciones y utilidades. Correo electrónico. Red internet. Página web del ayuntamiento.|word excel correo-internet

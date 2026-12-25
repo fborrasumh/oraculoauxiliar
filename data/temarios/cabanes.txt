@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Estructura y contenido. Principios generales. Derechos y deberes fundamentales. El Tribunal Constitucional. El Defensor del Pueblo.|ce-derechos ce-corona
+2|Organización territorial del Estado.|ce-territorial
+3|Las comunidades autónomas. Estatuto de Autonomía de la Comunidad Valenciana.|eacv
+4|El municipio: concepto y elementos. El término municipal. La población y el empadronamiento. Derechos y deberes de los vecinos.|municipio
+5|La organización municipal. El Alcalde. El Pleno. La Junta de Gobierno Local. Otros órganos municipales. Las competencias municipales.|org-municipal
+6|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Régimen de sesiones y acuerdos.|organos-locales
+7|Otras entidades locales. Entidades locales de ámbito inferior al municipio. Las comarcas. Las mancomunidades de municipios. Las áreas metropolitanas. Los consorcios.|otras-entidades
+8|El sometimiento de la Administración a la Ley y al Derecho. Las fuentes de derecho administrativo. La ley y el reglamento.|fuentes
+9|Ordenanzas y reglamentos de las entidades locales. Procedimientos de elaboración y aprobación. Los bandos de la Alcaldía.|organos-locales
+10|Los interesados en el procedimiento administrativo. Capacidad de obrar y representación. Derechos de los interesados en el procedimiento administrativo.|lpac-interesados lpac-procedimiento
+11|Los actos administrativos. Eficacia. Validez. Nulidad y anulabilidad. Notificación y publicación.|lpac-actos
+12|Fases del procedimiento administrativo común.|lpac-procedimiento
+13|La revisión de los actos en vía administrativa. Los recursos administrativos.|lpac-recursos
+14|Responsabilidad patrimonial de la Administración Pública. Principios y procedimiento.|sancionadora
+15|Las subvenciones. Regulación y principios. Procedimientos de concesión y gestión de subvenciones.|subvenciones
+16|Haciendas locales: clasificación de los ingresos. Ordenanzas fiscales. La hacienda tributaria local. Los presupuestos locales: concepto, principios y estructura. Elaboración del presupuesto.|haciendas
+17|La Gestión Urbanística. Los Programas de Actuación urbanística. La licencia urbanística.|bienes-servicios urbanismo
+18|El personal al servicio de la Administración Local: clases. Selección y provisión de puestos de trabajo. Adquisición y pérdida de la condición de funcionario. Situaciones administrativas.|ebep
+19|La ley de transparencia, el acceso a la información y la protección de datos personales.|transparencia datos
+20|La contratación administrativa. Principios generales. Clases de contratos. El contrato menor. Procedimientos de selección del contratista.|contratos

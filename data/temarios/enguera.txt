@@ -1,0 +1,23 @@
+1|Organización política del Estado español. Clase y forma de Estado. Organización territorial del Estado. Poder legislativo. Poder ejecutivo. Poder judicial. Relaciones entre el Gobierno y las Cortes Generales.|ce-cortes ce-gobierno ce-judicial ce-territorial
+2|La Constitución Española: El sistema constitucional. La Constitución Española de 1978. Principios generales. El Tribunal Constitucional.|ce-derechos
+3|Las Cortes Generales: Las Cámaras. La función legislativa. La Administración de Justicia.|ce-cortes
+4|La organización territorial española: Las Comunidades Autónomas. Los Estatutos de Autonomía, órganos y competencias. Las Administraciones Públicas, Estatal, Autonómica y Local.|ce-territorial
+5|El Estatuto de Autonomía de la Comunidad Valenciana: La Generalidad Valenciana. Las Cortes. El Gobierno o Consell. Las competencias. Administración de Justicia. Administración Local.|eacv
+6|Derechos y deberes fundamentales de la persona en la Constitución: su defensa y garantía. Tribunal Constitucional y Defensor del Pueblo.|ce-derechos ce-corona
+7|El derecho administrativo: Fuentes. La Ley. Normas no parlamentarias equiparadas a la Ley. El reglamento, concepto y clases. El procedimiento administrativo.|fuentes lpac-procedimiento
+8|El procedimiento administrativo. Legislación general. Fases del procedimiento.|lpac-procedimiento
+9|La revisión administrativa del acto. Procedimientos y límites de la revisión. Recursos: Reposición, alzada y revisión. Recurso contencioso-administrativo.|contencioso
+10|Administración Local: Carácter natural de la Administración Local. La Administración Local como instrumento de descentralización. La Administración Local en la Constitución de 1978. Entidades que comprende la Administración Local. Tema 12. El municipio: Concepto y competencias. El término municipal. La población. El empadronamiento.|ce-derechos ce-territorial municipio
+11|El municipio, órganos unipersonales de gobierno: El Alcalde. Los Tenientes de Alcalde. Los concejales.|municipio org-municipal
+12|El municipio, órganos colegiados de gobierno: El Ayuntamiento Pleno. La Junta de Gobierno Local. Órganos consultivos y participativos, las Comisiones Informativas.|municipio org-municipal organos-locales
+13|La Función Pública en general y los funcionarios de la Administración Local. Organización de la función pública local. El personal al servicio de las Administraciones Locales: concepto y clases. Derechos y deberes de los funcionarios. Adquisición y pérdida de la condición de funcionario.|ebep
+14|Responsabilidad de los funcionarios. Reglamento de Régimen Disciplinario. Normativa en materia disciplinaria para los funcionarios.|ebep
+15|Las Ordenanzas municipales: concepto y clases. Los Bandos de la Alcaldía. Infracciones a bandos y ordenanzas. Potestad sancionadora y procedimiento sancionador.|sancionadora organos-locales
+16|La notificación: contenido, plazo, práctica en papel y a través de medios electrónicos. La notificación infructuosa. La publicación.|lpac-actos admin-electronica
+17|Funciones propias de la subescala de auxiliares en la Administración Local. La atención al público: Acogida e información al ciudadano. El registro general de entrada y salida de documentos. La administración electrónica.|admin-electronica atencion
+18|Concepto de documento, archivo y registro. Funciones de registro y archivo. El archivo electrónico. 30-XII-2021 .|municipio admin-electronica archivo
+19|Principios generales de la contratación administrativa local. Concepto y clases de contratos públicos.|contratos
+20|Los bienes de dominio público y los bienes patrimoniales, su régimen jurídico. Defensa de los bienes municipales.|bienes-servicios
+21|Las autorizaciones administrativas y sus clases. El régimen de licencias. La comunicación previa y la declaración responsable.|bienes-servicios
+22|La actividad subvencional de las administraciones públicas: tipos de subvenciones. Procedimiento de concesión y gestión de las subvenciones.|subvenciones
+23|Conceptos básicos sobre la igualdad en el ámbito de las administraciones públicas. Conceptos básicos sobre la prevención de riesgos laborales.|igualdad prl

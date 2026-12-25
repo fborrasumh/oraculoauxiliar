@@ -9,7 +9,7 @@
 9|El procedimiento administrativo local. El Registro de Entrada y Salida de documentos. Requisitos en la presentación de documentos. Comunicaciones y notificaciones.|lpac-procedimiento admin-electronica
 10|El acto administrativo, concepto y clases. Motivación. Eficacia y validez de los actos.|lpac-actos
 11|El Régimen Local Español. Principios constitucionales y regulación jurídica.|municipio
-12|La provincia en el Régimen Local. Organización Provincial. Competencias.|org-municipal
+12|La provincia en el Régimen Local. Organización Provincial. Competencias.|org-municipal otras-entidades
 13|El Municipio. El Término Municipal. La Población. El empadronamiento. Organización Municipal. Competencias.|municipio org-municipal
 14|Funcionamiento de los Órganos Colegiados Locales. Convocatoria y Orden del Día. Actas y Certificaciones de Acuerdos.|organos-locales
 15|Personal al servicio de las Entidades Locales. La Función Pública Local y su organización. Derechos y Deberes de los funcionarios públicos locales. Derechos de Sindicación y de Seguridad Social.|ebep

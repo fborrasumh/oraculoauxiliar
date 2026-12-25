@@ -1,0 +1,24 @@
+1|La Constitució Espanyola de 1978. Principis generals. Drets i llibertats fonamentals dels espanyols. La seua protecció. El defensor del Poble.|ce-derechos
+2|La Corona. Les Corts Generals.|ce-corona ce-cortes eacv
+3|El Govern i l'Administració. El poder judicial.|ce-gobierno ce-judicial
+4|L'organització territorial de l'Estat: Naturalesa jurídica i principis.|ce-territorial
+5|Els Estatuts d'Autonomia. L'organització política i administrativa de les Comunitats Autònomes. La reforma dels Estatuts d'Autonomia.|ce-territorial
+6|El procediment administratiu. Principis generals. Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques.|lpac-procedimiento
+7|Fases del procediment administratiu general. Terminació. El silenci administratiu. Execució dels actes administratius.|lpac-actos lpac-procedimiento
+8|Teoria de la validesa dels actes administratius. Convalidació. Revisió d'ofici.|lpac-actos lpac-recursos
+9|Els recursos administratius: classes. El recurs contenciós administratiu.|lpac-recursos contencioso
+10|La Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic. L'organització administrativa. Principis. Competència. Jerarquia i coordinació. Descentralització. Desconcentració. Delegació. Avocació.|lrjsp
+11|Règim Local Espanyol. L'Administració local en la Constitució i en els Estatuts d'Autonomia. El principi d'autonomia local: significat, contingut i límits.|ce-derechos ce-territorial municipio
+12|El municipi. El terme municipal i la seua població. L'empadronament. Consideració especial del veí.|municipio
+13|Competències municipals. Els òrgans municipals: atribucions dels diferents òrgans.|org-municipal
+14|Ordenances i reglaments de les entitats locals. Classes. Procediment d'elaboració i aprovació.|organos-locales
+15|Els béns de les entitats locals. Classes de béns i prerrogatives de l'Administració. Ús dels béns. Adquisició i alienació dels béns. El inventari de béns de l’entitat local.|bienes-servicios
+16|Règim de funcionament dels òrgans col·legiats locals. Convocatòria i ordre del dia. Requisits de constitució. Votacions. Actes i certificats d'acords.|organos-locales
+17|Personal al servei de l'Administració local. La funció pública local. Classes de funcionaris. Personal no funcionari. Drets i deures dels funcionaris públics locals. Incompatibilitats. Règim disciplinari.|ebep
+18|Principis generals de la contractació del sector públic. Classes de contractes de les administracions públiques. Procediment de selecció del contractista. Prerrogatives de l'administració.|contratos
+19|Procediment d'atorgament de llicències. El servei públic en a l'esfera local. Les maneres de gestió dels serveis públics.|bienes-servicios
+20|Hisendes locals. Els recursos de les hisendes Locals. Els tributs locals: principis. Les ordenances fiscals.|haciendas
+21|Els pressupostos locals. Principis pressupostaris. Procediment d'aprovació. Contingut. Règim impugnatori.|haciendas
+22|L'execució del pressupost de despeses i d'ingressos: les seues fases.|haciendas
+23|Llei 31/1995, de 8 de novembre, de Prevenció de Riscos Laborals.|prl
+24|Atenció al ciutadà. Registre d’entrada i registre d’eixida.|atencion

@@ -15,6 +15,6 @@
 15|Protección de datos de carácter personal. Concepto y Normativa aplicable. La comunicación de datos de carácter personal. Derechos de acceso, rectificación, cancelación y oposición.|datos
 16|El Presupuesto General de la Entidad Local. Aprobación, contenido, ejecución y liquidación. Estructura presupuestaria. Modificaciones del presupuesto.|haciendas
 17|Recursos de la hacienda local. Impuestos, Tasas y Contribuciones especiales. Los precios públicos.|haciendas
-18|Autorizaciones, Declaraciones Responsables y Comunicaciones: en materia Urbanística, en materia Ambiental, en materia de Espectáculos y Actividades Recreativas, en materia de actividades Comerciales.|bienes-servicios
+18|Autorizaciones, Declaraciones Responsables y Comunicaciones: en materia Urbanística, en materia Ambiental, en materia de Espectáculos y Actividades Recreativas, en materia de actividades Comerciales.|bienes-servicios urbanismo licencias-ambientales
 19|La Ley 4/2011 de bibliotecas de la Comunidad Valenciana. El sistema bibliotecario valenciano. La red de lectura pública valenciana. Servicios a los lectores: orientación y atención al público, servicio de referencia e información bibliográfica, servicio de préstamo.|
 20|Aplicaciones informáticas: Libre Office.|

@@ -1,0 +1,35 @@
+1|La Constitución Española de 1978.|ce-derechos ce-corona ce-cortes ce-gobierno ce-judicial ce-territorial
+2|El Estatuto de Autonomía de la Comunidad Valenciana.|eacv
+3|Régimen local español: concepto de Administración Local.|municipio
+4|Funcionamiento de los órganos colegiados locales.|organos-locales
+5|El acto administrativo. Validez y eficacia de la actuación administrativa.|lpac-actos
+6|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.|lrjsp
+7|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto Refundido de la Ley Reguladora de las Haciendas Locales: Tasa, Contribuciones Especiales,, Impuestos y Precios Públicos. El presupuesto de las Entidades Locales, aprobación, Fases del Gasto, Modificaciones Presupuestarias.|haciendas
+8|El presupuesto: concepto y clases.|haciendas
+9|Ejecución de los actos administrativos. Vicios y subsanación.|lpac-actos
+10|El procedimiento administrativo en la Ley 39/2015: principios, derechos, fases.|lpac-procedimiento
+11|El silencio administrativo. La revisión de los actos administrativos.|lpac-actos lpac-recursos
+12|Especialidades del procedimiento administrativo en el ámbito local.|lpac-procedimiento
+13|La responsabilidad de las administraciones públicas. El procedimiento sancionador.|sancionadora
+14|La contratación Administrativa. Naturaleza jurídica de los contratos públicos. Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público y ámbito de aplicación. Tipos de contratos. Preparación y adjudicación. Partes en el contrato. Objeto, presupuesto base de liquidación, valor estimado y precio del contrato. Cumplimiento. Extinción y efectos. Los contratos menores.|contratos haciendas
+15|El procedimiento de contratación. La selección del contratista.|contratos
+16|La ejecución y modificación de los contratos. La extinción de los contratos.|contratos
+17|La transparencia de las Administraciones Públicas.|transparencia
+18|La Administración electrónica.|admin-electronica
+19|El municipio. El término municipal. La población.|municipio
+20|Competencias municipales.|org-municipal
+21|Organización municipal: órganos municipales. Atribuciones de los distintos órganos Ayuntamiento de Castielfabib Plaza de la Villa, 1, Castielfabib. 46141 (Valencia). Tfno. 978783100. Fax: 978783129 Ayuntamiento de Castielfabib.|org-municipal
+22|Funcionamiento de los órganos colegiados locales: régimen de sesiones y acuerdos.|organos-locales
+23|Los bienes de las entidades locales: concepto y clases. Bienes de dominio público local, Bienes patrimoniales locales, enajenación, cesión y utilización.|bienes-servicios
+24|El personal al servicio de la Administración Local: clases de personal.|ebep
+25|Régimen jurídico del personal al servicio de la Administración Local. Derechos y Deberes. D e r e c h o a l a c a r r e r a p r o f e s i o n a l.|ebep
+26|Acceso a la función pública: principios constitucionales.|ebep
+27|Sistemas de provisión de puestos de trabajo. La promoción interna.|ebep
+28|Situaciones administrativas de los funcionarios. Supuestos y efectos.|ebep
+29|Régimen de incompatibilidades del personal al servicio de la Administración Local. Régimen disciplinario.|ebep
+30|Haciendas Locales: Impuestos, tasas y contribuciones especiales. Otros ingresos de Derecho Público.|haciendas
+31|Las Ordenanzas fiscales.|haciendas
+32|El presupuesto: Aprobación.|haciendas
+33|Código de conducta de los empleados públicos. Adquisición y pérdida de la relación del servicio. Situaciones administrativas, Régimen disciplinario.|ebep
+34|Ley Orgánica 3/2007, de 22 de marzo para la igualdad efectiva de mujeres y hombres: El principio de igualdad y la tutela contra la discriminación.|igualdad
+35|Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales. Derechos y Obligaciones. Consulta y participación de los trabajadores.|prl

@@ -1,0 +1,40 @@
+1|La Constitución Española de 1978: estructura, principios generales y valores superiores. Derechos y deberes fundamentales.|ce-derechos
+2|Organización territorial del Estado. Comunidades Autónomas: constitución y competencias. Estatutos de Autonomía. Estatuto de Autonomía de la Comunidad Valenciana.|ce-territorial eacv
+3|El municipio: concepto, elementos, término municipal y población.|municipio
+4|Organización municipal: Alcalde, Tenientes de Alcalde, Pleno y Junta de Gobierno Local.|org-municipal
+5|Competencias municipales: propias, delegadas y distintas de las propias. Servicios mínimos y convenios sobre ejercicio de competencias.|org-municipal
+6|Procedimiento administrativo: principios generales, clases y fases.|lpac-procedimiento
+7|Registros administrativos: entrada, salida, archivo y custodia de documentos.|archivo
+8|Tramitación de expedientes administrativos básicos: instrucción, ordenación y resolución.|archivo
+9|Terminación del procedimiento: obligación de resolver, contenido de la resolución y terminación convencional.|lpac-actos lpac-procedimiento
+10|Incumplimiento de plazos y efectos. Silencio administrativo, desistimiento, renuncia y caducidad.|lpac-actos
+11|Acto administrativo: concepto, clases, requisitos, eficacia e invalidez. Nulidad y anulabilidad.|lpac-actos
+12|Notificación de actos administrativos: contenido, plazo y práctica en papel y medios electrónicos. Publicación.|lpac-actos admin-electronica
+13|Recursos administrativos: principios generales, actos susceptibles y clases de recursos.|lpac-recursos
+14|Contratos del sector público: concepto, tipos básicos y procedimiento simplificado.|contratos
+15|Contratos administrativos en el ámbito local: preparación, formalización, ejecución y extinción.|contratos
+16|Actividad subvencional: tipos de subvenciones, procedimientos básicos de concesión y gestión.|subvenciones
+17|Bienes de las entidades locales: clasificación, dominio público y patrimonio privado. Régimen jurídico básico.|bienes-servicios
+18|Derechos constitucionales de los empleados públicos. Políticas de igualdad y contra la violencia de género.|ebep igualdad
+19|Políticas de atención a personas con discapacidad y/o dependientes. Normativa básica.|atencion
+20|Empleados públicos: clases, régimen jurídico, plantillas y relaciones de puestos de trabajo.|ebep
+21|Acceso a los empleos públicos: principios, requisitos, sistemas selectivos y provisión de puestos de trabajo.|ebep
+22|Derechos de los funcionarios públicos: individuales, carrera administrativa, retribuciones y régimen de Seguridad Social.|ebep
+23|Deberes de los funcionarios públicos: régimen disciplinario, responsabilidad civil, penal y patrimonial, incompatibilidades.|ebep
+24|Ordenanzas y reglamentos de las entidades locales: clases, elaboración y aprobación.|organos-locales
+25|Administración Electrónica: funcionamiento del sector público, gestión de expedientes electrónicos y digitalización.|admin-electronica archivo
+26|Nociones sobre discapacidad y derechos de inclusión social: Real Decreto Legislativo 1/2013.|
+27|Planeamiento y gestión urbanística: tipos de planes, procedimiento de tramitación. Licencias urbanísticas y ambientales básicas.|bienes-servicios urbanismo
+28|Ley Orgánica 1/2004: medidas de protección integral contra la violencia de género.|igualdad
+29|Ley Orgánica 3/2007: igualdad efectiva de mujeres y hombres. Principio de igualdad y políticas públicas.|igualdad
+30|Prevención de riesgos laborales y vigilancia de la salud: derechos y obligaciones del personal.|prl
+31|Atención al ciudadano: atención presencial y telefónica, trato adecuado y registro de incidencias.|atencion
+32|Gestión de citas: procedimiento, asignación y seguimiento.|
+33|Archivo de documentos: clasificación, organización, custodia y digitalización de expedientes.|archivo
+34|Apoyo al personal administrativo y de Secretaría: funciones y coordinación.|
+35|Registro Civil: funciones básicas, certificados, inscripciones y atención al público.|
+36|Juzgado de Paz: funciones básicas, registros y relación con el municipio.|municipio
+37|Procedimiento de tramitación de expedientes administrativos de registro: digitalización, registro de entrada y salida.|admin-electronica archivo
+38|Protección de datos personales: Ley Orgánica 3/2018 y garantías de derechos digitales.|datos
+39|Comunicación interna y externa: protocolos de circulación de información y documentos.|
+40|Herramientas básicas de gestión administrativa: ofimática, programas de registro y gestión de expedientes municipales.|archivo

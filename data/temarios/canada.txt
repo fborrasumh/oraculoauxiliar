@@ -16,11 +16,11 @@
 16|Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016: objeto, ámbito territorial, definiciones. Condiciones para el consentimiento. Tratamiento de categorías especiales de datos personales. Tratamiento de datos personales relativos a condenas e infracciones penales. Derecho de acceso del interesado|datos
 17|La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno|transparencia
 18|La Administración Local: entidades que comprende. Régimen local español: evolución histórica. Principios constitucionales y regulación jurídica|municipio
-19|La provincia en el régimen local. Organización provincial. Competencias|municipio org-municipal
+19|La provincia en el régimen local. Organización provincial. Competencias|municipio org-municipal otras-entidades
 20|El Municipio. El término municipal. La población y el empadronamiento. Competencias|municipio org-municipal
 21|Organización municipal. Especial referencia a los Municipios de gran población|org-municipal
 22|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificados de acuerdos|organos-locales
-23|Otras Entidades locales. Relaciones entre Entes Territoriales|municipio
+23|Otras Entidades locales. Relaciones entre Entes Territoriales|municipio otras-entidades
 24|Ordenanzas, Reglamentos y Bandos de las Entidades locales. Clases. Procedimiento de elaboración y aprobación|organos-locales
 25|Los bienes de las entidades locales: concepto y regulación, clasificación, alteración de la calificación jurídica, conservación y tutela. Bienes de dominio público: concepto, clasificación, adquisición, utilización y aprovechamiento y disfrute. Bienes patrimoniales: concepto, clasificación, utilización y enajenación|bienes-servicios
 26|La Función Pública Local: concepto, plantillas orgánicas, registro de personal, selección, provisión de puestos de trabajo, adquisición y pérdida de la condición de funcionario y funciones públicas. Organización de la Función Pública Local|ebep
@@ -33,7 +33,7 @@
 33|Las haciendas locales.|haciendas
 34|El presupuesto: concepto y tipos. Principios presupuestarios. El ciclo presupuestario|haciendas
 35|El presupuesto en las Haciendas Locales (I): Contenido, aprobación, ejecución y liquidación|haciendas
-36|El presupuesto en las Haciendas Locales (II): Los créditos y sus modificaciones. Tesorería|haciendas
+36|El presupuesto en las Haciendas Locales (II): Los créditos y sus modificaciones. Tesorería|haciendas control-tesoreria
 37|El presupuesto en las Haciendas Locales (III): Control y fiscalización|haciendas
 38|El administrado. Colaboración y participación de los ciudadanos en las funciones administrativas. Derechos y deberes de los vecinos en el ámbito local. Información y participación ciudadana|lpac-interesados municipio
 39|La comunicación en la Administración: concepto, importancia, elementos y tipos de comunicación. El uso correcto del lenguaje administrativo. Manual de estilo del lenguaje administrativo|atencion

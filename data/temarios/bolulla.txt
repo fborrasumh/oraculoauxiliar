@@ -1,5 +1,5 @@
 I.1|La Constitución Española de 1978. Características. Los principios constitucionales y los valores superiores. Derechos y deberes fundamentales. Su garantía y suspensión.|ce-derechos
-I.2|La Organización territorial del Estado: las Comunidades Autónomas: Constitución y distribución de competencias entre el Estado y las Comunidades Autónomas. La Administración local: entidades que la integran. La provincia, el municipio y la isla.|ce-territorial municipio
+I.2|La Organización territorial del Estado: las Comunidades Autónomas: Constitución y distribución de competencias entre el Estado y las Comunidades Autónomas. La Administración local: entidades que la integran. La provincia, el municipio y la isla.|ce-territorial municipio otras-entidades
 I.3|El municipio: concepto y elementos. El término municipal. Legislación básica y legislación autonómica. La población municipal.|municipio
 I.4|La organización municipal. Órganos necesarios y complementarios. Los concejales y los grupos políticos.|org-municipal
 I.5|El procedimiento administrativo: principios informadores. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Recepción y registro de documentos.|lpac-procedimiento archivo

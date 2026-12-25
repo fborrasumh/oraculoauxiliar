@@ -1,0 +1,25 @@
+1|La Constitució espanyola de 1978. Estructura i contingut. Principis generals. Drets i deures fonamentals dels espanyols. Les seues garanties i suspensió. El defensor del Poble. El tribunal Constitucional. La reforma de la Constitució.|ce-derechos ce-corona
+2|Organització territorial de l'Estat. Els Estatuts d'Autonomia: Especial referència a l'Estatut d'Autonomia de la Comunitat Valenciana.|ce-territorial eacv
+3|Les Corts Generals: Composició, atribucions i funcionament. Procediment d'elaboració de les Lleis.|ce-cortes
+4|El Govern: composició, nomenament, cessament i funcions. Relacions entre el Govern i les Corts Generals.|ce-gobierno
+5|Sotmetiment de l'Administració a la Llei i al Dret. Les fonts del Dret Administratiu. La jerarquia normativa. La Constitució. La Llei. Disposicions normatives amb força de Llei. Els reglaments i les ordenances locals.|fuentes organos-locales
+6|L'Administració Local: la Llei 7/1985, reguladora de les Bases del Règim Local. El municipi: organització i competències. Disposicions comuns a les entitats locals.|municipio org-municipal
+7|El procediment administratiu. Principis Generals. La Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques.|lpac-procedimiento
+8|Fases del procediment administratiu general: iniciació, ordenació, instrucció. Còmput de termes i terminis. La prescripció i la caducitat.|lpac-actos lpac-procedimiento
+9|Terminació del procediment. L'obligació de resoldre. Contingut de la resolució expressa. La terminació convencional. La falta de resolució expressa: el règim de silenci administratiu. El desistiment i la renúncia. La caducitat.|lpac-actos
+10|Els interessats/ades: capacitat d'obrar i representació. Drets dels ciutadans en les seues relacions amb les Administracions Públiques. L'administrat: concepte i classes.|lpac-interesados
+11|Els recursos administratius: principis generals. Actes susceptibles de recurs administratiu. Regles generals de tramitació dels recursos administratius. Classes de recursos.|lpac-recursos
+12|Llei 40/2015, d'1 d'octubre, del Règim Jurídic del Sector Públic. L'organització administrativa. Principis. Competència. Jerarquia i coordinació. Descentralització. Desconcentració. Delegació. Avocació. Les causes d'abstenció i recusació; procediment.|lrjsp
+13|L'organització municipal. Competències municipals. Atribucions. L'Alcalde. El plenari. La Junta de Govern Local. Les Comissions Informatives. Altres òrgans de govern municipals. Règim de funcionament dels òrgans col·legiats locals.|org-municipal organos-locales
+14|Ordenances i Reglaments de les Entitats Locals. Classes. Procediment d'elaboració i aprovació.|organos-locales
+15|La Hisenda Local i l'administració tributària. Classificació dels ingressos. Les ordenances fiscals.|haciendas
+16|El Personal al Servei de les Entitats Locals: drets i deures dels empleats públics; polítiques públiques d'igualtat i contra la violència de gènere, i dirigides a l'atenció de persones amb discapacitat i/o dependents.|ebep igualdad
+17|Concepte d'administració electrònica. Aplicació de les tecnologies de la informació i comunicacions a l'Administració. El marc jurídic de l'Administració electrònica.|admin-electronica
+18|Real Decret 203/2021, de 30 de març, pel qual s'aprova el Reglament d'actuació i funcionament del sector públic per mitjans electrònics. Portals d'internet, punt d'Accés general electrònic i seus electrònics. Registres, comunicacions i notificacions electròniques.|admin-electronica
+19|Real Decret 203/2021, de 30 de març, pel qual s'aprova el Reglament d'actuació i funcionament del sector públic per mitjans electrònics. Identificació i autenticació de les Administracions Públiques i les persones interessades. Expedient administratiu electrònic.|lpac-interesados admin-electronica archivo
+20|La Llei 19/2013 de Transparència i Bon Govern: drets d'accés a la informació pública, dades obertes.|transparencia
+21|La protecció de dades de caràcter personal en les Administracions Públiques. La protecció de dades personals i la seua normativa reguladora.|datos
+22|Processadors de textos: Microsoft Word versió 365. Principals funcions i utilitats. Creació i estructuració del document. Gestió i impressió de documents. Composició del document i integració de distints elements. Personalització de l'entorn de treball.|word
+23|Fulles de càlcul: Microsoft Excel versió 365. Principals funcions i utilitats. L'entorn de treball. Introducció i edició de dades. Formats. Configuració i impressió de la fulla de càlcul. Fórmules i funcions. Gràfics. Gestió de dades. Personalització de l'entorn de treball.|excel
+24|Bases de dades: Microsoft Acess versió 365. Principals funcions i utilitats. Taules. Consultes. Formularis. Informes. Relacions. Importació, vinculació i exportació de dades.|access
+25|Correu electrònic: conceptes fonamentals i funcionament. Microsoft Outlook versió 365. L'entorn de treball. Remetre, rebre, respondre i reenviar missatges. Creació de missatges. Regles de missatge. Llibreta de direccions.|correo-internet

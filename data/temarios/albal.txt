@@ -1,0 +1,22 @@
+1|La Constitución Española de 1978. Características y estructura. La constitución como norma jurídica suprema y como fuente del derecho. Principios Generales de la Constitución. Los derechos y deberes fundamentales.|ce-derechos fuentes
+2|Organización territorial del Estado. Constitución y competencias.|ce-territorial
+3|El Estatuto de Autonomía de la Comunidad Valenciana. Características y estructura.|eacv
+4|El Municipio. El término municipal y su población. Consideración especial del vecino. Información y participación ciudadana.|municipio
+5|La organización municipal. Órganos necesarios: El Alcalde, Tenientes de Alcalde, el Pleno y la Junta de Gobierno Local. Órganos complementarios: Comisiones informativas y otros órganos. Régimen de sesiones y acuerdos de las Corporaciones Locales. Estatuto de los miembros de las Corporaciones Locales.|org-municipal organos-locales
+6|Las personas interesadas en el procedimiento administrativo. Concepto. Capacidad jurídica y capacidad de obrar. Representación. Pluralidad de personas interesadas.|lpac-interesados lpac-procedimiento
+7|El acto administrativo: concepto, clase y elementos. Motivación. Eficacia de los actos administrativos.|lpac-actos
+8|El Procedimiento administrativo común. Principios generales. Normas reguladoras. Cómputo de plazos. Fases del procedimiento administrativo común. Terminación. El silencio administrativo. Ejecución de los actos administrativos.|lpac-actos lpac-procedimiento
+9|La validez de los actos administrativos. Actos nulos de pleno derecho y anulables. Convalidación de los actos administrativos. Revisión de oficio. Lesividad. Los recursos administrativos: Clases.|lpac-actos lpac-recursos
+10|El expediente administrativo: concepto. Documentos que lo integran: solicitudes o instancias, providencias y diligencias, dictámenes e informes, propuestas y mociones, resoluciones y acuerdos, y certificaciones.|archivo
+11|La normativa vigente en materia de contratación administrativa, principios generales y clases de contratos administrativos. Órganos de contratación. La selección del contratista.|contratos
+12|El procedimiento sancionador.|sancionadora
+13|El procedimiento de responsabilidad patrimonial.|sancionadora
+14|Personal al servicio de la Administración Local. Derechos y deberes del personal funcionario. Incompatibilidades. Régimen disciplinario.|ebep
+15|El gasto público local: la gestión del presupuesto de gastos. El presupuesto de la Administración Local. Haciendas Locales: Clasificación de los ingresos. Las ordenanzas fiscales. La gestión recaudatoria local: el procedimiento de apremio.|haciendas
+16|El empadronamiento: Los vecinos y el padrón municipal. De la gestión del padrón. Comprobación y control. De la revisión del padrón.|municipio
+17|La Administración electrónica: El acceso electrónico de los ciudadanos a los servicios públicos. Sede electrónica. Identificación y autentificación.|admin-electronica
+18|La atención al público: los derechos de la ciudadanía en sus relaciones con las administraciones públicas. Derechos de la ciudadanía de acceso a archivos y registros municipales.|atencion archivo
+19|Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título I: El principio de igualdad y tutela contra la discriminación.|igualdad
+20|Ley 7/2012, de 23 de noviembre, integral contra la violencia sobre la mujer en el ámbito de la Comunitat Valenciana.|igualdad
+21|Ley 31/1995 de 8 noviembre de Prevención de riesgos laborales, prevención de riesgos laborales en el puesto de trabajo, medidas a adoptar. Capítulo III: Derechos y obligaciones.|prl
+22|Informática. Paquete Office.|word excel

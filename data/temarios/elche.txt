@@ -10,7 +10,7 @@
 10|El personal al servicio de las corporaciones locales. Derechos y deberes. Adquisición y pérdida de la relación de servicio. Situaciones administrativas. Régimen disciplinario.|ebep
 11|Procedimiento administrativo local. Fases. El registro de entrada y salida de documentos. Comunicaciones y notificaciones.|lpac-procedimiento admin-electronica archivo lpac-actos
 12|El presupuesto general de las entidades locales: concepto, contenido y estructura. Principios presupuestarios. Régimen jurídico del gasto público local. Fases.|haciendas
-13|El control interno en el Sector Público Local. Función interventora sobre gastos y pagos: fases, regímenes, reparos, discrepancias y omisión. Función interventora sobre los derechos e ingresos.|haciendas
+13|El control interno en el Sector Público Local. Función interventora sobre gastos y pagos: fases, regímenes, reparos, discrepancias y omisión. Función interventora sobre los derechos e ingresos.|haciendas control-tesoreria
 14|Haciendas Locales. Clasificación ingresos de derecho público. Ingresos de derecho privado. Ordenanzas fiscales. Impuestos, tasas y contribuciones especiales. Los precios públicos.|haciendas
 15|La atención al público. Acogida e información al ciudadano. La atención a personas con discapacidad.|atencion
 16|La comunicación. Concepto. Tipos de comunicación. Características. Técnicas de comunicación. Modelos y estilos de comunicación. Habilidades para la comunicación. La empatía y la escucha activa. Habilidades sociales. Concepto. Dimensiones.|atencion

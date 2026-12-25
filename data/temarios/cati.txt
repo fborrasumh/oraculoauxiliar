@@ -1,0 +1,20 @@
+1|La Constitución española de 1978. Estructura y principios generales. Los derechos fundamentales en la Constitución. El Tribunal Constitucional. La reforma de la Constitución.|ce-derechos ce-corona
+2|El Estatuto de autonomía de la Comunitat Valenciana. La Generalitat Valenciana. Les Corts. El Consell. Las competencias. Administración de Justicia.|eacv
+3|El Régimen local español: principios constitucionales y regulación jurídica. Relaciones entre entes territoriales. La autonomía local.|municipio
+4|El Municipio: concepto y elementos. El término municipal. La población: especial referencia al empadronamiento. La organización. Competencias municipales.|municipio org-municipal
+5|La Provincia. Otras entidades locales. Mancomunidades, Comarcas u otras Entidades que agrupen varios municipios. Las Áreas Metropolitanas. Las Entidades de ámbito territorial inferior al municipal.|municipio otras-entidades
+6|Sometimiento de la Administración a la Ley y al Derecho. Fuentes del Derecho Administrativo: especial referencia a la Ley y a los Reglamentos. La potestad reglamentaria en la esfera local; Ordenanzas, Reglamentos y Bandos; procedimiento de elaboración y aprobación.|fuentes organos-locales
+7|La relación jurídico-administrativa. Concepto. Sujetos: la Administración y el/la ciudadano/a. Capacidad de obrar, representación y concepto de interesado. Derechos ciudadanos. Derechos del interesado en el procedimiento administrativo.|lpac-interesados lpac-procedimiento
+8|El acto administrativo: concepto, clases y elementos. Motivación y notificación. Eficacia y validez de los actos administrativos. Revisión de los actos administrativos: de oficio y en vía de recurso administrativo.|lpac-actos lpac-recursos
+9|El procedimiento administrativo: principios informadores. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Dimensión temporal del procedimiento. Referencia a los procedimientos especiales.|lpac-procedimiento
+10|Especialidades del procedimiento administrativo local. El Registro de entrada y salida de documentos. Funcionamiento de los órganos colegiados locales; régimen de sesiones y acuerdos. Actas y certificaciones de acuerdos. Las resoluciones del Presidente de la Corporación.|lpac-procedimiento organos-locales
+11|Formas de la acción administrativa, con especial referencia a la Administración Local. La actividad de Fomento. La actividad de Policía: las licencias. El Servicio Público Local. La responsabilidad de la Administración.|bienes-servicios
+12|Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.|bienes-servicios
+13|La contratación administrativa en la esfera local. Clases de contratos. La selección del contratista. Ejecución, modificación y suspensión de los contratos. Invalidez de los contratos. Extinción de los contratos.|contratos
+14|El personal al servicio de las Entidades Locales: concepto y clases. Derechos, deberes e incompatibilidades. Situaciones administrativas.|ebep
+15|Las Haciendas Locales. Clasificación de los ingresos. Las Ordenanzas Fiscales.|organos-locales haciendas
+16|Estudio especial de los ingresos tributarios: Impuestos, Tasas y Contribuciones Especiales. Los Precios Públicos.|haciendas
+17|Los Presupuestos de las Entidades Locales. Principios, integración y documentos de que constan. Proceso de aprobación del Presupuesto Local. Principios generales de ejecución del Presupuesto. Modificaciones presupuestarias: los créditos extraordinarios y los suplementos de crédito, las transferencias de créditos y otras figuras. Liquidación del Presupuesto.|haciendas
+18|Protección de datos de carácter personal: Objeto y ámbito de aplicación. Principios de protección de datos. Derechos de las personas.|datos
+19|La transparencia en la Administración Pública. Legislación básica estatal y autonómica sobre la materia.|transparencia
+20|Igualdad de género en la Administración Pública. Protección integral contra la violencia de género.|igualdad

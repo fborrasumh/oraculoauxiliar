@@ -1,0 +1,20 @@
+1|La Constitución: estructura y contenido. Principios generales. Los derechos y deberes fundamentales. Sus garantías.|ce-derechos
+2|Organización territorial del Estado en la Constitución: las Entidades locales. El principio de autonomía local.|ce-derechos ce-territorial
+3|El Estatuto de Autonomía de la Comunitat Valenciana: Estructura y Contenido. Principios Generales.|eacv
+4|Subvenciones. Ley 38/2003, de 17 de noviembre, general de Subvenciones.|subvenciones
+5|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (I): Disposiciones generales. Interesados en el procedimiento. Actividad en la Administración Pública. Actos administrativos.|lpac-interesados lpac-actos lpac-procedimiento
+6|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (II): Iniciación, ordenación, instrucción, finalización y ejecución del procedimiento. Los recursos administrativos. Concepto y clases.|lpac-procedimiento lpac-recursos
+7|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto refundido de la Ley Reguladora de las Haciendas Locales: Impuestos. Tasas. Contribuciones especiales. Precios públicos.|haciendas
+8|La Ley 4/2021, de 16 de abril, de la Función Pública Valenciana.|ebep funcion-publica-cv
+9|Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público: Objeto y ámbito de aplicación. Concepto y clasificación de los contratos del sector público. Órganos de contratación en las Entidades Locales.|contratos
+10|Ley 40/2015, de 1 de octubre, de régimen jurídico del Sector Público. La potestad sancionadora de las Administraciones Públicas. Procedimiento y principios de la potestad sancionadora.|sancionadora
+11|El padrón municipal de habitantes. Normativa y gestión de los datos del padrón municipal. El empadronamiento. Consideración especial de vecino. Información y participación ciudadana.|municipio
+12|Ordenanzas y reglamentos de las Entidades locales. Procedimiento de elaboración y aprobación.|organos-locales
+13|El Personal al servicio de la Administración Pública según el Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre: Clases. Adquisición y pérdida de la condición de funcionario. Situaciones administrativas. Derechos del personal empleado público. Régimen disciplinario.|ebep
+14|El Registro de entrada y salida de documentos. Requisitos en la presentación de documentos. El archivo: concepto, clases y principales criterios de ordenación.|admin-electronica archivo
+15|Los bienes de las entidades locales. Clases. Prerrogativas y potestades de las entidades locales respecto de sus bienes. Los bienes de dominio público. Afectación y desafectación. Régimen de utilización. Los bienes patrimoniales. Régimen de utilización, aprovechamiento, y alienación. El inventario municipal de bienes.|bienes-servicios
+16|Administración electrónica y servicios a la Ciudadanía. Servicios telemáticos. Sugerencias. Reclamaciones. Quejas. Peticiones.|admin-electronica atencion
+17|El Municipio. Organización y competencias de los órganos municipales. Competencias del municipio. La organización municipal. Órganos necesarios. El Alcalde: Competencias. El Pleno: composición y funciones. Los tenientes de alcalde. Órganos complementarios.|municipio org-municipal
+18|El gasto público local: presupuesto de gastos. Los presupuestos locales. Principios presupuestarios. Procedimiento de aprobación.|haciendas
+19|La potestad disciplinaria en el ámbito del empleo pública. Régimen de infracciones y sanciones aplicables.|ebep
+20|La responsabilidad de la administración. Los presupuestos de la responsabilidad. Daños indemnizables. La acción y el procedimiento. La responsabilidad de las autoridades y del personal al servicio de la administración pública.|sancionadora ebep

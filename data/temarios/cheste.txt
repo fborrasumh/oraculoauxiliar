@@ -1,0 +1,12 @@
+1|La Administración y el Derecho: el principio de legalidad. Las potestades administrativas. La actividad discrecional de la Administración, límites y control: la desviación de poder.|fuentes
+2|El acto administrativo. Concepto, clases y elementos. Motivación y notificación.|lpac-actos
+3|Eficacia de los actos administrativos: ejecutividad y ejecución forzosa. Suspensión. Validez e invalidez de los actos administrativos: Convalidación, conservación y conversión.|lpac-actos
+4|La revisión de los actos administrativos. Revisión de oficio. Los recursos administrativos. Principios generales. El recurso de alzada. El recurso potestativo de reposición. El recurso extraordinario de revisión.|lpac-actos lpac-recursos
+5|El procedimiento administrativo: concepto y clases. Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: ámbito de aplicación. Estructura. Principios generales. Referencia a los procedimientos especiales.|lpac-procedimiento
+6|Las fases del procedimiento administrativo: Iniciación, Ordenación, Instrucción y Terminación. Dimensión temporal del procedimiento. Derecho Administrativo Local.|lpac-procedimiento
+7|La potestad normativa de las Entidades Locales. Ordenanzas, Reglamentos y Bandos. Procedimiento de elaboración y aprobación. Infracciones.|organos-locales
+8|El Municipio: concepto y elementos. El término municipal. La población: especial referencia al empadronamiento.|municipio
+9|Organización municipal. Régimen especial de los Municipios de gran población. Competencias municipales.|municipio org-municipal
+10|Funcionamiento de los órganos colegiados locales: régimen de sesiones y acuerdos. Actas y certificaciones de acuerdos. Las resoluciones de la Presidencia de la Corporación. Ayuntamiento de Cheste Empleo Público.|ebep organos-locales
+11|El personal al servicio de las Entidades Locales: Funcionarios, Personal Laboral, Personal Eventual y Personal Directivo Profesional.|ebep
+12|Régimen jurídico del personal de las Entidades Locales: derechos y deberes. Régimen disciplinario. Situaciones administrativas. Incompatibilidades.|ebep

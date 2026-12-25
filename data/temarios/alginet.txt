@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Estructura y contenido esencial. Principios generales. Derechos y deberes fundamentales. La Administración Pública en la Constitución.|ce-derechos
+2|La organización territorial del Estado. Los Estatutos de Autonomía. Estatuto de Autonomía de la Comunidad Valenciana: Principios generales y su organización.|ce-territorial eacv
+3|El municipio: concepto y elementos. El término municipal: el problema de la planta municipal. Alteraciones de términos municipales. Legislación básica y autonómica. La población municipal. El padrón de habitantes. El estatuto de los vecinos. Derechos de los extranjeros. El concejo abierto. Otros regímenes especiales.|municipio org-municipal
+4|El procedimiento administrativo local. El registro de entrada y salida de documentos. Requisitos de la presentación de documentos. Comunicaciones y notificaciones.|lpac-procedimiento admin-electronica
+5|Principios generales del procedimiento administrativo. Normas reguladoras. Fases del procedimiento administrativo. Terminación del procedimiento: el régimen del silencio administrativo. El desistimiento, la renuncia, la caducidad.|lpac-actos lpac-procedimiento
+6|El personal al servicio de la Administración Local. Estructura y clases. Derechos y deberes de los empleados públicos. Carrera administrativa y retribuciones. Incompatibilidades. Régimen disciplinario.|ebep
+7|Las Haciendas Locales: principios constitucionales. El régimen jurídico de las Haciendas Locales.|haciendas
+8|El presupuesto general de las entidades locales: concepto y contenido. La elaboración y aprobación del presupuesto. La prórroga del presupuesto.|haciendas
+9|La estructura presupuestaria. Los créditos del presupuesto de gastos: delimitación, situación y niveles de vinculación jurídica. Las modificaciones de crédito: clases, concepto, financiación y tramitación.|haciendas
+10|La ejecución del presupuesto de gastos y de ingresos: sus fases. Los pagos a justificar. Los anticipos de caja fija. Los gastos de carácter plurianual. Los proyectos de gasto. Los gastos con financiación afectada y las desviaciones de financiación.|haciendas
+11|La liquidación del presupuesto. Tramitación. Los remanentes de crédito. El resultado presupuestario. El remanente de tesorería: remanente de tesorería para gastos con financiación afectada y remanente de tesorería para gastos generales.|haciendas
+12|El sistema de contabilidad de la Administración local: principios, competencias y fines de la contabilidad. Las Instrucciones de contabilidad. Documentos contables y libros de contabilidad.|haciendas control-tesoreria
+13|La tesorería de las entidades locales. Régimen jurídico. La realización de pagos: prelación, procedimientos y medios de pago. El cumplimiento del plazo en los pagos: el período medio de pago. El estado de conciliación.|haciendas control-tesoreria
+14|Los recursos de las Haciendas Locales. La potestad reglamentaria de las entidades locales en materia tributaria: ordenanzas fiscales. El establecimiento de recursos tributarios.|haciendas
+15|La gestión, inspección y recaudación de los recursos de las haciendas locales.|haciendas
+16|La revisión en vía administrativa de los actos de gestión tributaria dictados por las entidades locales.|haciendas
+17|Los ingresos tributarios. Impuestos, tasas, contribuciones especiales, precios públicos. Procedimiento de recaudación.|haciendas
+18|El impuesto sobre bienes inmuebles.|haciendas
+19|El impuesto sobre vehículos de tracción mecánica. El impuesto sobre el incremento del valor de los terrenos de naturaleza urbana.|haciendas
+20|El impuesto sobre actividades económicas. El impuesto sobre construcciones, instalaciones y obras.|haciendas

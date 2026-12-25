@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Estructura y Principios Generales.|ce-derechos
+2|El Tribunal Constitucional. La reforma de la Constitución.|ce-corona
+3|Organización territorial del Estado. Los Estatutos de Autonomía.|ce-territorial
+4|Sometimiento de la Administración a la Ley y al Derecho. Fuentes del Derecho Público. La ley: clases.|fuentes
+5|El municipio: territorio y población. El empadronamiento.|municipio
+6|Ordenanzas y Reglamentos de las Entidades Locales. Procedimiento de elaboración y aprobación.|organos-locales
+7|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Requisitos de constitución.|organos-locales
+8|Haciendas Locales. Clasificación de los ingresos. Ordenanzas fiscales.|haciendas
+9|Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: ámbito de aplicación y principios generales.|lpac-interesados lpac-procedimiento
+10|El acto administrativo. Concepto, elementos y clases. Términos y plazos.|lpac-actos
+11|Procedimiento administrativo local: el registro de entrada y salida de documentos. Requisitos en la presentación de documentos. Comunicación y notificación.|admin-electronica archivo lpac-actos
+12|Los interesados: capacidad de obrar y representación. Derechos de los ciudadanos en las relaciones con las administraciones públicas.|lpac-interesados
+13|Teoría de la validez de los actos administrativos: nulidad y anulabilidad. Convalidación. Revisión de oficio.|lpac-actos lpac-recursos
+14|Los recursos administrativos: principios generales y clases.|lpac-recursos
+15|El personal al servicio de las Entidades Locales: concepto y clases. Derechos, deberes e incompatibilidades.|ebep
+16|Los contratos administrativos: concepto y clases. El contrato menor. Adjudicación y formalización de los contratos.|contratos
+17|El gasto público local: concepto y régimen jurídico.|haciendas
+18|Presupuesto de las Entidades Locales: procedimiento de elaboración y aprobación. Ejecución y liquidación del presupuesto.|haciendas
+19|Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Objeto, ámbito de aplicación y El principio de igualdad y la tutela contra la discriminación.|igualdad
+20|Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales. Derechos y obligaciones.|prl

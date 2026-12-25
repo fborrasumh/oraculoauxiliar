@@ -1,0 +1,18 @@
+1|La Constitución Española de 1978. Principios fundamentales. Derechos y deberes fundamentales. Organización territorial del Estado.|ce-derechos ce-territorial
+2|El municipio. Organización y competencias. El Alcalde y el Pleno. Organización y funcionamiento de los municipios.|municipio org-municipal
+3|El procedimiento administrativo común. Los interesados. Derechos de las personas. Fases del procedimiento administrativo. Derechos de los interesados.|lpac-interesados lpac-procedimiento
+4|El acto administrativo. Concepto, requisitos, eficacia, notificación y publicación. Términos y plazos.|lpac-actos
+5|La Administración electrónica. Sede electrónica, registro electrónico, firma electrónica y notificaciones electrónicas. Protección de datos y seguridad.|datos admin-electronica
+6|El Registro General. Presentación de documentos. Atención al ciudadano. Archivo y gestión documental. Confidencialidad y tratamiento de la documentación.|admin-electronica atencion archivo
+7|El Padrón Municipal de Habitantes. Concepto, formación, mantenimiento y gestión. Altas, bajas, cambios de domicilio y certificaciones.|municipio
+8|Las funciones del Auxiliar Administrativo en la Administración Local. Tramitación administrativa. Elaboración de documentos. Atención presencial y telefónica. Organización del trabajo administrativo.|atencion archivo
+9|La contratación del sector público. Principios generales. Tipos de contratos. El contrato menor. Preparación y tramitación básica de los contratos. Actuaciones del auxiliar administrativo en materia de contratación.|contratos
+10|La actividad administrativa de las entidades locales. Certificados, informes, comunicaciones y notificaciones. Expedientes administrativos. Archivo y custodia de documentos. Tramitación y seguimiento de expedientes.|lpac-actos archivo
+11|Internet, correo electrónico y herramientas informáticas de uso habitual en la Administración Local.|admin-electronica correo-internet
+12|Las bibliotecas públicas y agencias de lectura. Concepto, finalidad, funciones y servicios.|
+13|La Red Electrónica de Lectura Pública Valenciana. Organización y funcionamiento básico.|org-municipal admin-electronica
+14|Organización y funcionamiento de una Agencia de Lectura. Gestión de usuarios, préstamos, devoluciones y reservas.|org-municipal
+15|Organización, clasificación, ordenación y conservación básica de fondos bibliográficos.|
+16|Animación a la lectura. Actividades culturales, fomento de la lectura y atención a los usuarios.|
+17|Microsoft Word o equivalente. Creación y edición de documentos, formato, tablas, estilos, encabezados, numeración e impresión.|word
+18|Gestión de archivos y carpetas, correo electrónico, Internet y herramientas informáticas de administración electrónica.|admin-electronica windows correo-internet

@@ -1,0 +1,14 @@
+1|La Constitución Española de 1978. Estructura. Principios generales. Derechos y deberes fundamentales. Su protección.|ce-derechos
+2|La Organización territorial del Estado: las comunidades autónomas. Los Estatutos de autonomía. Especial referencia al Estatuto de Autonomía de la Comunidad Valenciana.|ce-territorial eacv
+3|Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. El procedimiento administrativo. Los interesados: derechos de los ciudadanos en sus relaciones con las Administraciones Públicas. Fases del procedimiento administrativo general. Cómputo de plazos.|lpac-interesados lpac-actos lpac-procedimiento
+4|La revisión de los actos en vía administrativa: revisión de oficio y recursos administrativos. La revocación y la rectificación de errores.|lpac-recursos
+5|El municipio. El término municipal. La población. El empadronamiento. Consideración especial del vecino. Información y participación ciudadana.|municipio
+6|Competencias municipales. Servicios mínimos.|org-municipal
+7|La organización municipal: órganos necesarios y órganos potestativos. Régimen de sesiones y acuerdos de las Corporaciones Locales.|org-municipal organos-locales
+8|Ordenanzas y reglamentos de las entidades locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+9|Régimen de contratación del sector público. La contratación en la Administración local.|contratos
+10|El personal al servicio de la Administración Local. Estructura y clases. Derechos y deberes de los empleados públicos.|ebep
+11|Haciendas locales: clasificación de los ingresos. Ordenanzas fiscales. Impuestos locales. Tasas y contribuciones especiales. Precios públicos. Ajuntament de Gavarda.|haciendas
+12|El presupuesto de las Corporaciones locales. Elaboración y aprobación. Las bases de ejecución.|haciendas
+13|Concepto de sede electrónica, documento electrónico y copia electrónica. Personas obligadas a relacionarse electrónicamente. Registro electrónico.|admin-electronica
+14|Prevención de riesgos laborales. Conceptos básicos.|prl

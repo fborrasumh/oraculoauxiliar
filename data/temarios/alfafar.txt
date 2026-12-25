@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Principios generales. Derechos y libertades fundamentales de los españoles.|ce-derechos
+2|La organización territorial del Estado: Las Comunidades Autónomas. Los Estatutos de Autonomía. Especial referencia al Estatuto de Autonomía de la Comunidad Valenciana.|ce-territorial eacv
+3|Ley 39 2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Condición de interesado.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+4|Principios y Fases del procedimiento administrativo general. Terminación. Notificación y Publicación. El silencio administrativo. Ejecución de los actos administrativos.|lpac-actos lpac-procedimiento
+5|Teoría de la validez de los actos administrativos: Nulidad y Anulabilidad. Convalidación. Revisión de oficio y rectificación de errores.|lpac-actos lpac-recursos
+6|Los recursos administrativos: Clases. El recurso contencioso administrativo.|lpac-recursos contencioso
+7|Régimen Local Español. Principios constitucionales. El Municipio. El término municipal y su población. El Padrón municipal.|municipio
+8|La consideración especial de vecino. Información y participación ciudadana.|municipio
+9|Las Competencias municipales. Propias y delegadas. Servicios mínimos.|org-municipal
+10|La organización municipal: órganos necesarios y órganos potestativos para los municipios de régimen general.|org-municipal
+11|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y Orden del Día. Requisitos de constitución. Votaciones. Actas y certificados de acuerdos.|organos-locales
+12|Ordenanzas y Reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+13|Personal al servicio de la Administración Local. Personal al servicio de la Administración Local. Clases de empleado público. Derechos y deberes.|ebep
+14|El acceso al empleo público. Oferta de Empleo Público, requisitos de acceso. Procedimientos de selección. Órganos Técnicos de selección.|ebep
+15|Principios generales de la contratación del sector público. Clases de contratos de las Administraciones Públicas. Procedimientos de selección del contratista. Prerrogativas de la Administración.|contratos
+16|Haciendas Locales. Los tributos propios clasificados en tasas, contribuciones especiales e impuestos. Hecho imponible.|haciendas
+17|Los presupuestos Locales. Principios presupuestarios. Procedimiento de aprobación. Contenido. Régimen impugnatorio.|haciendas
+18|Actividad administrativa de control de la actividad urbanística. Licencias.|bienes-servicios urbanismo
+19|La Ley de Prevención de Riesgos laborales. Conceptos básicos. Derechos y obligaciones.|prl
+20|Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. El principio de igualdad y la tutela contra la discriminación. Políticas públicas para la igualdad. El principio de Igualdad en el empleo público.|igualdad

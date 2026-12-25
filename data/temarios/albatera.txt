@@ -2,7 +2,7 @@
 2|La Corona. Funciones constitucionales del Rey. Sucesión y regencia. El Defensor del Pueblo.|ce-corona
 3|Las Cortes Generales: composición, atribuciones y funcionamiento del Congreso de los Diputados y Senado.|ce-cortes
 4|El Gobierno y la Administración. El Presidente del Gobierno. El Consejo de Ministros. Designación, causas de cese y responsabilidad del Gobierno.|ce-gobierno
-5|La Organización territorial del Estado: las Comunidades Autónomas: Constitución y distribución de competencias entre el Estado y las Comunidades Autónomas. La Administración local: entidades que la integran. La provincia, el municipio y la isla.|ce-territorial municipio
+5|La Organización territorial del Estado: las Comunidades Autónomas: Constitución y distribución de competencias entre el Estado y las Comunidades Autónomas. La Administración local: entidades que la integran. La provincia, el municipio y la isla.|ce-territorial municipio otras-entidades
 6|El Estatuto de Autonomía de la Comunidad Valenciana: estructura, contenido y principios fundamentales. Las instituciones de la Generalitat.|eacv
 7|Los interesados en el procedimiento administrativo: concepto y capacidad de obrar. Sistemas de identificación y firma. Uso de medios electrónicos. Derechos y obligaciones de las personas en sus relaciones con la administración|lpac-interesados
 8|De la actividad de las administraciones públicas. Normas generales de actuación. Términos y plazos. De los actos administrativos. Requisitos de los actos administrativos. Eficacia de los actos. Supuestos de nulidad de pleno derecho y de anulabilidad. Conversión de actos viciados, conservación de actos y trámites y convalidación|lpac-actos

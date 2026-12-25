@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Principios generales. Derechos y libertades fundamentales de los españoles. Su protección. El Defensor del Pueblo.|ce-derechos ce-corona
+2|La Corona. Las Cortes Generales. El Tribunal Constitucional. La reforma de la Constitución.|ce-corona ce-cortes
+3|El Gobierno y la Administración. Relaciones del Gobierno con las Cortes Generales. El Poder Judicial. El Tribunal de Cuentas.|ce-cortes ce-gobierno ce-judicial
+4|La organización territorial del Estado: Las Comunidades Autónomas. Los Estatutos de Autonomía. Especial referencia al Estatuto de Autonomía de la Comunitat Valenciana.|ce-territorial eacv
+5|Sometimiento de la Administración a la Ley y al Derecho. Fuentes del Derecho Administrativo: especial referencia a la Ley y los Reglamentos.|fuentes
+6|La relación jurídico-administrativa. Concepto. Sujetos: la Administración y el administrado. Capacidad y representación. Derechos del administrado. Los actos jurídicos del administrado.|lpac-interesados
+7|Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Condición de interesado.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+8|Principios y fases del procedimiento administrativo general.|lpac-procedimiento
+9|El acto administrativo. Elementos. Clases. Requisitos.|lpac-actos
+10|Eficacia de los actos administrativos. Notificación. Publicación. Ejecutividad. Especial referencia a la notificación electrónica.|lpac-actos admin-electronica
+11|Teoría de la validez de los actos administrativos: Nulidad y Anulabilidad. Convalidación. Revisión de oficio y rectificación de errores.|lpac-actos lpac-recursos
+12|Los recursos administrativos: Clases. El recurso contencioso-administrativo.|lpac-recursos contencioso
+13|La potestad sancionadora: concepto y significado. Principios del ejercicio de la potestad sancionadora. Concurrencia de sanciones. Especialidades procedimentales en la potestad sancionadora.|sancionadora
+14|La Responsabilidad de la Administración Pública. Presupuestos de la Responsabilidad. Daños Indemnizables. La Responsabilidad Patrimonial de las Autoridades y Personal en el Servicio de las Administraciones Públicas.|sancionadora
+15|Régimen Local Español. Principios Constitucionales. El Municipio. El término municipal y su población. El Padrón municipal. La consideración especial de vecino. Información y participación ciudadana. Peculiaridades de las Entidades Locales Menores.|municipio otras-entidades
+16|Organización municipal. Órganos necesarios. El Alcalde: competencias y delegación de competencias. Los tenientes de alcalde. El Ayuntamiento Pleno: composición y funciones. Peculiaridades de las Entidades Locales Menores.|lrjsp org-municipal otras-entidades
+17|Ordenanzas y reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+18|La Administración Electrónica: el acceso electrónico de los ciudadanos a los servicios públicos. Sede electrónica. Identificación y autenticación. Registros, comunicaciones y notificaciones electrónicas. La gestión electrónica de los procedimientos.|admin-electronica lpac-interesados
+19|La Ley de Prevención de Riesgos laborales. Conceptos básicos. Derechos y obligaciones.|prl
+20|Ley orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. El principio de igualdad y la tutela contra la discriminación. Políticas públicas para la igualdad. El principio de Igualdad en el empleo público.|igualdad

@@ -10,8 +10,8 @@
 10|Tramitación simplificada del procedimiento. La ejecución. Revisión de actos en vía administrativa. La obligación de la Administración de resolver. El Silencio administrativo. Efectos. Recursos administrativos. Objeto y clases. Reposición. Alzada. Revisión. Extraordinario de Revisión.|lpac-procedimiento lpac-actos lpac-recursos
 11|Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.|bienes-servicios
 12|El Presupuesto de las Entidades Locales. Contenido y aprobación. Los créditos y sus modificaciones. Ejecución y Liquidación. La potestad tributaria. Las Haciendas Locales: clasificación de los ingresos. Las ordenanzas fiscales.|haciendas
-13|La tesorería de las Entidades Locales. Definición. Control. Funciones. Caja y cuentas bancarias. Medios de ingresos y pago. Gestión de la tesorería.|haciendas
-14|La Contabilidad de las Entidades Locales. Disposiciones generales. Estados de cuentas anuales de las Entidades Locales. Control y Fiscalización de las Entidades Locales.|haciendas
+13|La tesorería de las Entidades Locales. Definición. Control. Funciones. Caja y cuentas bancarias. Medios de ingresos y pago. Gestión de la tesorería.|haciendas control-tesoreria
+14|La Contabilidad de las Entidades Locales. Disposiciones generales. Estados de cuentas anuales de las Entidades Locales. Control y Fiscalización de las Entidades Locales.|haciendas control-tesoreria
 15|El personal al servicio de las Entidades Locales: conceptos y clases. Especial referencia a las retribuciones de los empleados públicos. El principio de igualdad en el empleo público. Planes de Igualdad municipales e internos.|ebep igualdad
 16|Subvenciones públicas: Procedimientos de concesión y gestión.|subvenciones
 17|Contratación administrativa: El Contrato Menor.|contratos

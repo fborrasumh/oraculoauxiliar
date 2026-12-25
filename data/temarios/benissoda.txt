@@ -1,0 +1,23 @@
+1|La Constitució Espanyola de 1978. Título Preliminar. Título I, Dels drets fonamentals i de la llibertats públiques. Dels drets i deures dels ciutadans. Garanties i supressió d'aquests.|ce-derechos
+2|Les Corts Generals: Composició, atribucions i funcionament. Nocions sobre la Llei General Electoral: Amb especial referència a les eleccions locals. El Govern i l'Administració de l'Estat. L'Administració Pública en l'Ordenament Jurídic Espanyol. Relacions entre el govern i les Corts General.|ce-cortes ce-gobierno eacv lrjsp
+3|Organització territorial d'Estat. De l'Administració local i de les comunitats autònomes.|ce-territorial
+4|L'Estatut d'Autonomia de la Comunitat Valenciana. La Comunitat Valenciana. Les Corts Valencianes, el president de la Generalitat i el Consell. Administració local.|eacv
+5|La Llei 39/2015, de’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques: àmbit d’aplicació i principis generals. Els interessats en el procediment.|lpac-interesados lpac-procedimiento
+6|La Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques: l’activitat de les administracions públiques. Normes Generals del procediment administratiu.|lpac-actos lpac-procedimiento
+7|La Llei 39/2015, de’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques: Requisits dels actes administratius. Eficàcia dels actes. Nul·litat i anul·labilitat.|lpac-actos lpac-procedimiento
+8|La Llei 39/2015, de’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques: Disposicions sobre procediment administratiu comú. Iniciació. Ordenació. Instrucció. Finalització. Execució.|lpac-procedimiento
+9|La Llei 39/2015, de’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques: La revisió dels actes en via administrativa. La revisió d’ofici. Recursos administratius.|lpac-procedimiento lpac-recursos
+10|La Llei 40/2015, d’1 d’octubre de Règim Jurídic del Sector Públic: Títol Preliminar, disposicions general, principis d’actuació i funcionament del sector públic. Títol III, relacions interadministratives.|lrjsp
+11|El municipi. El terme municipal. La població. Competències municipals. El òrgans municipals i les seues atribucions.|municipio org-municipal
+12|LA potestat reglamentària de les Entitats Locals. Òrgans titulars. Reglament i Ordenances. Procediment. La publicitat de les normes. Les Ordenances vigents en el municipi de Benissoda.|municipio organos-locales
+13|Règim de funcionament dels òrgans col·legiats locals. Convocatòria i ordre del dia. Requisits de constitució. Votacions. Actes i certificats d’acords. XII-2022.|municipio organos-locales
+14|La potestat sancionadora de les Entitats Locals.|sancionadora
+15|La responsabilitat patrimonial de les Administracions Públiques. Responsabilitat de les Autoritats i Personal al seu servei.|sancionadora
+16|Els contractes administratius en l’esfera local. Legislació aplicable. Òrgans de contractació. Tipus de contractes. Procediment d’adjudicació. Especialitat en l’àmbit local.|contratos
+17|El Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les Hisendes Locals: Principis General. Els recursos de les Hisendes Locals. Els Tributs Locals.|haciendas
+18|El Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les Hisendes Locals: Pressupost, contingut i procediment d’aprovació. Les modificacions pressupostàries. Fases del procediment de gestió d’ingressos i despeses. Comptabilitat Local. Tresoreria Local.|lpac-procedimiento haciendas control-tesoreria
+19|El personal al servei de l’administració local: classes de personal. Règim jurídic bàsic. Drets i deures. Processos selectius i provisió de llocs de treball.|ebep
+20|El patrimoni de les entitats locals. Classes: bens de domini públic i bens patrimonials. Prerrogatives i potestats de les entitats locals en relació amb els seus bens. L’Inventari de Bens.|bienes-servicios
+21|Les formes d’activitat de les entitats locals. La intervenció administrativa local en l’activitat privada. Les llicències i autoritzacions administratives. L’activitat de foment en l’esfera local. Subvencions.|subvenciones bienes-servicios
+22|Planejament i gestió urbanística en la Comunitat Valenciana. Tipus de Plans. Les llicències urbanístiques. Les llicències ambientals.|bienes-servicios urbanismo licencias-ambientales
+23|La Llei Orgànica 3/2007, de 22 de març, per la igualtat efectiva de dones i homes: Objecte, principis i àmbit d’aplicació. El Pla d’Igualtat de l’Ajuntament de Benissoda.|igualdad

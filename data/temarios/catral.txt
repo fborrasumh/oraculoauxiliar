@@ -13,4 +13,4 @@
 13|La actividad subvencional de concesión y reintegro de subvenciones. La Base de Datos Nacional de Subvenciones. Reintegro de las subvenciones.|subvenciones
 14|La Administración electrónica. Firma electrónica. Agencia de Tecnología y Certificación Electrónica (ACCV). La factura electrónica.|admin-electronica
 15|Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.|contratos
-16|El planeamiento urbanístico. Significado y planes. Procedimiento de elaboración y aprobación. Efectos de aprobación de los planes. Ejecución de los planes. La clasificación del suelo.|
+16|El planeamiento urbanístico. Significado y planes. Procedimiento de elaboración y aprobación. Efectos de aprobación de los planes. Ejecución de los planes. La clasificación del suelo.|urbanismo

@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Principios generales. Derechos y libertades fundamentales de los españoles. Su protección. El Defensor del Pueblo.|ce-derechos ce-corona
+2|La Corona. Las Cortes Generales. El Tribunal Constitucional.|ce-corona ce-cortes
+3|El Gobierno y la Administración. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales: Título I: Disposiciones Generales, Título II: Principios de Protección de Datos; Título III: Derechos de las Personas.|datos
+4|La organización territorial del Estado: Las Comunidades Autónomas. Los Estatutos de Autonomía. Especial referencia al Estatuto de Autonomía de la Comunidad Valenciana.|ce-territorial eacv
+5|Fuentes del derecho público. La Ley: sus clases. Otras fuentes del derecho público.|fuentes
+6|El procedimiento administrativo. Principios generales. Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+7|Fases del procedimiento administrativo general. Terminación. El silencio administrativo. Ejecución de los actos administrativos.|lpac-actos lpac-procedimiento
+8|Teoría de la validez de los actos administrativos. Convalidación. Revisión de oficio. Los recursos administrativos: Clases. El recurso contenciosoadministrativo.|lpac-actos lpac-recursos contencioso
+9|La Ley de Prevención de Riesgos Laborales.|prl
+10|Régimen Local Español. Principios constitucionales. La Provincia. Competencias de las Provincias. Órganos de las Provincias: atribuciones. 2.|municipio otras-entidades
+11|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. La organización administrativa. Principios. Competencia. Jerarquía y coordinación. Descentralización. Desconcentración. Delegación. Avocación.|lrjsp
+12|El Municipio. El término municipal y su población. El empadronamiento. Consideración especial del vecino. Información y participación ciudadana.|municipio
+13|Competencias municipales. Los órganos municipales: atribuciones de los distintos órganos.|org-municipal
+14|Ordenanzas y Reglamentos de las Entidades Locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+15|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y Orden del Día. Requisitos de constitución. Votaciones. Actas y certificados de acuerdos.|organos-locales
+16|Personal al servicio de la Administración Local. La Función Pública Local. Clases de funcionarios. Personal no funcionario. Derechos y deberes de los funcionarios públicos locales. Incompatibilidades. Régimen disciplinario.|ebep
+17|Principios generales de la contratación del sector público. Clases de contratos de las administraciones públicas. Procedimientos de selección del contratista. Prerrogativas de la administración.|contratos
+18|Procedimiento de otorgamiento de licencias. El servicio público en la esfera local. Los modos de gestión de los servicios públicos.|bienes-servicios
+19|Haciendas Locales. Clasificación de los ingresos. Las ordenanzas fiscales.|haciendas
+20|Marco normativo en materia de Igualdad efectiva de mujeres y hombres y de Protección Integral contra la Violencia de Género.|igualdad

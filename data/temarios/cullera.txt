@@ -1,0 +1,10 @@
+1|Sistemas de acreditación y firma electrónica. El portal de acceso y la sede electrónica. La Ordenanza Municipal de Atención a la Ciudadanía y Administración Electrónica.|organos-locales admin-electronica atencion
+2|El expediente y el archivo electrónico.|admin-electronica archivo
+3|Los actos administrativos: concepto, elementos y clases. Plazos y términos. Requisitos. Forma. Validez. Eficacia.|lpac-actos
+4|Notificación y publicación de actos administrativos.|lpac-actos
+5|La iniciación, ordenación e instrucción del procedimiento administrativo en la Ley 39/2015. Finalización del procedimiento. Medios de ejecución forzosa.|lpac-actos lpac-procedimiento
+6|Revisión de oficio de los actos administrativos. Los recursos administrativos.|lpac-actos lpac-recursos
+7|El nuevo régimen de las competencias locales en la modificación de la L.B.R.L.|org-municipal
+8|Atribuciones de los órganos municipales en los municipios de régimen común. Régimen jurídico del Alcalde en estos municipios y de las delegaciones. Funcionamiento de los órganos colegiados locales.|org-municipal organos-locales
+9|Ordenanzas y reglamentos de las entidades locales. Clases. Procedimiento de elaboración y aprobación. Los bandos de la alcaldía.|organos-locales
+10|La legislación reguladora de los contratos de la Administración Pública. Especialidades en el ámbito de la Administración Local.|contratos
