@@ -143,13 +143,42 @@ campello el|el-campello|El Campello|2026-08-27_162|6378|50|60|1/3|Las bases perm
 denia|denia|Dénia|2025-12-22_243|9139|40:1-10|60|1/4|60 minutos es el mínimo que fijan las bases. El test cubre los temas 1 a 10; la segunda prueba, supuestos sobre los temas 11 a 24.
 benidorm|benidorm|Benidorm|2025-06-04_105|3988|25:1-7|45|1/4|25 preguntas y 45 minutos son los máximos que fijan las bases. El test cubre los temas 1 a 7; el segundo ejercicio es un supuesto práctico.
 gata de gorgos|gata-de-gorgos|Gata de Gorgos|2026-03-27_59|2036|50|60|1/3|El examen real no es tipo test: se desarrolla un tema por escrito y se resuelve un supuesto práctico. Este simulacro solo sirve de repaso.
-teulada|teulada|Teulada|2024-08-22_161|6488|50|60|1/3|El examen real no es tipo test: son 10 preguntas escritas y dos supuestos prácticos. Este simulacro solo sirve de repaso.'''
+teulada|teulada|Teulada|2024-08-22_161|6488|50|60|1/3|El examen real no es tipo test: son 10 preguntas escritas y dos supuestos prácticos. Este simulacro solo sirve de repaso.
+monover monovar|monover|Monòver|2025-04-11_70|2301|50|90|1/3|90 minutos es el máximo que fijan las bases. El segundo ejercicio son supuestos prácticos escritos.
+alacant alicante|alicante|Alicante|2025-01-17_11|105|30:1-13,25:14-25|85|1/3|Reúne los dos ejercicios de test: temas 1 a 13 (30 preguntas, 45 minutos) y 14 a 25 (25 preguntas, 40 minutos), que son los máximos de las bases. El tercero es un supuesto práctico de cinco preguntas. El tema 16 incorpora la rectificación del 11/2/2025.
+elx elche|elche|Elche|2023-12-28_247|10962|40|50|1/4|Son las bases de cinco plazas reservadas a personas con discapacidad física o sensorial. No fijan la duración: 50 minutos es un supuesto de esta app. El segundo ejercicio es práctico, con Word y Excel.
+rojales|rojales|Rojales|2026-08-19_156|6332|50|75|1/3|Ejercicio único: 30 preguntas de test y 20 más sobre supuestos prácticos. 75 minutos es el máximo que fijan las bases. Es una bolsa de trabajo.
+poblets els|els-poblets|Els Poblets|2026-05-25_96|3895|50|60|0.33|60 minutos es el mínimo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+atzubia l|atzubia|l'Atzúbia|2026-05-21_94|3797|50|60|1/3|El examen real no es tipo test: son dos supuestos prácticos escritos en 90 minutos. Este simulacro solo sirve de repaso.
+vall de gallinera la|vall-de-gallinera|la Vall de Gallinera|2026-01-16_10|214|50|60|1/3|El examen real no es tipo test: son dos supuestos prácticos escritos en 90 minutos. Este simulacro solo sirve de repaso.
+salinas|salinas|Salinas|2025-10-07_191|7314|60|75|1/4|75 minutos es el mínimo que fijan las bases. El puesto se llama gestor administrativo (subescala auxiliar, C2) y es una bolsa de trabajo.
+beniarda|beniarda|Beniardà|2025-09-22_180|6869|50|60|1/4|Ejercicio único. 60 minutos es el mínimo que fijan las bases. Es una interinidad.
+busot|busot|Busot|2023-11-23_225|9996|40|40|0.01/1.5|Ejercicio único. 40 minutos es el mínimo que fijan las bases. Cada fallo resta solo 0,01 puntos y cada acierto suma 1,5.
+biar|biar|Biar|2023-08-08_152|6920|25|30|1/4|30 minutos es el mínimo que fijan las bases.
+xixona jijona|xixona|Xixona|2023-08-07_151|6904|50|50|1/3|Ejercicio único. 50 minutos es el mínimo que fijan las bases. Es una bolsa de trabajo.
+onil|onil|Onil|2023-06-22_120|4678|50|60|1/4|Las bases no fijan la duración: 60 minutos es un supuesto de esta app.
+calp|calp|Calp|2023-03-15_52|1307|50|60|0.3|60 minutos es el máximo que fijan las bases. La promoción interna de 2023 tiene otro temario.
+benifallim|benifallim|Benifallim|2022-12-27_245|10848|50|60|0.5|Las bases no fijan la duración: 60 minutos es un supuesto de esta app. En el examen real también restan las respuestas en blanco (0,05 puntos cada una).
+catral|catral|Catral|2022-12-27_245|10946|60|60|1/3|Las bases dejan la penalización al tribunal: un tercio es un supuesto de esta app. Fue un proceso de estabilización.
+alfas del pi l|alfas-del-pi|l'Alfàs del Pi|2022-11-04_210|8332|50|60|1/3|El examen real no es tipo test: se expone un tema oralmente y se resuelve un supuesto práctico. Este simulacro solo sirve de repaso.
+formentera del segura|formentera|Formentera del Segura|2022-07-26_140|5297|40|50|0.2|Las bases no fijan la duración: 50 minutos es un supuesto de esta app. El segundo ejercicio son supuestos prácticos tipo test.
+san fulgencio|san-fulgencio|San Fulgencio|2021-12-22_242|12197|60|75|1/3|El segundo ejercicio son casos prácticos.
+redovan|redovan|Redován|2021-07-15_132|8246|50|90|0|Los fallos no restan. 90 minutos es el máximo que fijan las bases. Fue una consolidación de empleo temporal.
+beneixama|beneixama|Beneixama|2021-05-28_100|6845|60|90|1/3|90 minutos es el máximo que fijan las bases. El segundo ejercicio son supuestos prácticos.
+cocentaina|cocentaina|Cocentaina|2021-01-04_1|12744|50|60|1/3|El examen real no es tipo test: se desarrollan dos temas por escrito y se hace una prueba de informática. Este simulacro solo sirve de repaso.'''
 # Temarios que solo valen para promoción interna, y los que no tienen examen tipo test
-INTERNA, SIN_TEST = {'benidorm', 'gata de gorgos', 'teulada'}, {'gata de gorgos', 'teulada'}
+INTERNA, SIN_TEST = {'benidorm', 'gata de gorgos', 'teulada', 'busot'}, {'gata de gorgos', 'teulada', 'atzubia l', 'vall de gallinera la', 'alfas del pi l', 'cocentaina'}
 # El BOP solo publica el extracto: el temario procede de las bases íntegras que enlaza el ayuntamiento
 BASES = {'pilar de la horadada': 'https://sede.pilardelahoradada.org/portal/gdConecta/CUD:16343026033152073126.pdf',
          'campello el': 'https://www.elcampello.es/upload/convocatorias_ficheros/20260813_publicacin_edictos_20260071_anuncio_312026_bases_especificas_3_plazas_de_auxiliar_administrativo_1.pdf',
-         'denia': 'https://denia.convoca.online/processDetail.html?id=5a47b39f-41df-47f0-0b8a-08de3ece0205&type=0'}
+         'denia': 'https://denia.convoca.online/processDetail.html?id=5a47b39f-41df-47f0-0b8a-08de3ece0205&type=0',
+         'monover monovar': 'https://www.monovar.es/wp-content/uploads/2025/04/20250324_Otros_Bases-dos-plazas-Auxiliar-Administrativa-o-correctas.pdf',
+         'alacant alicante': 'https://w3.alicante.es/rrhh/oposiciones/oposicion.php?anyo=2023&nconv=5&idconv=37',
+         'elx elche': 'https://www.elche.es/wp-content/uploads/2024/02/BASES-5-AUXILIARES-A.G.-TURNO-LIBRE-RESERVA-DISCAPACIDAD-FISICA.SENSORIAL-2023.pdf',
+         'rojales': 'https://rojales.sedelectronica.es/preview-document/bc225867-fb31-47a2-98b0-f15d100fd158/',
+         'salinas': 'https://www.salinas.es/sites/default/files/2025-10/Bases%20Gestor%20Administrativo%20C2.pdf',
+         'xixona jijona': 'https://www.xixona.es/wp-content/uploads/2023/08/EDICTO_BASES_AUXADMINISTRATIVO.pdf',
+         'alfas del pi l': 'https://www.lalfas.es/wp-content/uploads/2022/11/BASES-Y-CONVOCATORIA-EMPLEO-TEMPORAL-AUXILIARES-ADMINISTRACION-GENERAL.pdf'}
 
 
 def oficiales(nombre, mapa=None):
@@ -203,13 +232,13 @@ for l in BOP.split('\n'):
         de, a = (nums.index(x) for x in r.split('-')) if r else (0, len(ts) - 1)
         for t in ts[de:a + 1]:
             t['bloque'] = i
-        bs.append(B(f'Temas {r.replace("-", " a ")}' if r else 'Primer ejercicio · Test', int(k)))
+        bs.append(B(f'Temas {r.replace("-", " a ")}' if r else 'Ejercicio único · Test' if nota.startswith('Ejercicio único') else 'Primer ejercicio · Test', int(k)))
     for t in ts:
         if not t['comunes']:
             t['falta'] = 'materia sin preguntas en la app'
     q, _, d = penal.partition('/')
     tem[clave] = {'oficial': True, 'nombre': f'Auxiliar Administrativo de {nombre}'.replace(' de el ', ' del '), 'fuente': {'txt': f'BOP de Alicante núm. {n}, de {"/".join(str(int(x)) for x in f.split("-")[::-1])} (edicto {edicto})', 'url': f'https://www.dip-alicante.es/bop2/pdftotal/{f[:4]}/{f[5:7]}/{f[8:]}_{n}/bop.pdf'}, 'fecha': f,
-                  'examen': {'minutos': int(minutos), 'penal': float(q) / float(d or 1), 'bloques': bs, 'nota': (('' if len(bs) > 1 else 'Es solo el primer ejercicio, sin las preguntas de reserva. ') + nota).strip()}, 'temas': ts}
+                  'examen': {'minutos': int(minutos), 'penal': float(q) / float(d or 1), 'bloques': bs, 'nota': (('' if len(bs) > 1 or nota.startswith('Ejercicio único') else 'Es solo el primer ejercicio, sin las preguntas de reserva. ') + nota).strip()}, 'temas': ts}
 for clave, url in BASES.items():
     f = tem[clave]['fuente']
     f['txt'], f['url'] = 'Bases íntegras del ayuntamiento. Extracto en el ' + f['txt'], url
