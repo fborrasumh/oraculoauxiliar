@@ -1,0 +1,17 @@
+1|La Constitución Española. Características y principios fundamentales. Estructura y contenido. Principios y valores fundamentales. Título preliminar y primero. La organización territorial: principios generales. El Estatuto de Autonomía de la Comunidad Valenciana.|ce-derechos ce-territorial eacv
+2|El Régimen Local español. Principios constitucionales. Clases de entes locales. El municipio: concepto y elementos. La organización municipal: órganos y competencias.|municipio org-municipal
+3|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: estructura, ámbito de aplicación y principios generales. El administrado: concepto y clases. Capacidad de obrar. Legitimación: la persona interesada. Representación.|lpac-interesados lpac-procedimiento municipio
+4|El procedimiento administrativo: Concepto y fases. El silencio administrativo. Ejecución.|lpac-actos lpac-procedimiento
+5|El acto administrativo. Motivación. Notificación. Publicación. Eficacia de los actos administrativos. Validez e invalidez de los actos administrativos.|lpac-actos
+6|Normas generales sobre la actividad administrativa: personas interesadas; derechos de las personas en sus relaciones con las Administraciones Públicas; lengua en los procedimientos; sistemas de firma y medios de identificación; registro y archivo de documentos; colaboración y comparecencias; responsabilidad en la tramitación; emisión de documentos por las administraciones; validez y eficacia de las copias; documentos aportados por las personas interesadas. El registro de entrada.|lpac-interesados archivo
+7|La revisión de los actos administrativos. Revisión de oficio. Recursos administrativos.|lpac-actos lpac-recursos
+8|El municipio. El término municipal. La población. La organización municipal. Régimen común. Régimen de los municipios de gran población. Competencias municipales. Ordenanzas y reglamentos de las entidades locales.|org-municipal organos-locales
+9|Real decreto legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado público: ámbito de aplicación. Derechos y deberes de los/las empleados/as públicos. Funciones del personal auxiliar de Administración General. Adquisición y pérdida de la condición de personal funcionario. Carrera y promoción profesional. Situaciones administrativas. Régimen disciplinario.|ebep
+10|Formas de acción administrativa. Servicio Público. Formas de gestión de los servicios públicos. Referencia al ámbito local.|bienes-servicios
+11|Los bienes de las entidades locales. Concepto y clases de bienes. Prerrogativas. Adquisición y alienación. Modalidades de utilización y aprovechamiento.|bienes-servicios
+12|Haciendas locales: Ingresos. Presupuesto: el ciclo presupuestario en las entidades locales, documentos contables que intervienen en el ciclo presupuestario y estructura presupuestaria.|haciendas
+13|El procedimiento sancionador: principios y especialidades.|sancionadora
+14|La responsabilidad patrimonial de las Administraciones Públicas: principios y especialidades.|sancionadora
+15|La Ley Orgánica 3/207, de 22 de marzo, por la igualdad efectiva de mujeres y hombres. La Ley 9/2003, de 2 de abril, para la igualdad entre mujeres y hombres.|igualdad
+16|Reglamento 3/1995, de 7 de junio, de los Jueces de Paz.|
+17|Ley 38/1988, de 28 de diciembre, de Demarcación y de Planta Judicial.|

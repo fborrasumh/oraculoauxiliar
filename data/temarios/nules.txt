@@ -1,0 +1,24 @@
+1|El sistema constitucional. La Constitución de 1978: estructura y contenido. Principios generales. Los derechos y deberes fundamentales.|ce-derechos
+2|La organización territorial del Estado en la Constitución. Las Comunidades Autónomas. Los Estatutos de Autonomía: concepto y naturaleza.|ce-territorial
+3|La Administración Pública: Concepto y clases. La Administración Local: Concepto y entidades que la integran.|lrjsp
+4|El Municipio: concepto y elementos. El término municipal. La población: especial referencia al empadronamiento. La organización. Competencias municipales.|municipio org-municipal
+5|El municipio, órganos unipersonales de gobierno: El Alcalde. Los Tenientes de Alcalde. Los Concejales.|municipio org-municipal
+6|El municipio, órganos colegiados de gobierno: El Ayuntamiento Pleno. La Junta de Gobierno Local. Órganos consultivos y participativos, las Comisiones Informativas.|municipio org-municipal organos-locales
+7|Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+8|Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público.|lrjsp
+9|La potestad reglamentaria de las Entidades Locales. Órganos titulares. Reglamento Orgánico y ordenanzas. Distinción, procedimiento de elaboración y aprobación. La publicación de las normas locales.|organos-locales
+10|Ley 19/2013, de 9 de diciembre, de Transparencia, Acceso a la Información Pública y Buen Gobierno.|transparencia
+11|La Administración electrónica: el acceso electrónico de los ciudadanos a los servicios públicos. Sede electrónica. Identificación y autentificación. Registros, comunicaciones y notificaciones electrónicas.|admin-electronica lpac-interesados
+12|Protección de datos: Objeto, ámbito de aplicación y principios; Derechos de las personas. La Agencia Española de Protección de Datos.|datos
+13|Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público. Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana (LFPV).|ebep funcion-publica-cv
+14|Los sistemas de retribución de los empleados públicos: retribuciones de los funcionarios de carrera, interinos, en prácticas, personal laboral, del personal eventual. Cotización a la Seguridad Social.|ebep
+15|El contrato de trabajo: concepto, sujetos y forma. El contenido del contrato de trabajo. Modificación, suspensión y extinción del contrato de trabajo. La causalidad en el contrato de trabajo. Modalidades de contrato.|
+16|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales.|haciendas
+17|El Presupuesto Local: Concepto. Principios generales. Contenido. Elaboración, aprobación y ejecución del Presupuesto. Liquidación, control y fiscalización. Régimen jurídico del gasto público local.|haciendas
+18|Definición, función y tipos de factura. Estructura y contenido.|
+19|Licencias urbanísticas: tipos, procedimiento de otorgamiento y competencias municipales.|org-municipal bienes-servicios urbanismo
+20|Disciplina urbanística: inspección, infracciones y sanciones.|urbanismo
+21|Clases de suelo: urbano, urbanizable y no urbanizable. Características y régimen jurídico.|urbanismo
+22|Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales. BOE nº 269 10-11-1995.|prl
+23|Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Conceptos básicos. Plan de Igualdad interno del Ayuntamiento aprobado por el Ayuntamiento Pleno 29/11/2024 y publicado en el Portal de Transparencia 18. OCUPACIÓN PÚBLICA.|transparencia igualdad
+24|Informática básica. El ordenador. Tipos y componentes. La ofimática. Aplicaciones informáticas y manejo de las mismas.|informatica word excel

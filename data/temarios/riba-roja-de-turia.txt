@@ -1,0 +1,20 @@
+1|La Constitución: Estructura y principios generales. El Tribunal Constitucional y la reforma constitucional.|ce-derechos ce-corona
+2|Derechos y deberes fundamentales. La Protección y suspensión de los derechos fundamentales. El Defensor del Pueblo.|ce-derechos ce-corona
+3|Las Cortes: Las Cámaras y la elaboración de las leyes.|ce-cortes
+4|El Gobierno y la Administración. La relaciones entre el Gobierno y las Cortes Generales.|ce-cortes ce-gobierno
+5|La Organización Territorial del Estado.|ce-territorial
+6|Transparencia y Buen Gobierno: Publicidad activa, acceso a la información pública y el Consejo de Transparencia y Buen Gobierno.|transparencia
+7|La Jurisdicción contencioso-administrativa. Naturaleza extensión y límites. Las partes. El objeto del recurso contencioso administrativo. Causas de inadmisibilidad.|contencioso
+8|La administración electrónica: el acceso electrónico de los ciudadanos a los servicios públicos. Sede electrónica. Identificación y autenticación. Registros. Comunicaciones y notificaciones electrónicas. La gestión electrónica del procedimiento.|admin-electronica lpac-interesados
+9|La relación jurídico administrativa: La administración y el interesado. Capacidad y representación. Derechos del administrado.|lpac-interesados
+10|El acto administrativo: Requisitos y Eficacia. Nulidad y anulabilidad.|lpac-actos municipio
+11|El procedimiento administrativo: disposiciones generales. Fases. Ejecución. Silencio administrativo. Tramitación simplificada.|lpac-actos lpac-procedimiento
+12|La revisión de los actos en vía administrativa: Revisión de oficio. Lesividad. Los recursos administrativos: Clases.|lpac-recursos
+13|Los contratos del sector público. Tipos de contratos del sector público. Régimen jurídico de los contratos administrativos y los de derecho privado. El recurso especial en materia de contratación. Los procedimientos de selección del contratista. La adjudicación de los contratos y su formalización.|contratos
+14|Personal al servicio de la administración local: Clases de funcionarios. Derechos y deberes de los empleados públicos. Adquisición y pérdida de la condición de funcionario. Régimen Disciplinario.|ebep
+15|El Municipio: concepto y elementos. El término municipal. La Población: el Padrón de habitantes. Estatuto del vecino. Información y participación ciudadana.|municipio
+16|Las competencias municipales: Competencias propias y delegadas.|org-municipal
+17|Organización municipal: Órganos necesarios y órganos complementarios. Composición y funcionamiento. El estatuto de los miembros de las corporaciones locales.|org-municipal
+18|Régimen de sesiones y acuerdos de los órganos de gobierno local. Actas, certificaciones, comunicaciones, notificaciones y publicación de los acuerdos. Las fuentes del derecho local. La potestad reglamentaria de las entidades locales: Reglamentos y Ordenanzas. Procedimiento de elaboración.|fuentes organos-locales
+19|El presupuesto Municipal. Principios presupuestarios. Procedimiento de aprobación. Contenido. Régimen impugnatorio. Modificaciones presupuestarias. Ordenanzas fiscales.|haciendas
+20|El patrimonio de las entidades locales. Clases: bienes de dominio público y bienes patrimoniales. Prerrogativas y potestades de las entidades locales en relación con sus bienes. El inventario.|bienes-servicios

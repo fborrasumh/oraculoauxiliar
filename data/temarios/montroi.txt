@@ -1,0 +1,14 @@
+1|La Constitución Española de 1978: Título preliminar; Título I: Capítulos I, II, IV y V; Título II; Título III: Capítulos I y II; Título IV; Título V; Título VIII: Capítulos I y II; Título IX y Título X.|ce-derechos
+2|La Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana, modificada por la Ley Orgánica 1/2006, de 10 de abril: Título I; Título III: Capítulos I, II, III y IV.|eacv
+3|La Ley 7/1985, de 2 de abril, Reguladora de Bases del Régimen Local: Título I; Título II: Capítulos I, II, III y IV; Titulo V: Capitulo I.|municipio
+4|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Título preliminar; Título I: Capítulos I y II; Título II: Capítulos I y II; Título III: Capítulos I, II y III: Título IV: Capítulos I, II, III, IV y V; Título V: Capítulos I y II.|lpac-procedimiento
+5|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público: Título preliminar: Capítulos I y II: Sección 1ª, 2ª, 3ª (subsección 1ª) y 4ª.|lrjsp
+6|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público: Título preliminar: Capítulos III y V.|lrjsp
+7|El Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto del Empleado Público: Título I; Título II; Título III: Capítulos I y II; y Título IV: Capítulo II.|ebep
+8|La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título preliminar; Título I y Título II: Capítulo I.|igualdad
+9|La Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público: Título preliminar: Capítulo I; Capítulo II; Libro Primero: Título I: Capítulo III. Definición de los tipos de procedimientos de adjudicación: abierto, abierto simplificado, restringido, neg ociado, de dialogo competitivo y de asociación para la innovación.|contratos
+10|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales. TÍTULO I Recursos de las haciendas locales.|haciendas
+11|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales. TÍTULO II Recursos de los municipios.|haciendas
+12|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales. TÍTULO VI Presupuesto y gasto público.|haciendas
+13|Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno: Título I: Transparencia de la actividad pública.|transparencia
+14|Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales: Título I: Disposiciones Generales, Título II: Principios de Protección de Datos; Título III: Derechos de las Personas.|datos

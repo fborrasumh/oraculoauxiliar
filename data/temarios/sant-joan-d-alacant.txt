@@ -10,7 +10,7 @@
 10|Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. Los contratos del sector público: Título Preliminar, Disposiciones generales, objeto y ámbito de aplicación de la Ley, negocios y contratos excluidos. Delimitación de los tipos contractuales. Los contratos del sector público: Título I disposiciones generales, la preparación de los contratos. Los contratos del sector público: Título I disposiciones generales, la preparación de los contratos. Los contratos del sector público: Los contratos menores.|contratos
 11|Responsabilidad patrimonial de las Administraciones Públicas: principios. El procedimiento de responsabilidad patrimonial y sus especialidades.|sancionadora
 12|La gestión tributaria: delimitación y ámbito. El procedimiento de gestión tributaria. La expedición de los tributos. La declaración tributaria. Los actos de liquidación.|haciendas
-13|Planeamiento y gestión urbanística en la Comunidad Valenciana. Tipos de Planes. Procedimiento tramitación licencias.|bienes-servicios
+13|Planeamiento y gestión urbanística en la Comunidad Valenciana. Tipos de Planes. Procedimiento tramitación licencias.|bienes-servicios urbanismo
 14|La policía local como servicio público. La policía local como policía administrativa.|
 15|Los Presupuestos Locales: los principios presupuestarios clásicos. Proceso de elaboración y aprobación del Presupuesto. Estructura presupuestaria de las Entidades Locales: Las clasificaciones de gastos e ingresos. Las fases de ejecución del presupuesto. Modificaciones de créditos presupuestarios.|haciendas
 16|La Ley 31/1995, de 8 de noviembre, Prevención de Riesgos Laborales: objeto y ámbito de aplicación. Nociones básicas de Seguridad e Higiene en el Trabajo.|prl

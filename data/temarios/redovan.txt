@@ -8,7 +8,7 @@
 8|El acto administrativo. Concepto. Elementos. Clases. Motivación. La eficacia y validez de los actos administrativos.|lpac-actos
 9|Principios generales del procedimiento administrativo. Fases del procedimiento administrativo general.|lpac-procedimiento
 10|El procedimiento administrativo local. El Registro de Entrada y Salida de documentos. Requisitos de presentación de documentos. Comunicaciones y notificaciones.|admin-electronica archivo lpac-actos
-11|El Régimen Local Español. Principios constitucionales. La provincia en el Régimen Local: organización provincial. Competencias.|municipio org-municipal
+11|El Régimen Local Español. Principios constitucionales. La provincia en el Régimen Local: organización provincial. Competencias.|municipio org-municipal otras-entidades
 12|El Municipio. Concepto. El término municipal. La población. El empadronamiento. La organización municipal: principios fundamentales. Régimen municipios de gran población (Título X).|municipio org-municipal
 13|Funcionamiento de los Órganos Colegiados Locales. Las sesiones. Actas y certificaciones de acuerdos.|organos-locales
 14|El personal al servicio de las Corporaciones locales: Clases y régimen jurídico. La función pública local: Clases de funcionarios locales. Los derechos y deberes de los funcionarios locales. Derechos colectivos. Sindicación y representación.|ebep

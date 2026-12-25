@@ -1,0 +1,25 @@
+1|La Constitución Española de 1978. Los derechos y deberes fundamentales. De la organización territorial del Estado.|ce-derechos ce-territorial
+2|El Estatuto de Autonomía de la Comunidad Valenciana. De las otras instituciones de la Generalitat. Administración Local.|eacv
+3|El Municipio. El término municipal y su población. Consideración especial del vecino. Información y participación ciudadana.|municipio
+4|La organización municipal. Órganos necesarios y potestativos para los municipios de régimen general.|municipio org-municipal
+5|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Requisitos de constitución. Votaciones. Actas y certificados de acuerdo.|organos-locales
+6|Ordenanzas y reglamentos de las Entidades Locales. Clases y procedimiento de elaboración, aprobación y modificación.|organos-locales
+7|Del procedimiento Común de las Administraciones públicas (I). De los interesados en el procedimiento. La capacidad de obrar y el concepto de interesado. Identificación y firma de los interesados en el procedimiento. Derechos del interesado.|lpac-interesados lpac-procedimiento
+8|Del procedimiento Común de las Administraciones públicas (II). De la actividad de las Administraciones Públicas. Normas generales de actuación. Términos y plazos.|lpac-actos lpac-procedimiento
+9|Del procedimiento Común de las Administraciones públicas (III). De los actos administrativos. Requisitos, validez y eficacia.|lpac-actos lpac-procedimiento
+10|Del procedimiento Común de las Administraciones públicas (IV). De las disposiciones sobre el procedimiento administrativo común. Fases del procedimiento.|lpac-procedimiento
+11|Del procedimiento Común de las Administraciones públicas (V). Revisión de los actos en vía administrativa. Recursos administrativos.|lpac-procedimiento lpac-recursos
+12|Clases de personal al servicio de las Administraciones Públicas. Adquisición y pérdida de la relación de servicio.|ebep
+13|Situaciones administrativas y régimen disciplinario de los empleados públicos.|ebep
+14|La responsabilidad patrimonial de las Administraciones Públicas. Principios. Indemnización. Responsabilidad de las autoridades y personal al servicio de las Administraciones Públicas.|sancionadora ebep
+15|Tipos contractuales en la contratación pública.|contratos
+16|Procedimientos de selección del contratista. Especial referencia al procedimiento abierto simplificado. El contrato menor.|contratos
+17|Recursos de las entidades locales. Ingresos de derecho privado, tributos propios, las participaciones en los tributos estatales y autonómicos, las subvenciones, los precios públicos, operaciones de crédito. Especialidades en los recursos de los municipios.|subvenciones haciendas
+18|El presupuesto General de las entidades locales. Concepto y contenido. La estructura presupuestaria. Los créditos del presupuesto de gastos: delimitación, situación y niveles de vinculación jurídica.|haciendas
+19|El presupuesto General de las entidades locales: las modificaciones de crédito, clases, concepto, financiación y tramitación.|haciendas
+20|La licencia urbanística: concepto. Naturaleza y características. Actos sujetos a licencia, actos sujetos a declaración responsable o comunicación previa. Especial incidencia del Decreto Legislativo 1/2021, de 18 de junio, del Consell de aprobación del texto refundido de la Ley de ordenación del territorio, urbanismo y paisaje.|bienes-servicios urbanismo
+21|El municipio. Territorio y población. Padrón de habitantes, empadronamiento y gestión del Padrón municipal. El intercambio de información con el INE.|municipio
+22|Factura electrónica y registro contable.|admin-electronica
+23|Los puntos de información catastral.|
+24|Servicio público de cementerio. La concesión administrativa del uso funerario. Titularidades de los nichos. Inhumaciones, traslados, exhumaciones y reinhumaciones de cadáveres y restos cadavéricos.|bienes-servicios
+25|Protección de Datos de carácter personal: Concepto de dato de carácter personal y principios relativos a la calidad de los datos. Consentimiento para el tratamiento de datos y deber de información: principios generales, forma de recabar el consentimiento y revocación.|lpac-recursos datos

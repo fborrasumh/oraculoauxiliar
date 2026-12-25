@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Derechos y deberes fundamentales. La Jefatura del Estado. La Corona. Las Cortes Generales.|ce-derechos ce-corona ce-cortes
+2|Ley 7/1985, de 2 de abril, Reguladora de Bases de Régimen Local: Disposiciones Comunes a las Entidades Locales. Haciendas Locales.|haciendas
+3|Ley 21/2018, de 16 de octubre, de Mancomunidades de la Comunidad Valenciana: órganos colegiados, órganos unipersonales y personal al servicio de las Mancomunidades.|ebep organos-locales otras-entidades
+4|Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: de la revisión de los actos en vía administrativa. Recursos Administrativos.|lpac-recursos
+5|Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto Refundido de la Ley Reguladora de Haciendas Locales: Presupuesto y Gasto Público.|haciendas
+6|Real Decreto 5/2015 de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público: El personal al servicio de las Administraciones Públicas. Adquisición y pérdida de la condición de funcionario.|ebep
+7|Real Decreto 5/2015 de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público: derechos y deberes.|ebep
+8|Real Decreto 5/2015 de 30 de octubre, por el que se aprueba el Texto Refundido del Estatuto Básico del Empleado Público: Régimen disciplinario.|ebep
+9|Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.|igualdad
+10|Real Decreto 902/2020, de 13 de octubre, de igualdad retributiva entre mujeres y hombres.|haciendas
+11|Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.|prl
+12|La Ley Orgánica 3/2018 de Protección de datos personales y garantía de los derechos digitales. Conceptos básicos de Seguridad de la Información. La protección de datos: principios, derechos de los ciudadanos.|datos
+13|Estatutos de la Mancomunidad Barrio del Cristo.|
+14|Ordenanzas y reglamentos de las entidades locales. Procedimiento de elaboración y aprobación.|organos-locales
+15|La atención al público. Acogida e información a los ciudadanos y usuarios. Atención a las personas con discapacidad. Información administrativa: general y particular. La calidad en la prestación de estos servicios. Iniciativas, reclamaciones y quejas. - 18 -|atencion
+16|Concepto de documento, registro y archivo. Funciones del registro y del archivo. Clase de archivos y criterios de ordenación. El registro de entrada y salida de documentos. Requisitos en la presentación de documentos.|admin-electronica archivo
+17|Procesadores de texto: Word. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.|word
+18|Hojas de cálculo: Excel. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.|excel
+19|Bases de datos: Access. Principales funciones y utilidades. Tablas. Consultas. Formularios. Informes. Relaciones. Importación, vinculación y exportación de datos.|access
+20|Correo electrónico: conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones.|correo-internet

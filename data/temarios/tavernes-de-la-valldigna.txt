@@ -1,0 +1,20 @@
+1|La Constitució Espanyola de 1978. Principis generals. Drets i llibertats fonamentals dels espanyols. La seua protecció. El defensor del poble.|ce-derechos
+2|L’organització territorial de l’Estat: Les comunitats autònomes. Els estatuts d’autonomia. Especial referència a l’Estatut d’Autonomia de la Comunitat.|ce-territorial
+3|Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques. Condició d’interessat.|lpac-procedimiento
+4|Principis i Fases del procediment administratiu general. Terminació. Notificació i publicació. El silenci administratiu. Execució dels actes administratius.|lpac-actos lpac-procedimiento
+5|Teoria de la validesa dels actes administratius: nul·litat i anul·labilitat. Convalidació. Revisió d’ofici i rectificació d’errors.|lpac-actos
+6|Els recursos administratius: classes. El recurs contenciós administratiu.|lpac-recursos contencioso
+7|Règim local espanyol. Principis constitucionals. El municipi. El terme municipal i la seua població. El padró municipal.|municipio
+8|La consideració especial de veí. Informació i participació ciutadana.|municipio
+9|Les competències municipals. Pròpies i delegades. Serveis mínims.|org-municipal
+10|L’organització municipal: òrgans necessaris i òrgans potestatius per als municipis de règim general.|org-municipal
+11|Règim de funcionament dels òrgans col·legiats locals. Convocatòria i ordre del dia. Requisits de constitució. Votacions. Actes i certificats d’acords.|organos-locales
+12|Ordenances i reglaments de les entitats locals. Classes. Procediment d’elaboració i aprovació.|organos-locales
+13|Personal al servei de l’Administració Local. Classes d’empleat públic. Drets i deures. L’accés a l’ocupació pública. Oferta d’ocupació pública, requisits d’accés. Procediments de selecció. Òrgans tècnics de selecció.|ebep
+14|Principis generals de la contractació del sector públic. Classes de contractes de les administracions públiques. Procediments de selecció del contractista. Prerrogatives de l’Administració.|contratos
+15|Hisendes locals. Tributs i preus Públics. Les ordenances fiscals.|haciendas
+16|Els pressupostos locals. Principis pressupostaris. Procediment d’aprovació. Contingut. Règim d’impugnació.|haciendas
+17|Les formes d’activitat de les entitats locals. La intervenció administrativa en l’activitat privada. El servei públic en l’esfera local. Llicències i declaracions responsables. Les subvencions.|subvenciones bienes-servicios
+18|La Llei de Prevenció de Riscos laborals. Conceptes bàsics. Drets i obligacions. La Llei Orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dones i homes. El principi d’igualtat i la tutela contra la discriminació. Polítiques públiques per a la igualtat. El principi d’igualtat en l’ocupació pública.|ebep igualdad prl
+19|L’organització municipal de l’Ajuntament de Tavernes de la Valldigna. L’organigrama dels seus òrgans unipersonals i col·legiats. Protecció de dades i accés a la informació i transparència a l’Ajuntament de Tavernes: el Reglament Europeu de Protecció de Dades i la Llei Orgànica 3/2018, de 5 de desembre, de protecció de dades: àmbit d’aplicació, conceptes, principis, drets dels afectats, mesures de seguretat i règim sancionador; La Llei 19/2013, de 9 de desembre, de transparència, accés a la informació pública i bon govern.|sancionadora org-municipal transparencia datos
+20|Ordenances i reglaments de l’Ajuntament de Tavernes de la Valldigna. Especial referencia als següents: - Reglament orgànic municipal - Reglament de participació ciutadana - Reglament d’actuació preferencial del valencià - Ordenança municipal de transparència, accés a la informació pública i reutilització - Ordenança reguladora de l’administració electrònica.|organos-locales transparencia admin-electronica

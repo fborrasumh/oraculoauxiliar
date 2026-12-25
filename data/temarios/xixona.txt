@@ -9,4 +9,4 @@
 9|La Hacienda Local en la Constitución española. Clasificación de los Ingresos de la Hacienda Local. Ordenanzas Fiscales. El gasto público local: concepto y régimen legal. Fases de ejecución del gasto.|haciendas
 10|La Función pública Local: Clases de personal. Derechos, deberes e incompatibilidades.|ebep
 11|Competencias en materia de contratación en las Entidades Locales. Normas específicas de contratación pública en las Entidades Locales. Tipos de contratos: obras, concesión de obras, concesión de servicios, suministro y servicios. Contratos menores. Perfil del contratante.|contratos
-12|Actividad administrativa de control de la legalidad urbanística: licencias. Actuaciones sujetas a licencia y declaración responsable. Procedimiento para otorgamiento de licencias. Plazo para el otorgamiento de licencias. Silencia administrativo.|bienes-servicios
+12|Actividad administrativa de control de la legalidad urbanística: licencias. Actuaciones sujetas a licencia y declaración responsable. Procedimiento para otorgamiento de licencias. Plazo para el otorgamiento de licencias. Silencia administrativo.|bienes-servicios urbanismo

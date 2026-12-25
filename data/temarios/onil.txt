@@ -17,7 +17,7 @@
 17|El registro electrónico general. Términos y plazos.|admin-electronica lpac-actos
 18|El procedimiento administrativo local. Registro de entrada y salida de documentos. Comunicaciones y notificaciones.|admin-electronica archivo lpac-actos
 19|El régimen local español. Principios constitucionales y regulación jurídica.|municipio
-20|La provincia en el régimen local: La diputación provincial, su organización y competencias.|org-municipal
+20|La provincia en el régimen local: La diputación provincial, su organización y competencias.|org-municipal otras-entidades
 21|El municipio. El término municipal. La población y el empadronamiento.|municipio
 22|Organización municipal. Competencias.|org-municipal
 23|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificados de acuerdos.|organos-locales

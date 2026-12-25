@@ -24,4 +24,4 @@
 24|Aspectes generals de les subvencions: procediments de concessió i gestió de les subvencions. Reintegrament. Infraccions i sancions administratives en matèria de subvencions.|subvenciones
 25|Atenció al ciutadà: les funcions d'informació administrativa i d'atenció al ciutadà.|atencion
 26|Activitat administrativa i ofimàtica: Processadors de text i fulls de càlcul (nivell usuari): principals funcions i utilitats. Correu electrònic. Xarxa Internet. Pàgina web de l'Ajuntament de Dénia (informació i procediments relacionats amb la ciutadania).|word excel correo-internet
-27|Aspectes generals en matèria d’urbanisme i planejament. Conceptes tramitacions administratives.|
+27|Aspectes generals en matèria d’urbanisme i planejament. Conceptes tramitacions administratives.|urbanismo

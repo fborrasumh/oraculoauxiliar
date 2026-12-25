@@ -1,0 +1,21 @@
+1|La Constitució Espanyola de 1978. Estructura i contingut essencial. Els drets fonamentals. Aspectes relacionats amb les entitats locals.|ce-derechos
+2|L'organització territorial de l'Estat. Els Estatuts d'Autonomia. L'organització de les Comunitats Autònomes.|ce-territorial
+3|L'Estatut d'Autonomia de la Comunitat Valenciana: Estructura i Contingut.|eacv
+4|Les fonts del dret local. La Carta Europea d'Autonomia Local. Normativa bàsica estatal i autonòmica.|fuentes
+5|La potestat normativa de les entitats locals: Reglaments i ordenances. Procediment d'elaboració. El reglament orgànic. Els bàndols.|organos-locales
+6|El municipi: concepte i elements. El terme municipal: el problema de la planta municipal. La població municipal.|municipio
+7|L'organització municipal. Òrgans necessaris: Alcaldia, tinència d'Alcaldia, Ple i Junta de Govern Local. Òrgans complementaris: comissions informatives i altres òrgans. La participació veïnal en la gestió municipal.|org-municipal
+8|Les competències municipals: sistema de determinació. Competències pròpies, delegades i competències diferents de les pròpies. Les competències i els serveis mínims.|org-municipal
+9|La Llei 39/2015, d'1 d'octubre, el Procediment Administratiu Comú de les Administracions Públiques: Disposicions generals.|lpac-procedimiento
+10|Normes generals d’actuació de les Administracions Públiques: drets de les persones en les seues relacions amb les administracions públiques. Deures i obligacions en les relacions electròniques amb l’Administració.|lpac-interesados admin-electronica
+11|L'assistència en l'ús de mitjans electrònics a les persones interessades. Regulació i funcionament del registre electrònic. El dret d'accés a la informació pública. La protecció de les dades de caràcter personal: disposicions generals i principis de la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals.|lpac-interesados transparencia datos admin-electronica
+12|L'acte administratiu: Concepte, classes, notificació i publicació. L'obligació de resoldre de l'Administració. Efectes.|lpac-actos
+13|Les disposicions sobre el procediment administratiu comú. Garanties del procediment. Iniciació del procediment. Ordenació i Instrucció del procediment. Finalització del procediment.|lpac-procedimiento
+14|La Funció Pública Local: concepte i classes de personal empleat públic. Sistemes de selecció del personal funcionari o laboral. Adquisició i pèrdua de la condició de personal empleat públic.|ebep
+15|Drets del personal empleat públic. Situacions administratives. Infraccions i sancions disciplinàries.|ebep
+16|L'Administració Local i l'urbanisme. Competències municipals en matèria d'urbanisme. Instruments de Planejament: classes de plans. Pla General d'Ordenació Urbana, Plans Parcials i Plans Especials.|org-municipal urbanismo
+17|Contractes del sector públic: contractes administratius i privats. Òrgan de contractació. Procediments i diferents modalitats de contractes de les Administracions Públiques.|contratos
+18|Els pressupostos locals: concepte, principis i estructura. Elaboració del pressupost. Els tributs locals. Principis. La potestat reglamentària de les Entitats Locals en matèria tributària.|organos-locales haciendas
+19|Tractament i processadors de textos. Elaboració de documents i fulls de càlcul.|word excel
+20|Llei 31/1995 de 8 de novembre de Prevenció de Riscos Laborals: Dret a la protecció enfront dels riscos laborals. Principis de l'acció preventiva. Formació, Informació, consulta, participació i vigilància de la salut dels treballadors.|prl
+21|El principi d'igualtat en l'Administració local: principis i normativa de referència. Igualtat de tracte i d'oportunitats de les persones LGTBI en l'àmbit laboral.|igualdad

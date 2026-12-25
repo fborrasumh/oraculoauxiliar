@@ -1,0 +1,25 @@
+1|La Constitució Espanyola de 1978. Principis generals. Drets i Deures fonamentals dels espanyols. Les Corts Generals. El Govern i l' Administració.|ce-derechos ce-cortes ce-gobierno eacv
+2|Llei Orgànica 5/1982, d'1 de juliol, d'Estatut d'Autonomia de la Comunitat Valenciana, modificada per la Llei Orgànica 1/2006, de 10 d'abril: Títol I, Títol III: Capítols I, II, III i IV.|eacv
+3|Llei 7/1985, Reguladora de Bases del Règim Local: Títol I i Títol II.|municipio
+4|Llei 7/1985, Reguladora de Bases del Règim Local: Títol V Disposicions comunes a les Entitats Locals. Capítols I i III.|municipio
+5|Llei 39/2015, del Procediment Administratiu Comú de les Administracions Públiques: Títol I i Títol II.|lpac-procedimiento
+6|Llei 39/2015, del Procediment Administratiu Comú de les Administracions Públiques: Títol III.|lpac-procedimiento
+7|Llei 39/2015, del Procediment Administratiu Comú de les Administracions Públiques: Títol IV.|lpac-procedimiento
+8|Llei 39/2015, del Procediment Administratiu Comú de les Administracions Públiques: Títol V.|lpac-procedimiento
+9|Llei 40/2015, de Règim Jurídic del Sector Públic: Títol Preliminar, Capítol I: Disposicions generals; Capítol II: Dels òrgans de les Administracions Públiques.|lrjsp
+10|Llei 40/2015, de Règim Jurídic del Sector Públic: Títol Preliminar, Capítol III: Codi Validació: 79XDK932R4CNP4PA9WN4CH6QD Principis de la potestat sancionadora; Capítol IV: De la responsabilitat patrimonial de les Administracions Públiques.|sancionadora
+11|Llei 4/2021, de la Funció Pública Valenciana: Títol III, Capítol I: Concepte i classes de personal empleat públic; Títol VI: drets, deures i incompatibilitats del personal empleat públic.|ebep funcion-publica-cv
+12|Llei 4/2021, de la Funció Pública Valenciana: Títol IX: Situacions administratives del personal funcionari de carrera; Títol X: Règim disciplinari.|ebep funcion-publica-cv
+13|Reial Decret Legislatiu 5/2015 -Text Refós de l'Estatut de l'Empleat Públic: Títol III Drets i Deures. Títol VII Règim Disciplinari.|ebep
+14|Reial decret Legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el text refós de les disposicions legals vigents en matèria de règim local: Títol VII: Personal al servei de les entitats locals, Capítol I: Disposicions generals.|ebep
+15|Llei 9/2017, de Contractes del Sector Públic: Títol Preliminar, Capítol I: Objecte i àmbit d'aplicació de la Llei; Capítol II: Contractes del sector públic; Llibre I, Títol I, Capítol I: Racionalitat i consistència de la contractació del sector públic; Capítol II: Llibertat de pactes i contingut mínim del contracte; Capítol III: Perfecció i forma del contracte; Capítol IV: Règim d' invalidesa; Capítol V: Del recurs especial.|contratos
+16|Llei 9/2017, de Contractes del Sector Públic: Llibre II, Títol I, Capítol I, Secció I: De la preparació dels contractes de les Administracions Públiques; i Secció II, Reordenació 1: Normes generals, Reordenació II: Procediment obert, Reordenació III: Procediment restringit, Reordenació IV: Procediments amb negociació.|contratos
+17|Reial decret legislatiu 2/2004, pel qual s'aprova el text refós de la Llei Reguladora de les Hisendes Locals: Títol I, Capítol I: Enumeració; Capítol II: Ingressos de dret privat, Capítol III: Tributs, Capítol VI: preus públics.|haciendas
+18|Llei Orgànica 3/2018, de Protecció de Dades Personals i garantia dels drets digitals: Títol I: Disposicions Generals, Títol II: Principis de Protecció de Dades; Títol III: Drets de les Persones.|datos
+19|Llei 19/2013, de transparència, accés a la informació pública i bon govern: Títol I: Transparència de l'activitat pública.|transparencia
+20|Llei Orgànica 3/2007, per a la igualtat efectiva de dones i homes: Títol Preliminar: Objecte i àmbit de la Llei, Títol I: El principi d'igualtat i la tutela contra la discriminació.|igualdad
+21|Llei Orgànica 3/2007, per a la igualtat efectiva de dones i homes: Títol V, Capítol III: Mesures d'Igualtat en l'ocupació per a l'Administració General de l'Estat i per als organismes públics vinculats o dependents d'ella. Codi Validació: 79XDK932R4CNP4PA9WN4CH6QD.|igualdad
+22|Llei 31/1995, de prevenció de riscos laborals: Capítol III.|prl
+23|Llei 53/1984, de les incompatibilitats dels empleats públics. Capítol V.|ebep
+24|Llei 38/2003, de 17 novembre, General de subvencions: Títol Preliminar i Títol I.|subvenciones
+25|R.D. Leg. 2/2004, text refós de la Llei Reguladora de les Hisendes Locals. El Pressupost de les Entitats Locals. Concepte i principis. Elaboració i aprovació. L' estructura pressupostària. Els crèdits del pressupost despeses: delimitació, situació i nivells de vinculació jurídica. Les modificacions de crèdit: classes, concepte, finançament i tramitació Liquidació.|haciendas

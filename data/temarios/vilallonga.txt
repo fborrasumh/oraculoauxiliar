@@ -1,0 +1,21 @@
+1|La Constitución española de 1978. Estructura, contenido y principios básicos. Reforma de la Constitución.|ce-derechos ce-corona
+2|Organización Política del Estado Español. Clase y forma de Estado. Organización territorial del Estado. La Corona: funciones constitucionales del rey. Sucesión y Regencia. El Refrendo.|ce-corona ce-territorial
+3|Derechos y deberes Fundamentales de la Persona en la Constitución: su defensa y garantía. El Tribunal Constitucional y el Defensor del Pueblo. La suspensión de los derechos y libertades.|ce-derechos ce-corona
+4|El régimen local español, principios constitucionales y regulación jurídica.|municipio
+5|El municipio. Concepto y elementos. El término municipal. La población y el empadronamiento.|municipio
+6|Organización municipal: órganos del Ayuntamiento. Las competencias municipales. La competencia de los órganos municipales.|org-municipal
+7|Las Haciendas Locales. Clasificación de los ingresos. Ordenanzas fiscales. Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto refundido de la Ley Reguladora de las Haciendas Locales. Impuestos. Tasas Contribuciones Especiales y Precios Públicos.|haciendas
+8|Los presupuestos locales: concepto, principio y estructura. Elaboración y aprobación del presupuesto. Fases de ejecución del Presupuesto. Su liquidación.|haciendas
+9|El régimen del gasto público local, la ejecución del presupuesto. Orden de prelación del gasto. Expedientes de modificación de créditos. Los tipos de documentos contables. Fases de ejecución del gasto.|haciendas archivo
+10|Ordenanzas y Reglamentos de las entidades locales. Clases. Procedimiento de elaboración y aprobación. Los Bandos.|organos-locales
+11|El personal al servicio de la Administración Local. El ingreso en la función Pública. La carrera administrativa y la provisión y remoción de puestos de trabajo. Adquisición y pérdida de la condición de funcionario.|ebep
+12|Derechos y deberes de los funcionarios locales. Régimen disciplinario. Sistema retributivo. Régimen de Incompatibilidades. Situaciones administrativas. Vacaciones, permisos y licencias.|ebep haciendas
+13|Principios de actuación de la Administración Pública, eficacia, jerarquía, descentralización, desconcentración, coordinación, buena fe y confianza legítima.|lrjsp
+14|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. Disposiciones generales, los interesados en el procedimiento. Los actos administrativos. Derechos de los ciudadanos en sus relaciones con las Administraciones Públicas.|lpac-interesados lpac-actos lpac-procedimiento
+15|Fases del Procedimiento Administrativo Común de las Administraciones Públicas: Iniciación, Ordenación, Instrucción, Finalización y Ejecución del Procedimiento. Los recursos Administrativos. Concepto y clases.|lpac-procedimiento lpac-recursos
+16|Administración electrónica y servicios al ciudadano. La notificación. Práctica dela notificaciones a través de medios electrónicos. Notificación infructuosa. Publicación.|lpac-actos admin-electronica atencion
+17|El Estatuto de Autonomía de la Comunidad Valenciana. La Generalitat Valenciana. Las Cortes. El Gobierno o Consell. Las Competencias. Administración de Justicia.|eacv municipio
+18|Discriminación por razón de género, especial referencia a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. El principio de igualdad y la tutela contra la discriminación.|igualdad
+19|La transparencia en las Administraciones pública. Publicidad activa derecho a la información pública.|transparencia
+20|Nociones generales sobre prevención de riesgos laborales en las Administraciones Públicas. Normativa de aplicación.|prl
+21|Contratación Administrativa. Los contratos Administrativos, su regulación, Contratos del Sector Público. Calificación de los contratos. Contratos sujetos a regulación armonizada. Régimen Jurídico aplicables a los contratos del sector público. Contratos Privados. Negocios excluidos.|contratos

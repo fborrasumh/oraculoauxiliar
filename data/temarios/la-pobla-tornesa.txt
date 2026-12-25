@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Principios generales. Derechos y deberes fundamentales. El Tribunal Constitucional. La reforma de la Constitución.|ce-derechos ce-corona
+2|La organización territorial del Estado: las comunidades autónomas. Los estatutos de autonomía. Especial referencial al Estatuto de Autonomía de la Comunitat Valenciana.|ce-territorial eacv
+3|La provincia y el municipio. Organización y competencias.|municipio org-municipal otras-entidades
+4|El procedimiento administrativo. Principios generales. La Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las administraciones públicas.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+5|La relación jurídico-administrativa. Concepto. Sujetos: la Administración y el/la ciudadano/a. Capacidad de obrar, representación y concepto de interesado. Derechos ciudadanos. Derechos del interesado en el procedimiento administrativo.|lpac-interesados lpac-procedimiento
+6|El acto administrativo: concepto, clases y elementos. Motivación y notificación. Eficacia y validez de los actos administrativos. Revisión de los actos administrativos: de oficio y en vía de recurso administrativo.|lpac-actos lpac-recursos
+7|Fases del procedimiento administrativo general: iniciación, ordenación, instrucción. Cómputo de términos y plazos. La prescripción y la caducidad.|lpac-actos lpac-procedimiento
+8|Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa. La terminación convencional. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.|lpac-procedimiento lpac-actos
+9|Los recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos. Clases de recursos. Revisión de oficio.|lpac-recursos
+10|La potestad sancionadora de la Administración. Principios informadores. El procedimiento sancionador.|sancionadora
+11|La responsabilidad patrimonial de las Administraciones Públicas. La responsabilidad de las autoridades y personal al servicio de las Administraciones Públicas.|sancionadora ebep
+12|El municipio. El término municipal y su población. El empadronamiento. Consideración especial del vecino. Competencias municipales. Los órganos municipales: atribuciones de los distintos órganos.|municipio org-municipal
+13|Ordenanzas y reglamentos de las entidades locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+14|Intervención de los Entes Locales en la actividad privada. Las licencias: naturaleza jurídica y procedimiento de otorgamiento.|bienes-servicios
+15|Las Haciendas Locales. Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales. Los recursos de los municipios: impuestos, tasas y contribuciones especiales. Los precios públicos.|haciendas
+16|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Requisitos de constitución. Votaciones. Actas y certificados de acuerdos.|organos-locales
+17|Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.|bienes-servicios
+18|La contratación administrativa en la esfera local. Clases de contratos. La selección del contratista. Ejecución, modificación y suspensión de los contratos. Invalidez de los contratos. Extinción de los contratos.|contratos
+19|El personal al servicio de las Entidades Locales: concepto y clases. Derechos, deberes e incompatibilidades. Situaciones administrativas.|ebep
+20|Los Presupuestos de las Entidades Locales. Principios, integración y documentos de que constan. Proceso de aprobación del Presupuesto Local. Principios generales de ejecución del Presupuesto. Modificaciones presupuestarias: los créditos extraordinarios y los suplementos de crédito, las transferencias de créditos y otras figuras. Liquidación del Presupuesto.|haciendas

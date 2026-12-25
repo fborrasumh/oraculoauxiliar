@@ -1,0 +1,30 @@
+1|La Constitución Española de 1978. Principios generales. Derechos y Deberes fundamentales de los españoles. Las Cortes Generales. El Gobierno y la Administración.|ce-derechos ce-cortes ce-gobierno
+2|Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana, modificada por la Ley Orgánica 1/2006, de 10 de abril: Título I, Título III: Capítulos I, II, III y IV.|eacv
+3|Ley 7/1985, Reguladora de Bases del Régimen Local: Título I y Título II.|municipio
+4|Ley 7/1985, Reguladora de Bases del Régimen Local: Título V Disposiciones comunes a las Entidades Locales. Capítulos I y III.|municipio
+5|Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas: Título I y Título II.|lpac-procedimiento
+6|Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas: Título III.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+7|Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas: Título IV.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+8|Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas: Título V.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+9|Ley 40/2015, de Régimen Jurídico del Sector Público: Título Preliminar, Capítulo I: Disposiciones generales; Capítulo II: De los órganos de las Administraciones Públicas.|lrjsp
+10|Ley 40/2015, de Régimen Jurídico del Sector Público: Título Preliminar, Capítulo III: Principios de la potestad sancionadora; Capítulo IV: De la responsabilidad patrimonial de las Administraciones Públicas.|sancionadora
+11|Ley 4/2021, de la Función Pública Valenciana: Título III, Capítulo I: Concepto y clases de personal empleado público; Titulo VI: derechos, deberes e incompatibilidades del personal empleado público.|ebep funcion-publica-cv
+12|Ley 4/2021, de la Función Pública Valenciana: Título IX: Situaciones administrativas del personal funcionario de carrera; Titulo X: Régimen disciplinario.|ebep funcion-publica-cv
+13|Real Decreto Legislativo 5/2015 -Texto Refundido del Estatuto del Empleado Público: Título III Derechos y Deberes. Título VII Régimen Disciplinario.|ebep
+14|Real decreto Legislativo 781/1986, de 18 de abril, por el que se aprueba el texto refundido de las disposiciones legales vigentes en materia de régimen local: Título VII: Personal al servicio de las entidades locales, Capítulo I: Disposiciones generales.|ebep
+15|Ley 9/2017, de Contratos del Sector Público: Título Preliminar, Capítulo I: Objeto y ámbito de aplicación de la Ley; Capítulo II: Contratos del sector público; Libro I, Título I, Capítulo I: Racionalidad y consistencia de la contratación del sector público; Capítulo II: Libertad de pactos y contenido mínimo del contrato; Capítulo III: Perfección y forma del contrato; Capítulo IV: Régimen de invalidez; Capítulo V: Del recurso especial.|contratos
+16|Ley 9/2017, de Contratos del Sector Público: Libro II, Título I, Capítulo I, Sección I: De la preparación de los contratos de las Administraciones Públicas; y Sección II, Subsección 1: Normas generales, Subsección II: Procedimiento abierto, Subsección III: Procedimiento restringido, Subsección IV: Procedimientos con negociación.|contratos
+17|Real decreto legislativo 2/2004, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales: Título I, Capítulo I: Enumeración; Capítulo II: Ingresos de derecho privado, Capítulo III: Tributos, Capítulo VI: precios públicos.|haciendas
+18|Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales: Título I: Disposiciones Generales, Título II: Principios de Protección de Datos; Título III: Derechos de las Personas.|datos
+19|Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno: Título I: Transparencia de la actividad pública.|transparencia
+20|Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres: Título Preliminar: Objeto y ámbito de la Ley, Título I: El principio de igualdad y la tutela contra la discriminación.|igualdad
+21|Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres: Título V, Capítulo III: Medidas de Igualdad en el empleo para la Administración General del Estado y para los organismos públicos vinculados o dependientes de ella.|igualdad
+22|Ley 31/1995, de prevención de riesgos laborales: Capítulo III.|prl
+23|Ley 53/1984, de las incompatibilidades de los empleados públicos. Capítulo V.|ebep
+24|Ley 38/2003, de 17 noviembre, General de subvenciones: Título Preliminar y Título I.|subvenciones
+25|R.D. Leg. 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales. El Presupuesto de las Entidades Locales. Concepto y principios. Elaboración y aprobación. La estructura presupuestaria. Los créditos del presupuesto gastos: delimitación, situación y niveles de vinculación jurídica.|haciendas
+26|R.D. Leg. 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales. El Presupuesto de las Entidades Locales II. Ejecución presupuestaria. Las modificaciones de crédito: clases, concepto, financiación y tramitación Liquidación.|haciendas
+27|R.D. Leg. 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales. Impuesto sobre bienes inmuebles.|haciendas
+28|R.D. Leg. 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales. Impuesto sobre actividades económicas (IAE) e Impuesto de vehículos de tracción mecànica.|haciendas
+29|R.D. Leg. 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales. Impuesto de construcciones, instalaciones y obras (ICIO) e Impuesto de incremento de valor de terrenos de naturaleza urbana.|haciendas
+30|Programa informático de Excel: creación de hojas de cálculo, introducción de datos, uso de fórmulas (suma, resta, multiplicación, división redondear, reemplazar, suma, promedio, contar, sumar si.), formatos de celdas, filtros.|excel

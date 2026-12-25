@@ -13,7 +13,7 @@
 13|El municipio La organización municipal. Órganos necesarios: alcalde, tenientes de alcalde, pleno y junta de gobierno local. Órganos complementarios: Comisiones Informativas y otros órganos. Régimen de sesiones y acuerdos de los órganos de gobierno local.|org-municipal organos-locales
 14|Las competencias municipales: sistema de determinación. Competencias propias, delegadas y competencias distintas a las propias. Los servicios mínimos.|org-municipal
 15|El presupuesto general de las entidades locales: concepto, contenido y estructura. La elaboración y aprobación del presupuesto general. La ejecución del presupuesto de gastos y de ingresos: sus fases.|haciendas
-16|El control interno en el Sector Público Local. Función interventora sobre gastos y pagos: fases, regímenes, reparos, discrepancias y omisión. Función interventora sobre los derechos e ingresos.|haciendas
+16|El control interno en el Sector Público Local. Función interventora sobre gastos y pagos: fases, regímenes, reparos, discrepancias y omisión. Función interventora sobre los derechos e ingresos.|haciendas control-tesoreria
 17|La potestad reglamentaria de las entidades locales: reglamentos y ordenanzas. Procedimiento de elaboración. El reglamento orgánico. Los bandos.|fuentes organos-locales
 18|Procesadores de texto: Word. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.|word
 19|Hojas de cálculo: Excel. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.|excel

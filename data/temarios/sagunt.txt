@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978: Estructura y contenido. Principios generales y derechos fundamentales.|ce-derechos
+2|El municipio, territorio y población.|municipio
+3|Organización Municipal. Órganos necesarios y órganos complementarios.|org-municipal
+4|Competencias Municipales.|org-municipal
+5|El Reglamento interno transversalidad de género Ayuntamiento de Sagunto (BOP Valencia núm. 61 de 31-III-2015).|igualdad
+6|Reglamento de usos lingüísticos del Ayuntamiento de Sagunto (BOP Valencia de 26-III-2004).|
+7|El procedimiento administrativo. Principios y ámbito de aplicación. El interesado: concepto, capacidad de obrar y representación.|lpac-interesados lpac-procedimiento
+8|El acto administrativo: Concepto, clases y elementos. La forma y la motivación. La notificación: contenido, plazo y práctica en papel y a través de medios electrónicos. La notificación infructuosa. La publicación.|lpac-actos
+9|La invalidez del acto administrativo. Supuestos de nulidad de pleno derecho y anulabilidad. El principio de conservación del acto administrativo.|lpac-actos
+10|La ejecutividad de los actos administrativos: el principio de autotutela ejecutiva. La ejecución forzosa de los actos administrativos: sus medios y principios de utilización. La coacción administrativa directa. La vía de hecho.|lpac-actos
+11|Disposiciones generales sobre el procedimiento administrativo. La iniciación del procedimiento: clases, subsanación y mejora de solicitudes.|lpac-procedimiento
+12|Términos y plazos: cómputo, ampliación y tramitación de urgencia.|lpac-actos
+13|La instrucción del Procedimiento: fases. La intervención de los interesados. La Ordenación y tramitación del Procedimiento.|lpac-procedimiento
+14|Terminación del procedimiento. La obligación de resolver. El incumplimiento de los plazos para resolver y sus efectos. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.|lpac-actos lpac-procedimiento municipio
+15|Recursos administrativos: principios generales.|lpac-recursos
+16|Los recursos de las Haciendas locales. La imposición y ordenación de tributos y el establecimiento de recursos no tributarios.|haciendas
+17|El Presupuesto General de las Entidades locales. Estructura presupuestaria. Elaboración y aprobación: especial referencia a las Bases de ejecución del Presupuesto. La prórroga del Presupuesto. Las modificaciones de crédito.|haciendas
+18|La potestad reglamentaria de las entidades locales: Reglamentos y Ordenanzas. Procedimiento de elaboración. El Reglamento orgánico. Los Bandos.|fuentes organos-locales
+19|Régimen jurídico de los contratos de las Administraciones públicas: administrativos típicos, especiales y privados.|contratos
+20|Organización de la función pública local. Derechos y deberes de los empleados públicos.|ebep

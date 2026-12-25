@@ -1,0 +1,10 @@
+1|El municipio. Concepto y elementos. La organización municipal. Los órganos básicos: el Alcalde, Tenientes de Alcalde, el Pleno y la Junta de Gobierno Local. Los órganos complementarios. ( Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local).|municipio org-municipal
+2|El procedimiento administrativo. Los interesados. Fases del procedimiento administrativo común: iniciación, ordenación, instrucción, finalización y ejecución. (Ley 39/2015, de 1 de octubre, del procedimiento Administrativo Común)|lpac-interesados lpac-procedimiento
+3|Los actos administrativos. Clases y requisitos. La revisión de los actos en vía administrativa. La revisión de oficio. Recursos administrativos. (Ley 39/2015, de 1 de octubre, del procedimiento Administrativo Común)|lpac-actos lpac-procedimiento lpac-recursos
+4|La Administración electrónica. El documento y el expediente electrónico. La firma electrónica. (Ley 39/2015, y Ley 40/2015 de 1 de octubre, de Régimen Jurídico del Sector Público y Normas sobre interoperabilidad).|lpac-procedimiento lrjsp admin-electronica archivo
+5|Los servicios de información administrativa. Información general y particular al ciudadano. Reclamaciones, quejas y peticiones. La asistencia al ciudadano en el uso de la administración electrónica. (Ley 39/2015, de 1 de octubre, del procedimiento Administrativo Común)|lpac-procedimiento admin-electronica atencion
+6|La Ley 38/2003, de 17 de noviembre, General de Subvenciones. Aplicación en el ámbito de la administración local.|subvenciones
+7|El contrato menor. Las bases de ejecución del presupuesto.|contratos haciendas
+8|Derechos y deberes de los funcionarios locales.(Texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre)|ebep
+9|La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Principios generales.|igualdad
+10|La Ley de Prevención de Riesgos Laborales: Objeto y ámbito de aplicación. Nociones básicas de seguridad e higiene en el trabajo.|prl

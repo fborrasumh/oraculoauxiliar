@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978: Título preliminar; Título I: Capítulos I, II, IV y V. Título III. Título IV. Título V. Título VIII. Título IX y Título X.|ce-derechos
+2|La Ley Orgánica 5/1982, de 1 de julio, de Estatuto de Autonomía de la Comunidad Valenciana, modificada por la Ley Orgánica 1/2006, de 10 de abril: Título I, Título III: Capítulos I, II, III y IV.|eacv
+3|La Ley 7/1985, de 2 de abril, Reguladora de Bases del Régimen Local: Título I y Título II: Capítulos I y II. Título II: Capítulos III y IV; y Título V: Capítulos I y III.|municipio
+4|Ley 8/2010, de 23 de junio, de régimen local de la Comunitat Valenciana. Título I. Título VIII, Capítulos I a III.|org-municipal
+5|Decreto Legislativo 1/2021, de 18 de junio, del Consell de aprobación del texto refundido de la Ley de ordenación del territorio, urbanismo y paisaje. Libro I. Título Preliminar. Título I y Título II, Capítulos I y III; Libro III, Capítulo I, Sección I.|urbanismo
+6|Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales. Capítulo I. Capítulo II. Capítulo III y Capítulo VII.|prl
+7|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Título preliminar y Título I.|lpac-procedimiento
+8|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Título II y Título III.|lpac-procedimiento
+9|Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Título IV.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+10|Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Título V y Título VI.|lpac-procedimiento
+11|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público: Título preliminar: Capítulos I, II: Sección 1ª, 2ª, 4ª y 3ª: subsección 1ª; Capítulo III y IV.|lrjsp
+12|El Real Decreto 1372/1986, de 13 de junio, por el que se aprueba el Reglamento de Bienes de las Entidades Locales: Título I: Capítulos I y II.|bienes-servicios
+13|El Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto del Empleado Público: Título II; Título III: Capítulos I, II y VI; y Título IV: Capítulo II.|ebep
+14|La Ley 4/2021, de 16 de abril, de la Función Pública Valenciana: Título III: Capítulo I; Título V: Capítulo II; Título VI: Capítulos I y II. Título IX.|ebep funcion-publica-cv
+15|Entorno Windows. Programas Word y Excel nivel básico. Word: creación, edición y formato de documentos, como escritura, inserción de imágenes, uso de estilos y márgenes, uso de plantillas, tablas simples, encabezados y pies de página. Excel: creación de hojas de cálculo, introducción de datos, uso de fórmulas básicas (suma, resta, multiplicación, división), y formatos de celdas.|windows word excel
+16|La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título preliminar; Título I y Título II: Capítulo I.|igualdad
+17|El Real Decreto Legislativo 2/2004, de 5 de marzo, por el cual se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales: Recursos de los municipios: concepto de tasas, contribuciones especiales, impuestos y precios públicos. Tipos de Impuestos.|haciendas
+18|El Real Decreto Legislativo 2/2004, de 5 de marzo, por el cual se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales: Título VI: Capítulo I.|haciendas
+19|La Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público: Título preliminar: Capítulo I: Sección 1ª; Capítulo II; Libro Primero: Título I: Capítulo III. Tipos de contratos y procedimientos de adjudicación.|contratos
+20|La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno: Título Preliminar y Titulo I.|transparencia

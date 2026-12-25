@@ -1,0 +1,25 @@
+1|La Constitución Española de 1978. Principios Generales. Derechos y deberes fundamentales de los españoles. Su protección. El Defensor del Pueblo.|ce-derechos ce-corona
+2|La Corona. Las Cortes Generales. El Tribunal Constitucional.|ce-corona ce-cortes
+3|El Gobierno y la Administración. El Poder Judicial.|ce-gobierno ce-judicial
+4|La organización territorial del Estado: las comunidades autónomas. Os estatutos de autonomía. Especial referencial al estatuto de Autonomía de la Comunidad Valenciana.|ce-territorial eacv
+5|La provincia y el municipio. Organización y competencias. Organización y funcionamiento del Ayuntamiento de Manuel.|municipio org-municipal otras-entidades
+6|Fuentes de derecho. La Ley: sus clases. Otras fuentes del derecho público.|fuentes
+7|El procedimiento administrativo. Principios Generales. La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+8|Fases del procedimiento administrativo general: iniciación, ordenación, instrucción. Cómputo de términos y plazos. La prescripción y la caducidad.|lpac-actos lpac-procedimiento
+9|Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa. La terminación convencional. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.|lpac-procedimiento lpac-actos
+10|Los interesados/as: capacidad de obras y representación derechos de los ciudadanos en sus relaciones con las Administraciones Públicas. El administrado: concepto y clases.|lpac-interesados
+11|Teoría de la validez de los actos administrativos. Convalidación. Revisión de oficio.|lpac-actos lpac-recursos
+12|Los recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos. Clases de recursos.|lpac-recursos
+13|La organización administrativa. Principios. Competencia. Jerarquía y coordinación. Descentralización. Desconcentración. Delegación. Avocación. La Ley 40/2105, de 1 de octubre, del Régimen Jurídico del Sector Público.|lrjsp
+14|El Régimen Local español. Principios constitucionales. La provincia. Competencias de las provincias. Órganos de las provincias: atribuciones.|municipio otras-entidades
+15|El municipio. El término municipal y su población. El empadronamiento. Consideración especial del vecino. Información y participación ciudadana.|municipio
+16|Competencias municipales. Los órganos municipales: atribuciones de los distintos órganos.|org-municipal
+17|Ordenanzas y reglamentos de las entidades locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+18|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Requisitos de constitución. Votaciones. Actas y certificados de acuerdos.|organos-locales
+19|La función pública local. Concepto y clases de funcionarios. Funcionarios de carrera de la administración local. Grupos, escalas y atribuciones. Otro personal local: Régimen Jurídico. Derechos, deberes y situaciones administrativas de los funcionarios locales. Los Empleados Públicos: La Mesa de Negociación; la Plantilla; la RPT/Catálogo. Derechos y deberes del personal al servicio de la Administración Local. Criterios de actuación de las Administraciones Públicas en el empleo público conforme a la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.|ebep igualdad
+20|Los contratos del sector público. Régimen Jurídico y clases. Especial referencia a los contratos administrativos en la esfera local. Requisitos de los contratos. Selección del contratista. Garantías. Perfeccionamiento y formalización del contrato.|contratos
+21|Haciendas locales. Clasificación de los ingresos. Las ordenanzas fiscales.|haciendas
+22|Los presupuestos locales. Principios presupuestarios. Procedimiento de aprobación. Contenido. Régimen impugnatorio.|haciendas
+23|Las modificaciones de crédito: Clasificación y Contenido.|haciendas
+24|Concepto de documento. Formación del expediente. Registro de documentos. Registro general de entrada y salida de documentos. Concepto de archivo. Funciones del archivo. Clases de archivo. Especial consideración del archivo de gestión. Criterios de ordenación del archivo.|archivo
+25|La informática teoría y práctica: El tratamiento de textos; Archivo y agenda electrónica; La hoja de cálculo; los gráficos de oficina; el correo electrónico. Operaciones aritméticas manuales.|archivo informatica word excel correo-internet

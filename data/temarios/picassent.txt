@@ -1,0 +1,21 @@
+1|La Constitución Española de 1978.|ce-derechos ce-corona ce-cortes ce-gobierno ce-judicial ce-territorial
+2|Ley 39/2015: Los interesado en el procedimiento Administrativo. La actividad de las Administraciones Públicas.|lpac-interesados lpac-actos lpac-procedimiento
+3|Ley 39/2015: De los actos administrativos y la revisión de los actos administrativos.|lpac-actos lpac-recursos
+4|Ley 39/2015: De las disposiciones sobre el procedimiento administrativo común.|lpac-procedimiento
+5|Ley 39/2015: De la iniciativa legislativa y de la potestad para dictar reglamentos y otras disposiciones.|organos-locales
+6|Ley 7/1985: El municipio. Otras Entidades Locales.|municipio otras-entidades
+7|Ley 7/1985: Disposiciones comunes a las Entidades Locales.|organos-locales
+8|Ley 7/1985: Personal al servicio de las Entidades Locales.|ebep
+9|Real Decreto 2568/1986: Estatuto de los miembros de las Corporaciones locales.|organos-locales
+10|Real Decreto 2568/1986: Organización necesaria de los Municipios.|org-municipal
+11|Real Decreto 2568/1986: Funcionamiento de los Órganos necesarios de los Entes locales territoriales.|org-municipal
+12|Real Decreto 2568/1986: De la organización complementaria de los Entes Locales Territoriales. Estatuto del vecino.|municipio
+13|Informática. Procesador de texto y hoja de cálculo.|word excel
+14|Real Decreto Legislativo 5/2015: Personal al servicio de las Administraciones Públicas.|ebep
+15|Real Decreto Legislativo 5/2015: Derechos y deberes. Código de conducta de los empleados públicos. Adquisición y pérdida de la relación de servicio.|ebep
+16|Real Decreto Legislativo 5/2015: Situaciones administrativas. Régimen disciplinario.|ebep
+17|Ley orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.|igualdad
+18|Real Decreto Legislativo 2/2004: Recursos de los municipios. Enumeración. Desarrollo de los impuestos, tasas y precios públicos en el Ayuntamiento de Picassent.|haciendas
+19|Real Decreto Legislativo 2/2004: Recursos de los municipios. IBI, IVTM, ICIO, IAE y IIVTNU.|haciendas
+20|Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.|contratos
+21|La Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales.|prl

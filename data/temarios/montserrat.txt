@@ -1,0 +1,15 @@
+1|La Constitució Espanyola de 1978. Principis generals.|ce-derechos
+2|Drets i deures fonamentals dels espanyols.|ce-derechos
+3|La Corona i el poder legislatiu.|ce-corona ce-cortes
+4|El Govern i l'Administració de l'Estat.|ce-gobierno
+5|El poder judicial.|ce-judicial
+6|Organització territorial de l'Estat. Els estatuts d'autonomia: la seua significació.|ce-territorial
+7|Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques i Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic.|lpac-procedimiento lrjsp
+8|El règim local espanyol. Principis constitucionals i regulació jurídica.|municipio
+9|El municipi. El terme municipal. La població. L'empadronament.|municipio
+10|Organització municipal. Competències.|org-municipal
+11|Ordenances i reglaments de les entitats locals. Classes. Procediment d'elaboració i aprovació.|organos-locales
+12|La funció pública local i la seua organització. Drets i deures dels funcionaris públics locals. Dret de sindicació. Seguretat Social.|eacv ebep
+13|Els béns de les entitats locals.|bienes-servicios
+14|Els contractes administratius en l'esfera local. La selecció del contractista.|contratos
+15|Hisendes locals.|haciendas

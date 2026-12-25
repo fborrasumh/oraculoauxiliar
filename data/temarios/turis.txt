@@ -1,0 +1,20 @@
+1|la Constitución Española de 1978. Principios generales. Derechos y libertades fundamentales de los españoles. La organización territorial del Estado: Las Comunidades Autónomas. Los Estatutos de Autonomía. Especial referencia al Estatuto de Autonomía de la Comunidad Valenciana.|ce-derechos ce-territorial eacv
+2|La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. El administrado: concepto y clases. Capacidad de obrar. Legitimación: el interesado. Representación. Colaboración y participación de los ciudadanos en las funciones administrativas.|lpac-interesados lpac-procedimiento
+3|El procedimiento administrativo: Concepto, principios y fases. Terminación. Notificación. Publicación. Ejecución de los actos administrativos. El silencio administrativo.|lpac-actos lpac-procedimiento
+4|La teoría de la validez de los actos administrativos: nulidad y anulabilidad Convalidación. Revisión de oficio y rectificación de errores.|lpac-actos lpac-recursos
+5|Los recursos administrativos: clases. El recurso contencioso-administrativo.|lpac-recursos contencioso
+6|El expediente administrativo. Términos y plazos. Concepto de documento, registro y archivo. Criterios de ordenación del archivo. El Registro de Entrada y Salida de documentos. La ventanilla única.|admin-electronica archivo
+7|Régimen Local Español. Principios constitucionales. El municipio. El término municipal y su población. El Padrón municipal.|municipio
+8|La consideración especial de vecino. Información y participación ciudadana.|municipio
+9|Las competencias municipales: Sistema de determinación. Competencias propias, compartidas y competencias distintas de las propias. Los servicios mínimos obligatorios.|org-municipal
+10|La organización municipal: órganos necesarios y órganos potestativos para los municipios de régimen general.|org-municipal
+11|Régimen de funcionamiento de los órganos colegiados locales. Convocatoria y Orden del Día. Requisitos de constitución. Votaciones. Actas y certificados de acuerdos.|organos-locales
+12|Ordenanzas y Reglamentos de las entidades locales. Clases. Procedimiento de elaboración y aprobación.|organos-locales
+13|El personal al servicio de la Administración Local. Personal al servicio de la Administración Local. Clases de empleado público. Derechos y deberes.|ebep
+14|El acceso al empleo público. Oferta de Empleo Público. Procedimientos de selección. La carrera administrativa. Funciones del auxiliar de Administración General.|ebep
+15|La Ley Orgánica 3/2007, de 22 de marzo, par la igualdad efectiva de mujeres y hombres. El principio de igualdad y tutela contra la discriminación. Políticas públicas para la Ayuntamiento de Turís igualdad. El principio de igualdad en el empleo público.|igualdad
+16|Formas de acción administrativa. Policía. Fomento. Servicio Público. Formas de gestión de los servicios públicos. Referencia al ámbito local.|bienes-servicios
+17|Derechos de los ciudadanos. La calidad de los servicios de atención al ciudadano. La comunicación en la atención al ciudadano y situaciones en la atención al ciudadano.|atencion
+18|Prevención de riesgos laborales. Los servicios de prevención.|prl
+19|Los contratos administrativos en la esfera local. Concepto y clases de contratos. Elementos del contrato administrativo.|contratos
+20|Los recursos de las Haciendas Municipales. El presupuesto de los municipios: contenido, aprobación y ejecución.|haciendas

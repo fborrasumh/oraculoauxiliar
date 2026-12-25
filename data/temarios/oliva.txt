@@ -1,0 +1,10 @@
+1|El municipio. Organización municipal.|municipio org-municipal
+2|La Constitución Española de 1978. Estructura y principios generales.|ce-derechos
+3|Derechos del interesado en el procedimiento administrativo (Ley 39/2015 de 1 de octubre del PCA de las Administraciones Públicas)|lpac-interesados lpac-procedimiento
+4|Funcionamiento electrónico del sector público según la Ley 40/2015 de 1 de octubre de Régimen Jurídico del Sector Público.|admin-electronica
+5|La actividad de las Administraciones Públicas (Ley 39/2015 de 1 de octubre del PCA de las Administraciones Públicas).|lpac-actos lpac-procedimiento
+6|Capacidad de obrar y concepto de interesado (Ley 39/2015 de 1 de octubre del PCA de las Administraciones Públicas)|lpac-interesados
+7|Requisitos de los actos administrativos (Ley 39/2015 de 1 de octubre del PCA de las Administraciones Públicas)|lpac-actos
+8|Iniciación del procedimiento administrativo (Ley 39/2015 de 1 de octubre del PCA de las Administraciones Públicas)|lpac-procedimiento
+9|Derechos y deberes de los funcionarios públicos locales.|ebep
+10|Régimen de sesiones y acuerdos de los órganos de gobierno local. Actos, certificaciones, comunicaciones, notificaciones y publicación de los acuerdos.|organos-locales

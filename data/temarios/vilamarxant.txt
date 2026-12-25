@@ -1,0 +1,28 @@
+1|La Constitución Española: Principios generales y Derechos fundamentales.|ce-derechos
+2|Derechos y libertades fundamentales de los españoles. Su garantía y suspensión.|ce-derechos
+3|La Corona en la Constitución Española. Funciones constitucionales del Rey. La sucesión. La tutela. La Regencia: El refrendo.|ce-derechos ce-corona
+4|El Estatuto de Autonomía de la Comunidad Valenciana.|eacv
+5|La eficacia de los actos administrativos: el principio de autotutela declarativa. Condiciones.|lpac-actos
+6|La notificación: contenido, plazo y práctica. La notificación defectuosa. La publicación. La aprobación por otra Administración.|lpac-actos
+7|La demora y retroactividad de la eficacia. La ejecutividad de los actos administrativos.|lpac-actos
+8|La invalidez del acto administrativo. Supuestos de nulidad de pleno derecho y anulabilidad.|lpac-actos
+9|La revisión de actos y disposiciones por la propia Administración: supuestos.|lpac-recursos
+10|La acción de nulidad, procedimiento, límites. La declaración de lesividad.|lpac-actos lpac-recursos
+11|La revocación de actos. La rectificación de errores materiales o de hecho.|lpac-recursos
+12|La iniciación del procedimiento: clases, subsanación y mejora de solicitudes.|lpac-procedimiento
+13|Presentación de solicitudes, escritos y comunicaciones. Los registros administrativos.|admin-electronica archivo
+14|Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa: principios de congruencia y de no agravación de la situación inicial. La terminación convencional.|lpac-actos lpac-procedimiento
+15|La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.|lpac-actos
+16|Recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos.|lpac-recursos
+17|La organización municipal. Órganos necesarios: Alcalde, Tenientes de Alcalde, Pleno y Junta de Gobierno Local. Órganos complementarios: comisiones informativas y otros órganos.|municipio org-municipal
+18|Régimen de sesiones y acuerdos de los órganos de gobierno local. Actas, certificaciones, comunicaciones, notificaciones y publicación de los acuerdos.|organos-locales
+19|El registro de documentos. La utilización de medios telemáticos.|archivo
+20|El patrimonio de las entidades locales: bienes y derechos que lo conforman. Clases. Bienes de dominio público. Bienes patrimoniales.|bienes-servicios
+21|Los contratos del sector público: objeto y ámbito de la Ley de Contratos del Sector Público. Tipos de contratos del Sector Público.|contratos
+22|La población municipal. El Padrón de habitantes. El estatuto de los vecinos. Derechos de los extranjeros.|municipio
+23|La potestad sancionadora: concepto y significado. Principios del ejercicio de la potestad sancionadora. El procedimiento sancionador y sus garantías. Medidas sancionadoras administrativas. Especial referencia a la potestad sancionadora local.|sancionadora
+24|Recursos de las Haciendas Locales.|haciendas
+25|La potestad normativa de las Entidades Locales: Reglamentos Ordenanzas. Procedimiento de elaboración.|organos-locales
+26|Las competencias municipales: Sistema de determinación. Competencias propias y delegadas. Los servicios mínimos. La reserva de servicios.|org-municipal
+27|El acceso a la función pública. Principios reguladores. Requisitos.|ebep
+28|El presupuesto. Las Bases de Ejecución. La estructura presupuestaria. Vinculación de los créditos. Fases de la ejecución de los gastos y los ingresos.|haciendas
