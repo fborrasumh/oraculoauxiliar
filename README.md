@@ -7,6 +7,7 @@ Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxili
 ## Qué hace
 - **Plan**: cruza los temarios elegidos y ordena los temas por su peso en el examen y por lo que ya dominas.
 - **Temario**: el programa de cada oposición y el articulado vigente del BOE.
+- **Entiende el tema**: presentación con un caso, esquemas y trampas de examen, y vídeo con subtítulos. En los 43 temas (guiones en `data/explica/`). Los temas sin ley de referencia son de elaboración propia.
 - **Practicar**: preguntas con su artículo y repaso de fallos a los 1, 3, 7, 21 y 60 días.
 - **Simulacro**: número de preguntas, tiempo y penalización de cada convocatoria.
 - **Preguntas con IA**: opcional, con la clave del estudiante, que no sale de su navegador salvo hacia el proveedor elegido.
@@ -31,6 +32,13 @@ Las preguntas marcadas como «contrastadas» se redactaron con IA. El programa c
 2. Añade una línea a la tabla `BOP` de `scripts/define_temas.py`, con el boletín y el formato del examen.
    La clave es el nombre del municipio en minúsculas y sin tildes: la app lo asigna sola.
 3. Ejecuta los comandos de abajo. Si aparece un tema común desconocido, el script se detiene.
+
+## Cómo añadir la explicación de un tema
+1. Escribe el guion en `data/explica/<tema>.json`. Sirve de modelo `lpac-procedimiento.json`.
+2. Ejecuta `python3 build.py`: crea `presentaciones/<tema>.html` y comprueba que cada cita figura en el texto del BOE.
+3. Súbelo a `main`. El flujo «Explicaciones» fabrica el vídeo, y la web lo muestra al terminar.
+
+Ese flujo se activa además cada lunes. Si ha cambiado un artículo citado, pone un aviso en la presentación, retira el vídeo y abre una incidencia. **No reescribe los guiones**: los redacta una IA y no los ha revisado una persona experta.
 
 ## Regenerar y probar
 ```bash

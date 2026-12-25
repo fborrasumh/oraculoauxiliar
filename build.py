@@ -28,15 +28,19 @@ oficiales = [{'id': 'age-' + q['id'], 'temas': comunes(q), 'enunciado': q['enunc
 banco = dato('banco')
 propias = [{'id': q['id'], 'temas': [q['tema']], 'enunciado': q['enunciado'], 'opciones': q['opciones'], 'correcta': 1,
             'origen': {'tipo': 'ley', 'ley': q['ley'], 'art': q['art'], 'cita': q['cita']}} for q in banco['preguntas']]
-datos = {'temas': dato('temas'), 'leyes': dato('leyes'), 'temarios': temarios, 'municipios': dato('municipios'), 'conv': dato('convocatorias'), 'contrastado': banco['contrastado'],
+import sys
+sys.path.insert(0, str(R/'scripts'))
+from presentaciones import genera
+explica, _ = genera()
+datos = {'explica': {k: x['diapos'] for k, x in explica.items()}, 'temas': dato('temas'), 'leyes': dato('leyes'), 'temarios': temarios, 'municipios': dato('municipios'), 'conv': dato('convocatorias'), 'contrastado': banco['contrastado'],
          'preguntas': propias + oficiales, 'recuentosAge': [{'anio': q['anio'], 'bloque': q['bloque'], 'tema': q['tema'], 'reserva': q['reserva']} for q in banco_age]}
 js = "const APP='oraculoauxiliar';\nconst t=(s,...a)=>s.replace(/\\{(\\d)\\}/g,(_,i)=>a[i]??'');\n" + ''.join(lee('src/' + f) + '\n' for f in
      ['forja/00-utils.js', 'forja/10-persist.js', 'forja/20-providers.js', 'nucleo.js']) + 'const D=' + json.dumps(datos, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + lee('src/app.js')
 assert '</script' not in js
 csp = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; "
-       "connect-src 'self' https://api.openai.com https://generativelanguage.googleapis.com https://api.anthropic.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'")
+       "connect-src 'self' https://api.openai.com https://generativelanguage.googleapis.com https://api.anthropic.com; media-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'")
 html = lee('src/index.html')
 for k, v in {'CSP': csp, 'CSS': lee('src/forja/forja-base.css') + lee('src/app.css'), 'ICONOS': lee('src/forja/icons.svg'), 'JS': js}.items():
     html = html.replace('{{' + k + '}}', v, 1)
 (R/'index.html').write_text(html, encoding='utf-8')
-print(f'index.html: {len(html) // 1024} KB · {len(propias)} preguntas contrastadas con la ley · {len(oficiales)} oficiales del Estado')
+print(f'index.html: {len(html) // 1024} KB · {len(propias)} preguntas contrastadas con la ley · {len(oficiales)} oficiales del Estado · {len(explica)} temas con presentación')
