@@ -12,7 +12,8 @@ const srv = http.createServer((q, r) => { const f = path.join(R, decodeURICompon
   // selección: Estado, Generalitat, Crevillent y un municipio con temario orientativo
   await p.check('[data-op=age]'); await p.check('[data-op=gva]');
   await p.fill('#busca', 'crevi'); await p.check('#muns [data-op]'); await p.fill('#busca', 'elx'); assert.equal(await p.locator('#muns .oa-op').count(), 1, 'encuentra Elche por su nombre valenciano');
-  await p.check('#muns [data-op]'); await p.uncheck('#soloConv'); await p.fill('#busca', ''); assert.equal(await p.locator('#muns .oa-op').count(), 141);
+  await p.check('#muns [data-op]'); await p.uncheck('#soloConv'); await p.fill('#busca', ''); assert.equal(await p.locator('#muns .oa-op').count(), 542);
+  await p.selectOption('#prov', '12'); assert.equal(await p.locator('#muns .oa-op').count(), 135, 'filtra por provincia'); await p.selectOption('#prov', '');
   assert.match(await p.textContent('#pie'), /4 oposiciones/);
   await nav('Plan'); assert.match(await p.textContent('h1 + p'), /entran en tus 4 oposiciones/); await foto(p, '2-plan');
   await p.click('.oa-tema [data-tema=lpac-actos]'); await p.waitForSelector('#ley details'); await p.click('#ley summary >> nth=0'); await foto(p, '3-tema');
