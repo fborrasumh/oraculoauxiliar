@@ -12,12 +12,16 @@ const fechaLey = f => fecha(`${f.slice(0, 4)}-${f.slice(4, 6)}-${f.slice(6, 8)}`
 const urlLey = (ley, b) => `https://www.boe.es/buscar/act.php?id=${D.leyes[ley].boe}${b ? '#' + b : ''}`;
 
 /* ── catálogo de oposiciones ── */
+const PROVS = {'03': 'Alicante', '12': 'Castellón', '46': 'Valencia'};
+const BOPS = {   // boletín de cada provincia; solo el de Alicante tiene un enlace fijo por número
+  '03': b => `https://www.dip-alicante.es/bop2/pdftotal/${b.fecha.replace(/-/g, '/')}_${b.num}/bop.pdf`, '12': () => 'https://bop.dipcas.es/', '46': () => 'https://bop.dival.es/bop/'};
 const OPS = (() => {
   const o = [{id: 'age', nombre: 'Administración del Estado', nivel: 'Estatal', tem: 'age', conv: []}, {id: 'gva', nombre: 'Generalitat Valenciana', nivel: 'Autonómica', tem: 'gva', conv: []}];
-  for (const m of D.municipios) o.push({id: 'm' + m.id, nombre: m.nombre, nivel: 'Municipal', tem: D.temarios[norm(m.nombre)] ? norm(m.nombre) : 'local', conv: D.conv.anuncios.filter(a => a.mun === m.id)});
+  for (const m of D.municipios) o.push({id: 'm' + m.id, nombre: m.nombre, nivel: 'Municipal', prov: m.id.slice(0, 2), tem: D.temarios[norm(m.nombre)] ? norm(m.nombre) : 'local', conv: D.conv.anuncios.filter(a => a.mun === m.id)});
   const otros = {};
   for (const a of D.conv.anuncios.filter(x => !x.mun)) { const n = a.organismo.replace('Diputacion', 'Diputación').replace('/Alacant', ''); (otros[n] = otros[n] || []).push(a); }
-  for (const n in otros) o.push({id: 'o' + norm(n).replace(/ /g, '-'), nombre: n, nivel: 'Provincial', tem: D.temarios[norm(n)] ? norm(n) : 'local', conv: otros[n]});
+  for (const n in otros) o.push({id: 'o' + norm(n).replace(/ /g, '-'), nombre: n, nivel: 'Provincial', prov: otros[n][0].prov || '03', tem: D.temarios[norm(n)] ? norm(n) : 'local', conv: otros[n]});
+  for (const [k, x] of Object.entries(D.temarios)) if (x.entidad) o.push({id: 'o' + k.replace(/ /g, '-'), nombre: x.entidad, nivel: 'Provincial', prov: x.prov, tem: k, conv: []});
   return o;
 })();
 const OP = Object.fromEntries(OPS.map(o => [o.id, o]));
@@ -46,12 +50,12 @@ const sinSel = () => `<h1>Elige primero tus oposiciones</h1><p class="oa-lede">E
 function tarjetaOp(o) {
   const c = o.conv[0], ts = D.temarios[o.tem].temas, n = ts.filter(x => !x.num.startsWith('Ps.')).length;
   return `<label class="oa-op"><input type="checkbox" data-op="${o.id}"${S.ops.includes(o.id) ? ' checked' : ''}><span><b>${esc(o.nombre)}</b>${etiqueta(o)}
-  <small>${n} temas${n < ts.length ? ' y psicotécnicos' : ''}${c ? ` · Última convocatoria en el BOE: ${fecha(c.fecha)}` : o.nivel === 'Municipal' ? ' · Sin convocatoria localizada desde 2024' : ''}</small></span></label>`;
+  <small>${o.prov ? PROVS[o.prov] + ' · ' : ''}${n} temas${n < ts.length ? ' y psicotécnicos' : ''}${c ? ` · Última convocatoria en el BOE: ${fecha(c.fecha)}` : o.nivel === 'Municipal' ? ' · Sin convocatoria localizada desde 2024' : ''}</small></span></label>`;
 }
 function listaMun() {
-  const q = norm($('busca')?.value || ''), solo = $('soloConv') ? $('soloConv').checked : true;
-  const l = OPS.filter(o => o.nivel === 'Municipal' && (q ? norm(o.nombre).includes(q) : !solo || o.conv.length)).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
-  return l.length ? l.map(tarjetaOp).join('') : '<p class="oa-mini">Ningún municipio de Alicante coincide con esa búsqueda.</p>';
+  const q = norm($('busca')?.value || ''), solo = $('soloConv') ? $('soloConv').checked : true, pr = $('prov')?.value || '';
+  const l = OPS.filter(o => o.nivel === 'Municipal' && (!pr || o.prov === pr) && (q ? norm(o.nombre).includes(q) : !solo || o.conv.length)).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+  return l.length ? l.map(tarjetaOp).join('') : '<p class="oa-mini">Ningún municipio coincide con esa búsqueda.</p>';
 }
 const pieInicio = () => S.ops.length ? `<b>${S.ops.length === 1 ? '1 oposición elegida' : S.ops.length + ' oposiciones elegidas'}</b><button class="btn btn-primary" type="button" data-ir="plan">Ver mi plan</button>` : '<span class="oa-mini">Marca al menos una oposición para ver tu plan.</span>';
 
@@ -59,10 +63,10 @@ const VISTAS = {
   inicio: () => `<h1>Prepara varias oposiciones de auxiliar administrativo a la vez</h1>
     <p class="oa-lede">Marca las que te interesan. Los temarios se parecen mucho: aquí estudias cada tema una vez y ves para cuáles te sirve. ¿Vas en coche? <a href="podcast.html">Escucha los temas en el pódcast</a>.</p>
     <h2>Estado y Generalitat</h2><div class="oa-ops">${OPS.filter(o => o.tem === 'age' || o.tem === 'gva').map(tarjetaOp).join('')}</div>
-    <h2>Municipios de Alicante</h2>
-    <div class="oa-fila" style="margin-bottom:14px"><input class="oa-in" id="busca" type="search" placeholder="Busca entre los 141 municipios" aria-label="Buscar municipio"><label class="oa-fila"><input type="checkbox" id="soloConv" checked> Solo con convocatoria desde 2024</label></div>
+    <h2>Municipios de Alicante, Castellón y Valencia</h2>
+    <div class="oa-fila" style="margin-bottom:14px"><input class="oa-in" id="busca" type="search" placeholder="Busca entre los ${D.municipios.length} municipios" aria-label="Buscar municipio"><select class="oa-sel" id="prov" aria-label="Provincia"><option value="">Las tres provincias</option>${Object.entries(PROVS).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select><label class="oa-fila"><input type="checkbox" id="soloConv" checked> Solo con convocatoria desde 2024</label></div>
     <div class="oa-ops" id="muns"></div>
-    <h2>Diputación y otras entidades</h2><div class="oa-ops">${OPS.filter(o => o.nivel === 'Provincial').map(tarjetaOp).join('')}</div>
+    <h2>Diputaciones y otras entidades</h2><div class="oa-ops">${OPS.filter(o => o.nivel === 'Provincial').map(tarjetaOp).join('')}</div>
     <div class="oa-pie" id="pie">${pieInicio()}</div>`,
 
   plan: () => {
@@ -121,15 +125,15 @@ const VISTAS = {
     <p class="oa-mini">Preguntas distintas respondidas: ${Object.keys(S.hist).length}. Simulacros: ${S.examenes.length}. Preguntas generadas: ${S.gen.length}. La copia no incluye tu clave de IA.</p>`,
 
   metodo: () => `<h1>Cómo se hace y qué no garantiza</h1><div class="card" style="max-width:820px">
-    <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV), la Diputación, el Consorcio de Bomberos y ${D.municipios.filter(m => D.temarios[norm(m.nombre)]).length} municipios (sus bases, casi todas en el BOP de Alicante). El vínculo de cada uno lleva a su boletín. Si esa convocatoria ya terminó, sirve de referencia: la siguiente puede cambiar. Los demás municipios usan un temario orientativo de elaboración propia.</p>
-    <h3>Convocatorias</h3><p>Se rastrean en el BOE los anuncios de la provincia de Alicante desde el ${fecha(D.conv.desde)} hasta el ${fecha(D.conv.hasta)}. Puede faltar alguna que no se anunciara allí, como las bolsas de empleo.</p>
+    <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV), ${OPS.filter(o => o.nivel === 'Provincial' && D.temarios[o.tem].oficial).length} entidades provinciales y ${Object.entries(PROVS).map(([k, n]) => `${D.municipios.filter(m => m.id.startsWith(k) && D.temarios[norm(m.nombre)]).length} municipios de ${n}`).join(', ')} (sus bases, casi todas en el BOP de su provincia). El vínculo de cada uno lleva a su boletín. Si esa convocatoria ya terminó, sirve de referencia: la siguiente puede cambiar. Los demás municipios usan un temario orientativo de elaboración propia.</p>
+    <h3>Convocatorias</h3><p>Se rastrean en el BOE los anuncios de Alicante, Castellón y Valencia desde el ${fecha(D.conv.desde)} hasta el ${fecha(D.conv.hasta)}. Puede faltar alguna que no se anunciara allí, como las bolsas de empleo.</p>
     <h3>Preguntas</h3><p>${D.preguntas.filter(q => q.origen.tipo === 'age').length} son de exámenes oficiales del Estado de 2022 a 2026, con la respuesta de la plantilla publicada. Una ley o un programa pueden haber cambiado desde entonces.</p>
     <p>${D.preguntas.filter(q => q.origen.tipo === 'ley').length} están redactadas con IA y contrastadas automáticamente: un programa comprueba que la frase de la ley que justifica cada respuesta sigue, literal, en el texto vigente del BOE. Último contraste: ${fecha(D.contrastado)}. No las ha revisado una persona experta, y el control no detecta una pregunta mal planteada.</p>
     <h3>Predicción</h3><p>Solo el Estado tiene bastantes exámenes publicados para estimar cuántas preguntas caerán de cada tema. Nunca predice preguntas concretas.</p></div>`
 };
 
 function ficha(o) {
-  return `<div class="card"><h3>${esc(o.nombre)}</h3>${o.conv.length ? o.conv.map(c => `<p><b>${fecha(c.fecha)}</b> · <a href="https://www.boe.es/diario_boe/txt.php?id=${c.boe}" target="_blank" rel="noopener">${c.boe}</a>${c.bop.length ? ` · Bases en el BOP de Alicante núm. ${c.bop.map(b => `<a href="https://www.dip-alicante.es/bop2/pdftotal/${b.fecha.replace(/-/g, '/')}_${b.num}/bop.pdf" target="_blank" rel="noopener">${b.num} (${fecha(b.fecha)})</a>`).join(' y ')}` : ''}</p>${c.detalle.map(x => `<p class="oa-mini">${esc(x)}</p>`).join('')}`).join('') : D.temarios[o.tem].fuente.url ? `<p><a href="${D.temarios[o.tem].fuente.url}" target="_blank" rel="noopener">${esc(D.temarios[o.tem].fuente.txt)}</a></p>` : '<p class="oa-mini">No se ha localizado ninguna en el BOE desde 2024. Consulta el BOP de Alicante y la web municipal.</p>'}
+  return `<div class="card"><h3>${esc(o.nombre)}</h3>${o.conv.length ? o.conv.map(c => `<p><b>${fecha(c.fecha)}</b> · <a href="https://www.boe.es/diario_boe/txt.php?id=${c.boe}" target="_blank" rel="noopener">${c.boe}</a>${c.bop.length ? ` · Bases en el BOP de ${PROVS[c.prov || '03']} núm. ${c.bop.map(b => `<a href="${BOPS[c.prov || '03'](b)}" target="_blank" rel="noopener">${b.num} (${fecha(b.fecha)})</a>`).join(' y ')}` : ''}</p>${c.detalle.map(x => `<p class="oa-mini">${esc(x)}</p>`).join('')}`).join('') : D.temarios[o.tem].fuente.url ? `<p><a href="${D.temarios[o.tem].fuente.url}" target="_blank" rel="noopener">${esc(D.temarios[o.tem].fuente.txt)}</a></p>` : '<p class="oa-mini">No se ha localizado ninguna en el BOE desde 2024. Consulta el BOP de la provincia y la web municipal.</p>'}
   <p class="oa-mini">Comprueba siempre el plazo de solicitud en el anuncio: puede estar cerrado.</p></div>`;
 }
 
@@ -236,7 +240,7 @@ function vistaResultado() {
   <p class="oa-mini">Es una nota orientativa: cada tribunal aplica su propia fórmula y sus mínimos.</p>`;
 }
 const TRAS = {
-  inicio: () => { $('muns').innerHTML = listaMun(); $('busca').oninput = $('soloConv').onchange = () => { $('muns').innerHTML = listaMun(); }; },
+  inicio: () => { $('muns').innerHTML = listaMun(); $('busca').oninput = $('soloConv').onchange = $('prov').onchange = () => { $('muns').innerHTML = listaMun(); }; },
   temario: () => { if (arg) { cargaLey(arg); cargaVideo(arg); cargaAudio(arg); } },
   simulacro: () => {
     clearInterval(reloj); const s = S.ses; if (!s || s.modo !== 'examen' || s.fin || !$('reloj')) return;
