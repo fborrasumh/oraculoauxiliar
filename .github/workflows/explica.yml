@@ -1,10 +1,10 @@
-# Cada lunes comprueba las presentaciones contra la ley y fabrica los vídeos que falten o hayan cambiado.
-# También se activa al subir guiones nuevos (data/explica) y a mano: Actions → Explicaciones → Run workflow.
-# No necesita claves: la voz es libre y se genera aquí mismo. Los vídeos se guardan en la release «videos».
+# Cada lunes comprueba las presentaciones y el pódcast contra la ley y fabrica los vídeos y audios que falten o hayan cambiado.
+# También se activa al subir guiones nuevos (data/explica, data/podcast) y a mano: Actions → Explicaciones → Run workflow.
+# No necesita claves: la voz es libre y se genera aquí mismo. Los vídeos y los audios se guardan en la release «videos».
 name: Explicaciones
 on:
   schedule: [{cron: '47 5 * * 1'}]
-  push: {branches: [main], paths: ['data/explica/**', src/presentacion.html, scripts/videos.py, scripts/capturas.js, .github/workflows/explica.yml]}
+  push: {branches: [main], paths: ['data/explica/**', 'data/podcast/**', scripts/podcast.py, src/presentacion.html, scripts/videos.py, scripts/capturas.js, .github/workflows/explica.yml]}
   workflow_dispatch:
 permissions: {contents: write, issues: write}
 concurrency: {group: explicaciones}
@@ -26,7 +26,9 @@ jobs:
       - name: Comprobar las citas con la ley vigente
         run: |
           python scripts/textos.py
-          python scripts/presentaciones.py | tee informe.txt "$GITHUB_STEP_SUMMARY"
+          (python scripts/presentaciones.py; python scripts/podcast.py --revisa) | tee informe.txt "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: {name: datos, path: 'data/*', retention-days: 1}
       - name: Avisar si la ley ha cambiado
         run: |
           if grep -q '^- ' informe.txt; then
@@ -46,3 +48,45 @@ jobs:
           gh release view videos >/dev/null 2>&1 || gh release create videos --latest=false --title 'Vídeos de los temas' --notes 'Vídeos con subtítulos de OráculoAuxiliar. Voz generada con IA (Piper, es_ES-davefx-medium). CC BY 4.0 · Fernando Borrás Rocher, UMH.'
           find videos -name '*.mp4' -o -name '*.vtt' | xargs -r gh release upload videos --clobber
           gh release upload videos videos/indice.json --clobber
+  podcast:
+    needs: videos
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: {parte: [1, 2, 3, 4, 5]}}   # cinco máquinas a la vez: la voz tarda
+    env: {GH_TOKEN: '${{ github.token }}', VOCES: '${{ github.workspace }}/.voces'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4   # los textos ya comprobados en el primer paso
+        with: {name: datos, path: data}
+      - uses: actions/cache@v4
+        with: {path: .voces, key: voz-kokoro-1}
+      - name: Fabricar los episodios que falten
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q 'kokoro-onnx==0.6.1'
+          mkdir -p audios
+          gh release download videos -D audios -p 'podcast-${{ matrix.parte }}.json' || true
+          python scripts/podcast.py audios --parte ${{ matrix.parte }}/5 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardarlos en la release «videos»
+        run: |
+          find audios -name '*.mp3' | xargs -r gh release upload videos --clobber
+          gh release upload videos 'audios/podcast-${{ matrix.parte }}.json' --clobber
+  canal:
+    needs: podcast
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/download-artifact@v4   # los textos ya comprobados en el primer paso
+        with: {name: datos, path: data}
+      - name: Actualizar la lista de episodios y el canal RSS
+        run: |
+          mkdir audios && gh release download videos -D audios -p 'podcast-*.json'
+          python scripts/podcast.py audios --canal | tee -a "$GITHUB_STEP_SUMMARY"
+          gh release upload videos audios/podcast.json audios/podcast.xml --clobber

@@ -34,8 +34,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data index.html presentaciones
           git diff --cached --quiet || (git commit -m "Datos actualizados desde el BOE" && git push)
-      - run: mkdir _web && cp -r index.html sw.js manifest.webmanifest icons presentaciones _web/ && mkdir _web/data && cp -r data/textos _web/data/
-      - name: Añadir los vídeos ya fabricados
+      - run: mkdir _web && cp -r index.html sw.js manifest.webmanifest podcast.html icons presentaciones _web/ && mkdir _web/data && cp -r data/textos _web/data/
+      - name: Añadir los vídeos y audios ya fabricados
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           mkdir _web/videos
