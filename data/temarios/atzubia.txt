@@ -1,0 +1,27 @@
+1|La Constitució Espanyola de 1978. Estructura i contingut essencial. Principis constitucionals i valors superiors. Drets i deures fonamentals: garantia suspensió. La reforma constitucional.|ce-derechos ce-corona
+2|L'Estatut d'Autonomia de la Comunitat Valenciana: estructura, principis fonamentals i drets dels valencians i valencianes.|eacv
+3|L'organització territorial de l'Estat: principis generals que regulen les relacions entre l'Estat i les Comunitats Autònomes.|ce-territorial
+4|La potestat normativa de les entitats locals: Reglaments i Ordenances. Bàndols. Procediment d'elaboració dels reglaments. El Reglament orgànic. Límits dels reglaments.|organos-locales
+5|El municipi: concepte i elements. El terme municipal. La població municipal. Organització municipal: òrgans necessaris i òrgans complementaris. Règim de sessions i acords dels òrgans de govern local. Atribucions dels diferents òrgans.|municipio org-municipal organos-locales
+6|Les competències municipals: competències pròpies, delegades i competències distintes de les pròpies. Els serveis mínims.|org-municipal
+7|L'acte administratiu: concepte, requisits, elements i classes. Registre i arxiu administratiu. Documents aportats pels interessats en el procediment administratiu, validesa i eficàcia de les còpies.|lpac-actos archivo
+8|Pressupost General de les Entitats Locals: estructura, elaboració i aprovació. Principis tributaris i enumeració dels recursos de les entitats locals.|haciendas
+9|El personal al servei de les corporacions locals: estructura i classes. Drets i deures del personal al servei de les entitats públiques. Règim disciplinari.|ebep
+10|La relació jurídicotributària: concepte i elements. Fet imposable. Meritació. Exempcions i bonificacions. Subjecte actiu. Subjectes passius. Responsables. La solidaritat: extensió i efectes. El domicili fiscal. La representació. La transmissió del deute.|haciendas
+11|Les ordenances fiscals. Contingut i procediment d'aprovació. La recaptació voluntària i executiva. La liquidació tributària.|haciendas
+12|Impostos, taxes, preus públics i contribucions especials. Naturalesa i Fet Imposable, Suposats de no subjecció, Exempcions, Bonificacions, Subjectes Passius, Base Imposable, Tipus de gravamen, Quota íntegra i Quota líquida, Meritació i Gestió Tributària i Censal.|haciendas
+13|La modernització administrativa: l'Administració al servei del ciutadà. La tramitació electrònica de documents. Comunicació i atenció al ciutadà. El Portal de Transparència.|admin-electronica atencion transparencia
+14|Transparència, accés a la informació pública i bon govern: publicitat activa i dret d'accés a la informació pública.|transparencia
+15|Disposicions generals sobre el procediment administratiu. Els mitjans electrònics aplicats al procediment administratiu comú.|lpac-procedimiento admin-electronica
+16|El procediment administratiu comú. Iniciació d'ofici i a sol·licitud de l'interessat. Esmena. Declaració responsable i comunicació.|lpac-procedimiento
+17|El procediment administratiu comú. Ordenació i instrucció del procediment.|lpac-procedimiento
+18|El procediment administratiu comú. Terminació del procediment. Formes de terminació. Obligació de resoldre. Termes i terminis. Silenci administratiu.|lpac-procedimiento
+19|Els recursos administratius: principis generals. Actes susceptibles de recurs administratiu. Regles generals de tramitació dels recursos administratius. Classes de recursos.|lpac-recursos
+20|La responsabilitat patrimonial. Caràcters. Els pressupostos de la responsabilitat. Danys indemnitzables. L'acció de responsabilitat. Especialitats del procediment administratiu en matèria de responsabilitat.|sancionadora
+21|Aspectes generals dels ingressos de dret públic municipal: concepte i classes. Ordenances fiscals: concepte i procediment d'aprovació.|haciendas
+22|Aspectes generals de contractes administratius del sector públic: definició i classificació dels tipus contractuals. Capacitat i solvència. Prohibició de contractar. Contingut dels contractes. Expedient de contractació. Contracte menor. Sistema dinàmic d'adquisició.|contratos
+23|Aspectes generals del patrimoni de les entitats locals: béns i drets que ho conformen. Classes. Béns de domini públic. Béns patrimonials.|bienes-servicios
+24|Aspectes generals de les subvencions: procediments de concessió i gestió de les subvencions. Reintegrament. Infraccions i sancions administratives en matèria de subvencions.|subvenciones
+25|Atenció al ciutadà: les funcions d'informació administrativa i d'atenció al ciutadà.|atencion
+26|Activitat administrativa i ofimàtica: Processadors de text i fulls de càlcul (nivell usuari): principals funcions i utilitats. Correu electrònic. Xarxa Internet. Pàgina web de l'Ajuntament de Dénia (informació i procediments relacionats amb la ciutadania).|word excel correo-internet
+27|Aspectes generals en matèria d’urbanisme i planejament. Conceptes tramitacions administratives.|

@@ -1,0 +1,12 @@
+1|La Constitución Española de 1978; Principios Generales; Derechos y Deberes fundamentales de los españoles. El Tribunal Constitucional. La Reforma de la Constitución|ce-derechos ce-corona
+2|Organización Territorial del Estado. Los Estatutos de Autonomía: su significado. El Estatuto de Autonomía de la Comunidad Valenciana: La Generalitat Valenciana. Las Cortes Valencianas. El Gobierno o Consell. Las competencias.|ce-territorial eacv
+3|El Régimen Local Español. Principios constitucionales y regulación jurídica.|municipio
+4|El Municipio. El Término Municipal. El Empadronamiento. Organización municipal. Competencias|municipio org-municipal
+5|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Régimen de sesiones y acuerdos. Votaciones. Actas y certificaciones de acuerdos.|organos-locales
+6|Ordenanzas y Reglamentos de las Entidades Locales: clases. Procedimiento de elaboración y aprobación.|organos-locales
+7|Los interesados en el procedimiento administrativo. De la actividad de las Administraciones Públicas: Normas generales de actuación. Términos y plazos. Los actos administrativos: requisitos, eficacia, nulidad y anulabilidad.|lpac-interesados lpac-actos
+8|Garantías del procedimiento administrativo. Iniciación del procedimiento. Ordenación e Instrucción del procedimiento. Finalización del procedimiento. Tramitación simplificada del procedimiento administrativo común. Ejecución. Revisión de los actos en vía administrativa|lpac-procedimiento lpac-actos lpac-recursos
+9|La Hacienda Local en la Constitución española. Clasificación de los Ingresos de la Hacienda Local. Ordenanzas Fiscales. El gasto público local: concepto y régimen legal. Fases de ejecución del gasto.|haciendas
+10|La Función pública Local: Clases de personal. Derechos, deberes e incompatibilidades.|ebep
+11|Competencias en materia de contratación en las Entidades Locales. Normas específicas de contratación pública en las Entidades Locales. Tipos de contratos: obras, concesión de obras, concesión de servicios, suministro y servicios. Contratos menores. Perfil del contratante.|contratos
+12|Actividad administrativa de control de la legalidad urbanística: licencias. Actuaciones sujetas a licencia y declaración responsable. Procedimiento para otorgamiento de licencias. Plazo para el otorgamiento de licencias. Silencia administrativo.|bienes-servicios

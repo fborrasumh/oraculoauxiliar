@@ -1,0 +1,12 @@
+1|La Constitución Española de 1978: características, estructura y Principios Generales. Derechos Fundamentales y Libertades Públicas.|ce-derechos
+2|Los interesados en el procedimiento administrativo. La atención al público. Los derechos de los ciudadanos en sus relaciones con la administración. El acceso a los registros y archivos. Términos y plazos.|lpac-interesados atencion lpac-actos
+3|El acto administrativo. Concepto. Clases de actos administrativos. Elementos del acto administrativo. Notificación y publicación. La motivación del acto administrativo.|lpac-actos
+4|El procedimiento administrativo. Iniciación del procedimiento administrativo. Ordenación e Instrucción. La finalización del procedimiento administrativo. Las singularidades del procedimiento administrativo de las Entidades Locales.|lpac-procedimiento
+5|La eficacia de los actos administrativos y su condicionamiento. Ejecutividad y suspensión. La ejecución de los actos administrativos.|lpac-actos
+6|La teoría de la invalidez del acto administrativo. Actos nulos y anulables. La conversión, conservación y convalidación del acto administrativo. La revisión de oficio. Los recursos administrativos. Concepto. Clases de recursos.|lpac-actos lpac-recursos
+7|El personal al servicio de la Administración Local. El ingreso en la función pública, la carrera administrativa: la provisión de puestos de trabajo y la promoción interna. Adquisición y pérdida de la condición de funcionario. Las situaciones administrativas. El personal laboral.|ebep
+8|La Organización municipal: órganos del Ayuntamiento. Las competencias municipales.|org-municipal
+9|Régimen de sesiones y acuerdos de los órganos de gobierno local. Actas, certificaciones, comunicaciones, notificaciones y publicación de acuerdos. El Registro de documentos. La utilización de medios electrónicos.|organos-locales admin-electronica
+10|Haciendas Locales. Los presupuestos locales: Concepto, principios y estructura. Elaboración del presupuesto. Su liquidación. El Régimen del Gasto Público Local.|haciendas
+11|El patrimonio de las entidades locales: bienes y derechos que lo conforman. Clases. Bienes de dominio público. Bienes patrimoniales. Prerrogativas y potestades de las entidades locales en relación con sus bienes. Los bienes comunales. El inventario.|bienes-servicios
+12|Los contratos del sector público: objeto y ámbito de la Ley de Contratos del Sector Público. Tipos de contratos del Sector Público. Los principios generales de la contratación del sector público. El recurso especial en materia de contratación.|contratos

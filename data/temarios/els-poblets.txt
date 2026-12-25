@@ -1,0 +1,20 @@
+1|La Constitució Espanyola de 1978. Característiques, estructura i reforma constitucional. Els principis fonamentals i llibertats públiques: regulació i protecció. La reforma de la Constitució.|ce-derechos ce-corona
+2|Drets i deures fonamentals dels espanyols. La seua garantia i suspensió. El Tribunal Constitucional. El Defensor del poble.|ce-derechos ce-corona
+3|La Corona. Funcions constitucionals del Rei. La successió. La Regència. La tutela. El refrendo. El príncep hereu. La família reial.|ce-corona
+4|Les Corts Generals: composició, atribucions i funcionament. Procediment d’elaboració de les lleis.|ce-cortes
+5|El Govern: composició, nomenament, cessament i funcions. Relacions entre el Govern i les Corts Generals.|ce-gobierno
+6|El poder judicial. Principis constitucionals. El Consell General del Poder Judicial. El Tribunal Suprem. El Ministeri Fiscal. Organització judicial espanyola.|ce-judicial
+7|Organització territorial de l’Estat. Les Comunitats Autònomes: constitució i competències. Els Estatuts d’Autonomia.|ce-territorial
+8|L’Administració Pública en l’ordenament jurídic espanyol. Tipologia dels ens públics: les Administracions de l’Estat, Autonòmica i Institucional. L’Administració Consultiva: El Consell d’Estat.|lrjsp age-organizacion
+9|L’Estatut d’Autonomia de la Comunitat Valenciana. Les institucions: les Corts Valencianes, el President, òrgans de govern i les seues funcions, el govern o Consell.|eacv consell
+10|El municipi: concepte i elements. El terme municipal. Organització. Competències municipals. Ordenances, Reglaments i Bàndols.|municipio org-municipal organos-locales
+11|El personal al servei de les Entitats Locals: concepte i classes. Drets, deures, incompatibilitats i règim disciplinari. L’accés a la funció pública: principis reguladors. Sistemes. Adquisició i pèrdua de la condició de funcionari públic. Situacions administratives.|ebep
+12|El procediment administratiu. El silenci administratiu. El desistiment i la renúncia. La caducitat.|lpac-procedimiento
+13|L’expedient administratiu: concepte. Documents que lo integren: sol·licituds o instàncies, providències i diligències, dictàmens i informes, propostes i mocions, resolucions i acords, certificacions.|lpac-procedimiento archivo
+14|L’acte administratiu: concepte, classes i elements. Motivació i notificació. Eficàcia i validesa dels actes administratius. La nul·litat i l’anul·labilitat.|lpac-actos
+15|Els interessats en el procediment. Concepte. Capacitat d’obrar. Representació. Pluralitat d’interessats. Drets dels ciutadans.|lpac-interesados
+16|Les llicències urbanístiques i les Declaracions Responsables en el RD Legislatiu 1/2021 de 18 de juny. Àmbit d’aplicació. Competència i procediment. Terminis per a l’atorgament de llicències. El silenci administratiu. Caducitat de les llicències.|bienes-servicios
+17|La protecció de la legalitat urbanística. Reacció administrativa davant una actuació il·legal. Diferents supòsits d’actuació il·legal i reacció a cadascuna d’elles. Règim de les edificacions una vegada transcorregut el termini per a dictar l’ordre de restauració de la legalitat urbanística. Restauració de la legalitat urbanística. Procediment. Incompliment de l’ordre de restauració.|
+18|Instruments d’intervenció administrativa ambiental en la Llei 6/2014 de 25 de juliol. Actuacions prèvies. L’autorització ambiental integrada.|
+19|Règim de la llicència ambiental en la Llei 6/2014 de 25 de juliol. Activitats sotmeses a llicència ambiental. Procediment. Inici de l’activitat. Modificació de la instal·lació. Extinció, revocació, anul·lació i suspensió.|
+20|Règim de Declaració Responsable ambiental i de la Comunicació d’Activitat Innòcua en la Llei 6/2014 de 25 de juliol. Àmbit d’aplicació. Efectes.|

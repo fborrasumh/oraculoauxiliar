@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Estructura y principios generales. Derechos y deberes fundamentales.|ce-derechos
+2|Organización territorial del Estado Español. El Estatuto de Autonomía de la Comunidad Valenciana, Las Instituciones y las competencias de la Generalitat Valenciana. Especial referencia al régimen local: desarrollo legal y reglamentario.|ce-territorial eacv municipio
+3|Fuentes del derecho. Especial referencia a la potestad reglamentaria local: reglamentos y ordenanzas municipales: concepto y clases. Procedimiento de aprobación. Los bandos de Alcaldía. La publicación de las normas locales. Límites de la potestad reglamentaria local.|fuentes organos-locales
+4|El acto administrativo: concepto, clases y elementos.|lpac-actos
+5|Eficacia y validez de los actos administrativos. Revisión, anulación y revocación.|lpac-actos lpac-recursos
+6|Notificación y publicación de los actos administrativos.|lpac-actos
+7|El procedimiento administrativo. Régimen Jurídico. Principios y ámbitos de aplicación.|lpac-procedimiento
+8|Iniciación del procedimiento administrativo. Ordenación e Instrucción. Concepto de documento, registro y archivo.|lpac-procedimiento archivo
+9|Los interesados y sus representantes. Derechos de los ciudadanos en sus relaciones con las administraciones públicas y de acceso a los archivos y registros municipales.|lpac-interesados
+10|La finalización del procedimiento administrativo. Obligación de resolver de la Administración. El silencio administrativo.|lpac-procedimiento
+11|Los recursos administrativos: concepto y clases. Recursos de alzada, reposición y extraordinario de revisión.|lpac-recursos
+12|El municipio y sus elementos. El territorio municipal. La población. El empadronamiento.|municipio
+13|Clasificación y composición de los órganos municipales en los municipios de régimen común. Las competencias de los municipios. Los servicios mínimos.|org-municipal
+14|El personal al servicio de las Administraciones Locales: clases. Régimen retributivo del personal funcionario al servicio de las Corporaciones Locales. Derechos y deberes de los funcionarios locales.|ebep
+15|Protección de datos de carácter personal. Concepto y Normativa aplicable. La comunicación de datos de carácter personal. Derechos de acceso, rectificación, cancelación y oposición.|datos
+16|El Presupuesto General de la Entidad Local. Aprobación, contenido, ejecución y liquidación. Estructura presupuestaria. Modificaciones del presupuesto.|haciendas
+17|Recursos de la hacienda local. Impuestos, Tasas y Contribuciones especiales. Los precios públicos.|haciendas
+18|Autorizaciones, Declaraciones Responsables y Comunicaciones: en materia Urbanística, en materia Ambiental, en materia de Espectáculos y Actividades Recreativas, en materia de actividades Comerciales.|bienes-servicios
+19|La Ley 4/2011 de bibliotecas de la Comunidad Valenciana. El sistema bibliotecario valenciano. La red de lectura pública valenciana. Servicios a los lectores: orientación y atención al público, servicio de referencia e información bibliográfica, servicio de préstamo.|
+20|Aplicaciones informáticas: Libre Office.|

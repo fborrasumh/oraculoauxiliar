@@ -1,0 +1,30 @@
+1|La constitución española de 1978: estructura y contenido. Los derechos y libertades fundamentales. La corona.|ce-derechos ce-corona
+2|Las cortes generales. La elaboración de las leyes.|ce-cortes
+3|El tribunal constitucional. La reforma de la constitución.|ce-corona
+4|El gobierno y la administración del estado.|ce-gobierno age-organizacion
+5|El poder judicial. El consejo general del poder judicial: composición y funciones. El ministerio fiscal: organización y funciones.|ce-judicial
+6|La organización territorial del estado en la constitución española.|ce-territorial
+7|Principios de actuación de la administración pública. Sometimiento de la administración a la ley y al derecho. Fuentes del derecho administrativo.|fuentes lrjsp
+8|La Ley 39/2015, del procedimiento administrativo común de las AAPP: ámbito de aplicación. Los interesados: concepto. Los derechos de las personas en sus relaciones con las AAPP.|lpac-interesados
+9|El acto administrativo: concepto, clases y elementos. La forma y la motivación. La notificación: contenido, plazo y práctica en papel y a través de medios electrónicos. La notificación infructuosa. La publicación.|lpac-actos
+10|La invalidez del acto administrativo. Supuestos de nulidad de pleno derecho y anulabilidad. El principio de conservación del acto administrativo.|lpac-actos
+11|La ejecutividad de los actos administrativos: el principio de autotutela ejecutiva. La ejecución forzosa de los actos administrativos: sus medios y principios de utilización.|lpac-actos
+12|Disposiciones generales sobre el procedimiento administrativo. La iniciación del procedimiento. Clases, enmienda y mejora de solicitudes.|lpac-procedimiento
+13|Términos y plazos: cómputo, ampliación y tramitación de urgencia.|lpac-actos
+14|La instrucción del procedimiento: fases. La intervención de los interesados. La ordenación y tramitación del procedimiento.|lpac-procedimiento
+15|Terminación del procedimiento. La obligación de resolver. El incumplimiento de los plazos para resolver y sus efectos. La falta de resolución expresa: el régimen del silencio administrativo. La renuncia y la caducidad.|lpac-procedimiento lpac-actos
+16|La revisión de actos y disposiciones por la propia administración: supuestos. Los recursos administrativos: principios generales.|lpac-recursos
+17|El registro electrónico general. Términos y plazos.|admin-electronica lpac-actos
+18|El procedimiento administrativo local. Registro de entrada y salida de documentos. Comunicaciones y notificaciones.|admin-electronica archivo lpac-actos
+19|El régimen local español. Principios constitucionales y regulación jurídica.|municipio
+20|La provincia en el régimen local: La diputación provincial, su organización y competencias.|org-municipal
+21|El municipio. El término municipal. La población y el empadronamiento.|municipio
+22|Organización municipal. Competencias.|org-municipal
+23|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificados de acuerdos.|organos-locales
+24|Ordenanzas y reglamentos de las entidades locales: clases. Procedimiento de elaboración y aprobación.|organos-locales
+25|Los bienes de las entidades locales: clasificación. Alteración de la calificación jurídica. Adquisición, enajenación y cesión.|bienes-servicios
+26|El texto refundido de la ley del estatuto básico del empleado público: ámbito de aplicación; personal al servicio de las administraciones públicas. Derechos y deberes.|ebep
+27|El texto refundido de la ley del estatuto básico del empleado público: adquisición y pérdida de la relación de servicio. Situaciones administrativas.|ebep
+28|Las haciendas locales. Tributos propios de los municipios. Impuestos. Tasas. Contribuciones especiales. Los precios públicos.|haciendas
+29|Elaboración y aprobación del presupuesto general de las entidades locales: especial referencia a las bases de ejecución del presupuesto.|haciendas
+30|Ley orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Objeto y ámbito de la ley.|igualdad

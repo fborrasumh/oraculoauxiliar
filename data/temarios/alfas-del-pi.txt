@@ -1,0 +1,30 @@
+1|La Constitución Española de 1978. Características y estructura. La Constitución como norma jurídica suprema y como fuente del derecho. Principios generales de la Constitución.|ce-derechos fuentes
+2|Estatuto de Autonomía de la Comunitat Valenciana. Estructura. La Generalitat Valenciana, las Cortes, el Presidente de la Generalitat y el Consell.|eacv consell
+3|El Procedimiento Administrativo. Concepto y principios generales. Clases de Procedimientos Administrativos. Las fases del Procedimiento Administrativo. Abstención y Recusación. Los Recursos Administrativos: Recurso de Reposición. Recurso Alzada. Recurso Extraordinario de Revisión y Recurso Contencioso Administrativo.|lpac-procedimiento lrjsp lpac-recursos
+4|Organización municipal general. El Alcalde, el Ayuntamiento, el Pleno, la Junta de Gobierno Local. La Organización complementaria régimen de sesiones y acuerdos de las Corporaciones Locales. El Estatuto de los miembros de las Corporaciones Locales.|org-municipal organos-locales
+5|El personal al servicio de los Ayuntamientos. El acceso a la Función Pública. Derechos y deberes del personal al servicio de la Administración local incompatibilidades régimen disciplinario.|ebep
+6|El Municipio: concepto y elementos. El Término Municipal. La población y el empadronamiento. Conocimiento de los Edificios Públicos en el Municipio.|municipio
+7|Organización municipal: Órganos del Ayuntamiento y sus competencias. Las competencias municipales.|org-municipal
+8|Ordenanzas y Reglamentos de las Entidades Locales: clases. Procedimiento de elaboración y aprobación. Los Bandos. Límites de la potestad reglamentaria.|organos-locales
+9|Los Presupuestos Locales. Principios presupuestarios. Procedimiento de aprobación contenido modificaciones de crédito.|haciendas
+10|Ley orgánica 3/2007 de 22 marzo para la Igualdad efectiva de mujeres y hombres. Conceptos básicos.|igualdad
+11|Ley orgánica 3/2018 protección de datos de carácter personal. Reglamento del parlamento Europeo.|datos
+12|La Administración electrónica: el acceso electrónico de los ciudadanos a los servicios públicos. Sede electrónica. Identificación y autentificación. Registros, comunicaciones y notificaciones electrónicas. La gestión electrónica de los procedimientos.|admin-electronica
+13|El Régimen Local español: principios constitucionales y regulación jurídica. Relaciones entre entes territoriales. La Autonomía Local.|municipio
+14|Otras Entidades Locales. Mancomunidades, Comarcas u otras Entidades que agrupen varios municipios. Las Áreas Metropolitanas. Las Entidades de ámbito territorial inferior al municipal.|municipio
+15|La Organización de la Unión Europea. El Consejo Europeo, el Consejo, el Parlamento Europeo, la Comisión Europea y el Tribunal de Justicia de la Unión Europea. Competencias de la UE.|ue
+16|El texto refundido de la Ley del Estatuto Básico del Empleado Público y la Ley 10/2010, de 9 de julio, de ordenación y gestión de la Función Pública Valenciana: Clases de empleados públicos. Derechos y deberes de los empleados públicos. Clases de personal al servicio de las Administraciones Públicas. Adquisición y pérdida de la relación de servicio.|ebep funcion-publica-cv
+17|Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género. La Ley 7/2012, de 23 de noviembre, de la Generalitat, Integral contra la Violencia sobre la Mujer en el ámbito de la Comunidad Valenciana.|igualdad
+18|Concepto de documento, registro y archivo. Funciones del registro y del archivo de oficina. Clases de archivo y criterios de ordenación. Especial consideración del archivo de gestión. Registros y archivo de documentos en la Ley del Procedimiento Administrativo Común de las Administraciones Públicas.|archivo
+19|La Generalitat Valenciana. Las competencias de la Generalitat Valenciana. Las Cortes Valencianas: composición, atribuciones y funcionamiento. El uso oficial del valenciano: Ley de Uso y Enseñanza del Valenciano.|eacv
+20|La subvención en las Administraciones Públicas. Tipos de subvención, procedimiento de concesión y gestión de las subvenciones.|subvenciones
+21|Los bienes de las Entidades Locales. Clases. Bienes de dominio público. Bienes comunales. Bienes patrimoniales.|bienes-servicios
+22|El Procedimiento Administrativo: consideraciones generales. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Dimensión temporal del procedimiento. Referencia a los procedimientos especiales.|lpac-procedimiento
+23|Las Haciendas Locales: clasificación de los Recursos. Clases de impuestos. Las Tasas, Los Precios Públicos. Las contribuciones especiales. Ordenanzas fiscales.|haciendas
+24|Informática básica: conceptos fundamentales sobre el Hardware y el Software. Sistemas de almacenamiento de datos. Sistemas operativos. Nociones básicas de seguridad informática.|informatica
+25|Introducción al sistema operativo: el entorno Windows. Fundamentos. Trabajo en el entorno gráfico de Windows: ventanas, iconos, menús contextuales, cuadros de diálogo. El escritorio y sus elementos.|windows
+26|El explorador de Windows. Gestión de carpetas y archivos. Operaciones de búsqueda. Herramientas «Este equipo» y «Acceso rápido». Accesorios. Herramientas del sistema.|windows
+27|Procesadores de texto: Word. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.|word
+28|Hojas de cálculo: Excel. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.|excel
+29|Correo electrónico: conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones.|correo-internet
+30|La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores Web.|correo-internet

@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Los Derechos fundamentales, las Libertades Públicas y los derechos sociales y económicos en la Constitución Española. Derechos y Deberes fundamentales de los españoles.|ce-derechos
+2|La Corona. El Poder Legislativo.|ce-corona ce-cortes
+3|El Gobierno en el sistema constitucional Español. La designación y remoción del Presidente del Gobierno. El Gobierno. Composición y funciones. El Poder Judicial.|ce-gobierno ce-judicial
+4|Organización Territorial del Estado. Estatuto de Autonomía de la Comunidad Valenciana: Título VIII, Administración local.|ce-territorial eacv
+5|La Administración Pública en el ordenamiento español. Administración del estado. Administraciones Autónomas. Administración Local. Administración Institucional y Corporativa.|lrjsp age-organizacion
+6|Principios de Actuación de la Administración Pública. Eficacia, Jerarquía, Descentralización, Desconcentración y Coordinación. Sometimiento de la Administración a la ley y al Derecho.|lrjsp
+7|De los interesados. Derechos de los ciudadanos. Colaboración de los ciudadanos.|lpac-interesados
+8|El acto administrativo. Concepto. Elementos. Clases. Motivación. La eficacia y validez de los actos administrativos.|lpac-actos
+9|Principios generales del procedimiento administrativo. Fases del procedimiento administrativo general.|lpac-procedimiento
+10|El procedimiento administrativo local. El Registro de Entrada y Salida de documentos. Requisitos de presentación de documentos. Comunicaciones y notificaciones.|admin-electronica archivo lpac-actos
+11|El Régimen Local Español. Principios constitucionales. La provincia en el Régimen Local: organización provincial. Competencias.|municipio org-municipal
+12|El Municipio. Concepto. El término municipal. La población. El empadronamiento. La organización municipal: principios fundamentales. Régimen municipios de gran población (Título X).|municipio org-municipal
+13|Funcionamiento de los Órganos Colegiados Locales. Las sesiones. Actas y certificaciones de acuerdos.|organos-locales
+14|El personal al servicio de las Corporaciones locales: Clases y régimen jurídico. La función pública local: Clases de funcionarios locales. Los derechos y deberes de los funcionarios locales. Derechos colectivos. Sindicación y representación.|ebep
+15|La figura del contrato administrativo en la esfera local. Contratos administrativos y contratos privados de las Administración en el ordenamiento vigente. Tipos e importes.|contratos
+16|Haciendas Locales: Clasificación de los ingresos.|haciendas
+17|Los presupuestos de las Entidades Locales. Definición y principios presupuestarios. Estructura presupuestaria.|haciendas
+18|Los Bienes de las Entidades Locales. Concepto y clasificación.|bienes-servicios
+19|La Ley de igualdad: Objeto, principios generales y ámbito de la ley.|igualdad
+20|Conceptos generales de seguridad y salud laboral. Métodos generales de protección de accidentes.|prl
