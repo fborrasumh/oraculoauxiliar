@@ -51,7 +51,15 @@
   "diapos": 8,
   "revisar": []
  },
+ "contencioso": {
+  "diapos": 8,
+  "revisar": []
+ },
  "contratos": {
+  "diapos": 8,
+  "revisar": []
+ },
+ "control-tesoreria": {
   "diapos": 8,
   "revisar": []
  },
@@ -99,6 +107,10 @@
   "diapos": 9,
   "revisar": []
  },
+ "licencias-ambientales": {
+  "diapos": 8,
+  "revisar": []
+ },
  "lpac-actos": {
   "diapos": 8,
   "revisar": []
@@ -131,6 +143,10 @@
   "diapos": 8,
   "revisar": []
  },
+ "otras-entidades": {
+  "diapos": 9,
+  "revisar": []
+ },
  "presupuesto-estado": {
   "diapos": 8,
   "revisar": []
@@ -161,6 +177,10 @@
  },
  "ue": {
   "diapos": 8,
+  "revisar": []
+ },
+ "urbanismo": {
+  "diapos": 9,
   "revisar": []
  },
  "windows": {

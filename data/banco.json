@@ -3456,6 +3456,806 @@
 "correcta": 1,
 "cita": "Prescribirá a los cuatro años el derecho de la Administración a reconocer o liquidar el reintegro",
 "desde": "20040218"
+},
+{
+"id": "q-LJCA46-3363",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "46",
+"enunciado": "Si el acto que pone fin a la vía administrativa es expreso, el plazo para interponer el recurso contencioso-administrativo es de:",
+"opciones": [
+"Dos meses",
+"Un mes",
+"Seis meses",
+"Tres meses"
+],
+"correcta": 1,
+"cita": "El plazo para interponer el recurso contencioso-administrativo será de dos meses contados desde el día siguiente al de la publicación de la disposición impugnada o al de la notificación o publicación del acto que ponga fin a la vía administrativa, si fuera expreso",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA46-18549",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "46",
+"enunciado": "Si no hay requerimiento previo, el plazo para recurrir una actuación en vía de hecho es de:",
+"opciones": [
+"Veinte días desde que se inició la actuación",
+"Diez días desde que terminó la actuación",
+"Dos meses desde que se inició la actuación",
+"Un mes desde que terminó la actuación"
+],
+"correcta": 1,
+"cita": "Si no hubiere requerimiento, el plazo será de veinte días desde el día en que se inició la actuación administrativa en vía de hecho",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA43-3b20",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "43",
+"enunciado": "Antes de demandar la anulación de un acto propio, la Administración autora debe:",
+"opciones": [
+"Declararlo lesivo para el interés público",
+"Pedir autorización al Consejo de Estado",
+"Interponer un recurso de reposición",
+"Suspender su ejecución"
+],
+"correcta": 1,
+"cita": "deberá, previamente, declararlo lesivo para el interés público",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA29-87a9",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "29",
+"enunciado": "Se reclama a la Administración una prestación concreta a la que está obligada. ¿Cuánto tiempo tiene para cumplir antes de que se pueda recurrir su inactividad?",
+"opciones": [
+"Tres meses desde la reclamación",
+"Un mes desde la reclamación",
+"Seis meses desde la reclamación",
+"Quince días desde la reclamación"
+],
+"correcta": 1,
+"cita": "Si en el plazo de tres meses desde la fecha de la reclamación, la Administración no hubiera dado cumplimiento a lo solicitado",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA6-15233",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "6",
+"enunciado": "¿Cuál de estos órganos forma parte del orden jurisdiccional contencioso-administrativo?",
+"opciones": [
+"La Sala de lo Contencioso-administrativo de la Audiencia Nacional",
+"El Tribunal Constitucional",
+"El Consejo de Estado",
+"El Tribunal de Cuentas"
+],
+"correcta": 1,
+"cita": "d) Sala de lo Contencioso-administrativo de la Audiencia Nacional",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA25-168bf",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "25",
+"enunciado": "El recurso contencioso-administrativo es admisible contra las disposiciones de carácter general y contra los actos que:",
+"opciones": [
+"Pongan fin a la vía administrativa",
+"Sean siempre favorables al interesado",
+"Hayan sido confirmados por el Pleno",
+"Dicten únicamente los órganos colegiados"
+],
+"correcta": 1,
+"cita": "con los actos expresos y presuntos de la Administración pública que pongan fin a la vía administrativa",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA3-8f08",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "3",
+"enunciado": "¿Qué cuestiones no corresponden al orden contencioso-administrativo?",
+"opciones": [
+"Las atribuidas a los órdenes civil, penal y social",
+"Las referidas a contratos administrativos",
+"Las sanciones impuestas por un ayuntamiento",
+"Las cuestiones de personal funcionario"
+],
+"correcta": 1,
+"cita": "Las cuestiones expresamente atribuidas a los órdenes jurisdiccionales civil, penal y social",
+"desde": "20100312"
+},
+{
+"id": "q-LJCA78-13019",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "78",
+"enunciado": "El procedimiento abreviado se aplica, entre otros, a los asuntos cuya cuantía no supere:",
+"opciones": [
+"30.000 euros",
+"3.000 euros",
+"60.000 euros",
+"100.000 euros"
+],
+"correcta": 1,
+"cita": "todas aquellas cuya cuantía no supere los 30.000 euros",
+"desde": "20250403"
+},
+{
+"id": "q-LJCA70-1216a",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "70",
+"enunciado": "El ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento jurídico se llama:",
+"opciones": [
+"Desviación de poder",
+"Vía de hecho",
+"Lesividad",
+"Inactividad administrativa"
+],
+"correcta": 1,
+"cita": "Se entiende por desviación de poder el ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento jurídico",
+"desde": "19981214"
+},
+{
+"id": "q-LJCA52-1581b",
+"tema": "contencioso",
+"ley": "LJCA",
+"art": "52",
+"enunciado": "Una vez entregado el expediente administrativo, el recurrente debe formular la demanda en el plazo de:",
+"opciones": [
+"Veinte días",
+"Diez días",
+"Un mes",
+"Dos meses"
+],
+"correcta": 1,
+"cita": "para que se deduzca la demanda en el plazo de veinte días",
+"desde": "20240320"
+},
+{
+"id": "q-LBRL3-3711",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "3",
+"enunciado": "¿Cuál de estas es una entidad local territorial?",
+"opciones": [
+"La Provincia",
+"La Mancomunidad de Municipios",
+"El Área Metropolitana",
+"La Comarca"
+],
+"correcta": 1,
+"cita": "b) La Provincia.",
+"desde": "20131231"
+},
+{
+"id": "q-LBRL31-e84b",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "31",
+"enunciado": "El gobierno y la administración autónoma de la Provincia corresponden a:",
+"opciones": [
+"La Diputación u otras Corporaciones de carácter representativo",
+"La Subdelegación del Gobierno",
+"El Consell",
+"La Junta de Gobierno Local de la capital"
+],
+"correcta": 1,
+"cita": "corresponden a la Diputación u otras Corporaciones de carácter representativo",
+"desde": "19850423"
+},
+{
+"id": "q-LBRL32-2703",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "32",
+"enunciado": "¿Qué órganos existen en todas las Diputaciones?",
+"opciones": [
+"El Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno",
+"El Presidente, el Gerente y la Asamblea",
+"El Alcalde, los Tenientes de Alcalde y el Pleno",
+"El Presidente, el Consejo Social y la Junta de Distrito"
+],
+"correcta": 1,
+"cita": "El Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno existen en todas las Diputaciones",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL35-e32e",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "35",
+"enunciado": "En una Diputación, la Junta de Gobierno se integra por el Presidente y un número de Diputados no superior a:",
+"opciones": [
+"Un tercio del número legal de los mismos",
+"La mitad del número legal de los mismos",
+"Un cuarto del número legal de los mismos",
+"Dos tercios del número legal de los mismos"
+],
+"correcta": 1,
+"cita": "un número de Diputados no superior al tercio del número legal de los mismos",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL36-15f05",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "36",
+"enunciado": "La Diputación garantizará los servicios de secretaría e intervención en los municipios de menos de:",
+"opciones": [
+"1.000 habitantes",
+"5.000 habitantes",
+"10.000 habitantes",
+"20.000 habitantes"
+],
+"correcta": 1,
+"cita": "garantizará en los municipios de menos de 1.000 habitantes la prestación de los servicios de secretaría e intervención",
+"desde": "20160715"
+},
+{
+"id": "q-LBRL44-cb88",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "44",
+"enunciado": "Las mancomunidades se crean para:",
+"opciones": [
+"La ejecución en común de obras y servicios determinados de su competencia",
+"El gobierno y la administración de la provincia",
+"La fusión de los municipios que las forman",
+"El control de las cuentas de los ayuntamientos"
+],
+"correcta": 1,
+"cita": "para la ejecución en común de obras y servicios determinados de su competencia",
+"desde": "20040101"
+},
+{
+"id": "q-LBRL43-170b",
+"tema": "otras-entidades",
+"ley": "LBRL",
+"art": "43",
+"enunciado": "Las áreas metropolitanas se crean, modifican y suprimen mediante:",
+"opciones": [
+"Ley de la Comunidad Autónoma",
+"Acuerdo de la Diputación",
+"Real decreto del Gobierno",
+"Convenio entre los municipios"
+],
+"correcta": 1,
+"cita": "podrán crear, modificar y suprimir, mediante Ley, áreas metropolitanas",
+"desde": "19850423"
+},
+{
+"id": "q-L40123-d058",
+"tema": "otras-entidades",
+"ley": "L40",
+"art": "123",
+"enunciado": "Los consorcios se crean mediante:",
+"opciones": [
+"Convenio",
+"Ordenanza",
+"Decreto de Alcaldía",
+"Contrato administrativo"
+],
+"correcta": 1,
+"cita": "Los consorcios se crearán mediante convenio suscrito por las Administraciones, organismos públicos o entidades participantes",
+"desde": "20161002"
+},
+{
+"id": "q-LMCV5-12d72",
+"tema": "otras-entidades",
+"ley": "LMCV",
+"art": "5",
+"enunciado": "En la Comunitat Valenciana, si los estatutos no dicen otra cosa, la duración de una mancomunidad es:",
+"opciones": [
+"Indefinida",
+"De cuatro años",
+"De diez años",
+"La que fije la Diputación"
+],
+"correcta": 1,
+"cita": "la duración y vigencia de las mancomunidades sería indefinida",
+"desde": "20181020"
+},
+{
+"id": "q-LMCV19-6d6c",
+"tema": "otras-entidades",
+"ley": "LMCV",
+"art": "19",
+"enunciado": "El gobierno y la administración de una mancomunidad de la Comunitat Valenciana corresponden a:",
+"opciones": [
+"Su pleno y su presidencia",
+"La Diputación provincial",
+"El alcalde del municipio más poblado",
+"La comisión promotora"
+],
+"correcta": 1,
+"cita": "El gobierno y la administración de la mancomunidad corresponden al pleno, integrado por todos los representantes de los municipios mancomunados, y a su presidencia",
+"desde": "20181020"
+},
+{
+"id": "q-LRHL194-ca45",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "194",
+"enunciado": "La tesorería de las entidades locales está formada por:",
+"opciones": [
+"Todos sus recursos financieros, sean dinero, valores o créditos",
+"Solo el dinero en efectivo de la caja",
+"Los bienes inmuebles patrimoniales",
+"Únicamente los ingresos por tributos"
+],
+"correcta": 1,
+"cita": "todos los recursos financieros, sean dinero, valores o créditos, de la entidad local",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL196-16716",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "196",
+"enunciado": "Centralizar todos los fondos y valores generados por operaciones presupuestarias y extrapresupuestarias sirve al principio de:",
+"opciones": [
+"Unidad de caja",
+"Especialidad presupuestaria",
+"Anualidad",
+"Equidistribución"
+],
+"correcta": 1,
+"cita": "Servir al principio de unidad de caja",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL204-12f3c",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "204",
+"enunciado": "¿A quién corresponde llevar y desarrollar la contabilidad financiera de la entidad local?",
+"opciones": [
+"A la Intervención",
+"A la Secretaría",
+"A la Junta de Gobierno Local",
+"Al Tribunal de Cuentas"
+],
+"correcta": 1,
+"cita": "A la Intervención de las entidades locales le corresponde llevar y desarrollar la contabilidad financiera",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL212-185",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "212",
+"enunciado": "El presidente de la entidad local rendirá los estados y cuentas antes del día:",
+"opciones": [
+"15 de mayo del ejercicio siguiente",
+"31 de diciembre del mismo ejercicio",
+"1 de octubre del ejercicio siguiente",
+"31 de enero del ejercicio siguiente"
+],
+"correcta": 1,
+"cita": "serán rendidas por su presidente antes del día 15 de mayo del ejercicio siguiente al que correspondan",
+"desde": "20210101"
+},
+{
+"id": "q-LRHL215-3d35",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "215",
+"enunciado": "Si el órgano interventor no está de acuerdo con el fondo o con la forma de un expediente, debe:",
+"opciones": [
+"Formular sus reparos por escrito antes de la adopción del acuerdo",
+"Anular el expediente",
+"Resolverlo en lugar del alcalde",
+"Comunicarlo de palabra al Pleno"
+],
+"correcta": 1,
+"cita": "deberá formular sus reparos por escrito antes de la adopción del acuerdo o resolución",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL216-2852",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "216",
+"enunciado": "Un reparo que afecta al reconocimiento o liquidación de derechos a favor de la entidad local:",
+"opciones": [
+"En ningún caso suspende la tramitación del expediente",
+"Suspende siempre la tramitación del expediente",
+"Obliga a archivar el expediente",
+"Debe resolverlo el Tribunal de Cuentas"
+],
+"correcta": 1,
+"cita": "la oposición se formalizará en nota de reparo que, en ningún caso, suspenderá la tramitación del expediente",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL217-173ee",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "217",
+"enunciado": "Si el reparo se basa en insuficiencia de crédito, la discrepancia la resuelve:",
+"opciones": [
+"El Pleno",
+"El presidente de la entidad local",
+"El órgano interventor",
+"La Diputación"
+],
+"correcta": 1,
+"cita": "corresponderá al Pleno la resolución de las discrepancias cuando los reparos",
+"desde": "20040310"
+},
+{
+"id": "q-LRHL223-f1bf",
+"tema": "control-tesoreria",
+"ley": "LRHL",
+"art": "223",
+"enunciado": "La fiscalización externa de las cuentas de las entidades locales es función propia de:",
+"opciones": [
+"El Tribunal de Cuentas",
+"El Consejo de Estado",
+"La Audiencia Nacional",
+"La Intervención municipal"
+],
+"correcta": 1,
+"cita": "es función propia del Tribunal de Cuentas",
+"desde": "20040310"
+},
+{
+"id": "q-RCIL3-bc5a",
+"tema": "control-tesoreria",
+"ley": "RCIL",
+"art": "3",
+"enunciado": "El órgano interventor ejerce el control interno mediante la función interventora y:",
+"opciones": [
+"El control financiero",
+"El control judicial",
+"El control parlamentario",
+"El control externo"
+],
+"correcta": 1,
+"cita": "mediante el ejercicio de la función interventora y el control financiero",
+"desde": "20180701"
+},
+{
+"id": "q-RCIL10-78be",
+"tema": "control-tesoreria",
+"ley": "RCIL",
+"art": "10",
+"enunciado": "Con carácter general, el órgano interventor fiscaliza el expediente en el plazo de:",
+"opciones": [
+"Diez días hábiles",
+"Cinco días naturales",
+"Un mes",
+"Veinte días hábiles"
+],
+"correcta": 1,
+"cita": "El órgano interventor fiscalizará el expediente en el plazo de diez días hábiles",
+"desde": "20180701"
+},
+{
+"id": "q-LOTUP28-a238",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "28",
+"enunciado": "Según la ley urbanística valenciana, los planes clasifican el suelo en:",
+"opciones": [
+"Urbano, urbanizable y no urbanizable",
+"Urbano, rústico y forestal",
+"Residencial, industrial y agrícola",
+"Público, privado y comunal"
+],
+"correcta": 1,
+"cita": "clasifican el suelo en suelo urbano, suelo urbanizable y suelo no urbanizable",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP20-b613",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "20",
+"enunciado": "¿Qué plan establece la ordenación estructural de uno o varios municipios completos?",
+"opciones": [
+"El Plan general estructural",
+"El plan parcial",
+"El estudio de detalle",
+"El plan de reforma interior"
+],
+"correcta": 1,
+"cita": "El Plan general estructural establece la ordenación estructural de uno o varios municipios completos",
+"desde": "20241210"
+},
+{
+"id": "q-LOTUP40-b814",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "40",
+"enunciado": "¿Qué instrumento ordena pormenorizadamente sectores completos en suelo urbanizable?",
+"opciones": [
+"El plan parcial",
+"La Estrategia Territorial",
+"El catálogo de protecciones",
+"El plan de acción territorial"
+],
+"correcta": 1,
+"cita": "Los planes parciales ordenan pormenorizadamente sectores completos en ámbitos de suelo urbanizable",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP240-fcd9",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "240",
+"enunciado": "La licencia para obras mayores de nueva construcción en un edificio no catalogado se resuelve en el plazo de:",
+"opciones": [
+"Dos meses",
+"Un mes",
+"Tres meses",
+"Seis meses"
+],
+"correcta": 1,
+"cita": "respecto a edificios no catalogados, en el plazo de dos meses",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP240-1515c",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "240",
+"enunciado": "La licencia de parcelación o división de terrenos se resuelve en el plazo de:",
+"opciones": [
+"Un mes",
+"Dos meses",
+"Tres meses",
+"Quince días"
+],
+"correcta": 1,
+"cita": "Las de parcelación o división de terrenos, en el plazo de un mes",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP241-4eab",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "241",
+"enunciado": "Presentada la declaración responsable con toda la documentación exigida, la parte promotora:",
+"opciones": [
+"Puede iniciar la actuación de inmediato",
+"Debe esperar un mes",
+"Debe esperar a la licencia",
+"Debe esperar a la visita de inspección"
+],
+"correcta": 1,
+"cita": "estará habilitada para su inicio inmediato",
+"desde": "20260811"
+},
+{
+"id": "q-LOTUP255-26f0",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "255",
+"enunciado": "La Administración puede ordenar la restauración de la legalidad si no han pasado, desde la total terminación de las obras, más de:",
+"opciones": [
+"Quince años",
+"Cuatro años",
+"Un año",
+"Treinta años"
+],
+"correcta": 1,
+"cita": "Siempre que no hubieren transcurrido más de quince años desde la total terminación de las obras",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP270-4c10",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "270",
+"enunciado": "Las infracciones urbanísticas graves o muy graves prescriben a los:",
+"opciones": [
+"Cuatro años",
+"Quince años",
+"Dos años",
+"Seis meses"
+],
+"correcta": 1,
+"cita": "Las infracciones graves o muy graves, a los cuatro años",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP85-199c",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "85",
+"enunciado": "La nueva división de fincas ajustada al planeamiento para adjudicarlas entre las personas afectadas según su derecho es:",
+"opciones": [
+"La reparcelación",
+"La expropiación",
+"La segregación",
+"La clasificación"
+],
+"correcta": 1,
+"cita": "La reparcelación es la nueva división de fincas ajustada al planeamiento para adjudicarlas entre las personas afectadas según su derecho",
+"desde": "20210717"
+},
+{
+"id": "q-LOTUP186-9c6d",
+"tema": "urbanismo",
+"ley": "LOTUP",
+"art": "186",
+"enunciado": "Para tener la condición de solar, una parcela debe disponer, al menos, entre otros servicios, de:",
+"opciones": [
+"Suministro de agua potable y energía eléctrica",
+"Una edificación terminada",
+"Red de gas natural y fibra óptica",
+"Aparcamiento público"
+],
+"correcta": 1,
+"cita": "Suministro de agua potable y energía eléctrica",
+"desde": "20210717"
+},
+{
+"id": "q-LPCA13-855a",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "13",
+"enunciado": "¿A qué instrumento se someten las actividades del anexo I de la Ley 6/2014?",
+"opciones": [
+"A la autorización ambiental integrada",
+"A la licencia ambiental",
+"A la declaración responsable ambiental",
+"A la comunicación de actividades inocuas"
+],
+"correcta": 1,
+"cita": "Autorización ambiental integrada, para las actividades incluidas en el anexo I de la presente ley",
+"desde": "20140820"
+},
+{
+"id": "q-LPCA51-9a8f",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "51",
+"enunciado": "¿A qué instrumento se someten las actividades del anexo II de la Ley 6/2014?",
+"opciones": [
+"A la licencia ambiental",
+"A la autorización ambiental integrada",
+"A la comunicación de actividades inocuas",
+"A la licencia de parcelación"
+],
+"correcta": 1,
+"cita": "Se someten a licencia ambiental las actividades, públicas o privadas, incluidas en el anexo II de la presente ley",
+"desde": "20260703"
+},
+{
+"id": "q-LPCA53-11f48",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "53",
+"enunciado": "La licencia ambiental se solicita ante:",
+"opciones": [
+"El ayuntamiento en que vaya a desarrollarse la actividad",
+"La Diputación provincial",
+"La conselleria competente en medio ambiente",
+"La Subdelegación del Gobierno"
+],
+"correcta": 1,
+"cita": "ante el ayuntamiento en que vaya a desarrollarse la actividad",
+"desde": "20241210"
+},
+{
+"id": "q-LPCA60-7d4a",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "60",
+"enunciado": "El plazo máximo para resolver y notificar la licencia ambiental es de:",
+"opciones": [
+"Seis meses",
+"Un mes",
+"Tres meses",
+"Diez meses"
+],
+"correcta": 1,
+"cita": "El plazo máximo para resolver y notificar la licencia ambiental será de seis meses",
+"desde": "20241210"
+},
+{
+"id": "q-LPCA55-4c6",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "55",
+"enunciado": "En la licencia ambiental, el plazo de información pública es, como mínimo, de:",
+"opciones": [
+"20 días",
+"10 días",
+"15 días",
+"45 días"
+],
+"correcta": 1,
+"cita": "por un plazo no inferior a 20 días",
+"desde": "20160101"
+},
+{
+"id": "q-LPCA65-c83f",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "65",
+"enunciado": "La licencia ambiental caduca si la actividad no se inicia, salvo que se fije un plazo superior, en:",
+"opciones": [
+"Tres años",
+"Un año",
+"Cinco años",
+"Seis meses"
+],
+"correcta": 1,
+"cita": "Cuando el ejercicio de la actividad no se inicie en el plazo de tres años",
+"desde": "20140820"
+},
+{
+"id": "q-LPCA69-2ec5",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "69",
+"enunciado": "Tras presentar la declaración responsable ambiental, la actividad puede abrirse:",
+"opciones": [
+"Transcurrido el plazo de un mes desde la presentación",
+"El mismo día, en todo caso",
+"Transcurrido el plazo de seis meses",
+"Solo cuando se conceda la licencia ambiental"
+],
+"correcta": 1,
+"cita": "permitirá al interesado la apertura e inicio de la actividad transcurrido el plazo de un mes desde dicha presentación",
+"desde": "20160101"
+},
+{
+"id": "q-LPCA73-a09c",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "73",
+"enunciado": "La comunicación de actividades inocuas surte efectos:",
+"opciones": [
+"Desde su presentación",
+"Al mes de su presentación",
+"Desde la visita de inspección",
+"Desde su publicación en el DOGV"
+],
+"correcta": 1,
+"cita": "surtirá efectos desde su presentación",
+"desde": "20140820"
+},
+{
+"id": "q-LPCA71-f3bb",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "71",
+"enunciado": "Quedan sujetas a comunicación de actividades inocuas las actividades que:",
+"opciones": [
+"No tienen incidencia ambiental",
+"Figuran en el anexo I de la ley",
+"Necesitan evaluación de impacto ambiental",
+"Ocupan suelo no urbanizable"
+],
+"correcta": 1,
+"cita": "aquellas actividades que no tienen incidencia ambiental",
+"desde": "20140820"
+},
+{
+"id": "q-LPCA61-1832f",
+"tema": "licencias-ambientales",
+"ley": "LPCA",
+"art": "61",
+"enunciado": "Obtenida la licencia ambiental y terminadas las obras, antes de iniciar la actividad se debe presentar:",
+"opciones": [
+"La comunicación de puesta en funcionamiento",
+"Una nueva solicitud de licencia",
+"La cuenta general",
+"Un aval de tres años"
+],
+"correcta": 1,
+"cita": "con carácter previo al inicio de la actividad deberá presentarse comunicación de puesta en funcionamiento",
+"desde": "20140820"
 }
 ]
 }

@@ -3,6 +3,94 @@
  "hasta": "2026-12-25",
  "anuncios": [
   {
+   "boe": "BOE-A-2026-25863",
+   "fecha": "2026-12-09",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Cabanes",
+   "mun": "12033",
+   "bop": [
+    {
+     "num": "146",
+     "fecha": "2026-12-03"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-25770",
+   "fecha": "2026-12-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Bocairent",
+   "mun": "46072",
+   "bop": [
+    {
+     "num": "213",
+     "fecha": "2026-11-05"
+    },
+    {
+     "num": "10504",
+     "fecha": "2026-11-30"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-25321",
+   "fecha": "2026-12-02",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Vall d'Alba",
+   "mun": "12124",
+   "bop": [
+    {
+     "num": "133",
+     "fecha": "2026-11-03"
+    }
+   ],
+   "detalle": [
+    "Una plaza de auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-25260",
+   "fecha": "2026-12-01",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Moncofa",
+   "mun": "12077",
+   "bop": [
+    {
+     "num": "89",
+     "fecha": "2026-07-25"
+    },
+    {
+     "num": "142",
+     "fecha": "2026-11-24"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-24861",
+   "fecha": "2026-11-26",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Benifaió",
+   "mun": "46060",
+   "bop": [
+    {
+     "num": "224",
+     "fecha": "2026-11-20"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
    "boe": "BOE-A-2026-24545",
    "fecha": "2026-11-23",
    "organismo": "Ayuntamiento de Almoradí",
@@ -19,6 +107,29 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-24544",
+   "fecha": "2026-11-23",
+   "prov": "46",
+   "organismo": "Mancomunitat de Municipis de la Safor",
+   "mun": null,
+   "bop": [
+    {
+     "num": "190",
+     "fecha": "2026-10-02"
+    },
+    {
+     "num": "220",
+     "fecha": "2026-11-16"
+    }
+   ],
+   "detalle": [
+    "Siete plazas de Auxiliar Administrativo/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre.",
+    "Dos plazas de Auxiliar Administrativo/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno reservado a personas con discapacidad.",
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -39,6 +150,27 @@
    "detalle": [
     "Tres plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre.",
     "Una plaza de Auxiliar de Administración General, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-22821",
+   "fecha": "2026-10-31",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Chiva",
+   "mun": "46111",
+   "bop": [
+    {
+     "num": "199",
+     "fecha": "2026-10-16"
+    },
+    {
+     "num": "10479",
+     "fecha": "2026-10-26"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -54,7 +186,8 @@
    ],
    "detalle": [
     "Trece plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2026-18796",
@@ -69,6 +202,28 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo/a de Servicios Sociales, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-18470",
+   "fecha": "2026-09-02",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Almassora",
+   "mun": "12009",
+   "bop": [
+    {
+     "num": "61",
+     "fecha": "2026-05-21"
+    },
+    {
+     "num": "84",
+     "fecha": "2026-07-14"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
    ]
   },
   {
@@ -88,6 +243,28 @@
    ],
    "detalle": [
     "Quince plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-17977",
+   "fecha": "2026-08-20",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Xirivella",
+   "mun": "46110",
+   "bop": [
+    {
+     "num": "147",
+     "fecha": "2026-08-04"
+    },
+    {
+     "num": "10427",
+     "fecha": "2026-08-12"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Personal Auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre.",
+    "Dos plazas de Personal Auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
    ]
   },
   {
@@ -103,6 +280,25 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar de Administración General, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-17643",
+   "fecha": "2026-08-13",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Benicàssim/Benicasim",
+   "mun": "12028",
+   "bop": [
+    {
+     "num": "91",
+     "fecha": "2026-07-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna.",
+    "Siete plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre.",
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
    ]
   },
   {
@@ -118,6 +314,23 @@
    ],
    "detalle": [
     "Ocho plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-17547",
+   "fecha": "2026-08-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Polinyà de Xúquer",
+   "mun": "46197",
+   "bop": [
+    {
+     "num": "147",
+     "fecha": "2026-08-04"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -133,6 +346,59 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-17029",
+   "fecha": "2026-08-05",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Almassora",
+   "mun": "12009",
+   "bop": [
+    {
+     "num": "61",
+     "fecha": "2026-05-21"
+    },
+    {
+     "num": "90",
+     "fecha": "2026-07-28"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-16968",
+   "fecha": "2026-08-04",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Moncofa",
+   "mun": "12077",
+   "bop": [
+    {
+     "num": "89",
+     "fecha": "2026-07-25"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-15614",
+   "fecha": "2026-07-17",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Massanassa",
+   "mun": "46165",
+   "bop": [
+    {
+     "num": "128",
+     "fecha": "2026-07-08"
+    }
+   ],
+   "detalle": [
+    "Un puesto de personal Auxiliar Administrativo de contabilidad, perteneciente a la escala de Administración General, subescala Auxiliar."
    ]
   },
   {
@@ -148,6 +414,39 @@
    ],
    "detalle": [
     "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-15414",
+   "fecha": "2026-07-15",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Almenara",
+   "mun": "12011",
+   "bop": [
+    {
+     "num": "75",
+     "fecha": "2026-06-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-15165",
+   "fecha": "2026-07-11",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Betxí",
+   "mun": "12021",
+   "bop": [
+    {
+     "num": "70",
+     "fecha": "2026-06-11"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -165,6 +464,59 @@
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad.",
     "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-14708",
+   "fecha": "2026-07-07",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Ribesalbes",
+   "mun": "12095",
+   "bop": [
+    {
+     "num": "75",
+     "fecha": "2026-06-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-14053",
+   "fecha": "2026-06-29",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Almassora",
+   "mun": "12009",
+   "bop": [
+    {
+     "num": "61",
+     "fecha": "2026-05-21"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-14060",
+   "fecha": "2026-06-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Buñol",
+   "mun": "46077",
+   "bop": [
+    {
+     "num": "81",
+     "fecha": "2026-04-30"
+    },
+    {
+     "num": "10371",
+     "fecha": "2026-05-27"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -180,6 +532,43 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-13613",
+   "fecha": "2026-06-23",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Paterna",
+   "mun": "46190",
+   "bop": [
+    {
+     "num": "106",
+     "fecha": "2026-06-05"
+    },
+    {
+     "num": "10385",
+     "fecha": "2026-06-16"
+    }
+   ],
+   "detalle": [
+    "Siete plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-13526",
+   "fecha": "2026-06-22",
+   "prov": "46",
+   "organismo": "Consorcio de Plan Zonal de Residuos 5, Área de Gestión V4",
+   "mun": null,
+   "bop": [
+    {
+     "num": "110",
+     "fecha": "2026-06-11"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -195,6 +584,41 @@
    ],
    "detalle": [
     "Una plaza de auxiliar administrativa/o, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-11433",
+   "fecha": "2026-05-27",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Torrent",
+   "mun": "46244",
+   "bop": [
+    {
+     "num": "95",
+     "fecha": "2026-05-21"
+    }
+   ],
+   "detalle": [
+    "Doce plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre.",
+    "Tres plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad.",
+    "Diez plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-11034",
+   "fecha": "2026-05-22",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Chilches/Xilxes",
+   "mun": "12053",
+   "bop": [
+    {
+     "num": "58",
+     "fecha": "2026-05-14"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -206,7 +630,8 @@
    "detalle": [
     "Siete plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2026-10160",
@@ -226,7 +651,8 @@
    "detalle": [
     "Siete plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre.",
     "Dos plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2026-10162",
@@ -241,6 +667,106 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-9992",
+   "fecha": "2026-05-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Tavernes de la Valldigna",
+   "mun": "46238",
+   "bop": [
+    {
+     "num": "37",
+     "fecha": "2026-02-24"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Personal auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-9993",
+   "fecha": "2026-05-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Tavernes de la Valldigna",
+   "mun": "46238",
+   "bop": [
+    {
+     "num": "140",
+     "fecha": "2023-07-20"
+    },
+    {
+     "num": "38",
+     "fecha": "2026-02-25"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Personal auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre.",
+    "Una plaza de Personal auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-9838",
+   "fecha": "2026-05-06",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Manuel",
+   "mun": "46160",
+   "bop": [
+    {
+     "num": "62",
+     "fecha": "2026-04-01"
+    },
+    {
+     "num": "10350",
+     "fecha": "2026-04-27"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a a tiempo parcial, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-9533",
+   "fecha": "2026-05-02",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Nules",
+   "mun": "12082",
+   "bop": [
+    {
+     "num": "141",
+     "fecha": "2025-11-25"
+    },
+    {
+     "num": "145",
+     "fecha": "2025-12-04"
+    },
+    {
+     "num": "146",
+     "fecha": "2025-12-06"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre.",
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna.",
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-8984",
+   "fecha": "2026-04-24",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Agullent",
+   "mun": "46004",
+   "bop": [
+    {
+     "num": "46",
+     "fecha": "2026-03-09"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -256,6 +782,153 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo o Administrativa, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-8085",
+   "fecha": "2026-04-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Millares",
+   "mun": "46167",
+   "bop": [
+    {
+     "num": "37",
+     "fecha": "2026-02-24"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-8088",
+   "fecha": "2026-04-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Aldaia",
+   "mun": "46021",
+   "bop": [
+    {
+     "num": "239",
+     "fecha": "2025-12-15"
+    },
+    {
+     "num": "10303",
+     "fecha": "2026-02-16"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliares Administrativos/as, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-8106",
+   "fecha": "2026-04-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Moixent/Mogente",
+   "mun": "46170",
+   "bop": [
+    {
+     "num": "47",
+     "fecha": "2026-03-10"
+    },
+    {
+     "num": "10335",
+     "fecha": "2026-04-02"
+    },
+    {
+     "num": "61",
+     "fecha": "2026-03-31"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a de Registro, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre.",
+    "Una plaza de Auxiliar Administrativo/a de Secretaría, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-7924",
+   "fecha": "2026-04-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Ontinyent",
+   "mun": "46184",
+   "bop": [
+    {
+     "num": "245",
+     "fecha": "2025-12-23"
+    },
+    {
+     "num": "10290",
+     "fecha": "2026-01-28"
+    }
+   ],
+   "detalle": [
+    "Once plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre.",
+    "Cinco plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-7495",
+   "fecha": "2026-04-02",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Segorbe",
+   "mun": "12104",
+   "bop": [
+    {
+     "num": "35",
+     "fecha": "2026-03-21"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Administrativa y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-6364",
+   "fecha": "2026-03-18",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Piles",
+   "mun": "46195",
+   "bop": [
+    {
+     "num": "226",
+     "fecha": "2025-11-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-6033",
+   "fecha": "2026-03-14",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Bellreguard",
+   "mun": "46048",
+   "bop": [
+    {
+     "num": "43",
+     "fecha": "2026-03-04"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/va, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-5934",
+   "fecha": "2026-03-13",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Culla",
+   "mun": "12051",
+   "bop": [
+    {
+     "num": "28",
+     "fecha": "2026-03-05"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -272,6 +945,23 @@
    "detalle": [
     "Treinta y dos plazas de Auxiliar Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
     "Una plaza de Auxiliar Administración General, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-5680",
+   "fecha": "2026-03-11",
+   "prov": "12",
+   "organismo": "Ayuntamiento de La Vall d'Uixó",
+   "mun": "12126",
+   "bop": [
+    {
+     "num": "25",
+     "fecha": "2026-02-26"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -287,7 +977,8 @@
    ],
    "detalle": [
     "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2026-3936",
@@ -302,6 +993,64 @@
    ],
    "detalle": [
     "Nueve plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-2581",
+   "fecha": "2026-02-04",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Mislata",
+   "mun": "46169",
+   "bop": [
+    {
+     "num": "231",
+     "fecha": "2025-12-02"
+    },
+    {
+     "num": "10273",
+     "fecha": "2026-01-02"
+    }
+   ],
+   "detalle": [
+    "Seis plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-2381",
+   "fecha": "2026-02-02",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alaquàs",
+   "mun": "46005",
+   "bop": [
+    {
+     "num": "135",
+     "fecha": "2025-07-17"
+    },
+    {
+     "num": "10183",
+     "fecha": "2025-08-29"
+    }
+   ],
+   "detalle": [
+    "Seis plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2026-2280",
+   "fecha": "2026-01-31",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Gandia",
+   "mun": "46131",
+   "bop": [
+    {
+     "num": "14",
+     "fecha": "2026-01-22"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo-a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
+    "Una plaza de Auxiliar Administrativo-a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
    ]
   },
   {
@@ -317,7 +1066,8 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2026-891",
@@ -332,6 +1082,27 @@
    ],
    "detalle": [
     "Una plaza de auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2026-691",
+   "fecha": "2026-01-13",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Catarroja",
+   "mun": "46094",
+   "bop": [
+    {
+     "num": "219",
+     "fecha": "2025-11-14"
+    },
+    {
+     "num": "247",
+     "fecha": "2025-12-26"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Administrativa y clase Auxiliar, por el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -348,6 +1119,59 @@
    "detalle": [
     "Veintiuno plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concur",
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-27171",
+   "fecha": "2025-12-31",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Alcalà de Xivert",
+   "mun": "12004",
+   "bop": [
+    {
+     "num": "148",
+     "fecha": "2025-12-11"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-26645",
+   "fecha": "2025-12-26",
+   "prov": "46",
+   "organismo": "Mancomunidad Intermunicipal de l'Horta Sud",
+   "mun": null,
+   "bop": [
+    {
+     "num": "220",
+     "fecha": "2025-11-17"
+    },
+    {
+     "num": "10263",
+     "fecha": "2025-12-17"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-26292",
+   "fecha": "2025-12-22",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Rafelbunyol",
+   "mun": "46207",
+   "bop": [
+    {
+     "num": "238",
+     "fecha": "2025-12-12"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -363,6 +1187,131 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-24478",
+   "fecha": "2025-12-03",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Castelló de la Plana",
+   "mun": "12040",
+   "bop": [
+    {
+     "num": "137",
+     "fecha": "2025-11-15"
+    }
+   ],
+   "detalle": [
+    "Dieciséis plazas de auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-24488",
+   "fecha": "2025-12-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Piles",
+   "mun": "46195",
+   "bop": [
+    {
+     "num": "226",
+     "fecha": "2025-11-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-24191",
+   "fecha": "2025-11-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de València",
+   "mun": "46250",
+   "bop": [
+    {
+     "num": "134",
+     "fecha": "2024-07-12"
+    },
+    {
+     "num": "243",
+     "fecha": "2024-12-18"
+    },
+    {
+     "num": "206",
+     "fecha": "2025-10-28"
+    }
+   ],
+   "detalle": [
+    "Doscientos setenta y cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-23953",
+   "fecha": "2025-11-26",
+   "prov": "12",
+   "organismo": "Ayuntamiento de L'Alcora",
+   "mun": "12005",
+   "bop": [
+    {
+     "num": "127",
+     "fecha": "2025-10-23"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-23954",
+   "fecha": "2025-11-26",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Càlig",
+   "mun": "12034",
+   "bop": [
+    {
+     "num": "138",
+     "fecha": "2025-11-18"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-23574",
+   "fecha": "2025-11-21",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Xirivella",
+   "mun": "46110",
+   "bop": [
+    {
+     "num": "199",
+     "fecha": "2025-10-17"
+    },
+    {
+     "num": "10235",
+     "fecha": "2025-11-11"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-22982",
+   "fecha": "2025-11-13",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Llíria",
+   "mun": "46147",
+   "bop": [
+    {
+     "num": "210",
+     "fecha": "2025-11-03"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -379,6 +1328,63 @@
    "detalle": [
     "Dos plazas de Auxiliares Administrativos/as jornada completa, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre.",
     "Una plaza de Auxiliar Administrativo/a jornada parcial, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-21680",
+   "fecha": "2025-10-28",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Marines",
+   "mun": "46161",
+   "bop": [
+    {
+     "num": "117",
+     "fecha": "2025-06-20"
+    },
+    {
+     "num": "10181",
+     "fecha": "2025-08-27"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-21251",
+   "fecha": "2025-10-22",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Picassent",
+   "mun": "46194",
+   "bop": [
+    {
+     "num": "104",
+     "fecha": "2025-06-03"
+    },
+    {
+     "num": "112",
+     "fecha": "2025-06-13"
+    }
+   ],
+   "detalle": [
+    "Doce puestos de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-20127",
+   "fecha": "2025-10-09",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Benicarló",
+   "mun": "12027",
+   "bop": [
+    {
+     "num": "112",
+     "fecha": "2025-09-18"
+    }
+   ],
+   "detalle": [
+    "Diecisiete plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -394,6 +1400,136 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-20029",
+   "fecha": "2025-10-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Rotglà i Corberà",
+   "mun": "46217",
+   "bop": [
+    {
+     "num": "186",
+     "fecha": "2025-09-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-19386",
+   "fecha": "2025-09-30",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Llaurí",
+   "mun": "46155",
+   "bop": [
+    {
+     "num": "62",
+     "fecha": "2025-04-01"
+    },
+    {
+     "num": "10115",
+     "fecha": "2025-05-26"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-19241",
+   "fecha": "2025-09-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Paterna",
+   "mun": "46190",
+   "bop": [
+    {
+     "num": "120",
+     "fecha": "2025-06-26"
+    },
+    {
+     "num": "10196",
+     "fecha": "2025-09-17"
+    }
+   ],
+   "detalle": [
+    "Diez plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-18768",
+   "fecha": "2025-09-23",
+   "prov": "12",
+   "organismo": "Mancomunidad Intermunicipal del Alto Palancia",
+   "mun": null,
+   "bop": [
+    {
+     "num": "107",
+     "fecha": "2025-09-06"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-18771",
+   "fecha": "2025-09-23",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Almussafes",
+   "mun": "46035",
+   "bop": [
+    {
+     "num": "151",
+     "fecha": "2025-08-08"
+    },
+    {
+     "num": "10189",
+     "fecha": "2025-09-08"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad.",
+    "Una plaza de Auxiliar, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-18569",
+   "fecha": "2025-09-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Sueca",
+   "mun": "46235",
+   "bop": [
+    {
+     "num": "30",
+     "fecha": "2025-02-13"
+    },
+    {
+     "num": "10128",
+     "fecha": "2025-06-11"
+    }
+   ],
+   "detalle": [
+    "Seis plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-18479",
+   "fecha": "2025-09-18",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Siete Aguas",
+   "mun": "46229",
+   "bop": [
+    {
+     "num": "131",
+     "fecha": "2025-07-11"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -410,6 +1546,39 @@
    "detalle": [
     "Cuatro plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
     "Dos plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-17332",
+   "fecha": "2025-08-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Gestalgar",
+   "mun": "46133",
+   "bop": [
+    {
+     "num": "129",
+     "fecha": "2025-07-09"
+    }
+   ],
+   "detalle": [
+    "Una plaza de personal  Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-16652",
+   "fecha": "2025-08-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alzira",
+   "mun": "46017",
+   "bop": [
+    {
+     "num": "148",
+     "fecha": "2025-08-05"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -425,6 +1594,72 @@
    ],
    "detalle": [
     "Siete plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-15803",
+   "fecha": "2025-07-30",
+   "prov": "46",
+   "organismo": "Ayuntamiento de La Pobla de Vallbona",
+   "mun": "46202",
+   "bop": [
+    {
+     "num": "138",
+     "fecha": "2025-07-22"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativa/o, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-15510",
+   "fecha": "2025-07-26",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Turís",
+   "mun": "46248",
+   "bop": [
+    {
+     "num": "118",
+     "fecha": "2025-06-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-15516",
+   "fecha": "2025-07-26",
+   "prov": "12",
+   "organismo": "Diputación Provincial de Castellón/Castelló",
+   "mun": null,
+   "bop": [
+    {
+     "num": "138",
+     "fecha": "2023-11-09"
+    }
+   ],
+   "detalle": [
+    "Seis plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre.",
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-14987",
+   "fecha": "2025-07-19",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Altura",
+   "mun": "12012",
+   "bop": [
+    {
+     "num": "68",
+     "fecha": "2025-06-07"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -440,7 +1675,8 @@
    ],
    "detalle": [
     "Seis plazas de Auxiliar-Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2025-14738",
@@ -455,6 +1691,89 @@
    ],
    "detalle": [
     "Una plaza de auxiliar administrativo del Registro Civil, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-14344",
+   "fecha": "2025-07-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Palma de Gandía",
+   "mun": "46187",
+   "bop": [
+    {
+     "num": "97",
+     "fecha": "2025-05-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo\\Auxiliar Administrativa, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-13934",
+   "fecha": "2025-07-07",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Borriana/Burriana",
+   "mun": "12032",
+   "bop": [
+    {
+     "num": "34",
+     "fecha": "2025-03-20"
+    }
+   ],
+   "detalle": [
+    "Ocho plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre.",
+    "Tres plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-13115",
+   "fecha": "2025-06-27",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Betxí",
+   "mun": "12021",
+   "bop": [
+    {
+     "num": "64",
+     "fecha": "2025-05-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-12902",
+   "fecha": "2025-06-25",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Geldo",
+   "mun": "12067",
+   "bop": [
+    {
+     "num": "69",
+     "fecha": "2025-06-10"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-12641",
+   "fecha": "2025-06-21",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Vinaròs",
+   "mun": "12138",
+   "bop": [
+    {
+     "num": "60",
+     "fecha": "2025-05-20"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre.",
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno reservado a personas con discapacidad."
    ]
   },
   {
@@ -471,6 +1790,59 @@
    "detalle": [
     "Tres plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre.",
     "Una plaza de Auxiliar, perteneciente a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-12457",
+   "fecha": "2025-06-19",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Onda",
+   "mun": "12084",
+   "bop": [
+    {
+     "num": "61",
+     "fecha": "2025-05-22"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-11996",
+   "fecha": "2025-06-14",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Benirredrà",
+   "mun": "46066",
+   "bop": [
+    {
+     "num": "106",
+     "fecha": "2025-06-05"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-11674",
+   "fecha": "2025-06-10",
+   "prov": "46",
+   "organismo": "Ayuntamiento de L'Eliana",
+   "mun": "46116",
+   "bop": [
+    {
+     "num": "243",
+     "fecha": "2024-12-18"
+    },
+    {
+     "num": "91",
+     "fecha": "2025-05-15"
+    }
+   ],
+   "detalle": [
+    "Diecisiete plazas de Auxiliar Administrativa/o, pertenecientes a la escala de Administración General, subescala Auxiliar, por el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -487,6 +1859,131 @@
    "detalle": [
     "Cuatro plazas de auxiliar de administración general, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno libre.",
     "Una plaza de auxiliar de administración general, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, por el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-10540",
+   "fecha": "2025-05-28",
+   "prov": "46",
+   "organismo": "Diputación Provincial de Valencia/València",
+   "mun": null,
+   "bop": [
+    {
+     "num": "90",
+     "fecha": "2025-05-14"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-10439",
+   "fecha": "2025-05-27",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alginet",
+   "mun": "46031",
+   "bop": [
+    {
+     "num": "82",
+     "fecha": "2025-05-02"
+    },
+    {
+     "num": "10106",
+     "fecha": "2025-05-13"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-9569",
+   "fecha": "2025-05-15",
+   "prov": "46",
+   "organismo": "Ayuntamiento de El Genovés",
+   "mun": "46132",
+   "bop": [
+    {
+     "num": "73",
+     "fecha": "2025-04-16"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/va de Atención a la Ciudadanía, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-9422",
+   "fecha": "2025-05-14",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Agullent",
+   "mun": "46004",
+   "bop": [
+    {
+     "num": "63",
+     "fecha": "2025-04-02"
+    },
+    {
+     "num": "10086",
+     "fecha": "2025-04-11"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno de movilidad."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-9228",
+   "fecha": "2025-05-12",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Vila-real",
+   "mun": "12135",
+   "bop": [
+    {
+     "num": "53",
+     "fecha": "2025-05-03"
+    }
+   ],
+   "detalle": [
+    "Dieciocho plazas de Auxiliar Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-8804",
+   "fecha": "2025-05-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Xeraco",
+   "mun": "46143",
+   "bop": [
+    {
+     "num": "61",
+     "fecha": "2025-03-31"
+    },
+    {
+     "num": "10093",
+     "fecha": "2025-04-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-8810",
+   "fecha": "2025-05-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Castielfabib",
+   "mun": "46092",
+   "bop": [
+    {
+     "num": "75",
+     "fecha": "2025-04-22"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -502,7 +1999,8 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2025-8530",
@@ -517,6 +2015,24 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativa/o de Administracion General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-8517",
+   "fecha": "2025-04-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alfafar",
+   "mun": "46022",
+   "bop": [
+    {
+     "num": "60",
+     "fecha": "2025-03-28"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre.",
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
    ]
   },
   {
@@ -532,6 +2048,75 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-7494",
+   "fecha": "2025-04-12",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Peníscola/Peñíscola",
+   "mun": "12089",
+   "bop": [
+    {
+     "num": "9",
+     "fecha": "2025-01-21"
+    },
+    {
+     "num": "18",
+     "fecha": "2025-02-11"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Administrativa y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-7353",
+   "fecha": "2025-04-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Torrent",
+   "mun": "46244",
+   "bop": [
+    {
+     "num": "63",
+     "fecha": "2025-04-02"
+    }
+   ],
+   "detalle": [
+    "Un puesto de Auxiliar Administrativo/a de Gestión TDIC (Torrent Departamento Información al Ciudadano/a), perteneciente a la escala de Administración General, subescala Auxiliar."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-7224",
+   "fecha": "2025-04-10",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Carcaixent",
+   "mun": "46083",
+   "bop": [
+    {
+     "num": "10077",
+     "fecha": "2025-03-31"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-6902",
+   "fecha": "2025-04-05",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Sant Joanet",
+   "mun": "46222",
+   "bop": [
+    {
+     "num": "57",
+     "fecha": "2025-03-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -547,6 +2132,43 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a de Administración General de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-6540",
+   "fecha": "2025-04-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Silla",
+   "mun": "46230",
+   "bop": [
+    {
+     "num": "232",
+     "fecha": "2024-12-02"
+    },
+    {
+     "num": "10059",
+     "fecha": "2025-03-04"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-5771",
+   "fecha": "2025-03-22",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Barx",
+   "mun": "46046",
+   "bop": [
+    {
+     "num": "240",
+     "fecha": "2024-12-13"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -562,6 +2184,23 @@
    ],
    "detalle": [
     "Un puesto de Auxiliar de Gestión, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-5447",
+   "fecha": "2025-03-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Favara",
+   "mun": "46123",
+   "bop": [
+    {
+     "num": "46",
+     "fecha": "2025-03-07"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno restringido."
    ]
   },
   {
@@ -578,6 +2217,59 @@
    "detalle": [
     "Treinta y cinco plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno libre.",
     "Dos plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno reservado a personas con discapacidad."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-4211",
+   "fecha": "2025-03-03",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Alcalà de Xivert",
+   "mun": "12004",
+   "bop": [
+    {
+     "num": "15",
+     "fecha": "2025-02-04"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-3568",
+   "fecha": "2025-02-22",
+   "prov": "46",
+   "organismo": "Mancomunidad Intermunicipal Barrio del Cristo, Aldaia-Quart de Poblet",
+   "mun": null,
+   "bop": [
+    {
+     "num": "1",
+     "fecha": "2025-01-02"
+    },
+    {
+     "num": "27",
+     "fecha": "2025-02-10"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-2817",
+   "fecha": "2025-02-14",
+   "prov": "46",
+   "organismo": "Mancomunidad de Municipios de la Vall d'Albaida",
+   "mun": null,
+   "bop": [
+    {
+     "num": "19",
+     "fecha": "2025-01-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a Servicios Sociales (Castelló de Rugat) de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -594,7 +2286,8 @@
    "detalle": [
     "Catorce plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre.",
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2025-2325",
@@ -609,6 +2302,55 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Administrativa y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-2329",
+   "fecha": "2025-02-07",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Picassent",
+   "mun": "46194",
+   "bop": [
+    {
+     "num": "189",
+     "fecha": "2024-09-30"
+    }
+   ],
+   "detalle": [
+    "Doce plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-1081",
+   "fecha": "2025-01-22",
+   "prov": "12",
+   "organismo": "Ayuntamiento de La Pobla Tornesa",
+   "mun": "12094",
+   "bop": [
+    {
+     "num": "148",
+     "fecha": "2024-12-07"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-1086",
+   "fecha": "2025-01-22",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Benlloc",
+   "mun": "12029",
+   "bop": [
+    {
+     "num": "5",
+     "fecha": "2025-01-11"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -625,6 +2367,104 @@
    "detalle": [
     "Tres plazas de Auxiliar administrativo/a de administración general, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno libre.",
     "Una plaza de Auxiliar administrativo/a de administración general, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno reservado a personas con discapacidad."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2025-509",
+   "fecha": "2025-01-13",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Simat de la Valldigna",
+   "mun": "46231",
+   "bop": [
+    {
+     "num": "251",
+     "fecha": "2024-12-31"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa y clase Auxiliar, mediante el sistema de concurso, en turno restringido."
+   ]
+  },
+  {
+   "boe": "BOE-A-2025-204",
+   "fecha": "2025-01-04",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Terrateig",
+   "mun": "46240",
+   "bop": [
+    {
+     "num": "246",
+     "fecha": "2024-12-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-27358",
+   "fecha": "2024-12-28",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Càlig",
+   "mun": "12034",
+   "bop": [
+    {
+     "num": "151",
+     "fecha": "2024-12-14"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-26810",
+   "fecha": "2024-12-23",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Gavarda",
+   "mun": "46130",
+   "bop": [
+    {
+     "num": "238",
+     "fecha": "2024-12-11"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización.",
+    "Una plaza de Auxiliar Administrativo (Registro/Telecentro) a tiempo parcial, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-26534",
+   "fecha": "2024-12-19",
+   "prov": "12",
+   "organismo": "Consorcio Gestor del Pacto Territorial por el Empleo de La Plana Baixa",
+   "mun": null,
+   "bop": [
+    {
+     "num": "127",
+     "fecha": "2024-10-19"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-26302",
+   "fecha": "2024-12-17",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Godella",
+   "mun": "46135",
+   "bop": [
+    {
+     "num": "9989",
+     "fecha": "2024-11-20"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
    ]
   },
   {
@@ -640,6 +2480,59 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-25175",
+   "fecha": "2024-12-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Canals",
+   "mun": "46081",
+   "bop": [
+    {
+     "num": "227",
+     "fecha": "2024-11-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-24990",
+   "fecha": "2024-11-30",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Caudete de las Fuentes",
+   "mun": "46095",
+   "bop": [
+    {
+     "num": "223",
+     "fecha": "2024-11-19"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-24805",
+   "fecha": "2024-11-28",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Chella",
+   "mun": "46107",
+   "bop": [
+    {
+     "num": "242",
+     "fecha": "2022-12-20"
+    },
+    {
+     "num": "9501",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fi"
    ]
   },
   {
@@ -655,6 +2548,39 @@
    ],
    "detalle": [
     "Cuatro plazas de Auxiliar administrativo o administrativa, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-24620",
+   "fecha": "2024-11-26",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Pinet",
+   "mun": "46196",
+   "bop": [
+    {
+     "num": "221",
+     "fecha": "2024-11-15"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-24257",
+   "fecha": "2024-11-21",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Segorbe",
+   "mun": "12104",
+   "bop": [
+    {
+     "num": "136",
+     "fecha": "2024-11-09"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -670,6 +2596,39 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-23230",
+   "fecha": "2024-11-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de La Pobla de Vallbona",
+   "mun": "46202",
+   "bop": [
+    {
+     "num": "211",
+     "fecha": "2024-10-31"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativa, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-23099",
+   "fecha": "2024-11-07",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Pinet",
+   "mun": "46196",
+   "bop": [
+    {
+     "num": "207",
+     "fecha": "2024-10-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -685,6 +2644,71 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-22992",
+   "fecha": "2024-11-06",
+   "prov": "12",
+   "organismo": "Ayuntamiento de La Vall d'Uixó",
+   "mun": "12126",
+   "bop": [
+    {
+     "num": "131",
+     "fecha": "2024-10-29"
+    }
+   ],
+   "detalle": [
+    "Seis plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-22863",
+   "fecha": "2024-11-05",
+   "prov": "46",
+   "organismo": "Ayuntamiento de El Palomar",
+   "mun": "46189",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-22610",
+   "fecha": "2024-11-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Torres Torres",
+   "mun": "46245",
+   "bop": [
+    {
+     "num": "60",
+     "fecha": "2023-03-27"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-21879",
+   "fecha": "2024-10-24",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Ròtova",
+   "mun": "46218",
+   "bop": [
+    {
+     "num": "198",
+     "fecha": "2024-10-14"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
    ]
   },
   {
@@ -700,7 +2724,8 @@
    ],
    "detalle": [
     "Quince puestos de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-21351",
@@ -715,7 +2740,8 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-20449",
@@ -734,6 +2760,43 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-20326",
+   "fecha": "2024-10-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alboraia/Alboraya",
+   "mun": "46013",
+   "bop": [
+    {
+     "num": "41",
+     "fecha": "2024-02-27"
+    },
+    {
+     "num": "178",
+     "fecha": "2024-09-13"
+    }
+   ],
+   "detalle": [
+    "Dieciséis plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-20348",
+   "fecha": "2024-10-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Daimús",
+   "mun": "46113",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
    ]
   },
   {
@@ -749,6 +2812,55 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a Empresa Municipal Iniciativas del Alto Vinalopó, SA, de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-20124",
+   "fecha": "2024-10-05",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Les Coves de Vinromà",
+   "mun": "12050",
+   "bop": [
+    {
+     "num": "114",
+     "fecha": "2024-09-19"
+    },
+    {
+     "num": "117",
+     "fecha": "2024-09-26"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-20133",
+   "fecha": "2024-10-05",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Emperador",
+   "mun": "46117",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    },
+    {
+     "num": "188",
+     "fecha": "2024-09-27"
+    },
+    {
+     "num": "93",
+     "fecha": "2024-05-15"
+    },
+    {
+     "num": "93",
+     "fecha": "2024-05-15"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -764,6 +2876,96 @@
    ],
    "detalle": [
     "Una plaza de auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-19926",
+   "fecha": "2024-10-03",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Borriol",
+   "mun": "12031",
+   "bop": [
+    {
+     "num": "65",
+     "fecha": "2024-05-28"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre.",
+    "Una plaza de auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-19723",
+   "fecha": "2024-10-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Tavernes de la Valldigna",
+   "mun": "46238",
+   "bop": [
+    {
+     "num": "249",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-19726",
+   "fecha": "2024-10-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alaquàs",
+   "mun": "46005",
+   "bop": [
+    {
+     "num": "138",
+     "fecha": "2024-07-18"
+    },
+    {
+     "num": "9942",
+     "fecha": "2024-09-23"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-19728",
+   "fecha": "2024-10-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Almàssera",
+   "mun": "46032",
+   "bop": [
+    {
+     "num": "151",
+     "fecha": "2024-08-06"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Administrativa y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-19536",
+   "fecha": "2024-09-28",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Portell de Morella",
+   "mun": "12091",
+   "bop": [
+    {
+     "num": "157",
+     "fecha": "2022-12-31"
+    },
+    {
+     "num": "113",
+     "fecha": "2024-09-17"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -779,6 +2981,23 @@
    ],
    "detalle": [
     "Cinco plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-18446",
+   "fecha": "2024-09-14",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Venta del Moro",
+   "mun": "46254",
+   "bop": [
+    {
+     "num": "249",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/ a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -794,7 +3013,8 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-17891",
@@ -810,6 +3030,39 @@
    "detalle": [
     "Cuatro plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización.",
     "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-17897",
+   "fecha": "2024-09-05",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Castillo de Villamalefa",
+   "mun": "12041",
+   "bop": [
+    {
+     "num": "156",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-17595",
+   "fecha": "2024-08-31",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Zucaina",
+   "mun": "12142",
+   "bop": [
+    {
+     "num": "156",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de auxiliar administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -825,6 +3078,23 @@
    ],
    "detalle": [
     "Cuatro plazas de Auxiliar Administrativo/a, como personal funcionario de carrera, subgrupo C2, dos de ellas por el turno de discapacidad o diversidad funcional y dos por turno ordinario, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-16354",
+   "fecha": "2024-08-07",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Almenara",
+   "mun": "12011",
+   "bop": [
+    {
+     "num": "77",
+     "fecha": "2024-06-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -852,7 +3122,8 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-16084",
@@ -875,6 +3146,140 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-16059",
+   "fecha": "2024-08-03",
+   "prov": "12",
+   "organismo": "Mancomunidad Río Mijares",
+   "mun": null,
+   "bop": [
+    {
+     "num": "76",
+     "fecha": "2024-06-22"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a de Servicios Sociales a media jornada de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-16091",
+   "fecha": "2024-08-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Guardamar de la Safor",
+   "mun": "46140",
+   "bop": [
+    {
+     "num": "127",
+     "fecha": "2024-07-03"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-15609",
+   "fecha": "2024-07-29",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Benlloc",
+   "mun": "12029",
+   "bop": [
+    {
+     "num": "87",
+     "fecha": "2024-07-18"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-15549",
+   "fecha": "2024-07-27",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Llombai",
+   "mun": "46156",
+   "bop": [
+    {
+     "num": "242",
+     "fecha": "2022-12-20"
+    },
+    {
+     "num": "9765",
+     "fecha": "2024-01-12"
+    }
+   ],
+   "detalle": [
+    "– Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización.",
+    "– Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-15385",
+   "fecha": "2024-07-25",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Vilafamés",
+   "mun": "12128",
+   "bop": [
+    {
+     "num": "85",
+     "fecha": "2024-07-13"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-15133",
+   "fecha": "2024-07-23",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Fuentes de Ayódar",
+   "mun": "12064",
+   "bop": [
+    {
+     "num": "157",
+     "fecha": "2022-12-31"
+    }
+   ],
+   "detalle": [
+    "Una plaza de auxiliar administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-15056",
+   "fecha": "2024-07-22",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Orpesa/Oropesa del Mar",
+   "mun": "12085",
+   "bop": [
+    {
+     "num": "84",
+     "fecha": "2024-07-11"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-15060",
+   "fecha": "2024-07-22",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Caudiel",
+   "mun": "12043",
+   "bop": [
+    {
+     "num": "156",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -890,6 +3295,23 @@
    ],
    "detalle": [
     "Ocho plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-14583",
+   "fecha": "2024-07-16",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Catí",
+   "mun": "12042",
+   "bop": [
+    {
+     "num": "63",
+     "fecha": "2024-05-23"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -906,7 +3328,8 @@
    "detalle": [
     "Tres plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre.",
     "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-14026",
@@ -925,7 +3348,8 @@
    ],
    "detalle": [
     "Dos plazas de Auxiliar, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-13724",
@@ -944,7 +3368,8 @@
    ],
    "detalle": [
     "Dos plazas de Aux. Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-13484",
@@ -959,6 +3384,40 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-13485",
+   "fecha": "2024-07-03",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Onda",
+   "mun": "12084",
+   "bop": [
+    {
+     "num": "71",
+     "fecha": "2024-06-11"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre.",
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-13492",
+   "fecha": "2024-07-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Estubeny",
+   "mun": "46121",
+   "bop": [
+    {
+     "num": "85",
+     "fecha": "2024-05-03"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -974,7 +3433,8 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-13370",
@@ -989,6 +3449,107 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración Especial, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-13244",
+   "fecha": "2024-07-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de El Puig de Santa Maria",
+   "mun": "46204",
+   "bop": [
+    {
+     "num": "102",
+     "fecha": "2024-05-28"
+    },
+    {
+     "num": "9870",
+     "fecha": "2024-06-13"
+    }
+   ],
+   "detalle": [
+    "Ocho plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-13136",
+   "fecha": "2024-06-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Llocnou de la Corona",
+   "mun": "46152",
+   "bop": [
+    {
+     "num": "115",
+     "fecha": "2024-06-14"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-12420",
+   "fecha": "2024-06-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Marines",
+   "mun": "46161",
+   "bop": [
+    {
+     "num": "244",
+     "fecha": "2022-12-22"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-12443",
+   "fecha": "2024-06-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Vilamarxant",
+   "mun": "46256",
+   "bop": [
+    {
+     "num": "246",
+     "fecha": "2022-12-26"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-12444",
+   "fecha": "2024-06-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Vilamarxant",
+   "mun": "46256",
+   "bop": [
+    {
+     "num": "246",
+     "fecha": "2022-12-26"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-12460",
+   "fecha": "2024-06-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Albal",
+   "mun": "46007",
+   "bop": [
+    {
+     "num": "95",
+     "fecha": "2024-05-17"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, Grupo C, subgrupo C2, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -1004,7 +3565,8 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-12061",
@@ -1021,6 +3583,59 @@
     "Tres plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre.",
     "Una plaza de Auxiliar Administrativo OMIC, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre.",
     "Una plaza de Auxiliar Administrativo Turismo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-11916",
+   "fecha": "2024-06-12",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Palma de Gandía",
+   "mun": "46187",
+   "bop": [
+    {
+     "num": "242",
+     "fecha": "2022-12-20"
+    },
+    {
+     "num": "71",
+     "fecha": "2024-04-12"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-11237",
+   "fecha": "2024-06-03",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Castellonet de la Conquesta",
+   "mun": "46091",
+   "bop": [
+    {
+     "num": "95",
+     "fecha": "2024-05-17"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-11154",
+   "fecha": "2024-06-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Bétera",
+   "mun": "46070",
+   "bop": [
+    {
+     "num": "248",
+     "fecha": "2023-12-28"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -1036,6 +3651,28 @@
    ],
    "detalle": [
     "Cinco plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-10984",
+   "fecha": "2024-05-31",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Almenara",
+   "mun": "12011",
+   "bop": [
+    {
+     "num": "154",
+     "fecha": "2022-12-24"
+    },
+    {
+     "num": "53",
+     "fecha": "2024-04-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización.",
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
    ]
   },
   {
@@ -1051,6 +3688,175 @@
    ],
    "detalle": [
     "Una plaza de auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-10821",
+   "fecha": "2024-05-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Bocairent",
+   "mun": "46072",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    },
+    {
+     "num": "9851",
+     "fecha": "2024-05-17"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-10725",
+   "fecha": "2024-05-28",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Emperador",
+   "mun": "46117",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    },
+    {
+     "num": "93",
+     "fecha": "2024-05-15"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-10612",
+   "fecha": "2024-05-27",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Manuel",
+   "mun": "46160",
+   "bop": [
+    {
+     "num": "87",
+     "fecha": "2024-05-07"
+    },
+    {
+     "num": "9850",
+     "fecha": "2024-05-16"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-10275",
+   "fecha": "2024-05-22",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Godella",
+   "mun": "46135",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    },
+    {
+     "num": "9840",
+     "fecha": "2024-05-02"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-10089",
+   "fecha": "2024-05-20",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Cullera",
+   "mun": "46105",
+   "bop": [
+    {
+     "num": "25",
+     "fecha": "2024-02-05"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-9867",
+   "fecha": "2024-05-16",
+   "prov": "46",
+   "organismo": "Ayuntamiento de La Pobla de Farnals",
+   "mun": "46199",
+   "bop": [
+    {
+     "num": "247",
+     "fecha": "2022-12-27"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-9770",
+   "fecha": "2024-05-15",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Chiva",
+   "mun": "46111",
+   "bop": [
+    {
+     "num": "246",
+     "fecha": "2022-12-26"
+    },
+    {
+     "num": "9746",
+     "fecha": "2023-12-15"
+    },
+    {
+     "num": "222",
+     "fecha": "2023-11-17"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-9568",
+   "fecha": "2024-05-13",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Carlet",
+   "mun": "46085",
+   "bop": [
+    {
+     "num": "245",
+     "fecha": "2022-12-23"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativos, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-9577",
+   "fecha": "2024-05-13",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Borriana/Burriana",
+   "mun": "12032",
+   "bop": [
+    {
+     "num": "155",
+     "fecha": "2022-12-27"
+    }
+   ],
+   "detalle": [
+    "Ocho plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -1066,6 +3872,40 @@
    ],
    "detalle": [
     "Cincuenta y ocho plazas de Auxiliar de Administración General (57 turno libre y 1 diversidad funcional física), pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-9222",
+   "fecha": "2024-05-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Chella",
+   "mun": "46107",
+   "bop": [
+    {
+     "num": "242",
+     "fecha": "2022-12-20"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización.",
+    "Tres plazas de Auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-9224",
+   "fecha": "2024-05-08",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Vinalesa",
+   "mun": "46260",
+   "bop": [
+    {
+     "num": "81",
+     "fecha": "2024-04-26"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -1085,6 +3925,55 @@
    ],
    "detalle": [
     "Seis plazas de Auxiliar de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-8863",
+   "fecha": "2024-05-02",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Requena",
+   "mun": "46213",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-8644",
+   "fecha": "2024-04-30",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Emperador",
+   "mun": "46117",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-8580",
+   "fecha": "2024-04-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Tavernes de la Valldigna",
+   "mun": "46238",
+   "bop": [
+    {
+     "num": "237",
+     "fecha": "2022-12-13"
+    }
+   ],
+   "detalle": [
+    "Ocho plazas de Auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre."
    ]
   },
   {
@@ -1101,6 +3990,135 @@
    "detalle": [
     "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización.",
     "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-8307",
+   "fecha": "2024-04-25",
+   "prov": "46",
+   "organismo": "Ayuntamiento de San Antonio de Benagéber",
+   "mun": "46903",
+   "bop": [
+    {
+     "num": "249",
+     "fecha": "2022-12-29"
+    },
+    {
+     "num": "9829",
+     "fecha": "2024-04-16"
+    },
+    {
+     "num": "65",
+     "fecha": "2024-04-04"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo de Administración General, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-7998",
+   "fecha": "2024-04-22",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Camporrobles",
+   "mun": "46080",
+   "bop": [
+    {
+     "num": "248",
+     "fecha": "2022-12-28"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-7409",
+   "fecha": "2024-04-15",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Benissoda",
+   "mun": "46068",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    },
+    {
+     "num": "9523",
+     "fecha": "2023-01-31"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-7142",
+   "fecha": "2024-04-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Tuéjar",
+   "mun": "46247",
+   "bop": [
+    {
+     "num": "63",
+     "fecha": "2024-04-02"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-7160",
+   "fecha": "2024-04-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Cheste",
+   "mun": "46109",
+   "bop": [
+    {
+     "num": "60",
+     "fecha": "2024-03-26"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6980",
+   "fecha": "2024-04-09",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Tavernes de la Valldigna",
+   "mun": "46238",
+   "bop": [
+    {
+     "num": "88",
+     "fecha": "2021-07-08"
+    },
+    {
+     "num": "81",
+     "fecha": "2023-04-27"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6827",
+   "fecha": "2024-04-06",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Macastre",
+   "mun": "46158",
+   "bop": [
+    {
+     "num": "248",
+     "fecha": "2022-12-28"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre/estabilización."
    ]
   },
   {
@@ -1116,6 +4134,143 @@
    ],
    "detalle": [
     "Tres plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-6575",
+   "fecha": "2024-04-02",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Paiporta",
+   "mun": "46186",
+   "bop": [
+    {
+     "num": "249",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6500",
+   "fecha": "2024-04-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Manuel",
+   "mun": "46160",
+   "bop": [
+    {
+     "num": "58",
+     "fecha": "2024-03-22"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6505",
+   "fecha": "2024-04-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Ontinyent",
+   "mun": "46184",
+   "bop": [
+    {
+     "num": "6",
+     "fecha": "2023-01-10"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6510",
+   "fecha": "2024-04-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Cheste",
+   "mun": "46109",
+   "bop": [
+    {
+     "num": "248",
+     "fecha": "2022-12-28"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6512",
+   "fecha": "2024-04-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Paiporta",
+   "mun": "46186",
+   "bop": [
+    {
+     "num": "243",
+     "fecha": "2022-12-21"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6513",
+   "fecha": "2024-04-01",
+   "prov": "12",
+   "organismo": "Diputación Provincial de Castellón/Castelló",
+   "mun": null,
+   "bop": [
+    {
+     "num": "145",
+     "fecha": "2022-12-03"
+    }
+   ],
+   "detalle": [
+    "Cinco plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6521",
+   "fecha": "2024-04-01",
+   "prov": "12",
+   "organismo": "Mancomunidad Intermunicipal del Alto Palancia",
+   "mun": null,
+   "bop": [
+    {
+     "num": "34",
+     "fecha": "2024-03-19"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a turno de discapacidad, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-6340",
+   "fecha": "2024-03-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Utiel",
+   "mun": "46249",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    },
+    {
+     "num": "9525",
+     "fecha": "2023-02-02"
+    },
+    {
+     "num": "78",
+     "fecha": "2023-04-24"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa/Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
    ]
   },
   {
@@ -1136,6 +4291,23 @@
    "detalle": [
     "Diez plazas de Auxiliar de Gestión, pertenecientes a la escala de Administración General, subescala Administrativa y clase Auxiliar, mediante el sistema de concurso, en turno libre.",
     "Cuatro plazas de Auxiliar de Gestión de la plantilla de personal laboral fijo, a cubrir por el sistema de concurso, en turno libre."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-5665",
+   "fecha": "2024-03-21",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Benicàssim/Benicasim",
+   "mun": "12028",
+   "bop": [
+    {
+     "num": "156",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre/estabilización."
    ]
   },
   {
@@ -1151,6 +4323,214 @@
    ],
    "detalle": [
     "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno de promoción interna."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-5191",
+   "fecha": "2024-03-15",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Miramar",
+   "mun": "46168",
+   "bop": [
+    {
+     "num": "45",
+     "fecha": "2024-03-04"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-4919",
+   "fecha": "2024-03-13",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Mislata",
+   "mun": "46169",
+   "bop": [
+    {
+     "num": "93",
+     "fecha": "2021-05-18"
+    },
+    {
+     "num": "9800",
+     "fecha": "2024-03-01"
+    },
+    {
+     "num": "39",
+     "fecha": "2024-02-23"
+    }
+   ],
+   "detalle": [
+    "Catorce plazas de Auxiliar administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso-oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-4708",
+   "fecha": "2024-03-11",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Requena",
+   "mun": "46213",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Seis plazas de Auxiliar Administrativo, perteneciente a la escala de Administración General, grupo C2."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-4120",
+   "fecha": "2024-03-02",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Burjassot",
+   "mun": "46078",
+   "bop": [
+    {
+     "num": "34",
+     "fecha": "2024-02-16"
+    },
+    {
+     "num": "9796",
+     "fecha": "2024-02-26"
+    }
+   ],
+   "detalle": [
+    "Siete plazas de Auxiliar Administrativo, de la plantilla de personal laboral fijo, clasificación Operador Consola, mediante el sistema de concurso de méritos, incluida en la oferta de estabilización correspondiente al año 2022."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-4017",
+   "fecha": "2024-03-01",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Picanya",
+   "mun": "46193",
+   "bop": [
+    {
+     "num": "20",
+     "fecha": "2024-01-29"
+    }
+   ],
+   "detalle": [
+    "Un puesto de Auxiliar Administrativo/a, perteneciente al grupo C, subgrupo C2."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-4034",
+   "fecha": "2024-03-01",
+   "prov": "46",
+   "organismo": "Mancomunidad del Alto Turia",
+   "mun": null,
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a-Adjunto/a Informador/a Turístico/a, con una dedicación del 50 %."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-3635",
+   "fecha": "2024-02-26",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Foios",
+   "mun": "46126",
+   "bop": [
+    {
+     "num": "240",
+     "fecha": "2023-12-15"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala de Administración General, mediante el sistema de concurso-oposición."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-3674",
+   "fecha": "2024-02-26",
+   "prov": "46",
+   "organismo": "Ayuntamiento de la Pobla de Vallbona",
+   "mun": "46202",
+   "bop": [
+    {
+     "num": "230",
+     "fecha": "2023-11-29"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Administrativa, en turno libre, mediante el sistema de oposición."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-3692",
+   "fecha": "2024-02-26",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Simat de la Valldigna",
+   "mun": "46231",
+   "bop": [
+    {
+     "num": "34",
+     "fecha": "2024-02-16"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar Administrativa, mediante el sistema de concurso, en turno libre/estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-3130",
+   "fecha": "2024-02-19",
+   "prov": "12",
+   "organismo": "Ayuntamiento de la Vall d'Uixó",
+   "mun": "12126",
+   "bop": [
+    {
+     "num": "135",
+     "fecha": "2022-11-10"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, turno libre, por concurso-oposición."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-3065",
+   "fecha": "2024-02-17",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Vall de Almonacid",
+   "mun": "12125",
+   "bop": [
+    {
+     "num": "141",
+     "fecha": "2023-11-16"
+    },
+    {
+     "num": "143",
+     "fecha": "2023-11-21"
+    },
+    {
+     "num": "149",
+     "fecha": "2023-12-05"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, de la plantilla de personal laboral, mediante el sistema de concurso, en turno libre, perteneciente a la Oferta Pública de Ocupación para el año 2022 sujeta al proceso de estabilización."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-2425",
+   "fecha": "2024-02-09",
+   "prov": "12",
+   "organismo": "Ayuntamiento de Vilafranca",
+   "mun": "12129",
+   "bop": [],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar Administrativa, mediante sistema de concurso-oposición, en turno libre."
    ]
   },
   {
@@ -1161,7 +4541,8 @@
    "bop": [],
    "detalle": [
     "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala auxiliar y clase auxiliar, grupo C, subgrupo C2, mediante el sistema de concurso de méritos, en turno libre."
-   ]
+   ],
+   "prov": "03"
   },
   {
    "boe": "BOE-A-2024-2291",
@@ -1171,6 +4552,23 @@
    "bop": [],
    "detalle": [
     "Una plaza de Auxiliar Administrativo, jornada completa, escala de administración general, en turno libre, mediante el sistema de oposición."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-2283",
+   "fecha": "2024-02-07",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Barx",
+   "mun": "46046",
+   "bop": [
+    {
+     "num": "20",
+     "fecha": "2024-01-29"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo de la plantilla de personal funcionario, perteneciente al grupo C, subgrupo C2, mediante el sistema de concurso-oposición, en turno de promoción interna."
    ]
   },
   {
@@ -1181,6 +4579,95 @@
    "bop": [],
    "detalle": [
     "Cinco plazas de Auxiliar, perteneciente a la escala de Administración General, subescala Auxiliar y clase Auxiliar, mediante el sistema de concurso-oposición, en turno libre estabilización."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-2224",
+   "fecha": "2024-02-06",
+   "prov": "46",
+   "organismo": "Ayuntamiento de La Pobla de Farnals",
+   "mun": "46199",
+   "bop": [
+    {
+     "num": "247",
+     "fecha": "2022-12-27"
+    }
+   ],
+   "detalle": [
+    "Cuatro plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General, subescala Auxiliar, mediante el sistema de concurso, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-2142",
+   "fecha": "2024-02-05",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Aldaia",
+   "mun": "46021",
+   "bop": [
+    {
+     "num": "10",
+     "fecha": "2023-01-16"
+    },
+    {
+     "num": "9518",
+     "fecha": "2023-01-24"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a de la plantilla de personal funcionario."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-1938",
+   "fecha": "2024-02-01",
+   "prov": "12",
+   "organismo": "Ayuntamiento de l'Alcora",
+   "mun": "12005",
+   "bop": [
+    {
+     "num": "11",
+     "fecha": "2024-01-25"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, por turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-1603",
+   "fecha": "2024-01-29",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Alginet",
+   "mun": "46031",
+   "bop": [
+    {
+     "num": "246",
+     "fecha": "2022-12-26"
+    },
+    {
+     "num": "9500",
+     "fecha": "2022-12-29"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, escala de Administración General."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-1248",
+   "fecha": "2024-01-23",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Canals",
+   "mun": "46081",
+   "bop": [
+    {
+     "num": "250",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar de Administración General, mediante el sistema de concurso, en turno libre."
    ]
   },
   {
@@ -1191,6 +4678,96 @@
    "bop": [],
    "detalle": [
     "Cinco plazas de Auxiliar de Administración General, pertenecientes a la Escala de Administración General, Subescala: Auxiliar, mediante el sistema de concurso-oposición, por turno libre (con reserva para personas con discapacidad física o sensorial)."
+   ],
+   "prov": "03"
+  },
+  {
+   "boe": "BOE-A-2024-1011",
+   "fecha": "2024-01-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Torrent, Organismo Autónomo Fundación Deportiva Municipal",
+   "mun": "46244",
+   "bop": [
+    {
+     "num": "2",
+     "fecha": "2024-01-03"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, perteneciente a la escala de Administración General, subescala Auxiliar, mediante el sistema de oposición, en turno libre."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-1023",
+   "fecha": "2024-01-19",
+   "prov": "46",
+   "organismo": "Ayuntamiento de la Pobla de Vallbona",
+   "mun": "46202",
+   "bop": [
+    {
+     "num": "230",
+     "fecha": "2023-11-29"
+    },
+    {
+     "num": "230",
+     "fecha": "2023-11-29"
+    }
+   ],
+   "detalle": [
+    "Tres plazas de Auxiliar Administrativo/a, por el sistema de turno libre, oposición, de la Escala de la Administración general, Subescala Administrativa."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-295",
+   "fecha": "2024-01-05",
+   "prov": "46",
+   "organismo": "Ayuntamiento de Cullera",
+   "mun": "46105",
+   "bop": [
+    {
+     "num": "222",
+     "fecha": "2023-11-17"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo/a, pertenecientes a la escala de Administración General."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-112",
+   "fecha": "2024-01-02",
+   "prov": "12",
+   "organismo": "Diputación Provincial de Castellón, Organismo Autónomo Patronato Provincial de Turismo",
+   "mun": null,
+   "bop": [
+    {
+     "num": "145",
+     "fecha": "2022-12-03"
+    }
+   ],
+   "detalle": [
+    "Dos plazas de Auxiliar Administrativo, pertenecientes a la escala Administración General, subescala Auxiliar, subgrupo C2, mediante el sistema de concurso, turno libre (estabilización empleo temporal)."
+   ]
+  },
+  {
+   "boe": "BOE-A-2024-30",
+   "fecha": "2024-01-01",
+   "prov": "46",
+   "organismo": "Mancomunidad del Interior, Tierra del Vino",
+   "mun": null,
+   "bop": [
+    {
+     "num": "245",
+     "fecha": "2022-12-23"
+    },
+    {
+     "num": "9501",
+     "fecha": "2022-12-30"
+    }
+   ],
+   "detalle": [
+    "Una plaza de Auxiliar Administrativo/a, de la plantilla de personal funcionario, a cubrir por el sistema concurso, en turno libre.",
+    "Una plaza de Auxiliar Administrativo/a, de la plantilla de personal laboral, a cubrir por el sistema concurso, en turno libre (Tiempo parcial)."
    ]
   }
  ]

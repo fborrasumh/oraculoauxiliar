@@ -1,0 +1,94 @@
+agullent|agullent|Agullent|2026-03-09_46|2026/02372|50|90|1/3||90 minutos es el máximo que fijan las bases.
+alaquas|alaquas|Alaquàs|2026-04-29_80|2026/04625|50|60|1/3|r|El examen real no es tipo test: son diez preguntas escritas y un segundo ejercicio práctico. Este simulacro solo sirve de repaso.
+albal|albal|Albal|2026-12-24_247|2026/15677|40:1-21,20:22-22|90|1/3||90 minutos es la suma de los máximos que fijan las bases. Reúne los dos ejercicios de test: 40 preguntas del temario (60 minutos) y 20 de informática (30 minutos). Hay otras 20 de carácter práctico.
+alboraia alboraya|alboraia|Alboraia|2022-03-28_60|2022/01736|50|50|1/3||50 minutos es el mínimo que fijan las bases.
+alcublas|alcublas|Alcublas|2026-08-17_156|2026/10536|50|60|0||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. Los fallos no restan.
+aldaia|aldaia|Aldaia|2025-12-15_239|2025/14842|60:1-25|90|1/3||90 minutos es el máximo que fijan las bases. Las bases dedican el test a los bloques 1 y 2 del temario y un supuesto a la informática.
+alfafar|alfafar|Alfafar|2025-03-28_60|2025/02754|30|60|1/3||
+almussafes|almussafes|Almussafes|2025-08-08_151|2025/09448|50|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. Las bases dejan la penalización al tribunal: un tercio es un supuesto de esta app.
+alzira|alzira|Alzira|2025-08-05_148|2025/09207|50|60|1/3||Las bases remiten a las bases generales: 50 preguntas, 60 minutos y un tercio de penalización son supuestos de esta app.
+antella|antella|Antella|2022-11-09_215|2022/12786|60|90|1/3||90 minutos es el máximo que fijan las bases.
+barx|barx|Barx|2024-12-13_240|2024/16692|50|60|1/3||60 minutos es el máximo que fijan las bases.
+bellreguard|bellreguard|Bellreguard|2026-03-04_43|2026/02128|50|70|1/3||70 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+bellus|bellus|Bellús|2025-08-14_155|2025/07973|30|60|0.5||60 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+benifaio|benifaio|Benifaió|2026-11-20_224|2026/14206|50|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. Las bases dejan elegir al tribunal entre test y preguntas cortas, y no fijan número, tiempo ni penalización: 50 preguntas y un tercio son supuestos de esta app.
+benifairo de les valls|benifairo-de-les-valls|Benifairó de les Valls|2022-12-07_234|2022/14138|50|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. En el examen real cada pregunta tiene tres respuestas, no cuatro. Fue un proceso de estabilización.
+benimodo|benimodo|Benimodo|2025-12-11_237|2025/14688|20|30|0||Las bases no fijan la duración: 30 minutos es un supuesto de esta app. Las bases no hablan de restar por los fallos.
+benirredra|benirredra|Benirredrà|2025-06-05_106|2025/06299|40|48|1/4||48 minutos es el máximo que fijan las bases.
+benissoda|benissoda|Benissoda|2022-12-30_250|2022/15626|50|60|1/3||60 minutos es el máximo que fijan las bases. Fue un proceso de estabilización.
+betera|betera|Bétera|2026-11-27_229|2026/14483|60|90|1/3||90 minutos es el máximo que fijan las bases. 60 preguntas es el máximo que fijan las bases.
+bocairent|bocairent|Bocairent|2026-11-05_213|2026/13334|50|60|1/4||60 minutos es el máximo que fijan las bases.
+bunol|bunol|Buñol|2026-04-30_81|2026/04731|30|60|1/3||60 minutos es el máximo que fijan las bases.
+canals|canals|Canals|2026-09-08_172|2026/10955|50|75|1/3||75 minutos es el máximo que fijan las bases. El segundo ejercicio es otro test de 50 preguntas y 75 minutos sobre las materias específicas, que el anexo de las bases no detalla.
+castielfabib|castielfabib|Castielfabib|2025-04-22_75|2025/04216|50|60|1/3||
+catarroja|catarroja|Catarroja|2025-11-14_219|2025/13328|50|80|1/3||80 minutos es un supuesto de esta app. 50 preguntas es el máximo que fijan las bases. El mismo ejercicio tiene otras 25 preguntas prácticas, y las dos partes juntas duran 120 minutos.
+caudete de las fuentes|caudete-de-las-fuentes|Caudete de las Fuentes|2024-05-20_96|2024/06447|40|60|1/3||60 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+cheste|cheste|Cheste|2024-03-26_60|2024/01026|60|60|1/4|i|60 minutos es el mínimo que fijan las bases.
+chiva|chiva|Chiva|2026-10-16_199|2026/12457|50|60|1/3||60 minutos es el máximo que fijan las bases.
+consorcio de plan zonal de residuos 5 area de gestion v4|consorcio-residuos-v4|el Consorcio de Residuos V4|2026-06-11_110|2026/06995|50|50|1/3||50 minutos es el mínimo que fijan las bases. El segundo ejercicio son 20 preguntas de test sobre supuestos prácticos.
+cullera|cullera|Cullera|2021-06-09_109|2021/09446|40|120|0|i|120 minutos es el máximo que fijan las bases. Los fallos no restan.
+daimus|daimus|Daimús|2022-12-30_250|2022/16098|40|60|0||Los fallos no restan.
+enguera|enguera|Enguera|2021-12-30_251|2021/17572|50|60|1/3|r|El examen real no es tipo test: se desarrolla un tema por escrito y se resuelve un caso práctico. Este simulacro solo sirve de repaso.
+el perello entidad local menor|el-perello|El Perelló (entidad local menor)|2025-07-22_138|2025/08595|60|90|0.5|n|90 minutos es el máximo que fijan las bases.
+estubeny|estubeny|Estubeny|2024-05-03_85|2024/05441|60|90|1/3||90 minutos es el máximo que fijan las bases.
+foios|foios|Foios|2023-12-15_240|2023/15567|40|60|1/3||60 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+fundacion deportiva municipal de torrent|torrent-fundacion-deportiva|la Fundación Deportiva Municipal de Torrent|2024-01-03_2|2023/16916|50|75|1/3|n|75 minutos es el máximo que fijan las bases. 50 preguntas es el máximo que fijan las bases.
+gandia|gandia|Gandia|2026-01-22_14|2026/00245|40|54|1/4||54 minutos es el máximo que fijan las bases. Las bases dicen que el test trata de las materias generales del temario.
+gavarda|gavarda|Gavarda|2024-12-11_238|2024/16600|30|45|0||45 minutos es el máximo que fijan las bases. Los fallos no restan. Fue un proceso de estabilización.
+gestalgar|gestalgar|Gestalgar|2025-07-09_129|2025/07913|50|60|1/3|r|El examen real no es tipo test: se desarrolla un tema por escrito y se responden hasta quince preguntas cortas. Este simulacro solo sirve de repaso.
+godella|godella|Godella|2023-12-27_247|2023/16186|40|70|1/3||70 minutos es el máximo que fijan las bases.
+godelleta|godelleta|Godelleta|2022-12-26_246|2022/15165|40|50|0.5||50 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro. Fue un proceso de estabilización.
+granja de la costera la|la-granja-de-la-costera|la Granja de la Costera|2025-01-13_7|2024/18387|50|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. Las bases dejan la penalización al tribunal: un tercio es un supuesto de esta app.
+guardamar de la safor|guardamar-de-la-safor|Guardamar de la Safor|2024-07-03_127|2024/08855|40|60|1/3||60 minutos es el máximo que fijan las bases.
+jarafuel|jarafuel|Jarafuel|2022-10-05_192|2022/11114|40|60|1/3||60 minutos es el máximo que fijan las bases.
+llauri|llauri|Llaurí|2025-04-01_62|2025/02994|35|45|1/3||45 minutos es el máximo que fijan las bases.
+lliria|lliria|Llíria|2025-11-03_210|2025/12757|50|50|1/3||50 minutos es el mínimo que fijan las bases.
+llocnou de la corona|llocnou-de-la-corona|Llocnou de la Corona|2024-06-14_115|2024/07930|60|90|1/3||90 minutos es el máximo que fijan las bases.
+mancomunitat de municipis de la safor|mancomunitat-safor|la Mancomunitat de Municipis de la Safor|2026-11-16_220|2026/13919|50|60|1/3||Las bases son el anuncio 2026/11917. Este temario es el corregido el 16/11/2026.
+mancomunidad intermunicipal barrio del cristo aldaia quart de poblet|mancomunidad-barrio-del-cristo|la Mancomunidad Barrio del Cristo|2025-01-02_1|2024/16332|60|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app.
+mancomunidad intermunicipal de l horta sud|mancomunidad-horta-sud|la Mancomunidad Intermunicipal de l'Horta Sud|2025-11-17_220|2025/13427|60|120|1/3||120 minutos es el máximo que fijan las bases.
+marines|marines|Marines|2025-06-20_117|2025/07144|50|70|1/3||70 minutos es el máximo que fijan las bases.
+meliana|meliana|Meliana|2025-12-12_238|2025/14763|40|60|1/3|i|
+millares|millares|Millares|2026-02-24_37|2026/01755|50|60|1/3||60 minutos es el máximo que fijan las bases.
+mislata|mislata|Mislata|2021-05-18_93|2021/08238|50|60|1/3||60 minutos es el máximo que fijan las bases.
+moixent mogente|moixent|Moixent|2026-03-10_47|2026/02460|40|60|1/3||
+montroi montroy|montroi|Montroi|2026-03-06_45|2026/02317|40|60|1/3||60 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+montserrat|montserrat|Montserrat|2025-10-08_193|2025/11665|50|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app.
+naquera naquera|naquera|Nàquera|2022-12-27_247|2022/15205|50|60|1/3||60 minutos es el mínimo que fijan las bases. Fue un proceso de estabilización.
+palau de la musica de valencia organismo autonomo municipal|palau-de-la-musica|el Palau de la Música de València|2026-12-22_245|2026/15567|50|70|1/3|n|70 minutos es el máximo que fijan las bases.
+olocau|olocau|Olocau|2026-12-14_239|2026/15135|40|90|1/3||90 minutos es el máximo que fijan las bases.
+ontinyent|ontinyent|Ontinyent|2025-12-23_245|2025/15275|30|45|1/3||45 minutos es el máximo que fijan las bases.
+palma de gandia|palma-de-gandia|Palma de Gandía|2025-05-23_97|2025/05631|40|75|0.2||75 minutos es el máximo que fijan las bases.
+paterna|paterna|Paterna|2025-06-26_120|2025/07146|40|90|0|i|En el examen real cada pregunta tiene tres respuestas, no cuatro. Los fallos no restan.
+picassent|picassent|Picassent|2024-09-30_189|2024/11993|40|50|1/3||50 minutos es el mínimo que fijan las bases.
+piles|piles|Piles|2025-11-25_226|2025/13904|60|90|1/3||
+pinet|pinet|Pinet|2024-11-15_221|2024/15631|60|60|0||Las bases (anuncio 2024/14303) no hablan de restar por los fallos.
+pobla de vallbona la|la-pobla-de-vallbona|la Pobla de Vallbona|2025-07-22_138|2025/08544|50|75|1/3||75 minutos es el máximo que fijan las bases. 50 preguntas es el máximo que fijan las bases.
+polinya de xuquer|polinya-de-xuquer|Polinyà de Xúquer|2026-08-04_147|2026/09584|60|60|1/4||60 minutos es el mínimo que fijan las bases.
+pucol|pucol|Puçol|2024-12-17_242|2024/17416|50|60|1/3|r|El examen real no es tipo test: son preguntas cortas y un supuesto práctico. Este simulacro solo sirve de repaso.
+quart de les valls|quart-de-les-valls|Quart de les Valls|2026-03-06_45|2026/02315|50|70|1/3||70 minutos es el máximo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+rafelbunyol|rafelbunyol|Rafelbunyol|2025-12-12_238|2025/14739|50|60|1/3||La segunda fase es otro test de 30 preguntas sobre supuestos prácticos.
+requena|requena|Requena|2022-12-30_250|2022/15603|40|60|1/3||60 minutos es el mínimo que fijan las bases. 40 preguntas es el mínimo que fijan las bases. Fue un proceso de estabilización.
+riba roja de turia|riba-roja-de-turia|Riba-roja de Túria|2021-03-24_56|2021/01349|50|60|1/3||60 minutos es el mínimo que fijan las bases.
+rotgla i corbera|rotgla-i-corbera|Rotglà i Corberà|2025-09-29_186|2025/11218|50|60|0.3||
+sant joanet|sant-joanet|Sant Joanet|2025-03-25_57|2025/03074|50|60|1/3|r|El examen real no es tipo test: son diez preguntas escritas y un ejercicio práctico. Este simulacro solo sirve de repaso.
+siete aguas|siete-aguas|Siete Aguas|2025-07-11_131|2025/08080|50|60|1/3||60 minutos es el mínimo que fijan las bases. En el examen real cada pregunta tiene tres respuestas, no cuatro.
+silla|silla|Silla|2024-12-02_232|2024/15894|40|60|1/4||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. Las bases fijan entre 40 y 80 preguntas: 40 es el mínimo.
+simat de la valldigna|simat-de-la-valldigna|Simat de la Valldigna|2022-05-18_94|2022/05341|50|60|1/3||
+sueca|sueca|Sueca|2025-02-13_30|2025/01349|50|60|1/3||
+tavernes de la valldigna|tavernes-de-la-valldigna|Tavernes de la Valldigna|2023-07-20_140|2023/06987|35|45|1/3||Las bases no fijan la duración: 45 minutos es un supuesto de esta app. Solo una quinta parte de las preguntas trata de los temas comunes.
+terrateig|terrateig|Terrateig|2024-12-23_246|2024/17273|60|60|0||Las bases no hablan de restar por los fallos.
+torrent|torrent|Torrent|2026-05-21_95|2026/05835|50|60|1/3||Las bases no fijan la duración: 60 minutos es un supuesto de esta app. 50 preguntas es el máximo que fijan las bases.
+tuejar|tuejar|Tuéjar|2024-04-02_63|2024/03251|50|90|0||90 minutos es el máximo que fijan las bases. 50 preguntas es el máximo que fijan las bases, que no hablan de restar por los fallos.
+turis|turis|Turís|2025-06-23_118|2025/07195|50|70|1/3||70 minutos es el máximo que fijan las bases.
+utiel|utiel|Utiel|2026-11-25_227|2026/14368|50|60|1/3||Las bases remiten a las bases generales: 50 preguntas, 60 minutos y un tercio de penalización son supuestos de esta app.
+valencia|valencia|València|2024-07-12_134|2024/09825|50|70|0.33||70 minutos es el máximo que fijan las bases.
+vilallonga villalonga|vilallonga|Vilallonga|2022-02-04_24|2022/00552|40|50|1/3||50 minutos es el máximo que fijan las bases.
+vilamarxant|vilamarxant|Vilamarxant|2023-09-12_177|2023/11727|50|60|0.25||
+vinalesa|vinalesa|Vinalesa|2022-12-30_250|2022/16395|50|60|0.33||Fue un proceso de estabilización.
+xeraco|xeraco|Xeraco|2025-03-31_61|2025/03240|40|60|1/3||60 minutos es el máximo que fijan las bases.
+xirivella|xirivella|Xirivella|2026-08-04_147|2026/09585|20|25|1/3||25 minutos es el máximo que fijan las bases.
+alginet|alginet|Alginet|2025-05-02_82|2025/04885|40|60|1/3||60 minutos es el máximo que fijan las bases.
+sagunt sagunto|sagunt|Sagunt|2022-11-25_227|2022/12253|20:1-6|30|0||Las bases no fijan la duración: 30 minutos es un supuesto de esta app. El test cubre solo las materias comunes (temas 1 a 6); el segundo ejercicio es práctico. Las bases específicas no fijan penalización. Fue un proceso de estabilización.
+oliva|oliva|Oliva|2022-11-24_226|2022/13252|50|60|1/3||Las bases remiten a las bases generales: 50 preguntas, 60 minutos y un tercio de penalización son supuestos de esta app. Fue un proceso de estabilización.
+manuel|manuel|Manuel|2026-04-01_62|2026/03325|50|60|0.5||Las bases no fijan la duración: 60 minutos es un supuesto de esta app.

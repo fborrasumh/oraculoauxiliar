@@ -103,5 +103,30 @@
   "boe": "BOE-A-2003-20977",
   "nombre": "Ley 38/2003, General de Subvenciones",
   "corto": "Ley 38/2003"
+ },
+ "LJCA": {
+  "boe": "BOE-A-1998-16718",
+  "nombre": "Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa",
+  "corto": "Ley 29/1998"
+ },
+ "LOTUP": {
+  "boe": "DOGV-r-2021-90283",
+  "nombre": "Decreto Legislativo 1/2021, texto refundido de la Ley de ordenación del territorio, urbanismo y paisaje de la Comunitat Valenciana",
+  "corto": "TRLOTUP"
+ },
+ "LPCA": {
+  "boe": "BOE-A-2014-9626",
+  "nombre": "Ley 6/2014, de prevención, calidad y control ambiental de actividades en la Comunitat Valenciana",
+  "corto": "Ley 6/2014 CV"
+ },
+ "LMCV": {
+  "boe": "BOE-A-2018-16341",
+  "nombre": "Ley 21/2018, de mancomunidades de la Comunitat Valenciana",
+  "corto": "Ley 21/2018 CV"
+ },
+ "RCIL": {
+  "boe": "BOE-A-2017-5192",
+  "nombre": "Real Decreto 424/2017, de control interno en el sector público local",
+  "corto": "RD 424/2017"
  }
 }
