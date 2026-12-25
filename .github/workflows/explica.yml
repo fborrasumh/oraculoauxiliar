@@ -1,0 +1,48 @@
+# Cada lunes comprueba las presentaciones contra la ley y fabrica los vídeos que falten o hayan cambiado.
+# También se activa al subir guiones nuevos (data/explica) y a mano: Actions → Explicaciones → Run workflow.
+# No necesita claves: la voz es libre y se genera aquí mismo. Los vídeos se guardan en la release «videos».
+name: Explicaciones
+on:
+  schedule: [{cron: '47 5 * * 1'}]
+  push: {branches: [main], paths: ['data/explica/**', src/presentacion.html, scripts/videos.py, scripts/capturas.js, .github/workflows/explica.yml]}
+  workflow_dispatch:
+permissions: {contents: write, issues: write}
+concurrency: {group: explicaciones}
+defaults: {run: {shell: bash}}   # con pipefail: un fallo no queda oculto
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env: {GH_TOKEN: '${{ github.token }}', VOCES: '${{ github.workspace }}/.voces'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/cache@v4
+        with: {path: .voces, key: voz-davefx-1}
+      - name: Comprobar las citas con la ley vigente
+        run: |
+          python scripts/textos.py
+          python scripts/presentaciones.py | tee informe.txt "$GITHUB_STEP_SUMMARY"
+      - name: Avisar si la ley ha cambiado
+        run: |
+          if grep -q '^- ' informe.txt; then
+            n=$(gh issue list --state open --search 'Explicaciones por revisar in:title' --json number --jq '.[0].number // empty')
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file informe.txt; else gh issue create --title 'Explicaciones por revisar' --body-file informe.txt; fi
+          fi
+      - name: Fabricar los vídeos que falten
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q 'piper-tts==1.9.2'
+          npm install --no-save --silent playwright && npx playwright install --with-deps chromium
+          mkdir -p videos
+          gh release view videos >/dev/null 2>&1 && gh release download videos -D videos -p indice.json || true
+          python scripts/videos.py videos | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardarlos en la release «videos»
+        run: |
+          gh release view videos >/dev/null 2>&1 || gh release create videos --latest=false --title 'Vídeos de los temas' --notes 'Vídeos con subtítulos de OráculoAuxiliar. Voz generada con IA (Piper, es_ES-davefx-medium). CC BY 4.0 · Fernando Borrás Rocher, UMH.'
+          find videos -name '*.mp4' -o -name '*.vtt' | xargs -r gh release upload videos --clobber
+          gh release upload videos videos/indice.json --clobber

@@ -3,6 +3,7 @@
 name: Web
 on:
   push: {branches: [main]}
+  workflow_run: {workflows: [Explicaciones], types: [completed]}   # vídeos nuevos: vuelve a publicar
   schedule: [{cron: '17 4 * * 1'}]
   workflow_dispatch:
 permissions: {contents: write, pages: write, id-token: write}
@@ -14,25 +15,31 @@ jobs:
     environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - name: Contrastar con el BOE y buscar convocatorias
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           python scripts/verifica.py --refrescar | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/textos.py
           python scripts/convocatorias.py | tee -a "$GITHUB_STEP_SUMMARY"
       - run: python build.py && node tests/test_nucleo.js
       - name: Guardar los datos nuevos
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data index.html
+          git add data index.html presentaciones
           git diff --cached --quiet || (git commit -m "Datos actualizados desde el BOE" && git push)
-      - run: mkdir _web && cp -r index.html sw.js manifest.webmanifest icons _web/ && mkdir _web/data && cp -r data/textos _web/data/
+      - run: mkdir _web && cp -r index.html sw.js manifest.webmanifest icons presentaciones _web/ && mkdir _web/data && cp -r data/textos _web/data/
+      - name: Añadir los vídeos ya fabricados
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          mkdir _web/videos
+          if gh release view videos >/dev/null 2>&1; then gh release download videos -D _web/videos; else echo '{}' > _web/videos/indice.json; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: {path: _web}
