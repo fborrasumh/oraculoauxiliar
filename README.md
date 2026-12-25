@@ -8,6 +8,7 @@ Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxili
 - **Plan**: cruza los temarios elegidos y ordena los temas por su peso en el examen y por lo que ya dominas.
 - **Temario**: el programa de cada oposición y el articulado vigente del BOE.
 - **Entiende el tema**: presentación con un caso, esquemas y trampas de examen, y vídeo con subtítulos. En los 43 temas (guiones en `data/explica/`). Los temas sin ley de referencia son de elaboración propia.
+- **Pódcast**: cada tema, conversado entre dos voces para escucharlo en el coche. En la ficha del tema, en `podcast.html` y por RSS (guiones en `data/podcast/`).
 - **Practicar**: preguntas con su artículo y repaso de fallos a los 1, 3, 7, 21 y 60 días.
 - **Simulacro**: número de preguntas, tiempo y penalización de cada convocatoria.
 - **Preguntas con IA**: opcional, con la clave del estudiante, que no sale de su navegador salvo hacia el proveedor elegido.
