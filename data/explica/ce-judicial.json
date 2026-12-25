@@ -1,0 +1,214 @@
+{
+ "tema": "ce-judicial",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El Poder Judicial",
+   "sub": "Quién juzga, quién gobierna a los jueces y quién acusa",
+   "voz": [
+    "Hola. En este tema hay tres papeles que mucha gente mezcla: quien juzga, quien gobierna a los jueces y quien acusa. Vamos a separarlos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el juicio de Pau",
+   "puntos": [
+    {
+     "t": "El juez",
+     "d": "Decide el caso"
+    },
+    {
+     "t": "La fiscal",
+     "d": "Defiende la legalidad y el interés público"
+    },
+    {
+     "t": "El Consejo",
+     "d": "Gobierna a los jueces: nombramientos, ascensos, inspección y disciplina"
+    }
+   ],
+   "voz": [
+    "Pau tiene un juicio y no sabe quién hace qué.",
+    "El juez decide el caso.",
+    "La fiscal defiende la legalidad y el interés público. No decide.",
+    "Y el Consejo General del Poder Judicial gobierna a los jueces. No juzga a nadie."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Pau tiene un juicio. Oye hablar del juez, de la fiscal y del Consejo General del Poder Judicial, y no sabe quién decide."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cómo deben ser los jueces",
+   "puntos": [
+    {
+     "t": "Independientes",
+     "d": "Nadie les dice cómo decidir"
+    },
+    {
+     "t": "Inamovibles",
+     "d": "No se les puede apartar sin causa legal"
+    },
+    {
+     "t": "Responsables",
+     "d": "Responden de lo que hacen"
+    },
+    {
+     "t": "Sometidos a la ley",
+     "d": "Únicamente al imperio de la ley"
+    }
+   ],
+   "voz": [
+    "La justicia emana del pueblo y se administra en nombre del Rey. Los jueces tienen cuatro notas.",
+    "Son independientes: nadie les dice cómo decidir.",
+    "Son inamovibles: no se les aparta sin una causa prevista en la ley.",
+    "Son responsables de sus actos.",
+    "Y están sometidos únicamente al imperio de la ley."
+   ],
+   "citas": [
+    [
+     "CE",
+     "117",
+     "La justicia emana del pueblo y se administra en nombre del Rey"
+    ],
+    [
+     "CE",
+     "117",
+     "independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos órganos que se confunden",
+   "puntos": [
+    {
+     "t": "Tribunal Supremo",
+     "l": [
+      "Juzga",
+      "Es el órgano superior en todos los órdenes",
+      "Salvo en garantías constitucionales"
+     ]
+    },
+    {
+     "t": "Consejo General del Poder Judicial",
+     "l": [
+      "Gobierna a los jueces",
+      "20 miembros más su Presidente",
+      "Mandato de 5 años"
+     ]
+    }
+   ],
+   "voz": [
+    "Este es el error más común del tema.",
+    "El Tribunal Supremo juzga. Es el órgano superior en todos los órdenes, salvo en garantías constitucionales. Ahí decide el Tribunal Constitucional.",
+    "El Consejo gobierna a los jueces. Lo forman veinte miembros, más el Presidente del Tribunal Supremo, que también lo preside. Su mandato dura cinco años."
+   ],
+   "ojo": "De los 20 miembros, 12 son jueces y magistrados. De los otros 8, el Congreso propone 4 y el Senado 4.",
+   "citas": [
+    [
+     "CE",
+     "122",
+     "por veinte miembros nombrados por el Rey por un período de cinco años"
+    ],
+    [
+     "CE",
+     "123",
+     "es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías constitucionales"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Ministerio Fiscal y la ciudadanía",
+   "puntos": [
+    {
+     "t": "Ministerio Fiscal",
+     "d": "Promueve la acción de la justicia. Actúa con unidad y dependencia jerárquica"
+    },
+    {
+     "t": "Fiscal General",
+     "d": "Lo nombra el Rey, a propuesta del Gobierno, oído el Consejo"
+    },
+    {
+     "t": "El jurado",
+     "d": "La ciudadanía participa en la justicia"
+    }
+   ],
+   "voz": [
+    "Hay otras dos piezas importantes.",
+    "El Ministerio Fiscal promueve la acción de la justicia. A diferencia de los jueces, sí tiene dependencia jerárquica.",
+    "Al Fiscal General lo nombra el Rey, a propuesta del Gobierno, y después de oír al Consejo.",
+    "Y la ciudadanía participa por medio del jurado y de la acción popular."
+   ],
+   "citas": [
+    [
+     "CE",
+     "124",
+     "a propuesta del Gobierno, oído el Consejo General del Poder Judicial"
+    ],
+    [
+     "CE",
+     "125",
+     "participar en la Administración de Justicia mediante la institución del Jurado"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La justicia emana del Rey»",
+     "d": "Falso. Emana del pueblo y se administra en nombre del Rey."
+    },
+    {
+     "t": "«El Tribunal Constitucional es la cima del Poder Judicial»",
+     "d": "Falso. La cima es el Tribunal Supremo."
+    },
+    {
+     "t": "«Los fiscales son independientes como los jueces»",
+     "d": "Falso. Actúan con dependencia jerárquica."
+    }
+   ],
+   "voz": [
+    "Tres trampas para no caer.",
+    "La justicia emana del pueblo. Solo se administra en nombre del Rey.",
+    "La cima del Poder Judicial es el Tribunal Supremo.",
+    "Y los fiscales actúan con dependencia jerárquica."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CE117-14670",
+    "q-CE122-1330b",
+    "q-CE124-30fd"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Juzgar",
+     "d": "Jueces y tribunales"
+    },
+    {
+     "t": "Gobernar",
+     "d": "Consejo General del Poder Judicial"
+    },
+    {
+     "t": "Promover",
+     "d": "Ministerio Fiscal"
+    }
+   ],
+   "voz": [
+    "Pau ya lo tiene claro.",
+    "Juzgan los jueces y tribunales, con el Supremo en la cima.",
+    "A los jueces los gobierna el Consejo.",
+    "Y el Ministerio Fiscal promueve la justicia. Ahora, a practicar."
+   ]
+  }
+ ]
+}

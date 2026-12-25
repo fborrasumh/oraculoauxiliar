@@ -1,0 +1,206 @@
+{
+ "tema": "transparencia",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La transparencia",
+   "sub": "Tu derecho a saber qué hace la Administración",
+   "voz": [
+    "Hola. La información pública no es de los funcionarios. Es de todos. La Ley diecinueve de dos mil trece dice qué se publica sin que nadie lo pida, y cómo pedir lo demás."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la pregunta de Marcos",
+   "puntos": [
+    {
+     "t": "¿Puede pedirlo?",
+     "d": "Sí: todas las personas pueden"
+    },
+    {
+     "t": "¿Debe explicar por qué?",
+     "d": "No"
+    },
+    {
+     "t": "¿Cuánto tardan?",
+     "d": "1 mes, ampliable a otro"
+    }
+   ],
+   "voz": [
+    "Marcos quiere saber cuánto costó una biblioteca. Teme que no le contesten.",
+    "¿Puede pedirlo? Sí. Es un derecho de todas las personas.",
+    "¿Debe explicar el motivo? No está obligado.",
+    "¿Cuánto tardan? Un mes como máximo. Se puede ampliar otro mes si es complejo."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Marcos quiere saber cuánto costaron las obras de una biblioteca. No es periodista ni vecino, y no quiere decir para qué lo pregunta.",
+   "citas": [
+    [
+     "LTBG",
+     "12",
+     "Todas las personas tienen derecho a acceder a la información pública"
+    ],
+    [
+     "LTBG",
+     "17",
+     "El solicitante no está obligado a motivar su solicitud de acceso a la información"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos caras de la transparencia",
+   "puntos": [
+    {
+     "t": "Publicidad activa",
+     "l": [
+      "La Administración publica sin que nadie lo pida",
+      "Contratos, subvenciones, presupuestos, organigramas"
+     ]
+    },
+    {
+     "t": "Derecho de acceso",
+     "l": [
+      "Una persona pide una información",
+      "La Administración resuelve en 1 mes"
+     ]
+    }
+   ],
+   "voz": [
+    "La ley funciona en dos direcciones.",
+    "Publicidad activa: la Administración publica por su cuenta los contratos, las subvenciones o los presupuestos.",
+    "Derecho de acceso: una persona pide algo concreto, y la Administración contesta."
+   ],
+   "citas": [
+    [
+     "LTBG",
+     "5",
+     "publicarán de forma periódica y actualizada la información"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "El camino de una solicitud",
+   "puntos": [
+    {
+     "t": "Se presenta",
+     "d": "Con identidad, información pedida y contacto"
+    },
+    {
+     "t": "Se resuelve",
+     "d": "En 1 mes desde que llega al órgano competente"
+    },
+    {
+     "t": "Si no contestan",
+     "d": "Se entiende denegada"
+    },
+    {
+     "t": "Reclamar",
+     "d": "Ante el Consejo de Transparencia, en 1 mes. O ir al juez"
+    }
+   ],
+   "voz": [
+    "Así funciona una solicitud de acceso.",
+    "Marcos se identifica, dice qué quiere y da una dirección de contacto.",
+    "El órgano resuelve en un mes, desde que recibe la solicitud.",
+    "Si nadie contesta, se entiende denegada. Aquí el silencio es negativo.",
+    "Y puede reclamar ante el Consejo de Transparencia, o ir directamente al juez."
+   ],
+   "ojo": "La reclamación ante el Consejo de Transparencia es voluntaria y sustituye a los recursos administrativos.",
+   "citas": [
+    [
+     "LTBG",
+     "20",
+     "en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver"
+    ],
+    [
+     "LTBG",
+     "20",
+     "se entenderá que la solicitud ha sido desestimada"
+    ],
+    [
+     "LTBG",
+     "24",
+     "con carácter potestativo y previo a su impugnación en vía contencioso-administrativa"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Limitar no es inadmitir",
+   "puntos": [
+    {
+     "t": "Límites",
+     "l": [
+      "Darla causaría un daño",
+      "Seguridad, defensa, investigación de delitos, intereses económicos",
+      "Hay que justificarlo caso a caso"
+     ]
+    },
+    {
+     "t": "Inadmisión",
+     "l": [
+      "No se entra en el fondo",
+      "Está en elaboración",
+      "Son borradores o notas",
+      "Hay que reelaborarla",
+      "Es repetitiva o abusiva"
+     ]
+    }
+   ],
+   "voz": [
+    "A veces no se da la información. Hay dos motivos diferentes.",
+    "Límites: darla causaría un daño, por ejemplo a la seguridad pública. Hay que justificarlo.",
+    "Inadmisión: no se llega a estudiar. Por ejemplo, porque son borradores, o porque la petición es abusiva."
+   ],
+   "ojo": "Si solo una parte está limitada, se da el resto. Es el acceso parcial.",
+   "citas": [
+    [
+     "LTBG",
+     "14",
+     "La aplicación de los límites será justificada y proporcionada"
+    ],
+    [
+     "LTBG",
+     "18",
+     "Que sean manifiestamente repetitivas o tengan un carácter abusivo no justificado"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LTBG12-d546",
+    "q-LTBG20-7454",
+    "q-LTBG24-1b8c"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Quién",
+     "d": "Cualquier persona, sin dar motivos"
+    },
+    {
+     "t": "Cuándo",
+     "d": "1 mes, y el silencio es negativo"
+    },
+    {
+     "t": "Y si no",
+     "d": "Consejo de Transparencia o juez"
+    }
+   ],
+   "voz": [
+    "Marcos ya puede preguntar.",
+    "Puede preguntar cualquiera, sin dar motivos.",
+    "Hay un mes para contestar. El silencio es negativo.",
+    "Y si no le convence, puede reclamar. Ahora, practica."
+   ]
+  }
+ ]
+}

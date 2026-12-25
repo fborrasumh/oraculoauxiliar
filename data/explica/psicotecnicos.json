@@ -1,0 +1,180 @@
+{
+ "tema": "psicotecnicos",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los psicotécnicos",
+   "sub": "No se memorizan: se entrenan",
+   "voz": [
+    "Hola. En los psicotécnicos no hay nada que estudiar de memoria. Hay unos cuantos tipos de ejercicio, y un método para cada uno. Vamos a verlos con ejemplos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: Inés se queda sin tiempo",
+   "puntos": [
+    {
+     "t": "Primera vuelta",
+     "d": "Los fáciles, sin parar"
+    },
+    {
+     "t": "Segunda vuelta",
+     "d": "Los que has marcado"
+    },
+    {
+     "t": "Si no sale",
+     "d": "Déjalo. Mira antes si los errores restan"
+    }
+   ],
+   "voz": [
+    "Inés sabe hacerlo, pero se queda sin tiempo. No le falta capacidad. Le falta método.",
+    "Primera vuelta: haz los fáciles, sin parar.",
+    "Segunda vuelta: vuelve a los que marcaste.",
+    "Y si uno no sale, déjalo. Antes del examen, mira en las bases si los errores restan."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Inés sabe resolver los ejercicios. Pero en el examen se atasca en el tercero y deja veinte sin mirar."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Series de números",
+   "puntos": [
+    {
+     "t": "Diferencias",
+     "d": "3, 7, 11, 15 → suma 4 → 19"
+    },
+    {
+     "t": "Multiplicar o dividir",
+     "d": "80, 40, 20 → divide entre 2 → 10"
+    },
+    {
+     "t": "Dos operaciones",
+     "d": "2, 5, 11, 23 → por 2, más 1 → 47"
+    },
+    {
+     "t": "Dos series mezcladas",
+     "d": "1, 10, 2, 20, 3 → 30"
+    }
+   ],
+   "voz": [
+    "Ante una serie, haz siempre las mismas pruebas, en este orden.",
+    "Mira la diferencia: tres, siete, once, quince. Suma cuatro. Sigue diecinueve.",
+    "Prueba a multiplicar o a dividir: ochenta, cuarenta, veinte. Sigue diez.",
+    "Prueba dos operaciones: dos, cinco, once, veintitrés. Es por dos, más uno. Sigue cuarenta y siete.",
+    "Y busca dos series mezcladas: uno, diez, dos, veinte, tres. Sigue treinta."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Series de letras",
+   "puntos": [
+    {
+     "t": "Numera",
+     "d": "A = 1, B = 2, C = 3…"
+    },
+    {
+     "t": "Busca el salto",
+     "d": "A, C, E, G: de dos en dos"
+    },
+    {
+     "t": "Cuidado con la Ñ",
+     "d": "En español va entre la N y la O"
+    }
+   ],
+   "voz": [
+    "Con letras, el truco es convertirlas en números.",
+    "Numera el abecedario: A, uno. B, dos.",
+    "Busca el salto. A, C, E, G: van de dos en dos. Sigue la I.",
+    "Y no olvides la eñe, entre la N y la O. Lee si el ejercicio la incluye."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cálculo del día a día",
+   "puntos": [
+    {
+     "t": "Porcentajes",
+     "d": "El 15 % de 80: 80 × 15 ÷ 100 = 12"
+    },
+    {
+     "t": "Regla de tres directa",
+     "d": "3 cajas, 24 euros. 5 cajas, 40"
+    },
+    {
+     "t": "Regla de tres inversa",
+     "d": "2 personas, 6 días. 4 personas, 3 días"
+    }
+   ],
+   "voz": [
+    "Los problemas de cálculo suelen ser de tres tipos.",
+    "El quince por ciento de ochenta: ochenta por quince, entre cien. Son doce.",
+    "Regla de tres directa: si tres cajas cuestan veinticuatro euros, cinco cuestan cuarenta.",
+    "Regla de tres inversa: si dos personas tardan seis días, cuatro tardan tres. Más gente, menos tiempo."
+   ],
+   "ojo": "Antes de calcular, pregúntate: ¿el resultado debe ser mayor o menor?"
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Verbal y administrativo",
+   "puntos": [
+    {
+     "t": "Sinónimos y antónimos",
+     "d": "Pon la palabra en una frase"
+    },
+    {
+     "t": "Analogías",
+     "d": "Di la relación: «pie es a zapato como mano es a guante»"
+    },
+    {
+     "t": "Orden alfabético",
+     "d": "Letra a letra. «Casa» va antes que «casar»"
+    },
+    {
+     "t": "Comparar códigos",
+     "d": "De 3 en 3 cifras, no de una vez"
+    }
+   ],
+   "voz": [
+    "También hay ejercicios de palabras y de comparar datos.",
+    "Sinónimos: prueba la palabra dentro de una frase.",
+    "Analogías: di la relación en voz baja. Pie es a zapato como mano es a guante.",
+    "Orden alfabético: compara letra a letra. Casa va antes que casar.",
+    "Comparar códigos: mira de tres en tres cifras."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2023-0-034",
+    "age-2023-0-037",
+    "age-2025-0-033"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Método",
+     "d": "Las mismas pruebas, en el mismo orden"
+    },
+    {
+     "t": "Tiempo",
+     "d": "Dos vueltas y no atascarse"
+    },
+    {
+     "t": "Entreno",
+     "d": "Un poco cada día, con reloj"
+    }
+   ],
+   "voz": [
+    "Inés tiene un plan para el próximo examen.",
+    "Método: las mismas pruebas, en el mismo orden.",
+    "Tiempo: dos vueltas, y no atascarse.",
+    "Y entreno: un poco cada día, con reloj. Empieza ahora con las preguntas."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "tema": "admin-electronica",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La Administración electrónica",
+   "sub": "Registro, sede, expediente y notificación, sin papel",
+   "voz": [
+    "Hola. El papel se acaba, pero las garantías siguen. En este tema seguimos a una solicitud que nace, viaja y termina en una pantalla."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: domingo por la noche",
+   "puntos": [
+    {
+     "t": "¿Puede?",
+     "d": "Sí: todos los días, las 24 horas"
+    },
+    {
+     "t": "¿Desde cuándo cuenta?",
+     "d": "Desde la primera hora del siguiente día hábil"
+    },
+    {
+     "t": "¿Y si necesita ayuda?",
+     "d": "Oficina de asistencia en materia de registros"
+    }
+   ],
+   "voz": [
+    "Alejandra presenta una solicitud un domingo, a las once y cuarenta de la noche.",
+    "¿Puede hacerlo? Sí. El registro electrónico funciona todos los días, a cualquier hora.",
+    "¿Cuándo cuenta como presentada? En la primera hora del siguiente día hábil.",
+    "¿Y si necesita ayuda? Para eso están las oficinas de asistencia."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Alejandra presenta una solicitud por internet un domingo a las 23:40. Vive en un pueblo sin oficina abierta.",
+   "citas": [
+    [
+     "L39",
+     "31",
+     "Permitirá la presentación de documentos todos los días del año durante las veinticuatro horas"
+    ],
+    [
+     "L39",
+     "31",
+     "se entenderá realizada en la primera hora del primer día hábil siguiente"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Portal y sede",
+   "puntos": [
+    {
+     "t": "Portal de internet",
+     "l": [
+      "Para informarse",
+      "Permite llegar a la sede"
+     ]
+    },
+    {
+     "t": "Sede electrónica",
+     "l": [
+      "Para tramitar con garantías",
+      "Su titular responde de la integridad, la veracidad y la actualización"
+     ]
+    }
+   ],
+   "voz": [
+    "Los dos son páginas de la Administración, pero no sirven para lo mismo.",
+    "El portal sirve para informarse. Y puede llevarte a la sede.",
+    "La sede sirve para hacer trámites. Su titular responde de que la información sea íntegra, veraz y actual."
+   ],
+   "citas": [
+    [
+     "L40",
+     "38",
+     "conlleva la responsabilidad del titular respecto de la integridad, veracidad y actualización de la información y los servicios"
+    ],
+    [
+     "L40",
+     "39",
+     "permite el acceso a través de internet a la información publicada y, en su caso, a la sede electrónica correspondiente"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El registro",
+   "puntos": [
+    {
+     "t": "Uno por Administración",
+     "d": "Registro Electrónico General"
+    },
+    {
+     "t": "Un recibo",
+     "d": "Copia con fecha, hora y número"
+    },
+    {
+     "t": "Orden",
+     "d": "El de llegada o salida"
+    },
+    {
+     "t": "Sin dilación",
+     "d": "El documento sigue su camino enseguida"
+    }
+   ],
+   "voz": [
+    "Todo documento que entra queda anotado.",
+    "Cada Administración tiene un Registro Electrónico General.",
+    "Quien presenta algo recibe una copia con la fecha, la hora y el número.",
+    "Se anota por orden de llegada o de salida.",
+    "Y el documento se envía a su destino sin dilación."
+   ],
+   "citas": [
+    [
+     "L39",
+     "16",
+     "Cada Administración dispondrá de un Registro Electrónico General"
+    ],
+    [
+     "L39",
+     "16",
+     "Los asientos se anotarán respetando el orden temporal de recepción o salida de los documentos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El expediente electrónico",
+   "puntos": [
+    {
+     "t": "Qué contiene",
+     "d": "Documentos, informes, acuerdos y notificaciones, con un índice"
+    },
+    {
+     "t": "Qué no contiene",
+     "d": "Notas, borradores y opiniones"
+    },
+    {
+     "t": "Cómo se envía",
+     "d": "Completo, foliado, autentificado y con índice"
+    }
+   ],
+   "voz": [
+    "Los documentos del procedimiento forman el expediente. Es la historia completa del asunto.",
+    "Contiene documentos, informes, acuerdos y notificaciones, con un índice.",
+    "No contiene notas, borradores ni opiniones.",
+    "Y se envía completo, foliado, autentificado y con su índice."
+   ],
+   "citas": [
+    [
+     "L39",
+     "70",
+     "el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa"
+    ],
+    [
+     "L39",
+     "70",
+     "No formará parte del expediente administrativo la información que tenga carácter auxiliar o de apoyo"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "¿Quién firma?",
+   "puntos": [
+    {
+     "t": "Firma una persona",
+     "l": [
+      "Firma electrónica del titular del órgano o del empleado público"
+     ]
+    },
+    {
+     "t": "Actúa el sistema",
+     "l": [
+      "Actuación automatizada: sin intervención directa de un empleado",
+      "Sello electrónico o código seguro de verificación"
+     ]
+    }
+   ],
+   "voz": [
+    "En una pantalla también hay que saber quién decide.",
+    "Si actúa una persona, usa su firma electrónica.",
+    "Si actúa el sistema solo, por ejemplo al generar un justificante, se usa un sello electrónico o un código seguro de verificación."
+   ],
+   "citas": [
+    [
+     "L40",
+     "41",
+     "en la que no haya intervenido de forma directa un empleado público"
+    ],
+    [
+     "L40",
+     "42",
+     "Código seguro de verificación vinculado a la Administración Pública"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La notificación electrónica",
+   "puntos": [
+    {
+     "t": "Dónde",
+     "d": "Sede electrónica o dirección electrónica habilitada única"
+    },
+    {
+     "t": "Cuándo cuenta",
+     "d": "Cuando se accede al contenido"
+    },
+    {
+     "t": "Si no se abre",
+     "d": "A los 10 días naturales, rechazada"
+    }
+   ],
+   "voz": [
+    "Y llega la respuesta. La vía electrónica es la preferente.",
+    "Se recibe en la sede, o en la dirección electrónica habilitada única.",
+    "Cuenta cuando se accede a su contenido.",
+    "Si es obligatoria o elegida, y no se abre en diez días naturales, se entiende rechazada."
+   ],
+   "citas": [
+    [
+     "L39",
+     "43",
+     "se entenderán practicadas en el momento en que se produzca el acceso a su contenido"
+    ],
+    [
+     "L39",
+     "43",
+     "diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L3931-206b",
+    "q-L3931-b9cc",
+    "q-L3970-927f"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Entra",
+     "d": "Por el registro, a cualquier hora"
+    },
+    {
+     "t": "Avanza",
+     "d": "En un expediente con índice y firma"
+    },
+    {
+     "t": "Vuelve",
+     "d": "Con una notificación que debe abrir a tiempo"
+    }
+   ],
+   "voz": [
+    "Alejandra ya ha terminado su trámite.",
+    "Su solicitud entró por el registro.",
+    "Avanzó en un expediente electrónico.",
+    "Y volvió con una notificación, que tiene que abrir a tiempo. Ahora, practica."
+   ]
+  }
+ ]
+}

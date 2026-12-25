@@ -1,0 +1,234 @@
+{
+ "tema": "lpac-recursos",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los recursos administrativos",
+   "sub": "Cómo decir «no estoy de acuerdo» y ante quién",
+   "voz": [
+    "Hola. La Administración también se equivoca. Este tema explica cómo se corrige: porque ella misma lo revisa, o porque alguien recurre."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la beca denegada",
+   "puntos": [
+    {
+     "t": "¿Pone fin a la vía administrativa?",
+     "d": "Es la pregunta clave"
+    },
+    {
+     "t": "Si no pone fin",
+     "d": "Alzada, ante el superior"
+    },
+    {
+     "t": "Si pone fin",
+     "d": "Reposición, ante el mismo órgano, o ir al juez"
+    }
+   ],
+   "voz": [
+    "A Sara le deniegan una ayuda. Para elegir recurso, solo tiene que mirar una cosa de la carta.",
+    "¿El acto pone fin a la vía administrativa? Esa es la pregunta clave.",
+    "Si no pone fin, le toca el recurso de alzada, ante el superior.",
+    "Si pone fin, puede pedir reposición ante el mismo órgano, o ir directamente al juez."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "A Sara le deniegan una ayuda. Tiene la carta en la mano y no sabe ante quién protestar ni cuánto tiempo tiene."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Alzada y reposición",
+   "puntos": [
+    {
+     "t": "Alzada",
+     "l": [
+      "Decide el superior jerárquico",
+      "Es obligatoria antes de ir al juez",
+      "Plazo: 1 mes",
+      "Resuelven en 3 meses"
+     ]
+    },
+    {
+     "t": "Reposición",
+     "l": [
+      "Decide el mismo órgano",
+      "Es potestativa, es decir, voluntaria",
+      "Plazo: 1 mes",
+      "Resuelven en 1 mes"
+     ]
+    }
+   ],
+   "voz": [
+    "Compara los dos recursos ordinarios.",
+    "En la alzada decide el superior. Hay un mes para presentarla, y tres meses para resolverla. Es obligatoria si quieres ir después al juez.",
+    "En la reposición decide el mismo órgano que dictó el acto. Es voluntaria. Un mes para presentarla, y un mes para resolverla."
+   ],
+   "ojo": "Truco: la alzada sube. Como tiene que subir, tarda más: tres meses en lugar de uno.",
+   "citas": [
+    [
+     "L39",
+     "122",
+     "El plazo para la interposición del recurso de alzada será de un mes, si el acto fuera expreso"
+    ],
+    [
+     "L39",
+     "122",
+     "El plazo máximo para dictar y notificar la resolución será de tres meses"
+    ],
+    [
+     "L39",
+     "123",
+     "podrán ser recurridos potestativamente en reposición ante el mismo órgano que los hubiera dictado"
+    ],
+    [
+     "L39",
+     "124",
+     "El plazo máximo para dictar y notificar la resolución del recurso será de un mes"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El recurso extraordinario de revisión",
+   "puntos": [
+    {
+     "t": "Error de hecho",
+     "d": "Que se ve en el propio expediente. Plazo: 4 años"
+    },
+    {
+     "t": "Documentos nuevos",
+     "d": "Aparecen después y demuestran el error. 3 meses"
+    },
+    {
+     "t": "Pruebas falsas",
+     "d": "Declaradas por sentencia firme. 3 meses"
+    },
+    {
+     "t": "Delito",
+     "d": "Prevaricación, cohecho u otra conducta punible. 3 meses"
+    }
+   ],
+   "voz": [
+    "Hay un tercer recurso para casos excepcionales. Solo cabe contra actos firmes, y solo por cuatro causas.",
+    "Un error de hecho que se ve en el propio expediente. Aquí hay cuatro años.",
+    "Aparecen documentos esenciales que demuestran el error.",
+    "Una sentencia declara falsos los documentos o testimonios usados.",
+    "O una sentencia declara que hubo un delito, como el cohecho. En estos tres casos hay tres meses."
+   ],
+   "citas": [
+    [
+     "L39",
+     "125",
+     "dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Administración también puede corregirse",
+   "puntos": [
+    {
+     "t": "Acto nulo",
+     "d": "Lo declara en cualquier momento, con dictamen favorable del Consejo de Estado u órgano equivalente"
+    },
+    {
+     "t": "Acto anulable y favorable",
+     "d": "Lo declara lesivo y va al juez. Hasta 4 años"
+    },
+    {
+     "t": "Error material",
+     "d": "Lo rectifica en cualquier momento"
+    }
+   ],
+   "voz": [
+    "Sin que nadie recurra, la Administración puede revisar sus propios actos.",
+    "Si el acto es nulo, puede declararlo en cualquier momento, con el dictamen favorable del órgano consultivo.",
+    "Si es anulable pero beneficia a alguien, no puede anularlo sola. Lo declara lesivo y acude al juez. Tiene cuatro años.",
+    "Y si es un simple error de cálculo o de escritura, lo rectifica en cualquier momento."
+   ],
+   "ojo": "La Administración no puede quitarte por su cuenta un derecho que te dio, salvo que el acto sea nulo.",
+   "citas": [
+    [
+     "L39",
+     "107",
+     "una vez transcurridos cuatro años desde que se dictó el acto administrativo"
+    ],
+    [
+     "L39",
+     "109",
+     "rectificar en cualquier momento, de oficio o a instancia de los interesados, los errores materiales, de hecho o aritméticos"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Si pones mal el nombre del recurso, no vale»",
+     "d": "Falso. Basta con que se deduzca su verdadero carácter."
+    },
+    {
+     "t": "«Recurrir paraliza el acto»",
+     "d": "Falso. Como regla, no se suspende."
+    },
+    {
+     "t": "«Contra una alzada cabe otra alzada»",
+     "d": "Falso. La alzada pone fin a la vía administrativa."
+    }
+   ],
+   "voz": [
+    "Tres trampas frecuentes.",
+    "Si te equivocas de nombre, el recurso vale igual, si se entiende lo que quieres.",
+    "Recurrir no suspende el acto. Hay que pedir la suspensión, y se concede en ciertos casos.",
+    "Y contra la alzada no hay otra alzada. La vía administrativa se acaba ahí."
+   ],
+   "citas": [
+    [
+     "L39",
+     "115",
+     "no será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter"
+    ],
+    [
+     "L39",
+     "117",
+     "La interposición de cualquier recurso, excepto en los casos en que una disposición establezca lo contrario, no suspenderá la ejecución del acto impugnado."
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L39121-6481",
+    "q-L39122-561e",
+    "q-L39123-d2f2"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Mira la carta",
+     "d": "¿Pone fin a la vía administrativa?"
+    },
+    {
+     "t": "Elige",
+     "d": "No: alzada. Sí: reposición o juez"
+    },
+    {
+     "t": "Cuenta",
+     "d": "Un mes para recurrir"
+    }
+   ],
+   "voz": [
+    "Sara ya sabe qué hacer.",
+    "Mira si el acto pone fin a la vía administrativa.",
+    "Si no pone fin, alzada. Si pone fin, reposición o el juez.",
+    "Y cuenta un mes. Ahora, a practicar."
+   ]
+  }
+ ]
+}

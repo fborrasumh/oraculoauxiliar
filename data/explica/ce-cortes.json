@@ -1,0 +1,247 @@
+{
+ "tema": "ce-cortes",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Las Cortes Generales y el camino de una ley",
+   "sub": "Quién hace las leyes y qué pasa desde la idea hasta el BOE",
+   "voz": [
+    "Hola. Hoy vas a seguir a una ley desde que es una idea hasta que se publica. Si entiendes ese viaje, entiendes las Cortes."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la propuesta de una asociación",
+   "puntos": [
+    {
+     "t": "¿Cuántas firmas?",
+     "d": "Al menos 500.000, acreditadas"
+    },
+    {
+     "t": "¿Quién decide?",
+     "d": "El Congreso y el Senado"
+    },
+    {
+     "t": "¿Vale para todo?",
+     "d": "No: hay materias excluidas, como las tributarias"
+    }
+   ],
+   "voz": [
+    "Una asociación reúne firmas para cambiar una ley. Se pregunta tres cosas.",
+    "¿Cuántas firmas necesita? Quinientas mil, como mínimo.",
+    "¿Quién decide? El Congreso y el Senado.",
+    "¿Sirve para cualquier materia? No. Por ejemplo, quedan fuera los impuestos y las materias de ley orgánica."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Una asociación reúne firmas para cambiar una ley. Quiere saber quién la votará y cuánto falta para que se aplique.",
+   "citas": [
+    [
+     "CE",
+     "87",
+     "no menos de 500.000 firmas acreditadas"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos Cámaras, dos papeles",
+   "puntos": [
+    {
+     "t": "Congreso de los Diputados",
+     "l": [
+      "Entre 300 y 400 diputados",
+      "Elige al Presidente del Gobierno",
+      "Tiene la última palabra en las leyes"
+     ]
+    },
+    {
+     "t": "Senado",
+     "l": [
+      "Cámara de representación territorial",
+      "4 senadores por provincia, más los que designan las autonomías",
+      "Puede vetar o enmendar"
+     ]
+    }
+   ],
+   "voz": [
+    "Las Cortes representan al pueblo español y tienen dos Cámaras. Las dos se eligen por cuatro años.",
+    "El Congreso tiene entre trescientos y cuatrocientos diputados. Elige al Presidente del Gobierno, y tiene la última palabra en las leyes.",
+    "El Senado es la Cámara de representación territorial. Cada provincia elige cuatro senadores. Puede vetar o enmendar, pero el Congreso puede levantar el veto."
+   ],
+   "citas": [
+    [
+     "CE",
+     "68",
+     "un mínimo de 300 y un máximo de 400 Diputados"
+    ],
+    [
+     "CE",
+     "69",
+     "El Senado es la Cámara de representación territorial."
+    ],
+    [
+     "CE",
+     "69",
+     "En cada provincia se elegirán cuatro Senadores"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "El viaje de una ley",
+   "puntos": [
+    {
+     "t": "Iniciativa",
+     "d": "Gobierno: proyecto. Cámaras: proposición"
+    },
+    {
+     "t": "Congreso",
+     "d": "La debate y la aprueba"
+    },
+    {
+     "t": "Senado",
+     "d": "2 meses para vetar o enmendar. Si es urgente, 20 días"
+    },
+    {
+     "t": "Rey",
+     "d": "La sanciona en 15 días, la promulga y ordena publicarla"
+    }
+   ],
+   "voz": [
+    "Este es el viaje de una ley ordinaria.",
+    "Alguien la propone. Si es el Gobierno, se llama proyecto. Si son las Cámaras, proposición.",
+    "El Congreso la debate y la aprueba.",
+    "Pasa al Senado, que tiene dos meses para vetar o enmendar. Si es urgente, veinte días.",
+    "Por último, el Rey la sanciona en quince días, la promulga y ordena su publicación."
+   ],
+   "citas": [
+    [
+     "CE",
+     "90",
+     "El Senado en el plazo de dos meses"
+    ],
+    [
+     "CE",
+     "91",
+     "El Rey sancionará en el plazo de quince días las leyes aprobadas por las Cortes Generales"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuatro normas con rango de ley",
+   "puntos": [
+    {
+     "t": "Ley orgánica",
+     "d": "Derechos fundamentales, Estatutos, régimen electoral. Mayoría absoluta del Congreso"
+    },
+    {
+     "t": "Ley ordinaria",
+     "d": "El resto de materias. Mayoría simple"
+    },
+    {
+     "t": "Decreto-ley",
+     "d": "Del Gobierno, por extraordinaria y urgente necesidad. El Congreso lo vota en 30 días"
+    },
+    {
+     "t": "Decreto legislativo",
+     "d": "Del Gobierno, por encargo previo de las Cortes"
+    }
+   ],
+   "voz": [
+    "No todas las normas con rango de ley nacen igual.",
+    "La ley orgánica regula lo más delicado. Exige mayoría absoluta del Congreso en una votación final.",
+    "La ley ordinaria regula lo demás, por mayoría simple.",
+    "El decreto-ley lo dicta el Gobierno cuando hay urgencia. El Congreso lo vota en treinta días.",
+    "El decreto legislativo también es del Gobierno, pero por encargo de las Cortes. Uno corre y pide permiso después. El otro pide permiso antes."
+   ],
+   "citas": [
+    [
+     "CE",
+     "81",
+     "exigirá mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto"
+    ],
+    [
+     "CE",
+     "86",
+     "En caso de extraordinaria y urgente necesidad"
+    ],
+    [
+     "CE",
+     "86",
+     "en el plazo de los treinta días siguientes a su promulgación"
+    ],
+    [
+     "CE",
+     "85",
+     "recibirán el título de Decretos Legislativos"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«El Congreso tiene 350 diputados, lo dice la Constitución»",
+     "d": "Falso. La Constitución dice entre 300 y 400."
+    },
+    {
+     "t": "«El Senado puede bloquear una ley para siempre»",
+     "d": "Falso. El Congreso puede levantar el veto."
+    },
+    {
+     "t": "«Las sesiones van de enero a junio»",
+     "d": "Falso. Septiembre a diciembre y febrero a junio."
+    }
+   ],
+   "voz": [
+    "Tres trampas típicas.",
+    "El número de trescientos cincuenta no está en la Constitución. Está en la ley electoral.",
+    "El Senado no bloquea una ley para siempre. El Congreso puede levantar su veto.",
+    "Y los períodos de sesiones son dos: de septiembre a diciembre, y de febrero a junio."
+   ],
+   "citas": [
+    [
+     "CE",
+     "73",
+     "el primero, de septiembre a diciembre, y el segundo, de febrero a junio"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CE81-12af8",
+    "q-CE86-2514",
+    "q-CE90-d278"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Proponer",
+     "d": "Gobierno, Cámaras, parlamentos autonómicos o 500.000 firmas"
+    },
+    {
+     "t": "Aprobar",
+     "d": "Congreso, Senado y, si discrepan, decide el Congreso"
+    },
+    {
+     "t": "Publicar",
+     "d": "Sanción, promulgación y BOE"
+    }
+   ],
+   "voz": [
+    "Volvamos a la asociación.",
+    "Con quinientas mil firmas puede proponer su ley.",
+    "El Congreso y el Senado la debaten. Si discrepan, decide el Congreso.",
+    "Y si se aprueba, el Rey la sanciona y se publica. Practica ahora las preguntas."
+   ]
+  }
+ ]
+}

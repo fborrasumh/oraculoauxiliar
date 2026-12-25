@@ -1,0 +1,230 @@
+{
+ "tema": "informatica",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Informática básica y seguridad",
+   "sub": "Las piezas del ordenador y cómo no caer en una trampa",
+   "voz": [
+    "Hola. No hace falta ser informático para aprobar este tema. Hay que conocer las piezas, las medidas, y sobre todo, saber protegerse."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: un correo urgente",
+   "puntos": [
+    {
+     "t": "La señal",
+     "d": "Prisa, amenaza y un enlace"
+    },
+    {
+     "t": "El nombre",
+     "d": "Phishing: suplantar a alguien para robar datos"
+    },
+    {
+     "t": "Qué hacer",
+     "d": "No pulsar. Avisar al servicio de informática"
+    }
+   ],
+   "voz": [
+    "Laia recibe un correo que dice que su cuenta se cerrará hoy.",
+    "La señal: mete prisa, amenaza y pide pulsar un enlace.",
+    "Se llama phishing: alguien se hace pasar por otro para robar datos.",
+    "¿Qué hace Laia? No pulsa. Y avisa al servicio de informática."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Laia recibe un correo: «Su cuenta se cerrará hoy. Entre aquí y escriba su contraseña». El remitente se parece al de su banco."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Hardware y software",
+   "puntos": [
+    {
+     "t": "Hardware",
+     "l": [
+      "La parte física",
+      "Procesador, memoria, disco, pantalla"
+     ]
+    },
+    {
+     "t": "Software",
+     "l": [
+      "Los programas",
+      "Sistema operativo y aplicaciones"
+     ]
+    }
+   ],
+   "voz": [
+    "Lo que se toca, y lo que no.",
+    "El hardware es la parte física: el procesador, la memoria o la pantalla.",
+    "El software son los programas: el sistema operativo y las aplicaciones."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las piezas principales",
+   "puntos": [
+    {
+     "t": "Procesador (CPU)",
+     "d": "Quien hace el trabajo"
+    },
+    {
+     "t": "Memoria RAM",
+     "d": "La mesa: rápida, pero se vacía al apagar"
+    },
+    {
+     "t": "Disco",
+     "d": "El armario: guarda aunque se apague"
+    },
+    {
+     "t": "Periféricos",
+     "d": "Entrada: teclado, ratón, cámara. Salida: pantalla, impresora"
+    }
+   ],
+   "voz": [
+    "Imagina una mesa de trabajo.",
+    "El procesador es quien trabaja.",
+    "La memoria RAM es la mesa. Se trabaja rápido, pero se vacía al apagar.",
+    "El disco es el armario. Conserva las cosas aunque apagues.",
+    "Y los periféricos conectan con el exterior. El teclado es de entrada. La pantalla, de salida."
+   ],
+   "ojo": "Una pantalla táctil es de entrada y de salida a la vez."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "De menos a más",
+   "puntos": [
+    {
+     "t": "Byte",
+     "d": "8 bits"
+    },
+    {
+     "t": "Kilobyte y megabyte",
+     "d": "KB, MB"
+    },
+    {
+     "t": "Gigabyte y terabyte",
+     "d": "GB, TB"
+    },
+    {
+     "t": "Petabyte y exabyte",
+     "d": "PB, EB"
+    }
+   ],
+   "voz": [
+    "Las medidas de almacenamiento, de menor a mayor.",
+    "Un byte son ocho bits.",
+    "Después, kilobyte y megabyte.",
+    "Gigabyte y terabyte.",
+    "Y petabyte y exabyte. Cada una es unas mil veces mayor que la anterior."
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Palabras de seguridad",
+   "puntos": [
+    {
+     "t": "Virus",
+     "d": "Se copia de un archivo a otro",
+     "a": "Software malicioso"
+    },
+    {
+     "t": "Gusano",
+     "d": "Se extiende solo por la red",
+     "a": "Software malicioso"
+    },
+    {
+     "t": "Troyano",
+     "d": "Parece un programa útil y no lo es",
+     "a": "Software malicioso"
+    },
+    {
+     "t": "Ransomware",
+     "d": "Cifra tus archivos y pide un rescate",
+     "a": "Software malicioso"
+    },
+    {
+     "t": "Phishing",
+     "d": "Te engaña para que des tus datos",
+     "a": "Engaño"
+    }
+   ],
+   "voz": [
+    "Las amenazas tienen nombre. Conviene no mezclarlas.",
+    "El virus se copia de un archivo a otro.",
+    "El gusano se extiende solo por la red.",
+    "El troyano parece útil, pero esconde otra cosa.",
+    "El ransomware cifra tus archivos y pide un rescate.",
+    "Y el phishing no ataca al ordenador: te engaña a ti."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tus cinco costumbres",
+   "puntos": [
+    {
+     "t": "Contraseñas largas y distintas",
+     "d": "Una por servicio"
+    },
+    {
+     "t": "Doble factor",
+     "d": "Contraseña y un código"
+    },
+    {
+     "t": "Bloquear",
+     "d": "Al levantarte de la mesa"
+    },
+    {
+     "t": "Actualizar",
+     "d": "Tapa agujeros de seguridad"
+    },
+    {
+     "t": "Copiar",
+     "d": "Copias de seguridad en otro lugar"
+    }
+   ],
+   "voz": [
+    "Protegerse es una costumbre.",
+    "Contraseñas largas, y una distinta para cada servicio.",
+    "Doble factor de autenticación.",
+    "Bloquea el equipo al levantarte.",
+    "Actualiza los programas.",
+    "Y haz copias de seguridad, en otro lugar."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2022-2-010",
+    "age-2022-2-008",
+    "age-2023-2-014"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Piezas",
+     "d": "RAM se vacía, disco conserva"
+    },
+    {
+     "t": "Medidas",
+     "d": "KB, MB, GB, TB, PB y EB"
+    },
+    {
+     "t": "Seguridad",
+     "d": "Ante la prisa, para"
+    }
+   ],
+   "voz": [
+    "Laia no ha perdido nada.",
+    "La RAM se vacía, y el disco conserva.",
+    "Las medidas crecen de mil en mil, aproximadamente.",
+    "Y ante un correo con prisas, para y comprueba. Ahora, practica."
+   ]
+  }
+ ]
+}

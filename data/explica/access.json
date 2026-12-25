@@ -1,0 +1,211 @@
+{
+ "tema": "access",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Access",
+   "sub": "Guardar datos relacionados y sacarles partido",
+   "voz": [
+    "Hola. ¿Por qué usar Access si ya existe Excel? Porque hay datos que se relacionan: una persona, varias solicitudes, muchos documentos. Access guarda cada cosa una sola vez y las conecta."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la lista repetida",
+   "puntos": [
+    {
+     "t": "Una tabla de personas",
+     "d": "Cada persona, una vez"
+    },
+    {
+     "t": "Una tabla de solicitudes",
+     "d": "Cada solicitud, una fila"
+    },
+    {
+     "t": "Una relación",
+     "d": "Une las dos tablas"
+    }
+   ],
+   "voz": [
+    "Víctor repite la dirección de cada persona en cada solicitud. Cuando alguien se muda, corrige veinte filas.",
+    "La solución: una tabla de personas. Cada una aparece una vez.",
+    "Otra tabla de solicitudes.",
+    "Y una relación entre las dos. Ahora la dirección se corrige en un solo sitio."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "En una hoja de cálculo, Víctor escribe el nombre y la dirección de cada persona en cada solicitud. Una se muda, y hay que corregir veinte filas."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los objetos de Access",
+   "puntos": [
+    {
+     "t": "Tablas",
+     "d": "Guardan los datos",
+     "a": "El almacén"
+    },
+    {
+     "t": "Consultas",
+     "d": "Buscan, filtran y combinan",
+     "a": "La pregunta"
+    },
+    {
+     "t": "Formularios",
+     "d": "Facilitan escribir y ver datos",
+     "a": "El mostrador"
+    },
+    {
+     "t": "Informes",
+     "d": "Los presentan para imprimir",
+     "a": "El resultado"
+    },
+    {
+     "t": "Macros y módulos",
+     "d": "Automatizan tareas",
+     "a": "El piloto automático"
+    }
+   ],
+   "voz": [
+    "Una base de datos de Access tiene varios tipos de objetos. Cada uno tiene su trabajo.",
+    "Las tablas guardan los datos.",
+    "Las consultas buscan y combinan.",
+    "Los formularios ayudan a introducir datos.",
+    "Los informes los presentan, listos para imprimir.",
+    "Y las macros y los módulos automatizan tareas."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Registros y campos",
+   "puntos": [
+    {
+     "t": "Registro",
+     "l": [
+      "Una fila",
+      "Todos los datos de una persona"
+     ]
+    },
+    {
+     "t": "Campo",
+     "l": [
+      "Una columna",
+      "El mismo dato de todas: el apellido"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos palabras básicas.",
+    "Un registro es una fila: todos los datos de una persona.",
+    "Un campo es una columna: el mismo dato de todas, como el apellido."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La clave principal",
+   "puntos": [
+    {
+     "t": "Qué hace",
+     "d": "Identifica cada registro"
+    },
+    {
+     "t": "No se repite",
+     "d": "Dos personas pueden llamarse igual; su número, no"
+    },
+    {
+     "t": "No queda vacía",
+     "d": "Siempre tiene un valor"
+    }
+   ],
+   "voz": [
+    "Cada fila necesita algo que la distinga.",
+    "La clave principal identifica cada registro.",
+    "No se repite. Dos personas pueden llamarse igual, pero no tienen el mismo número.",
+    "Y nunca queda vacía."
+   ],
+   "ojo": "El tipo Autonumeración crea un número distinto para cada registro, sin que tengas que pensarlo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las relaciones",
+   "puntos": [
+    {
+     "t": "De uno a varios",
+     "d": "Una persona, varias solicitudes. La más común"
+    },
+    {
+     "t": "De uno a uno",
+     "d": "Una persona, una ficha confidencial"
+    },
+    {
+     "t": "De varios a varios",
+     "d": "Alumnado y cursos. Necesita una tabla intermedia"
+    }
+   ],
+   "voz": [
+    "Las tablas se relacionan de tres maneras.",
+    "De uno a varios: una persona tiene varias solicitudes. Es la más común.",
+    "De uno a uno: una persona, una ficha.",
+    "De varios a varios: alumnado y cursos. Necesita una tabla intermedia."
+   ],
+   "ojo": "La integridad referencial impide que haya, por ejemplo, una solicitud de una persona que no existe."
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Texto corto admite un texto de cualquier longitud»",
+     "d": "Falso. Como máximo, 255 caracteres."
+    },
+    {
+     "t": "«Un informe solo se hace a partir de una tabla»",
+     "d": "Falso. También a partir de una consulta."
+    },
+    {
+     "t": "«Borrar un registro se puede deshacer»",
+     "d": "Falso. No hay vuelta atrás."
+    }
+   ],
+   "voz": [
+    "Tres detalles que aparecen en los exámenes.",
+    "El texto corto admite doscientos cincuenta y cinco caracteres.",
+    "Un informe se puede crear con tablas y también con consultas.",
+    "Y un registro borrado no se recupera con deshacer."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2022-2-037",
+    "age-2026-2-042",
+    "age-2024-2-040"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Guardar",
+     "d": "Tablas con clave principal"
+    },
+    {
+     "t": "Relacionar",
+     "d": "Para no repetir"
+    },
+    {
+     "t": "Preguntar y mostrar",
+     "d": "Consultas, formularios e informes"
+    }
+   ],
+   "voz": [
+    "Víctor ya corrige una sola vez.",
+    "Guarda en tablas, con una clave principal.",
+    "Relaciona, para no repetir.",
+    "Y usa consultas, formularios e informes. Ahora, practica."
+   ]
+  }
+ ]
+}

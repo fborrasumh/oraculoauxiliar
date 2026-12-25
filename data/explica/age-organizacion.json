@@ -1,0 +1,234 @@
+{
+ "tema": "age-organizacion",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El Gobierno y la Administración del Estado",
+   "sub": "Quién está arriba, quién dirige y quién está en tu provincia",
+   "voz": [
+    "Hola. Ministra, secretario de Estado, subsecretaria, director general, delegada del Gobierno. Son muchos cargos. En este tema les vas a poner orden."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el organigrama de Nico",
+   "puntos": [
+    {
+     "t": "¿Quién decide la política?",
+     "d": "Los órganos superiores"
+    },
+    {
+     "t": "¿Quién la lleva a la práctica?",
+     "d": "Los órganos directivos"
+    },
+    {
+     "t": "¿Y en mi provincia?",
+     "d": "El Subdelegado del Gobierno"
+    }
+   ],
+   "voz": [
+    "Nico empieza en un ministerio, y no entiende el organigrama. Le ayudan tres preguntas.",
+    "¿Quién decide la política? Los órganos superiores.",
+    "¿Quién la lleva a la práctica? Los órganos directivos.",
+    "¿Y en su provincia? El Subdelegado del Gobierno."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Nico empieza a trabajar en un ministerio. Le dan un organigrama lleno de nombres parecidos."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Superiores y directivos",
+   "puntos": [
+    {
+     "t": "Órganos superiores",
+     "l": [
+      "Ministros",
+      "Secretarios de Estado"
+     ]
+    },
+    {
+     "t": "Órganos directivos",
+     "l": [
+      "Subsecretarios y Secretarios generales",
+      "Secretarios generales técnicos y Directores generales",
+      "Subdirectores generales"
+     ]
+    }
+   ],
+   "voz": [
+    "Esta es la distinción que más se pregunta. Los superiores son solo dos.",
+    "Órganos superiores: ministros y secretarios de Estado. Nadie más.",
+    "Órganos directivos: desde los subsecretarios hasta los subdirectores generales."
+   ],
+   "ojo": "El Subsecretario, a pesar de su nombre, no es un órgano superior: es directivo.",
+   "citas": [
+    [
+     "L40",
+     "55",
+     "Los Secretarios de Estado."
+    ],
+    [
+     "L40",
+     "55",
+     "Los Subsecretarios y Secretarios generales."
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Quién tiene la categoría de quién",
+   "puntos": [
+    {
+     "t": "Secretario general",
+     "d": "Categoría de Subsecretario",
+     "a": "art. 60"
+    },
+    {
+     "t": "Secretario general técnico",
+     "d": "Categoría de Director general",
+     "a": "art. 60"
+    },
+    {
+     "t": "Delegado del Gobierno",
+     "d": "Rango de Subsecretario",
+     "a": "art. 55"
+    },
+    {
+     "t": "Subdelegado del Gobierno",
+     "d": "Nivel de Subdirector general",
+     "a": "art. 74"
+    }
+   ],
+   "voz": [
+    "Algunos cargos tienen la categoría de otro. Merece la pena verlo en una tabla.",
+    "El secretario general tiene categoría de subsecretario.",
+    "El secretario general técnico, de director general.",
+    "El delegado del Gobierno tiene rango de subsecretario.",
+    "Y el subdelegado, nivel de subdirector general."
+   ],
+   "citas": [
+    [
+     "L40",
+     "60",
+     "Los Secretarios generales tienen categoría de Subsecretario y los Secretarios Generales Técnicos tienen categoría de Director general"
+    ],
+    [
+     "L40",
+     "74",
+     "con nivel de Subdirector General"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "El Estado en tu territorio",
+   "puntos": [
+    {
+     "t": "Delegado del Gobierno",
+     "l": [
+      "Uno por comunidad autónoma",
+      "Representa al Gobierno",
+      "Lo nombra el Consejo de Ministros, a propuesta del Presidente",
+      "Es alto cargo"
+     ]
+    },
+    {
+     "t": "Subdelegado del Gobierno",
+     "l": [
+      "Uno por provincia, en comunidades con varias",
+      "Depende del Delegado, que lo nombra",
+      "Funcionario del subgrupo A1"
+     ]
+    }
+   ],
+   "voz": [
+    "El Estado no está solo en Madrid.",
+    "El delegado: uno por comunidad autónoma. Representa al Gobierno, y lo nombra el Consejo de Ministros.",
+    "El subdelegado: uno por provincia, en las comunidades con varias provincias. Lo nombra el delegado, y tiene que ser funcionario de carrera del subgrupo A uno."
+   ],
+   "citas": [
+    [
+     "L40",
+     "69",
+     "Existirá una Delegación del Gobierno en cada una de las Comunidades Autónomas"
+    ],
+    [
+     "L40",
+     "72",
+     "serán nombrados y separados por Real Decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Gobierno",
+   "puntos": [
+    {
+     "t": "Quién lo forma",
+     "d": "Presidente, Vicepresidentes en su caso, y Ministros"
+    },
+    {
+     "t": "Cómo se reúne",
+     "d": "En Consejo de Ministros y en Comisiones Delegadas"
+    },
+    {
+     "t": "Quién lo apoya",
+     "d": "Secretarios de Estado, Comisión General, Secretariado y Gabinetes"
+    }
+   ],
+   "voz": [
+    "Por encima de los ministerios está el Gobierno.",
+    "Lo forman el Presidente, los vicepresidentes, si los hay, y los ministros.",
+    "Se reúne en Consejo de Ministros y en comisiones delegadas.",
+    "Y lo apoyan otros órganos. Ojo: los secretarios de Estado no son miembros del Gobierno."
+   ],
+   "ojo": "Las Subsecretarías, Direcciones Generales y Subdirecciones Generales se crean por Real Decreto del Consejo de Ministros.",
+   "citas": [
+    [
+     "LGOB",
+     "1",
+     "El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros."
+    ],
+    [
+     "L40",
+     "59",
+     "se crean, modifican y suprimen por Real Decreto del Consejo de Ministros"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2022-0-010",
+    "age-2023-0-014",
+    "age-2023-0-013"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Arriba",
+     "d": "Ministros y Secretarios de Estado"
+    },
+    {
+     "t": "En medio",
+     "d": "Órganos directivos"
+    },
+    {
+     "t": "En el territorio",
+     "d": "Delegado en la comunidad, Subdelegado en la provincia"
+    }
+   ],
+   "voz": [
+    "Nico ya lee el organigrama.",
+    "Arriba, ministros y secretarios de Estado.",
+    "En medio, los directivos.",
+    "Y en el territorio, delegados y subdelegados. Ahora, practica."
+   ]
+  }
+ ]
+}

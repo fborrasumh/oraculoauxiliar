@@ -1,0 +1,206 @@
+{
+ "tema": "word",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Word",
+   "sub": "Que el programa trabaje por ti",
+   "voz": [
+    "Hola. Mucha gente usa Word como una máquina de escribir. Pero Word sabe hacer índices, cartas para cien personas y encabezados automáticos. Solo hay que saber pedírselo."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: cien cartas y un informe",
+   "puntos": [
+    {
+     "t": "Cien cartas",
+     "d": "Combinar correspondencia"
+    },
+    {
+     "t": "El índice",
+     "d": "Estilos de título y tabla de contenido automática"
+    },
+    {
+     "t": "Una página apaisada",
+     "d": "Un salto de sección"
+    }
+   ],
+   "voz": [
+    "Aroa tiene dos encargos. Si los hace a mano, tardará días.",
+    "Para las cien cartas: combinar correspondencia.",
+    "Para el índice: estilos de título y una tabla de contenido.",
+    "Y si una página va en horizontal: un salto de sección."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Aroa debe enviar la misma carta a cien personas, con su nombre, y preparar un informe con índice."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los atajos en español",
+   "puntos": [
+    {
+     "t": "Ctrl + N",
+     "d": "Negrita",
+     "a": "N de negrita"
+    },
+    {
+     "t": "Ctrl + K",
+     "d": "Cursiva",
+     "a": "K de cursiva, por el sonido"
+    },
+    {
+     "t": "Ctrl + S",
+     "d": "Subrayado",
+     "a": "S de subrayado"
+    },
+    {
+     "t": "Ctrl + G",
+     "d": "Guardar",
+     "a": "G de guardar"
+    },
+    {
+     "t": "Ctrl + Z",
+     "d": "Deshacer",
+     "a": "Igual en todas partes"
+    }
+   ],
+   "voz": [
+    "Atención: en Word en español, los atajos no son los del inglés.",
+    "Control y N: negrita.",
+    "Control y K: cursiva.",
+    "Control y S: subrayado. No guarda.",
+    "Control y G: guardar.",
+    "Control y Z: deshacer."
+   ],
+   "ojo": "La trampa clásica: en Word en español, Ctrl + S subraya. Guardar es Ctrl + G."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las fichas de la cinta",
+   "puntos": [
+    {
+     "t": "Inicio",
+     "d": "Fuente, párrafo y estilos"
+    },
+    {
+     "t": "Insertar",
+     "d": "Tablas, imágenes, encabezado y pie"
+    },
+    {
+     "t": "Disposición",
+     "d": "Márgenes, orientación, columnas y saltos"
+    },
+    {
+     "t": "Referencias",
+     "d": "Tabla de contenido, notas al pie"
+    },
+    {
+     "t": "Correspondencia",
+     "d": "Cartas, sobres y etiquetas"
+    },
+    {
+     "t": "Revisar",
+     "d": "Ortografía, comentarios y control de cambios"
+    }
+   ],
+   "voz": [
+    "Si sabes qué hace cada ficha, encuentras cualquier botón.",
+    "Inicio: letra, párrafo y estilos.",
+    "Insertar: tablas, imágenes, encabezados y pies.",
+    "Disposición: márgenes, orientación, columnas y saltos.",
+    "Referencias: tabla de contenido y notas al pie.",
+    "Correspondencia: cartas, sobres y etiquetas.",
+    "Y Revisar: ortografía, comentarios y control de cambios."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Salto de página y salto de sección",
+   "puntos": [
+    {
+     "t": "Salto de página",
+     "l": [
+      "Solo pasa a la página siguiente",
+      "El formato no cambia"
+     ]
+    },
+    {
+     "t": "Salto de sección",
+     "l": [
+      "Permite otro formato desde ese punto",
+      "Orientación, márgenes, encabezados distintos"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos saltos, dos usos.",
+    "El salto de página solo pasa a la hoja siguiente.",
+    "El salto de sección permite cambiar el formato: otra orientación, otros márgenes, otro encabezado."
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Combinar correspondencia",
+   "puntos": [
+    {
+     "t": "El documento",
+     "d": "La carta, igual para todos"
+    },
+    {
+     "t": "Los destinatarios",
+     "d": "Una lista, por ejemplo en Excel"
+    },
+    {
+     "t": "Los campos",
+     "d": "«Nombre», «Dirección»"
+    },
+    {
+     "t": "Combinar",
+     "d": "Word crea cien cartas distintas"
+    }
+   ],
+   "voz": [
+    "Así prepara Aroa sus cien cartas.",
+    "Primero, la carta.",
+    "Después, la lista de destinatarios, por ejemplo en Excel.",
+    "Coloca los campos: nombre, dirección.",
+    "Y combina. Word crea las cien cartas."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2025-2-013",
+    "age-2022-2-020",
+    "age-2026-2-031"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Estilos",
+     "d": "La base del índice automático"
+    },
+    {
+     "t": "Secciones",
+     "d": "Para cambiar el formato a mitad"
+    },
+    {
+     "t": "Correspondencia",
+     "d": "Un documento y una lista"
+    }
+   ],
+   "voz": [
+    "Aroa ha terminado antes de comer.",
+    "Usa estilos, y tendrás el índice hecho.",
+    "Usa secciones, para cambiar el formato.",
+    "Y combina correspondencia, para no repetir. Ahora, practica."
+   ]
+  }
+ ]
+}

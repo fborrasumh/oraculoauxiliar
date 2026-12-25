@@ -1,0 +1,220 @@
+{
+ "tema": "lrjsp",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los órganos y sus competencias",
+   "sub": "Quién decide, quién puede decidir por otro y quién debe apartarse",
+   "voz": [
+    "Hola. ¿Por qué a veces firma una persona que no es la titular? ¿Puede mi jefa decidir mi expediente? Este tema trata de eso: de quién decide."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la concejala de vacaciones",
+   "puntos": [
+    {
+     "t": "Pasa la decisión",
+     "d": "Delegación de competencias"
+    },
+    {
+     "t": "Pasa solo la firma",
+     "d": "Delegación de firma"
+    },
+    {
+     "t": "Recupera un asunto",
+     "d": "Avocación"
+    }
+   ],
+   "voz": [
+    "La alcaldesa está saturada, y reparte el trabajo de tres maneras distintas.",
+    "Pasa la decisión de unos asuntos a una concejala. Eso es delegar la competencia.",
+    "En otros decide ella, pero firma otra persona. Eso es delegar la firma.",
+    "Y un asunto delicado que lleva un órgano inferior, lo reclama para ella. Eso es avocar."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "La alcaldesa está saturada. Unos asuntos los pasa a una concejala, otros los firma su secretaria, y uno muy delicado lo reclama para ella.",
+   "citas": [
+    [
+     "L40",
+     "8",
+     "La competencia es irrenunciable"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Seis formas de mover el trabajo",
+   "puntos": [
+    {
+     "t": "Delegación",
+     "d": "Otro órgano decide por ti. Se publica",
+     "a": "art. 9"
+    },
+    {
+     "t": "Avocación",
+     "d": "El superior reclama un asunto. Motivada y notificada",
+     "a": "art. 10"
+    },
+    {
+     "t": "Encomienda de gestión",
+     "d": "Otro hace el trabajo material o técnico",
+     "a": "art. 11"
+    },
+    {
+     "t": "Delegación de firma",
+     "d": "Otro firma lo que tú decides. No se publica",
+     "a": "art. 12"
+    },
+    {
+     "t": "Suplencia",
+     "d": "Alguien te sustituye si faltas",
+     "a": "art. 13"
+    }
+   ],
+   "voz": [
+    "La competencia no se puede renunciar, pero el trabajo se puede mover. Fíjate en qué se mueve cada vez.",
+    "Delegación: otro órgano ejerce tu competencia. Hay que publicarla.",
+    "Avocación: el superior reclama un asunto concreto, con un acuerdo motivado.",
+    "Encomienda: otro hace el trabajo técnico, pero la decisión sigue siendo tuya.",
+    "Delegación de firma: otro firma lo que tú has decidido. No hace falta publicarla.",
+    "Suplencia: alguien te sustituye si hay vacante, ausencia o enfermedad."
+   ],
+   "citas": [
+    [
+     "L40",
+     "9",
+     "Salvo autorización expresa de una Ley, no podrán delegarse las competencias que se ejerzan por delegación"
+    ],
+    [
+     "L40",
+     "10",
+     "la avocación se realizará mediante acuerdo motivado que deberá ser notificado a los interesados en el procedimiento"
+    ],
+    [
+     "L40",
+     "11",
+     "La realización de actividades de carácter material o técnico de la competencia de los órganos administrativos"
+    ],
+    [
+     "L40",
+     "12",
+     "La delegación de firma no alterará la competencia del órgano delegante y para su validez no será necesaria su publicación"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los órganos colegiados",
+   "puntos": [
+    {
+     "t": "Presidencia",
+     "d": "Convoca, modera y desempata"
+    },
+    {
+     "t": "Secretaría",
+     "d": "Prepara, da fe y levanta el acta"
+    },
+    {
+     "t": "Para reunirse",
+     "d": "Presidencia, secretaría y la mitad, al menos, de los miembros"
+    },
+    {
+     "t": "Para decidir",
+     "d": "Mayoría de votos, y solo sobre el orden del día"
+    }
+   ],
+   "voz": [
+    "A veces no decide una persona, sino un grupo: un tribunal de oposiciones, por ejemplo.",
+    "La presidencia convoca, modera el debate y desempata con su voto.",
+    "La secretaría prepara la reunión y levanta el acta.",
+    "Para constituirse hacen falta la presidencia, la secretaría y, como mínimo, la mitad de los miembros.",
+    "Se decide por mayoría de votos. Y no se puede tratar un asunto fuera del orden del día, salvo que asistan todos y la mayoría lo declare urgente."
+   ],
+   "citas": [
+    [
+     "L40",
+     "18",
+     "se levantará acta por el Secretario"
+    ],
+    [
+     "L40",
+     "17",
+     "Los acuerdos serán adoptados por mayoría de votos."
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Abstención y recusación",
+   "puntos": [
+    {
+     "t": "Abstención",
+     "l": [
+      "Te apartas tú",
+      "Lo comunicas a tu superior, que resuelve"
+     ]
+    },
+    {
+     "t": "Recusación",
+     "l": [
+      "Lo pide el interesado",
+      "Por escrito y en cualquier momento de la tramitación"
+     ]
+    }
+   ],
+   "voz": [
+    "Si el expediente es de tu hermana, no puedes decidir tú. Hay dos caminos para apartarte.",
+    "La abstención: te apartas tú. Lo comunicas a tu superior.",
+    "La recusación: lo pide el interesado, por escrito, en cualquier momento."
+   ],
+   "ojo": "Motivos: interés personal, parentesco, amistad íntima o enemistad manifiesta, haber sido perito o testigo, o relación de servicio.",
+   "citas": [
+    [
+     "L40",
+     "24",
+     "podrá promoverse recusación por los interesados en cualquier momento de la tramitación del procedimiento"
+    ],
+    [
+     "L40",
+     "23",
+     "Tener amistad íntima o enemistad manifiesta con alguna de las personas mencionadas en el apartado anterior."
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L408-10c97",
+    "q-L4010-9546",
+    "q-L4012-68a6"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Delegar",
+     "d": "Baja la decisión"
+    },
+    {
+     "t": "Avocar",
+     "d": "Sube un asunto"
+    },
+    {
+     "t": "Apartarse",
+     "d": "Abstención propia, recusación ajena"
+    }
+   ],
+   "voz": [
+    "Ya puedes explicar lo que hace la alcaldesa.",
+    "Delegar pasa la decisión a otro órgano.",
+    "Avocar la recupera.",
+    "Y si hay un conflicto de intereses, te apartas tú o te apartan. Ahora, practica."
+   ]
+  }
+ ]
+}

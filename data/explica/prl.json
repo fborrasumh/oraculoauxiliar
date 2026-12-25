@@ -1,0 +1,241 @@
+{
+ "tema": "prl",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La prevención de riesgos laborales",
+   "sub": "Evitar el daño antes de que ocurra",
+   "voz": [
+    "Hola. ¿Una oficina es peligrosa? Un cable suelto, una mala silla o una pantalla mal colocada también hacen daño. La Ley treinta y uno de mil novecientos noventa y cinco busca evitarlo antes de que ocurra."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el primer día de Elena",
+   "puntos": [
+    {
+     "t": "El cable",
+     "d": "Un riesgo: debe avisar"
+    },
+    {
+     "t": "La pantalla",
+     "d": "El puesto se adapta a ella, no al revés"
+    },
+    {
+     "t": "El reconocimiento",
+     "d": "Como regla, es voluntario"
+    }
+   ],
+   "voz": [
+    "Es el primer día de Elena, y encuentra tres cosas.",
+    "El cable es un riesgo. Debe avisar enseguida.",
+    "La pantalla le molesta. El puesto debe adaptarse a la persona.",
+    "Y el reconocimiento médico, como regla, es voluntario."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Elena empieza en una oficina. Hay un cable en medio del paso, la pantalla le molesta y le ofrecen un reconocimiento médico.",
+   "citas": [
+    [
+     "LPRL",
+     "22",
+     "Esta vigilancia sólo podrá llevarse a cabo cuando el trabajador preste su consentimiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Riesgo y daño",
+   "puntos": [
+    {
+     "t": "Riesgo laboral",
+     "l": [
+      "La posibilidad de sufrir un daño",
+      "El cable suelto"
+     ]
+    },
+    {
+     "t": "Daño derivado del trabajo",
+     "l": [
+      "Lo que ya ha pasado",
+      "Enfermedad, patología o lesión"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos palabras que no significan lo mismo.",
+    "El riesgo es la posibilidad de sufrir un daño por el trabajo. El cable suelto.",
+    "El daño es lo que ya ha pasado: una enfermedad o una lesión. La caída."
+   ],
+   "citas": [
+    [
+     "LPRL",
+     "4",
+     "la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "El orden de la prevención",
+   "puntos": [
+    {
+     "t": "Evitar",
+     "d": "Quitar el riesgo"
+    },
+    {
+     "t": "Evaluar",
+     "d": "Medir lo que no se puede evitar"
+    },
+    {
+     "t": "Combatir en el origen",
+     "d": "Ir a la causa"
+    },
+    {
+     "t": "Proteger a todos antes que a uno",
+     "d": "Lo colectivo, antes que lo individual"
+    }
+   ],
+   "voz": [
+    "La ley da nueve principios. Estos cuatro marcan el orden lógico.",
+    "Primero, evitar el riesgo. Quita el cable.",
+    "Después, evaluar lo que no se puede evitar.",
+    "Combatirlo en su origen.",
+    "Y anteponer la protección colectiva a la individual. Mejor una barandilla que un arnés."
+   ],
+   "citas": [
+    [
+     "LPRL",
+     "15",
+     "Evaluar los riesgos que no se puedan evitar."
+    ],
+    [
+     "LPRL",
+     "15",
+     "Adoptar medidas que antepongan la protección colectiva a la individual"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Obligaciones de cada parte",
+   "puntos": [
+    {
+     "t": "La empresa o la Administración",
+     "l": [
+      "Plan de prevención, evaluación y planificación",
+      "Informar y formar",
+      "Vigilar la salud",
+      "Dar los equipos de protección"
+     ]
+    },
+    {
+     "t": "La persona que trabaja",
+     "l": [
+      "Usar bien equipos y protecciones",
+      "No anular los dispositivos de seguridad",
+      "Avisar de los riesgos",
+      "Cooperar"
+     ]
+    }
+   ],
+   "voz": [
+    "La prevención es cosa de dos. Y en la Administración, la parte empresarial es la propia Administración.",
+    "La empresa evalúa los riesgos, informa, forma y da los equipos de protección.",
+    "La persona que trabaja usa bien los medios, avisa de los riesgos y coopera."
+   ],
+   "ojo": "Ante un riesgo grave e inminente, puedes interrumpir el trabajo y abandonar el lugar.",
+   "citas": [
+    [
+     "LPRL",
+     "29",
+     "Utilizar correctamente los medios y equipos de protección facilitados por el empresario"
+    ],
+    [
+     "LPRL",
+     "21",
+     "el trabajador tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Delegados y Comité",
+   "puntos": [
+    {
+     "t": "Hasta 30",
+     "d": "El Delegado de Personal",
+     "a": "Hace de Delegado de Prevención"
+    },
+    {
+     "t": "De 31 a 49",
+     "d": "1 Delegado de Prevención",
+     "a": "Elegido entre los de personal"
+    },
+    {
+     "t": "De 50 a 100",
+     "d": "2 Delegados",
+     "a": "Y ya hay Comité"
+    },
+    {
+     "t": "De 101 a 500",
+     "d": "3 Delegados",
+     "a": "art. 35"
+    }
+   ],
+   "voz": [
+    "Las personas que trabajan también participan. El número de delegados depende del tamaño de la plantilla.",
+    "Hasta treinta: el delegado de personal hace esa función.",
+    "De treinta y uno a cuarenta y nueve: uno.",
+    "De cincuenta a cien: dos. Y desde cincuenta es obligatorio el Comité de Seguridad y Salud.",
+    "De ciento uno a quinientos: tres."
+   ],
+   "ojo": "El Comité es paritario: tantos delegados de prevención como representantes de la empresa.",
+   "citas": [
+    [
+     "LPRL",
+     "35",
+     "De 50 a 100 trabajadores: 2 Delegados de Prevención"
+    ],
+    [
+     "LPRL",
+     "38",
+     "que cuenten con 50 o más trabajadores"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LPRL4-e73c",
+    "q-LPRL22-54ec",
+    "q-LPRL35-eef2"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Evitar primero",
+     "d": "Y evaluar lo que quede"
+    },
+    {
+     "t": "Avisar",
+     "d": "De inmediato, a su superior"
+    },
+    {
+     "t": "Participar",
+     "d": "Delegados y Comité desde 50"
+    }
+   ],
+   "voz": [
+    "Elena ya sabe qué hacer.",
+    "Evita primero, y evalúa lo que quede.",
+    "Avisa de inmediato si ve un riesgo.",
+    "Y participa: hay delegados y, desde cincuenta personas, un comité. Ahora, practica."
+   ]
+  }
+ ]
+}

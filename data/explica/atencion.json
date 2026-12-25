@@ -1,0 +1,210 @@
+{
+ "tema": "atencion",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Atender bien a las personas",
+   "sub": "Lo que haces en el primer minuto y ante una queja",
+   "voz": [
+    "Hola. Para mucha gente, tú serás la cara de la Administración. Atender bien no es solo ser amable. Tiene un método, y se puede aprender."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: Joaquín llega enfadado",
+   "puntos": [
+    {
+     "t": "Que lo escuches",
+     "d": "Déjale terminar"
+    },
+    {
+     "t": "Que lo entiendas",
+     "d": "«Entonces, le falta un documento, ¿es así?»"
+    },
+    {
+     "t": "Que le digas cómo sigue",
+     "d": "Un paso concreto, por escrito si hace falta"
+    }
+   ],
+   "voz": [
+    "Joaquín viene por tercera vez y está enfadado. ¿Qué necesita?",
+    "Que lo escuches. Déjale terminar.",
+    "Que lo entiendas. Repite con tus palabras lo que ha dicho.",
+    "Y que le digas cuál es el siguiente paso, de forma concreta."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Joaquín ha venido tres veces por el mismo trámite. Habla alto. Detrás hay cola."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Las cuatro fases",
+   "puntos": [
+    {
+     "t": "Acogida",
+     "d": "Saluda, mira y preséntate"
+    },
+    {
+     "t": "Escucha",
+     "d": "Pregunta y comprueba que has entendido"
+    },
+    {
+     "t": "Respuesta",
+     "d": "Clara, completa y sin jerga"
+    },
+    {
+     "t": "Despedida",
+     "d": "Resume y confirma que no queda ninguna duda"
+    }
+   ],
+   "voz": [
+    "Una buena atención tiene cuatro fases.",
+    "Acogida: saluda y mira a la persona.",
+    "Escucha: pregunta, y comprueba que has entendido.",
+    "Respuesta: clara y sin palabras técnicas.",
+    "Despedida: resume, y pregunta si queda alguna duda."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Oír no es escuchar",
+   "puntos": [
+    {
+     "t": "Escucha activa",
+     "l": [
+      "Atiendes sin interrumpir",
+      "Reformulas: «Si le he entendido bien…»",
+      "Confirmas antes de responder"
+     ]
+    },
+    {
+     "t": "Lo que bloquea",
+     "l": [
+      "Mirar la pantalla mientras habla",
+      "Terminar sus frases",
+      "«Eso no es cosa mía»"
+     ]
+    }
+   ],
+   "voz": [
+    "La escucha activa se nota.",
+    "Con escucha activa no interrumpes, reformulas y confirmas.",
+    "En cambio, bloquea mirar la pantalla, terminar sus frases o decir: eso no es cosa mía."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos tipos de información",
+   "puntos": [
+    {
+     "t": "Información general",
+     "l": [
+      "Horarios, requisitos, trámites",
+      "Se da a cualquiera",
+      "Sin acreditar nada"
+     ]
+    },
+    {
+     "t": "Información particular",
+     "l": [
+      "Cómo va un procedimiento concreto",
+      "Solo a la persona interesada o a su representante"
+     ]
+    }
+   ],
+   "voz": [
+    "En la Administración General del Estado, un real decreto de mil novecientos noventa y seis distingue dos clases.",
+    "La general: horarios, requisitos o trámites. Se da a cualquiera, sin pedirle que acredite nada.",
+    "La particular: cómo va un expediente concreto. Solo se da a la persona interesada, o a quien la represente."
+   ],
+   "ojo": "Por teléfono no puedes comprobar bien la identidad: no des información particular sin asegurarte."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Ante una queja",
+   "puntos": [
+    {
+     "t": "Calma",
+     "d": "Tono bajo, sin discutir"
+    },
+    {
+     "t": "Entiende",
+     "d": "Separa el problema del enfado"
+    },
+    {
+     "t": "Informa",
+     "d": "Explica el cauce formal de quejas y sugerencias"
+    },
+    {
+     "t": "Deja constancia",
+     "d": "Que no dependa de tu memoria"
+    }
+   ],
+   "voz": [
+    "Una queja es información. Te dice qué hay que mejorar.",
+    "Mantén la calma y no discutas.",
+    "Separa el problema del enfado.",
+    "Explica cómo se presenta una queja formal.",
+    "Y deja constancia, para que no dependa de tu memoria."
+   ],
+   "ojo": "En la Administración General del Estado hay 20 días hábiles para informar de lo actuado sobre una queja."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Personas con discapacidad",
+   "puntos": [
+    {
+     "t": "Habla con la persona",
+     "d": "No con quien la acompaña"
+    },
+    {
+     "t": "Pregunta antes de ayudar",
+     "d": "«¿Quiere que le ayude?»"
+    },
+    {
+     "t": "Adapta el modo",
+     "d": "Escribe, repite, usa frases cortas o lectura fácil"
+    }
+   ],
+   "voz": [
+    "Tres reglas sencillas, que valen para todo el mundo.",
+    "Habla con la persona, no con su acompañante.",
+    "Pregunta antes de ayudar.",
+    "Y adapta la forma: escribe, repite, o usa frases más cortas."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2026-2-004",
+    "age-2023-2-003",
+    "age-2024-2-002"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Método",
+     "d": "Acogida, escucha, respuesta y despedida"
+    },
+    {
+     "t": "Cuidado",
+     "d": "Lo particular, solo a la persona interesada"
+    },
+    {
+     "t": "Calma",
+     "d": "Una queja no es un ataque: es información"
+    }
+   ],
+   "voz": [
+    "Joaquín se va con su trámite resuelto.",
+    "Acogida, escucha, respuesta y despedida.",
+    "Cuida la información particular.",
+    "Y recuerda que una queja no es un ataque. Ahora, practica."
+   ]
+  }
+ ]
+}

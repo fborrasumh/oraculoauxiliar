@@ -1,0 +1,210 @@
+{
+ "tema": "archivo",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Registro y archivo",
+   "sub": "Que cualquier documento se pueda encontrar mañana",
+   "voz": [
+    "Hola. Archivar no es guardar. Es guardar de forma que otra persona pueda encontrarlo dentro de diez años. Con esa idea, todo este tema tiene sentido."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el expediente perdido",
+   "puntos": [
+    {
+     "t": "¿Se registró?",
+     "d": "El registro prueba que entró y cuándo"
+    },
+    {
+     "t": "¿Se ordenó con un criterio?",
+     "d": "Conocido por todos"
+    },
+    {
+     "t": "¿Se transfirió?",
+     "d": "Al archivo que le tocaba por su edad"
+    }
+   ],
+   "voz": [
+    "Piden un expediente de hace siete años, y nadie sabe dónde está. ¿Qué falló?",
+    "¿Se registró? El registro prueba que entró, y cuándo.",
+    "¿Se ordenó con un criterio que todos conocían?",
+    "¿Y pasó al archivo que le tocaba por su edad?"
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Piden un expediente de hace siete años. Quien lo tramitó ya no trabaja aquí. Nadie sabe dónde está."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Registrar y archivar",
+   "puntos": [
+    {
+     "t": "Registrar",
+     "l": [
+      "Anotar que un documento entra o sale",
+      "Fecha, hora, número, quién y para quién"
+     ]
+    },
+    {
+     "t": "Archivar",
+     "l": [
+      "Conservarlo ordenado para poder consultarlo"
+     ]
+    }
+   ],
+   "voz": [
+    "Son dos tareas distintas.",
+    "Registrar es anotar que un documento entra o sale, con su fecha y su número.",
+    "Archivar es conservarlo ordenado, para poder consultarlo."
+   ],
+   "citas": [
+    [
+     "L39",
+     "16",
+     "fecha y hora de su presentación, identificación del interesado"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "La vida de un documento",
+   "puntos": [
+    {
+     "t": "Archivo de gestión",
+     "d": "En la oficina. Se usa a menudo"
+    },
+    {
+     "t": "Archivo central",
+     "d": "Reúne lo que ya no usan las oficinas"
+    },
+    {
+     "t": "Archivo intermedio",
+     "d": "Se consulta poco. Se decide qué se conserva"
+    },
+    {
+     "t": "Archivo histórico",
+     "d": "Conservación permanente"
+    }
+   ],
+   "voz": [
+    "Un documento envejece. Al principio se usa a diario. Después, casi nunca. Por eso cambia de archivo.",
+    "Archivo de gestión, o de oficina. Se usa a menudo.",
+    "Archivo central. Reúne lo que las oficinas ya no usan tanto.",
+    "Archivo intermedio. Se consulta poco, y se valora qué se conserva.",
+    "Y archivo histórico. Lo que tiene valor se guarda para siempre."
+   ],
+   "ojo": "El paso de un archivo a otro se llama transferencia."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Formas de ordenar",
+   "puntos": [
+    {
+     "t": "Alfabético",
+     "d": "Por nombre: personas, empresas"
+    },
+    {
+     "t": "Numérico",
+     "d": "Por número de expediente"
+    },
+    {
+     "t": "Cronológico",
+     "d": "Por fecha"
+    },
+    {
+     "t": "Geográfico",
+     "d": "Por lugar"
+    },
+    {
+     "t": "Por materias",
+     "d": "Por asunto"
+    }
+   ],
+   "voz": [
+    "¿Cómo se ordena? Depende de cómo se vaya a buscar.",
+    "Alfabético: por nombre.",
+    "Numérico: por número de expediente.",
+    "Cronológico: por fecha.",
+    "Geográfico: por lugar.",
+    "Y por materias: por asunto."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El archivo electrónico",
+   "puntos": [
+    {
+     "t": "Archivo electrónico único",
+     "d": "Uno por Administración, para procedimientos finalizados"
+    },
+    {
+     "t": "Formato duradero",
+     "d": "Que se pueda leer aunque pasen los años"
+    },
+    {
+     "t": "Copia auténtica",
+     "d": "Vale lo mismo que el original"
+    }
+   ],
+   "voz": [
+    "Hoy, los procedimientos terminados van a un archivo electrónico.",
+    "Cada Administración mantiene un archivo electrónico único.",
+    "En un formato que se pueda leer aunque pasen los años.",
+    "Y una copia auténtica tiene la misma validez que el documento original."
+   ],
+   "ojo": "No se puede eliminar un documento por decisión propia: hace falta autorización según la normativa.",
+   "citas": [
+    [
+     "L39",
+     "17",
+     "Cada Administración deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados"
+    ],
+    [
+     "L39",
+     "27",
+     "Las copias auténticas tendrán la misma validez y eficacia que los documentos originales."
+    ],
+    [
+     "L39",
+     "17",
+     "La eliminación de dichos documentos deberá ser autorizada"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2022-2-005",
+    "age-2022-2-006",
+    "age-2025-2-005"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Registra",
+     "d": "Todo lo que entra y sale"
+    },
+    {
+     "t": "Ordena",
+     "d": "Con un criterio que otra persona entienda"
+    },
+    {
+     "t": "Transfiere",
+     "d": "Gestión, central, intermedio e histórico"
+    }
+   ],
+   "voz": [
+    "Si se hubiera hecho así, el expediente habría aparecido.",
+    "Registra todo lo que entra y sale.",
+    "Ordena con un criterio que entienda otra persona.",
+    "Y transfiere cada documento cuando toca. Ahora, practica."
+   ]
+  }
+ ]
+}

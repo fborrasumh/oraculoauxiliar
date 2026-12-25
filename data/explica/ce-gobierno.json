@@ -1,0 +1,236 @@
+{
+ "tema": "ce-gobierno",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El Gobierno y su relación con las Cortes",
+   "sub": "Cómo llega al poder, qué puede hacer y cómo puede caer",
+   "voz": [
+    "Hola. Un Gobierno nace de la confianza del Congreso y cae cuando la pierde. Con esa idea, este tema se entiende solo."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: las noticias de la semana",
+   "puntos": [
+    {
+     "t": "Investidura",
+     "d": "El Congreso da su confianza a un candidato"
+    },
+    {
+     "t": "Moción de censura",
+     "d": "El Congreso retira la confianza y propone a otra persona"
+    },
+    {
+     "t": "Estado de alarma",
+     "d": "Una situación excepcional, con más poderes y más control"
+    }
+   ],
+   "voz": [
+    "Lucía lee tres titulares y no los entiende. Vamos a explicárselos.",
+    "Investidura: el Congreso da su confianza a un candidato.",
+    "Moción de censura: el Congreso retira la confianza, y propone a otra persona.",
+    "Estado de alarma: una situación excepcional, con más poderes para el Gobierno."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Lucía lee en el periódico: «investidura fallida», «moción de censura», «estado de alarma». Quiere saber qué significa cada una."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo se elige al Presidente",
+   "puntos": [
+    {
+     "t": "Propuesta",
+     "d": "El Rey propone un candidato, tras consultar a los grupos"
+    },
+    {
+     "t": "Primera votación",
+     "d": "Mayoría absoluta"
+    },
+    {
+     "t": "48 horas después",
+     "d": "Mayoría simple"
+    },
+    {
+     "t": "2 meses sin acuerdo",
+     "d": "Se disuelven las Cámaras y hay elecciones"
+    }
+   ],
+   "voz": [
+    "Así llega una persona a la presidencia.",
+    "El Rey consulta a los grupos políticos y propone un candidato.",
+    "En la primera votación necesita mayoría absoluta.",
+    "Si no la consigue, se vota otra vez cuarenta y ocho horas después. Entonces basta la mayoría simple.",
+    "Si en dos meses nadie lo logra, se disuelven las Cámaras y hay elecciones."
+   ],
+   "citas": [
+    [
+     "CE",
+     "99",
+     "cuarenta y ocho horas después"
+    ],
+    [
+     "CE",
+     "99",
+     "Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos formas de medir la confianza",
+   "puntos": [
+    {
+     "t": "Cuestión de confianza (art. 112)",
+     "l": [
+      "La plantea el Presidente",
+      "Tras deliberar el Consejo de Ministros",
+      "Basta la mayoría simple"
+     ]
+    },
+    {
+     "t": "Moción de censura (art. 113)",
+     "l": [
+      "La propone al menos la décima parte de los diputados",
+      "Debe incluir un candidato",
+      "No se vota hasta pasados 5 días",
+      "Mayoría absoluta"
+     ]
+    }
+   ],
+   "voz": [
+    "Durante el mandato, la confianza se mide de dos maneras. La diferencia es quién la pide.",
+    "En la cuestión de confianza, la pide el propio Presidente. Le basta la mayoría simple.",
+    "En la moción de censura, la pide la oposición: al menos la décima parte de los diputados. Debe incluir un candidato, y necesita mayoría absoluta. Es constructiva: para quitar a alguien, hay que proponer a otra persona."
+   ],
+   "citas": [
+    [
+     "CE",
+     "112",
+     "la mayoría simple de los Diputados"
+    ],
+    [
+     "CE",
+     "113",
+     "deberá ser propuesta al menos por la décima parte de los Diputados"
+    ],
+    [
+     "CE",
+     "113",
+     "no podrá ser votada hasta que transcurran cinco días desde su presentación"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Alarma, excepción y sitio",
+   "puntos": [
+    {
+     "t": "Alarma",
+     "d": "Lo declara el Gobierno, 15 días como máximo. Prorrogarlo exige al Congreso"
+    },
+    {
+     "t": "Excepción",
+     "d": "Lo declara el Gobierno, con autorización previa del Congreso. 30 días"
+    },
+    {
+     "t": "Sitio",
+     "d": "Lo declara el Congreso por mayoría absoluta, a propuesta del Gobierno"
+    }
+   ],
+   "voz": [
+    "Hay tres estados excepcionales. Cuanto más grave es la situación, más manda el Congreso.",
+    "La alarma la declara el Gobierno, quince días como máximo. Para prorrogarla necesita al Congreso.",
+    "La excepción también la declara el Gobierno, pero con autorización previa del Congreso. Hasta treinta días.",
+    "Y el sitio lo declara el propio Congreso, por mayoría absoluta."
+   ],
+   "citas": [
+    [
+     "CE",
+     "116",
+     "por un plazo máximo de quince días"
+    ],
+    [
+     "CE",
+     "116",
+     "previa autorización del Congreso de los Diputados"
+    ],
+    [
+     "CE",
+     "116",
+     "El estado de sitio será declarado por la mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Administración que dirige",
+   "puntos": [
+    {
+     "t": "Para quién",
+     "d": "Sirve con objetividad los intereses generales"
+    },
+    {
+     "t": "Cómo",
+     "d": "Eficacia, jerarquía, descentralización, desconcentración y coordinación"
+    },
+    {
+     "t": "Con qué límite",
+     "d": "Sometida a la ley y al Derecho"
+    }
+   ],
+   "voz": [
+    "El Gobierno dirige la Administración. La Constitución le pone condiciones.",
+    "Sirve con objetividad los intereses generales, no los del partido que gobierna.",
+    "Actúa con eficacia, jerarquía, descentralización, desconcentración y coordinación.",
+    "Y está sometida plenamente a la ley y al Derecho."
+   ],
+   "citas": [
+    [
+     "CE",
+     "103",
+     "La Administración Pública sirve con objetividad los intereses generales"
+    ],
+    [
+     "CE",
+     "103",
+     "eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CE113-c297",
+    "q-CE112-cc27",
+    "q-CE116-11a2e"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Nace",
+     "d": "Investidura: absoluta y, si no, simple"
+    },
+    {
+     "t": "Vive",
+     "d": "Con la confianza del Congreso"
+    },
+    {
+     "t": "Cae",
+     "d": "Elecciones, censura, pérdida de la confianza o dimisión"
+    }
+   ],
+   "voz": [
+    "Lucía ya puede leer el periódico.",
+    "El Gobierno nace con la investidura.",
+    "Vive mientras conserva la confianza.",
+    "Y cae con las elecciones, con una censura, si pierde la confianza o si el Presidente dimite. Ahora, practica."
+   ]
+  }
+ ]
+}

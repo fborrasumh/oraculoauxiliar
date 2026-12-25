@@ -1,0 +1,222 @@
+{
+ "tema": "ce-territorial",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La organización territorial del Estado",
+   "sub": "Municipios, provincias y comunidades autónomas: quién se ocupa de qué",
+   "voz": [
+    "Hola. ¿Por qué el colegio depende de la Generalitat, la basura del ayuntamiento y la defensa del Estado? Porque el poder está repartido. Ese reparto es este tema."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la ventanilla equivocada",
+   "puntos": [
+    {
+     "t": "El padrón",
+     "d": "Sí: es municipal"
+    },
+    {
+     "t": "El cambio de médico",
+     "d": "No: lo gestiona la comunidad autónoma"
+    },
+    {
+     "t": "El título universitario",
+     "d": "No: lo expide la universidad, con normas del Estado"
+    }
+   ],
+   "voz": [
+    "Irene va al ayuntamiento con tres gestiones. Solo le resuelven una.",
+    "El padrón, sí. Es municipal.",
+    "El cambio de médico, no. La sanidad la gestiona su comunidad autónoma.",
+    "El título, tampoco. Las condiciones de los títulos las fija el Estado."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Irene va al ayuntamiento a pedir un título universitario, un cambio de médico y el padrón. Solo sale con una cosa resuelta.",
+   "citas": [
+    [
+     "CE",
+     "137",
+     "en municipios, en provincias y en las Comunidades Autónomas que se constituyan"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres niveles con autonomía",
+   "puntos": [
+    {
+     "t": "Municipio",
+     "d": "Lo gobierna el Ayuntamiento: Alcalde y Concejales"
+    },
+    {
+     "t": "Provincia",
+     "d": "Agrupa municipios. La gobierna, en general, la Diputación"
+    },
+    {
+     "t": "Comunidad autónoma",
+     "d": "Tiene Estatuto, asamblea legislativa y gobierno propios"
+    }
+   ],
+   "voz": [
+    "El Estado se organiza en tres niveles. Todos tienen autonomía para gestionar sus intereses.",
+    "El municipio lo gobierna el ayuntamiento, con el alcalde y los concejales.",
+    "La provincia agrupa municipios. En general, la gobierna la Diputación.",
+    "Y la comunidad autónoma tiene su Estatuto, y puede hacer leyes. Esa es la gran diferencia: municipios y provincias no hacen leyes."
+   ],
+   "ojo": "Los concejales los eligen los vecinos. Al alcalde lo eligen los concejales o los vecinos.",
+   "citas": [
+    [
+     "CE",
+     "140",
+     "Los Alcaldes serán elegidos por los Concejales o por los vecinos"
+    ],
+    [
+     "CE",
+     "141",
+     "habrá de ser aprobada por las Cortes Generales mediante ley orgánica"
+    ],
+    [
+     "CE",
+     "147",
+     "los Estatutos serán la norma institucional básica de cada Comunidad Autónoma"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "El reparto de competencias",
+   "puntos": [
+    {
+     "t": "Artículo 148",
+     "l": [
+      "Lo que pueden asumir las comunidades",
+      "Urbanismo, turismo, asistencia social"
+     ]
+    },
+    {
+     "t": "Artículo 149",
+     "l": [
+      "Lo que es exclusivo del Estado",
+      "Defensa, nacionalidad, relaciones internacionales, hacienda general"
+     ]
+    }
+   ],
+   "voz": [
+    "La Constitución reparte las materias con dos listas.",
+    "El artículo ciento cuarenta y ocho dice qué pueden asumir las comunidades. Por ejemplo, urbanismo o turismo.",
+    "El ciento cuarenta y nueve dice qué es exclusivo del Estado. Por ejemplo, defensa o nacionalidad."
+   ],
+   "ojo": "Si una materia no está en la lista del Estado, la comunidad la puede asumir en su Estatuto. Si no la asume, es del Estado.",
+   "citas": [
+    [
+     "CE",
+     "149",
+     "Las materias no atribuidas expresamente al Estado por esta Constitución podrán corresponder a las Comunidades Autónomas, en virtud de sus respectivos Estatutos"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "El artículo 155",
+   "puntos": [
+    {
+     "t": "Incumplimiento",
+     "d": "O actuación que atente gravemente al interés general de España"
+    },
+    {
+     "t": "Requerimiento",
+     "d": "Al Presidente de la comunidad"
+    },
+    {
+     "t": "Senado",
+     "d": "Aprueba por mayoría absoluta"
+    },
+    {
+     "t": "Medidas",
+     "d": "El Gobierno puede dar instrucciones a sus autoridades"
+    }
+   ],
+   "voz": [
+    "¿Y si una comunidad no cumple sus obligaciones? El artículo ciento cincuenta y cinco fija un camino.",
+    "Primero, un incumplimiento, o un ataque grave al interés general.",
+    "Después, un requerimiento al Presidente de la comunidad.",
+    "Si no lo atiende, el Senado lo aprueba por mayoría absoluta. El Senado, no el Congreso.",
+    "Y entonces el Gobierno puede adoptar las medidas necesarias."
+   ],
+   "citas": [
+    [
+     "CE",
+     "155",
+     "con la aprobación por mayoría absoluta del Senado"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres ideas para mantener el equilibrio",
+   "puntos": [
+    {
+     "t": "Solidaridad",
+     "d": "Equilibrio económico entre territorios"
+    },
+    {
+     "t": "Igualdad",
+     "d": "Mismos derechos y obligaciones en todo el Estado"
+    },
+    {
+     "t": "Libre circulación",
+     "d": "De personas y bienes, sin obstáculos"
+    }
+   ],
+   "voz": [
+    "Tres ideas mantienen unido el conjunto.",
+    "Solidaridad: equilibrio económico entre los territorios.",
+    "Igualdad: los mismos derechos y obligaciones en cualquier parte de España.",
+    "Y libre circulación de personas y bienes."
+   ],
+   "citas": [
+    [
+     "CE",
+     "139",
+     "Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado."
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CE137-131d",
+    "q-CE141-13fdb",
+    "q-CE155-34e5"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Municipio",
+     "d": "Lo más cercano: padrón, limpieza"
+    },
+    {
+     "t": "Comunidad",
+     "d": "Lo que asume su Estatuto: sanidad, educación"
+    },
+    {
+     "t": "Estado",
+     "d": "Lo que la Constitución le reserva"
+    }
+   ],
+   "voz": [
+    "Irene ya sabe a qué ventanilla ir.",
+    "Al municipio, para lo más cercano.",
+    "A la comunidad, para lo que asume su Estatuto.",
+    "Y al Estado, para lo que la Constitución le reserva. Practica ahora las preguntas."
+   ]
+  }
+ ]
+}

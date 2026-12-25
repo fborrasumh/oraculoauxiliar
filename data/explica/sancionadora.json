@@ -1,0 +1,249 @@
+{
+ "tema": "sancionadora",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Sanciones y responsabilidad patrimonial",
+   "sub": "Cuando la Administración castiga y cuando tiene que pagar",
+   "voz": [
+    "Hola. Este tema tiene dos caras. En una, la Administración te sanciona. En la otra, la Administración te ha hecho daño y tiene que pagar. En las dos hay reglas que te protegen."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la multa y la caída",
+   "puntos": [
+    {
+     "t": "La multa",
+     "d": "¿Estaba prohibido cuando lo hizo?"
+    },
+    {
+     "t": "La caída",
+     "d": "¿Es culpa del mal estado de la acera?"
+    },
+    {
+     "t": "El plazo",
+     "d": "1 año para reclamar"
+    }
+   ],
+   "voz": [
+    "Iván ha tenido un mal día. Le han puesto una multa y se ha caído en la acera.",
+    "La multa: lo que hizo no estaba prohibido en ese momento. No se le puede sancionar.",
+    "La caída: si se debe al mal estado de la acera, puede reclamar al ayuntamiento.",
+    "Y tiene un año para hacerlo."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "A Iván lo multan por algo que ayer no estaba prohibido. Al salir de casa tropieza con una baldosa rota de la acera y se rompe un brazo.",
+   "citas": [
+    [
+     "L40",
+     "26",
+     "Las disposiciones sancionadoras producirán efecto retroactivo en cuanto favorezcan al presunto infractor o al infractor"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las reglas del juego al sancionar",
+   "puntos": [
+    {
+     "t": "Legalidad",
+     "d": "Solo si una ley lo permite"
+    },
+    {
+     "t": "Tipicidad",
+     "d": "La infracción debe estar descrita antes"
+    },
+    {
+     "t": "Irretroactividad",
+     "d": "Salvo que la norma nueva te favorezca"
+    },
+    {
+     "t": "Proporcionalidad",
+     "d": "Sanción acorde con la gravedad. Nunca privación de libertad"
+    },
+    {
+     "t": "No repetir",
+     "d": "No dos sanciones por lo mismo"
+    }
+   ],
+   "voz": [
+    "Sancionar es un poder muy fuerte. Por eso tiene límites.",
+    "Legalidad: solo se sanciona si una norma con rango de ley da ese poder.",
+    "Tipicidad: la conducta tiene que estar descrita como infracción.",
+    "Irretroactividad: una norma nueva no se aplica hacia atrás, salvo que te beneficie.",
+    "Proporcionalidad: la sanción debe ser acorde con la gravedad. Y nunca puede ser la cárcel.",
+    "Y no se sanciona dos veces por el mismo hecho, a la misma persona y con el mismo fundamento."
+   ],
+   "citas": [
+    [
+     "L40",
+     "29",
+     "en ningún caso podrán implicar, directa o subsidiariamente, privación de libertad"
+    ],
+    [
+     "L40",
+     "31",
+     "No podrán sancionarse los hechos que lo hayan sido penal o administrativamente, en los casos en que se aprecie identidad del sujeto, hecho y fundamento."
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los plazos de prescripción",
+   "puntos": [
+    {
+     "t": "3 años",
+     "d": "Infracciones y sanciones muy graves",
+     "a": "Las dos"
+    },
+    {
+     "t": "2 años",
+     "d": "Infracciones y sanciones graves",
+     "a": "Las dos"
+    },
+    {
+     "t": "6 meses",
+     "d": "Infracciones leves",
+     "a": "Infracción"
+    },
+    {
+     "t": "1 año",
+     "d": "Sanciones por faltas leves",
+     "a": "Sanción"
+    }
+   ],
+   "voz": [
+    "Si la Administración tarda demasiado, pierde el poder de sancionar. Estos plazos se aplican si la ley no fija otros.",
+    "Muy graves: tres años, tanto la infracción como la sanción.",
+    "Graves: dos años.",
+    "Leves: la infracción, seis meses.",
+    "Pero la sanción por una falta leve, un año. Es la única que no coincide."
+   ],
+   "citas": [
+    [
+     "L40",
+     "30",
+     "las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses"
+    ],
+    [
+     "L40",
+     "30",
+     "las impuestas por faltas leves al año"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuándo paga la Administración",
+   "puntos": [
+    {
+     "t": "Un daño real",
+     "d": "Efectivo, evaluable en dinero e individualizado"
+    },
+    {
+     "t": "Causado por el servicio",
+     "d": "Normal o anormal: no hace falta culpa"
+    },
+    {
+     "t": "Que no debas soportar",
+     "d": "No tienes el deber jurídico de aguantarlo"
+    },
+    {
+     "t": "Sin fuerza mayor",
+     "d": "Un suceso inevitable y externo lo excluye"
+    }
+   ],
+   "voz": [
+    "La responsabilidad patrimonial pide varios requisitos a la vez.",
+    "Un daño efectivo, que se pueda valorar en dinero, y de una persona o grupo concreto.",
+    "Causado por el funcionamiento del servicio público. No hace falta que alguien tenga la culpa.",
+    "Que no tengas el deber de soportarlo.",
+    "Y que no se deba a fuerza mayor."
+   ],
+   "ojo": "Se reclama a la Administración, no al empleado. Después, ella puede exigirle responsabilidad si hubo dolo, culpa o negligencia graves.",
+   "citas": [
+    [
+     "L40",
+     "32",
+     "salvo en los casos de fuerza mayor"
+    ],
+    [
+     "L40",
+     "32",
+     "el daño alegado habrá de ser efectivo, evaluable económicamente e individualizado"
+    ],
+    [
+     "L40",
+     "36",
+     "los particulares exigirán directamente a la Administración Pública correspondiente las indemnizaciones"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Solo se indemniza si el servicio funcionó mal»",
+     "d": "Falso. También si funcionó con normalidad."
+    },
+    {
+     "t": "«Se reclama al funcionario»",
+     "d": "Falso. Directamente a la Administración."
+    },
+    {
+     "t": "«Si se anula un acto, siempre hay indemnización»",
+     "d": "Falso. La anulación no da derecho por sí sola."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Se indemniza también si el servicio funcionó con normalidad.",
+    "No se reclama al funcionario. Se reclama a la Administración.",
+    "Y que anulen un acto no te da derecho, por sí solo, a indemnización."
+   ],
+   "citas": [
+    [
+     "L40",
+     "32",
+     "no presupone, por sí misma, derecho a la indemnización"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L4030-11623",
+    "q-L4032-17a74",
+    "q-L4036-c5a6"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "La multa",
+     "d": "Sin ley previa no hay sanción"
+    },
+    {
+     "t": "La caída",
+     "d": "Daño, servicio y relación entre los dos"
+    },
+    {
+     "t": "El tiempo",
+     "d": "1 año para reclamar"
+    }
+   ],
+   "voz": [
+    "Iván ya tiene un plan.",
+    "Recurrirá la multa, porque no estaba prohibido.",
+    "Reclamará al ayuntamiento, y probará el daño y su causa.",
+    "Y lo hará antes de un año. Ahora, practica."
+   ]
+  }
+ ]
+}

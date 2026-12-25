@@ -1,0 +1,206 @@
+{
+ "tema": "excel",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Excel",
+   "sub": "Pensar en celdas: fórmulas, referencias y funciones",
+   "voz": [
+    "Hola. Excel es una calculadora que recuerda cómo has hecho la cuenta. Si cambias un número, la cuenta se rehace sola. Todo empieza con un signo: el igual."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la tabla de gastos",
+   "puntos": [
+    {
+     "t": "Sumar",
+     "d": "=SUMA(B2:B10)"
+    },
+    {
+     "t": "Calcular la media",
+     "d": "=PROMEDIO(B2:B10)"
+    },
+    {
+     "t": "Avisar si se pasa",
+     "d": "=SI(B11>500;\"Revisar\";\"Bien\")"
+    }
+   ],
+   "voz": [
+    "Tomás suma sus gastos a mano, y cada cambio le estropea el total.",
+    "Para sumar: igual, SUMA, y el rango de celdas.",
+    "Para la media: igual, PROMEDIO.",
+    "Y para que le avise si se pasa: la función SI."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Tomás suma los gastos del mes a mano. Cambia una cifra y el total queda mal. Quiere que se actualice solo."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El orden de las operaciones",
+   "puntos": [
+    {
+     "t": "Primero, los paréntesis",
+     "d": "=(2+3)*4 da 20"
+    },
+    {
+     "t": "Después, multiplicar y dividir",
+     "d": "=2+3*4 da 14"
+    },
+    {
+     "t": "Al final, sumar y restar",
+     "d": "De izquierda a derecha"
+    },
+    {
+     "t": "Las celdas",
+     "d": "Mejor =A1*B1 que =5*3"
+    }
+   ],
+   "voz": [
+    "Excel sigue el mismo orden que las matemáticas.",
+    "Primero, los paréntesis.",
+    "Después, multiplicar y dividir.",
+    "Y al final, sumar y restar.",
+    "Usa celdas, no números escritos a mano. Así la cuenta se actualiza."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Relativa y absoluta",
+   "puntos": [
+    {
+     "t": "Relativa: A1",
+     "l": [
+      "Cambia al copiarla",
+      "Una fila más abajo, A2"
+     ]
+    },
+    {
+     "t": "Absoluta: $A$1",
+     "l": [
+      "No cambia nunca",
+      "Útil para un IVA fijo en una celda"
+     ]
+    }
+   ],
+   "voz": [
+    "Esta es la pregunta estrella. ¿Qué pasa cuando copias una fórmula?",
+    "La relativa cambia. Si la copias una fila más abajo, A uno pasa a ser A dos.",
+    "La absoluta no cambia. El dólar la fija. Sirve, por ejemplo, para un IVA que está en una sola celda."
+   ],
+   "ojo": "También hay mixtas: $A1 fija la columna y A$1 fija la fila. La tecla F4 alterna entre ellas."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Funciones que hay que conocer",
+   "puntos": [
+    {
+     "t": "CONTAR",
+     "d": "Cuenta celdas con números",
+     "a": "=CONTAR(A1:A9)"
+    },
+    {
+     "t": "CONTARA",
+     "d": "Cuenta celdas que no están vacías",
+     "a": "=CONTARA(A1:A9)"
+    },
+    {
+     "t": "MAX y MIN",
+     "d": "El valor mayor y el menor",
+     "a": "=MAX(A1:A9)"
+    },
+    {
+     "t": "SI",
+     "d": "Elige entre dos resultados",
+     "a": "=SI(A1>5;\"Sí\";\"No\")"
+    },
+    {
+     "t": "BUSCARV",
+     "d": "Busca un dato en una tabla, por columnas",
+     "a": "=BUSCARV(A1;D1:F9;3;FALSO)"
+    }
+   ],
+   "voz": [
+    "Con estas funciones resuelves la mayoría de las preguntas.",
+    "CONTAR cuenta las celdas con números.",
+    "CONTARA, las que no están vacías.",
+    "MAX y MIN dan el mayor y el menor.",
+    "SI elige entre dos resultados.",
+    "Y BUSCARV busca un dato en una tabla."
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los errores también hablan",
+   "puntos": [
+    {
+     "t": "#¡DIV/0!",
+     "d": "Divides entre cero",
+     "a": "Revisa el divisor"
+    },
+    {
+     "t": "#¿NOMBRE?",
+     "d": "No reconoce un nombre",
+     "a": "Función mal escrita"
+    },
+    {
+     "t": "#¡REF!",
+     "d": "La celda ya no existe",
+     "a": "Se borró una fila o columna"
+    },
+    {
+     "t": "#¡VALOR!",
+     "d": "El tipo de dato no sirve",
+     "a": "Texto donde va un número"
+    },
+    {
+     "t": "#####",
+     "d": "La columna es estrecha",
+     "a": "No es un error: ensánchala"
+    }
+   ],
+   "voz": [
+    "Un error no es un drama. Te dice qué ha pasado.",
+    "Barra cero: divides entre cero.",
+    "Nombre: has escrito mal una función.",
+    "REF: la celda ya no existe.",
+    "VALOR: hay texto donde debería haber un número.",
+    "Y si ves almohadillas, no es un error. Solo falta espacio: ensancha la columna."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2025-2-017",
+    "age-2026-2-036",
+    "age-2025-2-018"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "El igual",
+     "d": "Toda fórmula empieza por ="
+    },
+    {
+     "t": "El dólar",
+     "d": "Fija lo que no debe moverse"
+    },
+    {
+     "t": "El error",
+     "d": "Léelo antes de borrar"
+    }
+   ],
+   "voz": [
+    "Tomás ya no suma a mano.",
+    "Toda fórmula empieza por igual.",
+    "El dólar fija lo que no debe moverse.",
+    "Y el error te da una pista. Abre Excel y prueba estos ejemplos."
+   ]
+  }
+ ]
+}

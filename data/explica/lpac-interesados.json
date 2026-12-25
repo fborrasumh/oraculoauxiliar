@@ -1,0 +1,225 @@
+{
+ "tema": "lpac-interesados",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los interesados",
+   "sub": "Quién puede actuar ante la Administración y cómo demuestra quién es",
+   "voz": [
+    "Hola. Antes de tramitar nada, tienes que saber con quién hablas. ¿Puede esta persona pedir esto? ¿Viene por sí misma o por otra? ¿Cómo sé que es ella? Eso es este tema."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: Hugo viene por su madre",
+   "puntos": [
+    {
+     "t": "¿Quién es la interesada?",
+     "d": "Su madre: el derecho es de ella"
+    },
+    {
+     "t": "¿Puede actuar Hugo?",
+     "d": "Sí, como representante, si lo acredita"
+    },
+    {
+     "t": "¿Y si no trae el poder?",
+     "d": "Se le dan 10 días para acreditarlo"
+    }
+   ],
+   "voz": [
+    "Hugo viene a pedir una ayuda en nombre de su madre. Hazte tres preguntas.",
+    "¿Quién es la interesada? Su madre. El derecho es de ella.",
+    "¿Puede actuar Hugo? Sí, como representante, si lo demuestra.",
+    "¿Y si no trae ningún documento? No se rechaza. Se le dan diez días para acreditarlo."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Hugo llega al mostrador para recoger un informe médico de su madre y solicitar una ayuda en su nombre.",
+   "citas": [
+    [
+     "L39",
+     "5",
+     "dentro del plazo de diez días que deberá conceder al efecto el órgano administrativo"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Quién es interesado",
+   "puntos": [
+    {
+     "t": "Quien lo promueve",
+     "d": "Como titular de derechos o intereses legítimos"
+    },
+    {
+     "t": "Quien tiene un derecho afectado",
+     "d": "Aunque no haya iniciado nada"
+    },
+    {
+     "t": "Quien tiene un interés legítimo",
+     "d": "Si se presenta antes de la resolución definitiva"
+    }
+   ],
+   "voz": [
+    "No hace falta haber empezado el procedimiento para ser interesado. Hay tres formas de serlo.",
+    "Quien lo inicia, como titular de un derecho o interés legítimo.",
+    "Quien tiene un derecho que puede verse afectado. Lo es aunque no se presente.",
+    "Y quien tiene un interés legítimo, si se presenta antes de que haya resolución definitiva."
+   ],
+   "ojo": "Con un derecho afectado eres interesado siempre. Con un simple interés, tienes que presentarte a tiempo.",
+   "citas": [
+    [
+     "L39",
+     "4",
+     "sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión que en el mismo se adopte"
+    ],
+    [
+     "L39",
+     "4",
+     "se personen en el procedimiento en tanto no haya recaído resolución definitiva"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "¿Cuándo hay que demostrar la representación?",
+   "puntos": [
+    {
+     "t": "Se presume",
+     "l": [
+      "Actos y gestiones de mero trámite",
+      "Preguntar, recoger un impreso"
+     ]
+    },
+    {
+     "t": "Hay que acreditarla",
+     "l": [
+      "Formular solicitudes",
+      "Presentar declaraciones responsables",
+      "Interponer recursos",
+      "Desistir o renunciar"
+     ]
+    }
+   ],
+   "voz": [
+    "La ley pide prueba solo en lo importante.",
+    "En los actos de mero trámite, la representación se presume.",
+    "En cambio, hay que acreditarla para presentar solicitudes, recursos, desistir o renunciar. Son actos que comprometen a la otra persona."
+   ],
+   "citas": [
+    [
+     "L39",
+     "5",
+     "Para los actos y gestiones de mero trámite se presumirá aquella representación"
+    ],
+    [
+     "L39",
+     "5",
+     "Para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos en nombre de otra persona"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Identificarse no es firmar",
+   "puntos": [
+    {
+     "t": "Identificación",
+     "l": [
+      "Demuestra quién eres",
+      "Basta para la mayoría de los trámites"
+     ]
+    },
+    {
+     "t": "Firma",
+     "l": [
+      "Demuestra que esa es tu voluntad",
+      "Solo es obligatoria en algunos actos: solicitudes, recursos, renuncias"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos conceptos que se confunden. Uno dice quién eres. El otro, qué quieres.",
+    "Identificarse es demostrar quién eres. Basta para casi todo.",
+    "Firmar es demostrar que quieres algo. Solo es obligatorio en actos concretos, los mismos que comprometen."
+   ],
+   "ojo": "Si Hugo no tiene certificado digital, un funcionario habilitado puede firmar por él, con su consentimiento expreso.",
+   "citas": [
+    [
+     "L39",
+     "11",
+     "Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Quién está obligado a la vía electrónica",
+   "puntos": [
+    {
+     "t": "Personas jurídicas",
+     "d": "Empresas, asociaciones"
+    },
+    {
+     "t": "Profesionales colegiados",
+     "d": "En los trámites de su profesión"
+    },
+    {
+     "t": "Representantes de un obligado",
+     "d": "Actúan igual que él"
+    },
+    {
+     "t": "Empleados públicos",
+     "d": "En trámites por su condición de empleado"
+    }
+   ],
+   "voz": [
+    "Una persona física puede elegir: papel o medios electrónicos. Pero otros sujetos están obligados a la vía electrónica.",
+    "Las personas jurídicas, como una empresa o una asociación.",
+    "Los profesionales de colegiación obligatoria, en su actividad profesional.",
+    "Quienes representen a alguien obligado.",
+    "Y los empleados públicos, en los trámites que hagan por serlo."
+   ],
+   "citas": [
+    [
+     "L39",
+     "14",
+     "Las personas físicas podrán elegir en todo momento si se comunican con las Administraciones Públicas"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L394-6818",
+    "q-L395-15b57",
+    "q-L3914-6f1c"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Quién",
+     "d": "La interesada es su madre"
+    },
+    {
+     "t": "En nombre de quién",
+     "d": "Hugo la representa y lo acredita"
+    },
+    {
+     "t": "Cómo",
+     "d": "Se identifica siempre; firma cuando el acto lo exige"
+    }
+   ],
+   "voz": [
+    "Volvamos al mostrador con Hugo.",
+    "La interesada es su madre.",
+    "Hugo la representa, y tiene diez días para acreditarlo.",
+    "Se identifica, y firma la solicitud. Ahora practica las preguntas."
+   ]
+  }
+ ]
+}

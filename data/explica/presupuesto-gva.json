@@ -1,0 +1,268 @@
+{
+ "tema": "presupuesto-gva",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El presupuesto de la Generalitat",
+   "sub": "El plan de gasto valenciano, paso a paso",
+   "voz": [
+    "Hola. El presupuesto de la Generalitat es una promesa con números: esto vamos a ingresar, y en esto se puede gastar. Vamos a seguir el dinero, desde que se aprueba hasta que se paga."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: las sillas del instituto",
+   "puntos": [
+    {
+     "t": "¿Hay crédito?",
+     "d": "Tiene que existir para ese fin"
+    },
+    {
+     "t": "¿Es suficiente?",
+     "d": "No se puede comprometer más de lo que hay"
+    },
+    {
+     "t": "¿Cuándo se paga?",
+     "d": "Cuando las sillas han llegado y está probado"
+    }
+   ],
+   "voz": [
+    "Un instituto necesita sillas. Antes de comprarlas, hay tres preguntas.",
+    "¿Hay crédito? Tiene que haber dinero previsto para ese fin.",
+    "¿Es suficiente? No se puede gastar más de lo autorizado.",
+    "¿Cuándo se paga? Cuando las sillas han llegado y está acreditado."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Un instituto público necesita sillas. Hay que saber si hay dinero, quién lo autoriza y cuándo cobra la empresa.",
+   "citas": [
+    [
+     "LHPCV",
+     "39",
+     "no se podrán adquirir compromisos en cuantía superior a su importe"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Del proyecto a la ley",
+   "puntos": [
+    {
+     "t": "El Consell lo prepara",
+     "d": "A partir de los objetivos de estabilidad y de gasto"
+    },
+    {
+     "t": "Antes del 1 de noviembre",
+     "d": "Se envía a Les Corts"
+    },
+    {
+     "t": "Les Corts lo aprueban",
+     "d": "Pueden enmendarlo o devolverlo"
+    },
+    {
+     "t": "Si no llega a tiempo",
+     "d": "Se prorroga el del año anterior"
+    }
+   ],
+   "voz": [
+    "El presupuesto es una ley que se aprueba cada año.",
+    "El Consell prepara el proyecto.",
+    "Lo envía a Les Corts antes del uno de noviembre.",
+    "Les Corts lo aprueban, lo enmiendan o lo devuelven.",
+    "Si no está aprobado el primer día del año, se prorroga el anterior."
+   ],
+   "citas": [
+    [
+     "LHPCV",
+     "34",
+     "se remitirá a Les Corts antes del 1 de noviembre de cada año"
+    ],
+    [
+     "LHPCV",
+     "35",
+     "se entenderá prorrogado el del ejercicio anterior hasta la aprobación y publicación del nuevo"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres formas de mirar el gasto",
+   "puntos": [
+    {
+     "t": "¿Quién gasta?",
+     "d": "Clasificación orgánica"
+    },
+    {
+     "t": "¿Para qué?",
+     "d": "Clasificación por programas"
+    },
+    {
+     "t": "¿En qué?",
+     "d": "Clasificación económica"
+    }
+   ],
+   "voz": [
+    "Cada gasto se puede leer con tres preguntas.",
+    "¿Quién gasta? La clasificación orgánica.",
+    "¿Para qué se gasta? La clasificación por programas.",
+    "¿En qué? La clasificación económica: personal, compras, inversiones."
+   ],
+   "citas": [
+    [
+     "LHPCV",
+     "37",
+     "La clasificación orgánica que agrupará por secciones y servicios presupuestarios los créditos asignados"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Las fases del gasto",
+   "puntos": [
+    {
+     "t": "Aprobación",
+     "d": "Se autoriza una cantidad, cierta o aproximada"
+    },
+    {
+     "t": "Compromiso",
+     "d": "Se contrata con la empresa. Ya obliga ante ella"
+    },
+    {
+     "t": "Reconocimiento",
+     "d": "Las sillas han llegado: se debe el dinero"
+    },
+    {
+     "t": "Pago",
+     "d": "Se ordena y se paga"
+    }
+   ],
+   "voz": [
+    "Volvamos a las sillas. El gasto pasa por estas fases.",
+    "Aprobación: se reserva una cantidad, aunque sea aproximada.",
+    "Compromiso: se encarga a una empresa concreta. A partir de aquí, la Generalitat está obligada.",
+    "Reconocimiento de la obligación: han llegado, y se debe el dinero.",
+    "Y por último, se ordena el pago y se paga."
+   ],
+   "citas": [
+    [
+     "LHPCV",
+     "58",
+     "Es el acto por el cual se autoriza la realización de un gasto por cuantía cierta o aproximada"
+    ],
+    [
+     "LHPCV",
+     "58",
+     "La disposición del gasto es un acto con relevancia jurídica para con terceros"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos pagos especiales",
+   "puntos": [
+    {
+     "t": "Anticipo de caja fija",
+     "l": [
+      "Un fondo permanente",
+      "Para gastos pequeños que se repiten",
+      "Se aplica después al presupuesto"
+     ]
+    },
+    {
+     "t": "Pago a justificar",
+     "l": [
+      "Algo excepcional",
+      "Se paga sin tener aún los documentos",
+      "Se justifica, como regla, en 3 meses"
+     ]
+    }
+   ],
+   "voz": [
+    "En una oficina verás dos formas especiales de pagar.",
+    "La caja fija es un fondo permanente para gastos periódicos o repetitivos, como el material corriente.",
+    "El pago a justificar es excepcional. Se paga sin tener todavía los documentos, y hay que justificarlo, como regla, en tres meses."
+   ],
+   "citas": [
+    [
+     "LHPCV",
+     "63",
+     "provisiones de fondos de carácter extrapresupuestario y permanente"
+    ],
+    [
+     "LHPCV",
+     "64",
+     "debiendo justificar en el plazo de tres meses la aplicación de las cantidades recibidas"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuando el dinero no llega",
+   "puntos": [
+    {
+     "t": "Crédito extraordinario",
+     "d": "No había dinero previsto para ese gasto"
+    },
+    {
+     "t": "Suplemento",
+     "d": "Había, pero no basta"
+    },
+    {
+     "t": "Transferencia",
+     "d": "Se pasa de un crédito a otro"
+    },
+    {
+     "t": "Incorporación",
+     "d": "Se usa un crédito que sobró del año anterior"
+    }
+   ],
+   "voz": [
+    "Durante el año, el plan se puede cambiar. Pero solo por las vías de la ley.",
+    "Crédito extraordinario: no había nada previsto.",
+    "Suplemento: había, pero no es suficiente.",
+    "Transferencia: se mueve dinero de un crédito a otro.",
+    "Incorporación: se aprovecha, en ciertos casos, lo que quedó del año anterior."
+   ],
+   "citas": [
+    [
+     "LHPCV",
+     "44",
+     "Créditos extraordinarios y suplementos de crédito"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LHPCV35-3830",
+    "q-LHPCV39-11e5e",
+    "q-LHPCV63-743a"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Aprobar",
+     "d": "El Consell propone, Les Corts aprueban"
+    },
+    {
+     "t": "Limitar",
+     "d": "Solo para su fin y hasta su importe"
+    },
+    {
+     "t": "Gastar",
+     "d": "Aprobar, comprometer, reconocer y pagar"
+    }
+   ],
+   "voz": [
+    "El instituto ya tiene sus sillas.",
+    "El Consell propone, y Les Corts aprueban.",
+    "El crédito tiene un fin y un límite.",
+    "Y el gasto avanza por fases. Ahora, practica."
+   ]
+  }
+ ]
+}

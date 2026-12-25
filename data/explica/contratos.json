@@ -1,0 +1,238 @@
+{
+ "tema": "contratos",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los contratos del sector público",
+   "sub": "Cómo compra la Administración y por qué no puede elegir a quien quiera",
+   "voz": [
+    "Hola. Si compras una silla en casa, eliges la tienda que quieras. La Administración no puede. Gasta dinero de todos, así que tiene que dar las mismas oportunidades a todas las empresas."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el ayuntamiento necesita de todo",
+   "puntos": [
+    {
+     "t": "Construir un parque",
+     "d": "Contrato de obras"
+    },
+    {
+     "t": "Comprar ordenadores",
+     "d": "Contrato de suministro"
+    },
+    {
+     "t": "Limpiar las oficinas",
+     "d": "Contrato de servicios"
+    }
+   ],
+   "voz": [
+    "Un ayuntamiento tiene tres necesidades. Cada una es un contrato distinto.",
+    "Construir un parque es un contrato de obras.",
+    "Comprar ordenadores es un suministro.",
+    "Y limpiar las oficinas es un contrato de servicios."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Un ayuntamiento quiere construir un parque, comprar ordenadores y contratar la limpieza de sus oficinas.",
+   "citas": [
+    [
+     "LCSP",
+     "16",
+     "la adquisición, el arrendamiento financiero, o el arrendamiento, con o sin opción de compra, de productos o bienes muebles"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Servicios o concesión",
+   "puntos": [
+    {
+     "t": "Contrato normal",
+     "l": [
+      "La Administración paga un precio",
+      "La empresa cobra aunque haya poco público"
+     ]
+    },
+    {
+     "t": "Concesión (de obras o de servicios)",
+     "l": [
+      "La empresa cobra por explotar la obra o el servicio",
+      "Asume el riesgo operacional"
+     ]
+    }
+   ],
+   "voz": [
+    "Hay una diferencia que conviene entender: quién asume el riesgo.",
+    "En un contrato normal, la Administración paga un precio, y la empresa cobra lo pactado.",
+    "En una concesión, la empresa explota la obra o el servicio. Si viene poca gente, pierde. Eso es el riesgo operacional."
+   ],
+   "ojo": "No se puede contratar un servicio que suponga ejercer autoridad: una empresa no puede poner multas en nombre de la Administración.",
+   "citas": [
+    [
+     "LCSP",
+     "15",
+     "implicará la transferencia al concesionario del riesgo operacional"
+    ],
+    [
+     "LCSP",
+     "17",
+     "No podrán ser objeto de estos contratos los servicios que impliquen ejercicio de la autoridad inherente a los poderes públicos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El contrato menor",
+   "puntos": [
+    {
+     "t": "Obras",
+     "d": "Menos de 40.000 euros"
+    },
+    {
+     "t": "Suministros y servicios",
+     "d": "Menos de 15.000 euros"
+    },
+    {
+     "t": "Aun así, hay papeles",
+     "d": "Informe de necesidad, aprobación del gasto y factura"
+    },
+    {
+     "t": "Duración",
+     "d": "1 año como máximo, sin prórroga"
+    }
+   ],
+   "voz": [
+    "Para compras pequeñas hay una vía rápida: el contrato menor. Se adjudica directamente.",
+    "En obras, menos de cuarenta mil euros.",
+    "En suministros y servicios, menos de quince mil.",
+    "Pero también exige un informe que explique la necesidad, la aprobación del gasto y la factura.",
+    "Y dura un año como máximo, sin prórroga."
+   ],
+   "ojo": "Partir una compra grande en varias pequeñas para usar esta vía está prohibido.",
+   "citas": [
+    [
+     "LCSP",
+     "118",
+     "inferior a 40.000 euros, cuando se trate de contratos de obras"
+    ],
+    [
+     "LCSP",
+     "118",
+     "a 15.000 euros, cuando se trate de contratos de suministro o de servicios"
+    ],
+    [
+     "LCSP",
+     "29",
+     "no podrán tener una duración superior a un año ni ser objeto de prórroga"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cómo se elige a la empresa",
+   "puntos": [
+    {
+     "t": "Abierto",
+     "d": "Cualquier empresa puede presentarse. No se negocia"
+    },
+    {
+     "t": "Abierto simplificado",
+     "d": "Más rápido, para importes limitados"
+    },
+    {
+     "t": "Restringido",
+     "d": "Primero se selecciona a las candidatas"
+    },
+    {
+     "t": "Con negociación",
+     "d": "Solo en los casos que permite la ley"
+    }
+   ],
+   "voz": [
+    "Para el resto hay procedimientos. Estos son los principales.",
+    "En el abierto se presenta cualquier empresa interesada, y no se negocia.",
+    "El abierto simplificado es una versión más rápida.",
+    "En el restringido, primero se elige quién puede presentar oferta.",
+    "Y la negociación solo cabe en los casos que marca la ley."
+   ],
+   "citas": [
+    [
+     "LCSP",
+     "156",
+     "todo empresario interesado podrá presentar una proposición, quedando excluida toda negociación de los términos del contrato con los licitadores"
+    ],
+    [
+     "LCSP",
+     "131",
+     "principio de mejor relación calidad-precio"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Urgente no es emergencia",
+   "puntos": [
+    {
+     "t": "Urgencia",
+     "l": [
+      "Necesidad inaplazable o interés público",
+      "Mismo procedimiento, con plazos más cortos"
+     ]
+    },
+    {
+     "t": "Emergencia",
+     "l": [
+      "Catástrofe, grave peligro o defensa nacional",
+      "Se actúa sin tramitar expediente"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos palabras parecidas, dos situaciones muy distintas.",
+    "En la urgencia se sigue el mismo procedimiento, pero más deprisa.",
+    "En la emergencia, por ejemplo una inundación, se actúa ya, sin tramitar expediente."
+   ],
+   "citas": [
+    [
+     "LCSP",
+     "120",
+     "sin obligación de tramitar expediente de contratación"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LCSP118-5eba",
+    "q-LCSP156-9b91",
+    "q-LCSP16-153bf"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Qué",
+     "d": "Obras, suministro, servicios o concesión"
+    },
+    {
+     "t": "Cuánto",
+     "d": "Menor: 40.000 obras, 15.000 lo demás"
+    },
+    {
+     "t": "Cómo",
+     "d": "Abierto como vía habitual, sin negociar"
+    }
+   ],
+   "voz": [
+    "Resumen para el ayuntamiento.",
+    "Decide qué tipo de contrato necesita.",
+    "Mira el importe.",
+    "Y elige el procedimiento, con igualdad para todas las empresas. Ahora, practica."
+   ]
+  }
+ ]
+}

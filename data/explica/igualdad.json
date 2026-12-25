@@ -1,0 +1,258 @@
+{
+ "tema": "igualdad",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Igualdad y no discriminación",
+   "sub": "Tres leyes para que nadie sea tratado peor",
+   "voz": [
+    "Hola. Este tema reúne tres leyes: la de igualdad entre mujeres y hombres, la de violencia de género, y la de igualdad de las personas trans y derechos de las personas LGTBI. Todas parten de la misma idea: nadie debe recibir un trato peor por ser quien es."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: tres ofertas de empleo",
+   "puntos": [
+    {
+     "t": "«Solo hombres»",
+     "d": "Discriminación directa"
+    },
+    {
+     "t": "«Mínimo 1,80» en una oficina",
+     "d": "Discriminación indirecta"
+    },
+    {
+     "t": "El embarazo",
+     "d": "Discriminación directa"
+    }
+   ],
+   "voz": [
+    "Lee estas tres ofertas de empleo. ¿Qué hay en cada una?",
+    "Solo hombres: es discriminación directa. Se ve a primera vista.",
+    "Medir un metro ochenta para una oficina: parece neutro, pero perjudica a las mujeres sin una razón. Es indirecta.",
+    "Retirar una plaza por un embarazo: es discriminación directa."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Una oferta dice «solo hombres». Otra exige medir 1,80 para un puesto de oficina. En la tercera, retiran la plaza a una mujer al saber que está embarazada.",
+   "citas": [
+    [
+     "LOI",
+     "8",
+     "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad."
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Directa e indirecta",
+   "puntos": [
+    {
+     "t": "Directa",
+     "l": [
+      "Trata peor a una persona por su sexo",
+      "Se ve en la propia norma o decisión"
+     ]
+    },
+    {
+     "t": "Indirecta",
+     "l": [
+      "La regla parece neutra",
+      "En la práctica pone en desventaja a un sexo",
+      "No hay una justificación objetiva"
+     ]
+    }
+   ],
+   "voz": [
+    "La diferencia está en si se ve o se esconde.",
+    "La directa trata peor a alguien por su sexo.",
+    "La indirecta usa una regla que parece neutra, pero pone en desventaja a un sexo, sin justificación."
+   ],
+   "citas": [
+    [
+     "LOI",
+     "6",
+     "aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos tipos de acoso",
+   "puntos": [
+    {
+     "t": "Acoso sexual",
+     "l": [
+      "Comportamiento de naturaleza sexual",
+      "Atenta contra la dignidad"
+     ]
+    },
+    {
+     "t": "Acoso por razón de sexo",
+     "l": [
+      "Se hace en función del sexo de la persona",
+      "No tiene por qué ser sexual"
+     ]
+    }
+   ],
+   "voz": [
+    "La ley distingue dos conductas. Las dos son siempre discriminatorias.",
+    "El acoso sexual es un comportamiento de naturaleza sexual que atenta contra la dignidad.",
+    "El acoso por razón de sexo se hace por ser mujer o por ser hombre. Por ejemplo, humillar a alguien por haber sido madre."
+   ],
+   "citas": [
+    [
+     "LOI",
+     "7",
+     "Se considerarán en todo caso discriminatorios el acoso sexual y el acoso por razón de sexo."
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Qué hacen los poderes públicos",
+   "puntos": [
+    {
+     "t": "Acciones positivas",
+     "d": "Medidas a favor de las mujeres para corregir desigualdades. Razonables y proporcionadas"
+    },
+    {
+     "t": "Transversalidad",
+     "d": "La igualdad en todas las políticas"
+    },
+    {
+     "t": "Presencia equilibrada",
+     "d": "En nombramientos y órganos"
+    },
+    {
+     "t": "Impacto de género",
+     "d": "Un informe antes de aprobar normas y planes"
+    }
+   ],
+   "voz": [
+    "La igualdad no llega sola. La Administración debe actuar.",
+    "Con acciones positivas: medidas para corregir una desigualdad de hecho. Deben ser razonables y proporcionadas.",
+    "Con transversalidad: la igualdad está en todas las políticas.",
+    "Con presencia equilibrada en los nombramientos.",
+    "Y con informes de impacto de género, antes de aprobar normas."
+   ],
+   "citas": [
+    [
+     "LOI",
+     "11",
+     "habrán de ser razonables y proporcionadas en relación con el objetivo perseguido en cada caso"
+    ],
+    [
+     "LOI",
+     "15",
+     "informará, con carácter transversal, la actuación de todos los Poderes Públicos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La violencia de género",
+   "puntos": [
+    {
+     "t": "Qué violencia",
+     "d": "La que ejerce sobre la mujer su pareja o expareja, aunque no convivieran"
+    },
+    {
+     "t": "Información",
+     "d": "Plena y adaptada"
+    },
+    {
+     "t": "Asistencia integral",
+     "d": "Psicológica, social y educativa"
+    },
+    {
+     "t": "Asistencia jurídica",
+     "d": "Asesoramiento gratuito antes de denunciar"
+    }
+   ],
+   "voz": [
+    "La Ley Orgánica uno de dos mil cuatro tiene un ámbito concreto.",
+    "Es la que ejerce sobre la mujer quien es o fue su pareja, aunque no hayan vivido juntos.",
+    "La víctima tiene derecho a recibir información completa.",
+    "Tiene derecho a una asistencia integral: psicológica, social y educativa.",
+    "Y a asesoramiento jurídico gratuito antes de denunciar."
+   ],
+   "citas": [
+    [
+     "LOVG",
+     "1",
+     "relaciones similares de afectividad, aun sin convivencia"
+    ],
+    [
+     "LOVG",
+     "20",
+     "asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Ley 4/2023",
+   "puntos": [
+    {
+     "t": "Qué prohíbe",
+     "d": "Discriminar por orientación e identidad sexual, expresión de género o características sexuales"
+    },
+    {
+     "t": "También la indirecta",
+     "d": "Una regla neutra que perjudica"
+    },
+    {
+     "t": "En tu mostrador",
+     "d": "Trata a cada persona con respeto y sin suponer nada"
+    }
+   ],
+   "voz": [
+    "La tercera ley protege a las personas trans y a las personas LGTBI.",
+    "Prohíbe discriminar por la orientación o la identidad sexual, la expresión de género o las características sexuales.",
+    "También la discriminación indirecta, igual que antes.",
+    "¿Y en tu mostrador? Trata a cada persona con respeto, y no supongas nada."
+   ],
+   "citas": [
+    [
+     "LTRANS",
+     "3",
+     "por razón de orientación sexual e identidad sexual, expresión de género o características sexuales"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LOI6-489d",
+    "q-LOI8-4b6d",
+    "q-LOVG1-14b5"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "¿Trato peor?",
+     "d": "Directa o indirecta"
+    },
+    {
+     "t": "¿Por qué motivo?",
+     "d": "Sexo, orientación, identidad…"
+    },
+    {
+     "t": "¿Qué se puede hacer?",
+     "d": "Prevenir, proteger y corregir"
+    }
+   ],
+   "voz": [
+    "Ante un caso, hazte tres preguntas.",
+    "¿Alguien recibe un trato peor? Puede ser directo, o esconderse en una regla neutra.",
+    "¿Por qué motivo?",
+    "¿Y qué se puede hacer? Prevenir, proteger y corregir. Ahora, practica."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "tema": "organos-locales",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Cómo funcionan los órganos locales",
+   "sub": "Sesiones, mayorías, ordenanzas y control",
+   "voz": [
+    "Hola. El Pleno no se reúne cuando quiere ni vota como quiere. Tiene reglas. En este tema las vas a aprender siguiendo una reunión de principio a fin."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el Pleno de un pueblo de 8.000 habitantes",
+   "puntos": [
+    {
+     "t": "¿Cada cuánto?",
+     "d": "Al menos, cada 2 meses"
+    },
+    {
+     "t": "¿Con qué antelación?",
+     "d": "2 días hábiles"
+    },
+    {
+     "t": "¿Cuántos deben asistir?",
+     "d": "Un tercio, y nunca menos de 3"
+    }
+   ],
+   "voz": [
+    "Trabajas en un pueblo de ocho mil habitantes, y preparas el Pleno.",
+    "¿Cada cuánto? En un pueblo de ese tamaño, al menos cada dos meses.",
+    "¿Con qué antelación se convoca? Con dos días hábiles, al menos.",
+    "¿Cuántos deben asistir? Un tercio de los miembros, y nunca menos de tres."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Tienes que preparar la convocatoria. El alcalde pregunta cada cuánto deben reunirse, con cuánta antelación se avisa y cuántos deben venir.",
+   "citas": [
+    [
+     "LBRL",
+     "46",
+     "cada dos meses en los Ayuntamientos de los municipios de una población entre 5.001 habitantes y 20.000 habitantes"
+    ],
+    [
+     "LBRL",
+     "46",
+     "al menos, con dos días hábiles de antelación"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "La frecuencia de los plenos ordinarios",
+   "puntos": [
+    {
+     "t": "Más de 20.000 habitantes",
+     "d": "Cada mes",
+     "a": "Y las Diputaciones"
+    },
+    {
+     "t": "De 5.001 a 20.000",
+     "d": "Cada 2 meses",
+     "a": "art. 46"
+    },
+    {
+     "t": "Hasta 5.000",
+     "d": "Cada 3 meses",
+     "a": "art. 46"
+    }
+   ],
+   "voz": [
+    "Fíjate en la regla: cuanto más grande es el municipio, más a menudo se reúne.",
+    "Más de veinte mil habitantes: cada mes. Y las Diputaciones, igual.",
+    "Entre cinco mil uno y veinte mil: cada dos meses.",
+    "Hasta cinco mil: cada tres meses."
+   ],
+   "ojo": "El Pleno extraordinario lo puede pedir la cuarta parte de los miembros. Se celebra en 15 días hábiles como máximo.",
+   "citas": [
+    [
+     "LBRL",
+     "46",
+     "cada tres en los municipios de hasta 5.000 habitantes"
+    ],
+    [
+     "LBRL",
+     "46",
+     "lo solicite la cuarta parte, al menos, del número legal de miembros de la Corporación"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Con cuántos votos se decide",
+   "puntos": [
+    {
+     "t": "Mayoría simple (la regla)",
+     "l": [
+      "Más votos a favor que en contra",
+      "Se cuentan los presentes"
+     ]
+    },
+    {
+     "t": "Mayoría absoluta (lo delicado)",
+     "l": [
+      "Más de la mitad del número legal de miembros",
+      "Reglamento orgánico",
+      "Alterar el término municipal",
+      "Nombre, bandera o escudo",
+      "Mancomunidades"
+     ]
+    }
+   ],
+   "voz": [
+    "La regla es sencilla. La excepción, muy preguntada.",
+    "Mayoría simple: más votos a favor que en contra, entre los presentes.",
+    "Mayoría absoluta: más de la mitad de todos los miembros, estén o no. Se pide para lo delicado: el reglamento orgánico, el término municipal, el nombre o las mancomunidades."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "47",
+     "como regla general, por mayoría simple de los miembros presentes"
+    ],
+    [
+     "LBRL",
+     "47",
+     "Aprobación y modificación del reglamento orgánico propio de la corporación"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo se aprueba una ordenanza",
+   "puntos": [
+    {
+     "t": "Aprobación inicial",
+     "d": "Por el Pleno"
+    },
+    {
+     "t": "Información pública",
+     "d": "30 días como mínimo para reclamar"
+    },
+    {
+     "t": "Aprobación definitiva",
+     "d": "Por el Pleno. Si nadie reclama, es automática"
+    },
+    {
+     "t": "Publicación",
+     "d": "En el Boletín Oficial de la Provincia, con el texto completo"
+    }
+   ],
+   "voz": [
+    "Una ordenanza local sigue este camino.",
+    "El Pleno la aprueba de forma inicial.",
+    "Se expone al público, treinta días como mínimo.",
+    "El Pleno resuelve las reclamaciones y la aprueba. Si nadie reclama, queda aprobada automáticamente.",
+    "Y se publica su texto completo en el Boletín Oficial de la Provincia."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "49",
+     "por el plazo mínimo de treinta días para la presentación de reclamaciones y sugerencias"
+    ],
+    [
+     "LBRL",
+     "49",
+     "se entenderá definitivamente adoptado el acuerdo hasta entonces provisional"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Puertas abiertas y control",
+   "puntos": [
+    {
+     "t": "El Pleno es público",
+     "d": "La Junta de Gobierno Local, no"
+    },
+    {
+     "t": "Copias y consultas",
+     "d": "La gente puede pedir copia de los acuerdos"
+    },
+    {
+     "t": "Control externo",
+     "d": "El Estado o la comunidad pueden pedir que se anule un acto o ir al juez"
+    }
+   ],
+   "voz": [
+    "La ciudadanía puede mirar, y otras Administraciones pueden recurrir.",
+    "Las sesiones del Pleno son públicas. Las de la Junta de Gobierno Local, no.",
+    "Cualquier persona puede pedir copia de los acuerdos.",
+    "Y si un acuerdo es ilegal, el Estado o la comunidad pueden pedir que se anule, o acudir al juez."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "70",
+     "Las sesiones del Pleno de las corporaciones locales son públicas."
+    ],
+    [
+     "LBRL",
+     "70",
+     "No son públicas las sesiones de la Junta de Gobierno Local."
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LBRL46-bc10",
+    "q-LBRL47-14b90",
+    "q-LBRL49-12213"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Reunirse",
+     "d": "1, 2 o 3 meses, según el tamaño"
+    },
+    {
+     "t": "Votar",
+     "d": "Simple como regla, absoluta para lo delicado"
+    },
+    {
+     "t": "Publicar",
+     "d": "Dos votaciones, 30 días y boletín"
+    }
+   ],
+   "voz": [
+    "Ya puedes preparar tu Pleno.",
+    "Se reúne cada uno, dos o tres meses.",
+    "Vota por mayoría simple, salvo en lo delicado.",
+    "Y una ordenanza necesita treinta días de exposición. Ahora, practica."
+   ]
+  }
+ ]
+}

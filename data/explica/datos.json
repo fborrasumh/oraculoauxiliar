@@ -1,0 +1,233 @@
+{
+ "tema": "datos",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La protección de datos",
+   "sub": "Cómo cuidar la información de las personas en tu mostrador",
+   "voz": [
+    "Hola. En tu trabajo verás nombres, teléfonos, ingresos y enfermedades. No son papeles: son la vida de alguien. Este tema explica qué puedes hacer con ellos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la llamada",
+   "puntos": [
+    {
+     "t": "¿Es un dato personal?",
+     "d": "Sí: habla de Luis y de su situación"
+    },
+    {
+     "t": "¿Se lo puedes decir?",
+     "d": "No, si no acredita que lo representa"
+    },
+    {
+     "t": "¿Y si te cambias de trabajo?",
+     "d": "El deber de confidencialidad continúa"
+    }
+   ],
+   "voz": [
+    "Alguien llama y pregunta por la ayuda de su hermano. ¿Qué haces?",
+    "¿Es un dato personal? Sí. Habla de Luis y de su situación.",
+    "¿Se lo puedes decir? No, si no acredita que lo representa.",
+    "¿Y si dejas el puesto? Tampoco. La obligación de guardar secreto sigue."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Suena el teléfono: «Soy el hermano de Luis. ¿Me dice si ya le han dado la ayuda?». La persona parece sincera.",
+   "citas": [
+    [
+     "LOPD",
+     "5",
+     "se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las cuatro palabras básicas",
+   "puntos": [
+    {
+     "t": "Dato personal",
+     "d": "Lo que identifica o permite identificar a una persona"
+    },
+    {
+     "t": "Tratamiento",
+     "d": "Cualquier uso: recoger, guardar, consultar, borrar"
+    },
+    {
+     "t": "Responsable",
+     "d": "Quien decide para qué y cómo se usan"
+    },
+    {
+     "t": "Encargado",
+     "d": "Quien los trata por cuenta del responsable"
+    }
+   ],
+   "voz": [
+    "Con cuatro palabras entiendes toda la norma.",
+    "Dato personal: lo que identifica a alguien, o permite identificarlo.",
+    "Tratamiento: cualquier uso, incluso consultar o borrar.",
+    "Responsable: quien decide para qué se usan.",
+    "Encargado: quien los trata por cuenta del responsable, como una empresa informática."
+   ],
+   "ojo": "La norma principal es el Reglamento europeo 2016/679. La Ley Orgánica 3/2018 lo adapta y lo completa."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "¿Hace falta consentimiento?",
+   "puntos": [
+    {
+     "t": "Con consentimiento",
+     "l": [
+      "Libre, específico, informado e inequívoco",
+      "El silencio no vale",
+      "A partir de 14 años, lo da el propio menor"
+     ]
+    },
+    {
+     "t": "Sin consentimiento",
+     "l": [
+      "Obligación legal",
+      "Misión de interés público o poderes públicos",
+      "Así actúa casi siempre la Administración"
+     ]
+    }
+   ],
+   "voz": [
+    "Mucha gente cree que siempre hay que pedir permiso. No es así.",
+    "Si se basa en el consentimiento, tiene que ser claro. El silencio no vale. Desde los catorce años cumplidos, lo da el propio menor.",
+    "Pero hay otras bases, como una obligación legal o el ejercicio de poderes públicos. Es lo habitual en la Administración."
+   ],
+   "ojo": "En las dos últimas hace falta una norma con rango de ley que lo ampare.",
+   "citas": [
+    [
+     "LOPD",
+     "6",
+     "toda manifestación de voluntad libre, específica, informada e inequívoca"
+    ],
+    [
+     "LOPD",
+     "7",
+     "únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los derechos de las personas",
+   "puntos": [
+    {
+     "t": "Acceso",
+     "d": "¿Qué sabéis de mí?",
+     "a": "art. 13"
+    },
+    {
+     "t": "Rectificación",
+     "d": "Esto está mal: corregidlo",
+     "a": "art. 14"
+    },
+    {
+     "t": "Supresión",
+     "d": "Borradlo",
+     "a": "art. 15"
+    },
+    {
+     "t": "Limitación",
+     "d": "Guardadlo, pero no lo uséis",
+     "a": "art. 16"
+    },
+    {
+     "t": "Portabilidad",
+     "d": "Dádmelo para llevarlo a otro sitio",
+     "a": "art. 17"
+    },
+    {
+     "t": "Oposición",
+     "d": "No quiero que lo uséis para esto",
+     "a": "art. 18"
+    }
+   ],
+   "voz": [
+    "Cualquiera puede ejercer estos derechos sobre sus datos.",
+    "Acceso: ¿qué sabéis de mí?",
+    "Rectificación: esto está mal, corregidlo.",
+    "Supresión: borradlo.",
+    "Limitación: guardadlo, pero no lo uséis.",
+    "Portabilidad: dádmelo, para llevarlo a otro sitio.",
+    "Oposición: no quiero que lo uséis para esto."
+   ],
+   "citas": [
+    [
+     "LOPD",
+     "12",
+     "podrán ejercerse directamente o por medio de representante legal o voluntario"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Datos muy sensibles",
+   "puntos": [
+    {
+     "t": "Cuáles",
+     "d": "Ideología, religión, sindicato, salud, orientación sexual, origen racial o étnico"
+    },
+    {
+     "t": "Qué pasa con el permiso",
+     "d": "El consentimiento solo no siempre basta"
+    },
+    {
+     "t": "Qué haces tú",
+     "d": "Pedir solo lo necesario y no dejarlo a la vista"
+    }
+   ],
+   "voz": [
+    "Algunos datos necesitan una protección especial, porque pueden usarse para discriminar.",
+    "Por ejemplo, la ideología, la religión, la salud o la orientación sexual.",
+    "Para algunos de ellos, el consentimiento de la persona no basta por sí solo.",
+    "¿Y tú? Pide solo lo necesario, y no dejes papeles a la vista."
+   ],
+   "citas": [
+    [
+     "LOPD",
+     "9",
+     "el solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LOPD7-23cb",
+    "q-LOPD6-12955",
+    "q-LOPD5-a2a9"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Identifica",
+     "d": "¿Quién pregunta y con qué derecho?"
+    },
+    {
+     "t": "Minimiza",
+     "d": "Solo los datos necesarios"
+    },
+    {
+     "t": "Calla",
+     "d": "También cuando dejes el puesto"
+    }
+   ],
+   "voz": [
+    "Volvamos a la llamada.",
+    "Comprueba quién pregunta y con qué derecho.",
+    "Usa solo los datos necesarios.",
+    "Y guarda secreto, también cuando dejes el puesto. Ahora, practica."
+   ]
+  }
+ ]
+}

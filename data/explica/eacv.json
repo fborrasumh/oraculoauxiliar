@@ -1,0 +1,252 @@
+{
+ "tema": "eacv",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "L'Estatut d'Autonomia",
+   "sub": "Las instituciones valencianas y qué decide cada una",
+   "voz": [
+    "Hola. El Estatut es para la Comunitat Valenciana lo que la Constitución es para España: dice quiénes somos, quién decide y sobre qué. Vamos a verlo sin memorizar de más."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: tres problemas de Amparo",
+   "puntos": [
+    {
+     "t": "Escribir en valenciano",
+     "d": "Tiene derecho: es lengua oficial, como el castellano"
+    },
+    {
+     "t": "Quejarse",
+     "d": "Ante el Síndic de Greuges"
+    },
+    {
+     "t": "Revisar las cuentas",
+     "d": "La Sindicatura de Comptes"
+    }
+   ],
+   "voz": [
+    "Amparo tiene tres dudas, y el Estatut responde a las tres.",
+    "¿Puede escribir en valenciano? Sí. Es lengua oficial, igual que el castellano.",
+    "¿A quién se queja? Al Síndic de Greuges, el defensor valenciano.",
+    "¿Quién revisa las cuentas? La Sindicatura de Comptes. Síndic y Sindicatura se parecen, pero no hacen lo mismo."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Amparo quiere presentar un escrito en valenciano, quejarse de un trato injusto y saber quién revisa las cuentas de la Generalitat.",
+   "citas": [
+    [
+     "EACV",
+     "6",
+     "La lengua propia de la Comunitat Valenciana es el valenciano"
+    ]
+   ]
+  },
+  {
+   "tipo": "fases",
+   "titulo": "La Generalitat: tres piezas principales",
+   "puntos": [
+    {
+     "t": "Les Corts",
+     "d": "Hacen las leyes y controlan"
+    },
+    {
+     "t": "El President",
+     "d": "Dirige y representa"
+    },
+    {
+     "t": "El Consell",
+     "d": "Gobierna"
+    },
+    {
+     "t": "Y seis instituciones más",
+     "d": "Síndic de Greuges, Sindicatura de Comptes, Consell Valencià de Cultura, Acadèmia Valenciana de la Llengua, Comité Econòmic i Social y Consell Jurídic Consultiu",
+     "ancho": true
+    }
+   ],
+   "voz": [
+    "La Generalitat no es el gobierno. Es el conjunto de las instituciones.",
+    "Les Corts hacen las leyes y controlan al Consell.",
+    "El President dirige el Consell y representa a la Comunitat.",
+    "El Consell gobierna: tiene la potestad ejecutiva y reglamentaria.",
+    "Y hay otras seis instituciones que ayudan, asesoran o vigilan."
+   ],
+   "citas": [
+    [
+     "EACV",
+     "20",
+     "El conjunto de las instituciones de autogobierno de la Comunitat Valenciana constituye la Generalitat"
+    ],
+    [
+     "EACV",
+     "20",
+     "Forman parte de la Generalitat les Corts Valencianes o les Corts, el President y el Consell"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Les Corts y el President",
+   "puntos": [
+    {
+     "t": "Les Corts",
+     "d": "Al menos 99 diputados y diputadas"
+    },
+    {
+     "t": "Eligen al President",
+     "d": "De entre sus miembros. Lo nombra el Rey"
+    },
+    {
+     "t": "Pueden censurarlo",
+     "d": "La quinta parte propone la moción. 5 días antes de votar"
+    }
+   ],
+   "voz": [
+    "Fíjate en cómo se conectan.",
+    "Les Corts tienen, como mínimo, noventa y nueve diputados y diputadas.",
+    "Eligen al President de entre sus miembros, y lo nombra el Rey.",
+    "Y pueden retirarle la confianza. La moción de censura la propone, como mínimo, la quinta parte de la cámara."
+   ],
+   "ojo": "En el Congreso de los Diputados basta la décima parte. En Les Corts, la quinta. Es una pregunta típica.",
+   "citas": [
+    [
+     "EACV",
+     "23",
+     "un número de Diputados y Diputadas no inferior a noventa y nueve"
+    ],
+    [
+     "EACV",
+     "27",
+     "será elegido por Les Corts de entre sus miembros y nombrado por el Rey"
+    ],
+    [
+     "EACV",
+     "28",
+     "propuesta como mínimo por la quinta parte de los Diputados y Diputadas"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Seis instituciones, seis verbos",
+   "puntos": [
+    {
+     "t": "Síndic de Greuges",
+     "d": "Defender derechos"
+    },
+    {
+     "t": "Sindicatura de Comptes",
+     "d": "Revisar las cuentas"
+    },
+    {
+     "t": "Consell Valencià de Cultura",
+     "d": "Asesorar en cultura"
+    },
+    {
+     "t": "Acadèmia de la Llengua",
+     "d": "Fijar la norma del valenciano"
+    },
+    {
+     "t": "Comité Econòmic i Social",
+     "d": "Consultar en economía y empleo"
+    },
+    {
+     "t": "Consell Jurídic Consultiu",
+     "d": "Asesorar en Derecho"
+    }
+   ],
+   "voz": [
+    "Para no confundir las otras instituciones, asocia cada una con un verbo.",
+    "El Síndic de Greuges defiende los derechos.",
+    "La Sindicatura de Comptes revisa las cuentas.",
+    "El Consell Valencià de Cultura asesora en materia cultural.",
+    "La Acadèmia fija la normativa del valenciano.",
+    "El Comité Econòmic i Social es consultivo en materia económica y social.",
+    "Y el Consell Jurídic Consultiu asesora en asuntos jurídicos."
+   ],
+   "citas": [
+    [
+     "EACV",
+     "38",
+     "El Síndic de Greuges es el Alto Comisionado de Les Corts"
+    ],
+    [
+     "EACV",
+     "39",
+     "La Sindicatura de Comptes es el órgano al que corresponde el control externo económico y presupuestario"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "¿Sobre qué puede decidir?",
+   "puntos": [
+    {
+     "t": "Competencia exclusiva",
+     "l": [
+      "Hace la ley y la aplica",
+      "Derecho civil foral, turismo, cultura"
+     ]
+    },
+    {
+     "t": "Compartida o de ejecución",
+     "l": [
+      "Desarrolla o aplica normas del Estado",
+      "Contratos, régimen de la Administración, materia laboral"
+     ]
+    }
+   ],
+   "voz": [
+    "La Generalitat no decide igual en todas las materias.",
+    "En las exclusivas hace la ley y la aplica. Por ejemplo, el turismo o la cultura.",
+    "En otras, el Estado pone la base o la ley, y la Generalitat la desarrolla o la ejecuta. Por ejemplo, la materia laboral."
+   ],
+   "citas": [
+    [
+     "EACV",
+     "49",
+     "La Generalitat tiene competencia exclusiva sobre las siguientes materias"
+    ],
+    [
+     "EACV",
+     "51",
+     "Corresponde a la Generalitat la ejecución de la legislación del Estado en las siguientes materias"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-EACV20-3711",
+    "q-EACV28-7aea",
+    "q-EACV39-7e0b"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "La Generalitat",
+     "d": "Es el conjunto, no solo el gobierno"
+    },
+    {
+     "t": "Tres centrales",
+     "d": "Les Corts, President y Consell"
+    },
+    {
+     "t": "Seis de apoyo",
+     "d": "Defienden, revisan o asesoran"
+    }
+   ],
+   "voz": [
+    "Amparo ya sabe a quién acudir.",
+    "La Generalitat es el conjunto de instituciones.",
+    "En el centro están Les Corts, el President y el Consell.",
+    "Y seis instituciones más defienden, revisan o asesoran. Ahora, practica."
+   ]
+  }
+ ]
+}

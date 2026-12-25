@@ -1,0 +1,269 @@
+{
+ "tema": "ebep",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Trabajar en la Administración: el TREBEP",
+   "sub": "Quién es quién, cómo se entra y qué pasa si algo va mal",
+   "voz": [
+    "Hola. Este tema habla de tu futuro trabajo. Quién trabaja en la Administración, cómo se entra, qué derechos tendrás y qué te puede costar una falta."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: cuatro compañeros de oficina",
+   "puntos": [
+    {
+     "t": "Marina, funcionaria de carrera",
+     "d": "Aprobó una oposición. Su puesto es permanente"
+    },
+    {
+     "t": "Teo, funcionario interino",
+     "d": "Cubre una vacante durante un tiempo"
+    },
+    {
+     "t": "Alba, personal laboral",
+     "d": "Firmó un contrato de trabajo"
+    },
+    {
+     "t": "Rubén, personal eventual",
+     "d": "Asesor de confianza. Se va con quien lo nombró"
+    }
+   ],
+   "voz": [
+    "En una oficina trabajan cuatro personas. Parecen iguales, pero no lo son.",
+    "Marina aprobó una oposición y tiene una plaza permanente. Es funcionaria de carrera.",
+    "Teo cubre una vacante temporalmente. Es interino.",
+    "Alba firmó un contrato. Es personal laboral.",
+    "Y Rubén es asesor de confianza. Es personal eventual, y se va cuando se va quien lo nombró."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "En la misma oficina trabajan cuatro personas. Hacen cosas parecidas, pero su relación con la Administración es distinta.",
+   "citas": [
+    [
+     "EBEP",
+     "9",
+     "una relación estatutaria regulada por el Derecho Administrativo"
+    ],
+    [
+     "EBEP",
+     "12",
+     "sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial"
+    ],
+    [
+     "EBEP",
+     "10",
+     "por un máximo de tres años"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo se llega a ser funcionario",
+   "puntos": [
+    {
+     "t": "Superar el proceso",
+     "d": "Oposición, concurso-oposición o, por ley, concurso"
+    },
+    {
+     "t": "Nombramiento",
+     "d": "Publicado en el diario oficial"
+    },
+    {
+     "t": "Acatar",
+     "d": "La Constitución y, en su caso, el Estatuto"
+    },
+    {
+     "t": "Toma de posesión",
+     "d": "En el plazo fijado"
+    }
+   ],
+   "voz": [
+    "Aprobar no basta. Hay que dar cuatro pasos.",
+    "Superar el proceso selectivo.",
+    "Ser nombrado, con publicación en el diario oficial.",
+    "Acatar la Constitución.",
+    "Y tomar posesión en plazo. Si no la tomas, no eres funcionario."
+   ],
+   "ojo": "Requisitos: capacidad, titulación, 16 años cumplidos, no pasar de la edad de jubilación y no estar inhabilitado ni separado por expediente.",
+   "citas": [
+    [
+     "EBEP",
+     "55",
+     "de acuerdo con los principios constitucionales de igualdad, mérito y capacidad"
+    ],
+    [
+     "EBEP",
+     "56",
+     "Tener cumplidos dieciséis años"
+    ],
+    [
+     "EBEP",
+     "62",
+     "Toma de posesión dentro del plazo que se establezca"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Datos que se preguntan",
+   "puntos": [
+    {
+     "t": "7 %",
+     "d": "Reserva mínima para personas con discapacidad"
+    },
+    {
+     "t": "22 días hábiles",
+     "d": "Vacaciones por año natural"
+    },
+    {
+     "t": "3 años",
+     "d": "Máximo de un interino en plaza vacante"
+    }
+   ],
+   "voz": [
+    "Algunos datos que caen a menudo.",
+    "El siete por ciento de las vacantes, como mínimo, se reserva a personas con discapacidad.",
+    "Veintidós días hábiles de vacaciones al año.",
+    "Tres años, como máximo, para un interino en plaza vacante."
+   ],
+   "citas": [
+    [
+     "EBEP",
+     "59",
+     "un cupo no inferior al siete por ciento de las vacantes"
+    ],
+    [
+     "EBEP",
+     "50",
+     "unas vacaciones retribuidas de veintidós días hábiles"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "En qué situación puede estar",
+   "puntos": [
+    {
+     "t": "Servicio activo",
+     "d": "Trabaja con normalidad"
+    },
+    {
+     "t": "Servicios especiales",
+     "d": "Ocupa un cargo, por ejemplo político. Se le guarda la plaza"
+    },
+    {
+     "t": "Otra Administración",
+     "d": "Obtuvo destino en otra"
+    },
+    {
+     "t": "Excedencia",
+     "d": "Deja de prestar servicio por una causa prevista"
+    },
+    {
+     "t": "Suspensión",
+     "d": "No puede trabajar por una sanción o una condena"
+    }
+   ],
+   "voz": [
+    "Un funcionario no siempre está en su puesto. La ley prevé cinco situaciones.",
+    "Servicio activo: la normal.",
+    "Servicios especiales: ocupa, por ejemplo, un cargo político, y se le guarda la plaza.",
+    "Servicio en otras Administraciones públicas.",
+    "Excedencia: deja el servicio por una causa, como el cuidado de familiares.",
+    "Y suspensión de funciones, por una sanción o una condena."
+   ],
+   "citas": [
+    [
+     "EBEP",
+     "85",
+     "Servicio en otras Administraciones Públicas"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Si se comete una falta",
+   "puntos": [
+    {
+     "t": "3 años",
+     "d": "Prescriben las infracciones muy graves",
+     "a": "art. 97"
+    },
+    {
+     "t": "2 años",
+     "d": "Las graves",
+     "a": "art. 97"
+    },
+    {
+     "t": "6 meses",
+     "d": "Las leves",
+     "a": "art. 97"
+    },
+    {
+     "t": "6 años",
+     "d": "Duración máxima de la suspensión firme",
+     "a": "art. 96"
+    }
+   ],
+   "voz": [
+    "El régimen disciplinario también tiene plazos. No los confundas con los de las sanciones generales.",
+    "Las muy graves prescriben a los tres años.",
+    "Las graves, a los dos.",
+    "Las leves, a los seis meses.",
+    "Y la suspensión firme de funciones puede durar hasta seis años."
+   ],
+   "citas": [
+    [
+     "EBEP",
+     "97",
+     "Las infracciones muy graves prescribirán a los tres años"
+    ],
+    [
+     "EBEP",
+     "97",
+     "las leves a los seis meses"
+    ],
+    [
+     "EBEP",
+     "96",
+     "con una duración máxima de 6 años"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-EBEP59-14b76",
+    "q-EBEP62-12eb4",
+    "q-EBEP96-2732"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Quién",
+     "d": "Carrera, interino, laboral y eventual"
+    },
+    {
+     "t": "Cómo se entra",
+     "d": "Igualdad, mérito y capacidad"
+    },
+    {
+     "t": "Qué se cumple",
+     "d": "Derechos, deberes y régimen disciplinario"
+    }
+   ],
+   "voz": [
+    "Ya conoces la oficina.",
+    "Cuatro clases de personal.",
+    "Se entra por igualdad, mérito y capacidad.",
+    "Y hay derechos, deberes y consecuencias. Ahora, practica: esta puede ser tu casa."
+   ]
+  }
+ ]
+}

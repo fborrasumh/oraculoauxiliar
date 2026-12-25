@@ -1,0 +1,233 @@
+{
+ "tema": "ce-corona",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La Corona y los guardianes de la Constitución",
+   "sub": "El Rey, el Tribunal Constitucional, el Defensor del Pueblo y la reforma",
+   "voz": [
+    "Hola. En este tema hay cuatro piezas que parecen no tener relación: el Rey, el Tribunal Constitucional, el Defensor del Pueblo y la reforma. Todas tienen algo en común: mantienen en pie la Constitución."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la ley que no gusta a Nadia",
+   "puntos": [
+    {
+     "t": "¿Por qué la firmó el Rey?",
+     "d": "Porque debe hacerlo: no decide el contenido"
+    },
+    {
+     "t": "¿Quién puede anularla?",
+     "d": "El Tribunal Constitucional"
+    },
+    {
+     "t": "¿A quién se queja?",
+     "d": "Al Defensor del Pueblo, que puede recurrir la ley"
+    }
+   ],
+   "voz": [
+    "Nadia cree que una ley es injusta, y hace tres preguntas.",
+    "¿Por qué la firmó el Rey? Porque es su función. Él no decide el contenido.",
+    "¿Quién puede anularla? El Tribunal Constitucional, si es contraria a la Constitución.",
+    "¿Y a quién puede acudir? Al Defensor del Pueblo, que está legitimado para recurrir la ley."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Nadia cree que una ley es injusta. Pregunta por qué el Rey la firmó, quién puede anularla y a quién puede quejarse."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Rey: símbolo, no gobierno",
+   "puntos": [
+    {
+     "t": "Símbolo",
+     "d": "De la unidad y permanencia del Estado"
+    },
+    {
+     "t": "Refrendo",
+     "d": "Otra persona firma y asume la responsabilidad"
+    },
+    {
+     "t": "Sin responsabilidad",
+     "d": "Responde quien refrenda"
+    }
+   ],
+   "voz": [
+    "El Rey es el Jefe del Estado, pero no gobierna. Fíjate en cómo encajan estas ideas.",
+    "Es símbolo de la unidad y permanencia del Estado.",
+    "Sus actos necesitan refrendo: otra firma, normalmente la del Presidente o la de un ministro.",
+    "Por eso el Rey no responde de ellos. Responde quien los refrenda."
+   ],
+   "ojo": "La Presidencia del Congreso refrenda la propuesta y el nombramiento del Presidente del Gobierno, y la disolución del artículo 99.",
+   "citas": [
+    [
+     "CE",
+     "56",
+     "símbolo de su unidad y permanencia"
+    ],
+    [
+     "CE",
+     "64",
+     "De los actos del Rey serán responsables las personas que los refrenden"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Tribunal Constitucional",
+   "puntos": [
+    {
+     "t": "12 miembros",
+     "d": "4 Congreso, 4 Senado, 2 Gobierno, 2 Consejo General del Poder Judicial"
+    },
+    {
+     "t": "9 años",
+     "d": "Dura el cargo"
+    },
+    {
+     "t": "Cada 3 años",
+     "d": "Se renueva una tercera parte"
+    }
+   ],
+   "voz": [
+    "El Tribunal Constitucional es el árbitro. Recuerda tres números: doce, nueve y tres.",
+    "Doce miembros. Cuatro los propone el Congreso, cuatro el Senado, dos el Gobierno y dos el Consejo General del Poder Judicial.",
+    "Nueve años en el cargo.",
+    "Y cada tres años se renueva un tercio. Así nunca cambia entero de golpe."
+   ],
+   "ojo": "No forma parte del Poder Judicial: tiene su propio título en la Constitución.",
+   "citas": [
+    [
+     "CE",
+     "159",
+     "El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey"
+    ],
+    [
+     "CE",
+     "159",
+     "serán designados por un período de nueve años"
+    ],
+    [
+     "CE",
+     "159",
+     "se renovarán por terceras partes cada tres"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Defensor del Pueblo",
+   "puntos": [
+    {
+     "t": "Quién lo elige",
+     "d": "Las Cortes Generales, por 5 años"
+    },
+    {
+     "t": "Qué hace",
+     "d": "Supervisa la actividad de la Administración"
+    },
+    {
+     "t": "Qué no hace",
+     "d": "No anula ni modifica los actos: recomienda y sugiere"
+    }
+   ],
+   "voz": [
+    "El Defensor del Pueblo es el alto comisionado de las Cortes. Defiende los derechos del Título Primero.",
+    "Lo eligen las Cortes Generales, para cinco años.",
+    "Supervisa la actividad de la Administración.",
+    "Pero no es un juez. No puede anular un acto. Recomienda, sugiere y da cuenta a las Cortes."
+   ],
+   "citas": [
+    [
+     "CE",
+     "54",
+     "alto comisionado de las Cortes Generales"
+    ],
+    [
+     "LODP",
+     "2",
+     "para un periodo de cinco años"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos caminos para reformar la Constitución",
+   "puntos": [
+    {
+     "t": "Ordinario (art. 167)",
+     "l": [
+      "Tres quintos de cada Cámara",
+      "Referéndum solo si lo pide la décima parte de una Cámara"
+     ]
+    },
+    {
+     "t": "Agravado (art. 168)",
+     "l": [
+      "Para lo esencial: Título Preliminar, derechos fundamentales, Corona o revisión total",
+      "Dos tercios de cada Cámara",
+      "Disolver las Cortes y volver a aprobar",
+      "Referéndum obligatorio"
+     ]
+    }
+   ],
+   "voz": [
+    "La Constitución se puede reformar por dos caminos. Uno normal y otro muy difícil.",
+    "El ordinario pide tres quintos de cada Cámara. El referéndum solo se hace si lo pide una décima parte de los miembros de cualquiera de ellas.",
+    "El agravado protege lo esencial. Pide dos tercios, disolver las Cortes, volver a votar por dos tercios y un referéndum obligatorio. Cuanto más importante es lo que tocas, más difícil es cambiarlo."
+   ],
+   "ojo": "No se puede iniciar una reforma en tiempo de guerra ni durante los estados de alarma, excepción o sitio.",
+   "citas": [
+    [
+     "CE",
+     "167",
+     "una mayoría de tres quintos de cada una de las Cámaras"
+    ],
+    [
+     "CE",
+     "168",
+     "mayoría de dos tercios de cada Cámara, y a la disolución inmediata de las Cortes"
+    ],
+    [
+     "CE",
+     "169",
+     "No podrá iniciarse la reforma constitucional en tiempo de guerra"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CE64-141f4",
+    "q-CE159-ca4d",
+    "q-CE167-327a"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "El Rey firma",
+     "d": "Pero responde quien refrenda"
+    },
+    {
+     "t": "El Tribunal decide",
+     "d": "12 miembros, 9 años, un tercio cada 3"
+    },
+    {
+     "t": "El Defensor supervisa",
+     "d": "5 años, sin poder para anular actos"
+    }
+   ],
+   "voz": [
+    "Resumen para Nadia.",
+    "El Rey firma, y responde quien refrenda.",
+    "El Tribunal Constitucional decide si la ley encaja en la Constitución.",
+    "Y el Defensor supervisa y puede recurrir. Ahora, practica las preguntas."
+   ]
+  }
+ ]
+}

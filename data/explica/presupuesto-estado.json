@@ -1,0 +1,223 @@
+{
+ "tema": "presupuesto-estado",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los Presupuestos Generales del Estado",
+   "sub": "Quién los hace, qué límites tienen y quién los revisa",
+   "voz": [
+    "Hola. Cada año oyes en las noticias que hay presupuestos, o que se prorrogan los anteriores. Este tema te explica qué significa eso y quién controla el dinero."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: llega enero sin presupuestos",
+   "puntos": [
+    {
+     "t": "¿Se para todo?",
+     "d": "No: se prorrogan los anteriores"
+    },
+    {
+     "t": "¿Hasta cuándo?",
+     "d": "Hasta que se aprueben los nuevos"
+    },
+    {
+     "t": "¿Quién los prepara?",
+     "d": "El Gobierno. Las Cortes los aprueban"
+    }
+   ],
+   "voz": [
+    "Es uno de enero, y no hay presupuestos nuevos. Bea se preocupa.",
+    "¿Se para todo? No. Se prorrogan los del año anterior, de forma automática.",
+    "¿Hasta cuándo? Hasta que se aprueben los nuevos.",
+    "¿Quién los prepara? El Gobierno. Pero los aprueban las Cortes."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Es 1 de enero. Las Cortes no han aprobado los nuevos presupuestos. Bea teme que nadie cobre su nómina.",
+   "citas": [
+    [
+     "CE",
+     "134",
+     "se considerarán automáticamente prorrogados los Presupuestos del ejercicio anterior hasta la aprobación de los nuevos"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "El calendario",
+   "puntos": [
+    {
+     "t": "Elaboración",
+     "d": "El Gobierno"
+    },
+    {
+     "t": "Presentación",
+     "d": "En el Congreso, 3 meses antes de que acabe el año"
+    },
+    {
+     "t": "Aprobación",
+     "d": "Las Cortes lo examinan, enmiendan y aprueban"
+    },
+    {
+     "t": "Control",
+     "d": "El Tribunal de Cuentas revisa el resultado"
+    }
+   ],
+   "voz": [
+    "El presupuesto sigue un ciclo.",
+    "El Gobierno lo elabora.",
+    "Lo presenta en el Congreso, al menos tres meses antes de que terminen los anteriores.",
+    "Las Cortes lo examinan, lo enmiendan y lo aprueban.",
+    "Y al final, el Tribunal de Cuentas revisa lo que se hizo."
+   ],
+   "citas": [
+    [
+     "CE",
+     "134",
+     "Corresponde al Gobierno la elaboración de los Presupuestos Generales del Estado y a las Cortes Generales, su examen, enmienda y aprobación"
+    ],
+    [
+     "CE",
+     "134",
+     "al menos tres meses antes de la expiración de los del año anterior"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Qué puede y qué no puede",
+   "puntos": [
+    {
+     "t": "No puede crear tributos",
+     "d": "Solo modificarlos, si otra ley lo prevé"
+    },
+    {
+     "t": "Es anual y completa",
+     "d": "Todos los gastos e ingresos del sector público estatal"
+    },
+    {
+     "t": "Más gasto, con permiso",
+     "d": "Las propuestas que suben el gasto necesitan la conformidad del Gobierno"
+    }
+   ],
+   "voz": [
+    "La Ley de Presupuestos tiene límites especiales.",
+    "No puede crear tributos. Solo modificarlos, si una ley tributaria lo permite.",
+    "Es anual, e incluye todos los gastos y los ingresos del sector público estatal.",
+    "Y si un grupo propone gastar más o ingresar menos, necesita la conformidad del Gobierno."
+   ],
+   "citas": [
+    [
+     "CE",
+     "134",
+     "La Ley de Presupuestos no puede crear tributos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las fases del gasto",
+   "puntos": [
+    {
+     "t": "Aprobar",
+     "d": "Se autoriza el gasto"
+    },
+    {
+     "t": "Comprometer",
+     "d": "Se acuerda con un tercero"
+    },
+    {
+     "t": "Reconocer",
+     "d": "Se admite que se debe"
+    },
+    {
+     "t": "Ordenar el pago",
+     "d": "Se da la orden de pagar"
+    },
+    {
+     "t": "Pagar",
+     "d": "El dinero sale"
+    }
+   ],
+   "voz": [
+    "Una vez aprobado, el gasto avanza por fases. La Ley General Presupuestaria distingue cinco.",
+    "Aprobar el gasto.",
+    "Comprometerlo con alguien.",
+    "Reconocer la obligación.",
+    "Ordenar el pago.",
+    "Y el pago material, cuando el dinero sale."
+   ],
+   "ojo": "No existe la fase de «ordenación del gasto». Lo que se ordena es el pago. Se preguntó en 2023."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Estabilidad y control",
+   "puntos": [
+    {
+     "t": "Estabilidad",
+     "d": "Todas las Administraciones deben cumplirla. Hay un déficit máximo"
+    },
+    {
+     "t": "La deuda, primero",
+     "d": "Su pago tiene prioridad absoluta"
+    },
+    {
+     "t": "Tribunal de Cuentas",
+     "d": "Depende de las Cortes, no del Gobierno"
+    }
+   ],
+   "voz": [
+    "Dos reglas protegen las cuentas.",
+    "Estabilidad presupuestaria: obliga a todas las Administraciones, y limita el déficit.",
+    "El pago de la deuda pública tiene prioridad absoluta.",
+    "Y el Tribunal de Cuentas revisa el gasto. Depende de las Cortes, no del Gobierno."
+   ],
+   "citas": [
+    [
+     "CE",
+     "135",
+     "su pago gozará de prioridad absoluta"
+    ],
+    [
+     "CE",
+     "136",
+     "supremo órgano fiscalizador de las cuentas y de la gestión económica de Estado, así como del sector público"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2023-0-028",
+    "age-2023-0-027",
+    "age-2026-0-029"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Hacer",
+     "d": "Gobierno"
+    },
+    {
+     "t": "Aprobar",
+     "d": "Cortes Generales, o prórroga automática"
+    },
+    {
+     "t": "Revisar",
+     "d": "Tribunal de Cuentas"
+    }
+   ],
+   "voz": [
+    "Bea puede respirar.",
+    "El Gobierno elabora.",
+    "Las Cortes aprueban. Si no llegan a tiempo, hay prórroga.",
+    "Y el Tribunal de Cuentas revisa. Ahora, practica."
+   ]
+  }
+ ]
+}

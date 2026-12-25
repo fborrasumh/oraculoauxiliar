@@ -1,0 +1,229 @@
+{
+ "tema": "bienes-servicios",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Bienes y servicios locales",
+   "sub": "Qué se puede vender, qué no, y quién presta los servicios",
+   "voz": [
+    "Hola. Una plaza y un solar del ayuntamiento son los dos municipales. Pero uno no se puede vender y el otro sí. ¿Por qué? Porque depende de para qué sirven."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la plaza, el monte y el solar",
+   "puntos": [
+    {
+     "t": "La plaza",
+     "d": "No: es de uso público"
+    },
+    {
+     "t": "El monte comunal",
+     "d": "No: lo aprovechan los vecinos"
+    },
+    {
+     "t": "El solar vacío",
+     "d": "Puede ser: es patrimonial"
+    }
+   ],
+   "voz": [
+    "Una empresa quiere comprar tres terrenos municipales.",
+    "La plaza, no. Es de uso público.",
+    "El monte comunal, tampoco. Su aprovechamiento es de los vecinos.",
+    "El solar vacío, quizá. Es patrimonial, y se puede vender si se cumplen las normas."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Una empresa quiere comprar tres terrenos del ayuntamiento: la plaza mayor, un monte comunal y un solar vacío.",
+   "citas": [
+    [
+     "LBRL",
+     "79",
+     "Tienen la consideración de comunales aquellos cuyo aprovechamiento corresponda al común de los vecinos"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dominio público y patrimoniales",
+   "puntos": [
+    {
+     "t": "Dominio público",
+     "l": [
+      "Destinados a un uso o servicio público",
+      "Calles, parques, la casa consistorial",
+      "Incluye los comunales"
+     ]
+    },
+    {
+     "t": "Patrimoniales",
+     "l": [
+      "Los que no tienen ese destino",
+      "Se rigen por su legislación y, en su defecto, por el Derecho privado"
+     ]
+    }
+   ],
+   "voz": [
+    "Los bienes locales son de dos clases.",
+    "De dominio público, si sirven para un uso o un servicio público. Los comunales están aquí.",
+    "Patrimoniales, si no tienen ese destino. Se parecen más a la propiedad de cualquiera."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "79",
+     "Los bienes de las entidades locales son de dominio público o patrimoniales"
+    ],
+    [
+     "LBRL",
+     "80",
+     "Los bienes patrimoniales se rigen por su legislación específica y, en su defecto, por las normas de Derecho privado"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las tres palabras largas",
+   "puntos": [
+    {
+     "t": "Inalienable",
+     "d": "No se puede vender"
+    },
+    {
+     "t": "Inembargable",
+     "d": "Un juez no puede embargarlo para pagar deudas"
+    },
+    {
+     "t": "Imprescriptible",
+     "d": "Nadie se lo queda por usarlo muchos años"
+    }
+   ],
+   "voz": [
+    "El dominio público tiene tres protecciones. Son palabras largas con una idea sencilla.",
+    "Inalienable: no se puede vender.",
+    "Inembargable: no se puede embargar.",
+    "Imprescriptible: nadie se convierte en dueño por usarlo durante años."
+   ],
+   "ojo": "Si alguien ocupa un bien de dominio público, el ayuntamiento puede recuperarlo por sí mismo en cualquier momento. Si es patrimonial, solo en el plazo de un año.",
+   "citas": [
+    [
+     "LBRL",
+     "80",
+     "son inalienables, inembargables e imprescriptibles"
+    ],
+    [
+     "LBRL",
+     "82",
+     "cuando se trate de los de dominio público, y en el plazo de un año, los patrimoniales"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Quién presta el servicio",
+   "puntos": [
+    {
+     "t": "Gestión directa",
+     "l": [
+      "El propio ayuntamiento",
+      "Organismo autónomo local",
+      "Entidad pública empresarial local",
+      "Sociedad mercantil de capital público"
+     ]
+    },
+    {
+     "t": "Gestión indirecta",
+     "l": [
+      "Una empresa, mediante un contrato"
+     ]
+    }
+   ],
+   "voz": [
+    "Un servicio público local se puede prestar de dos formas.",
+    "Directa: lo hace el propio ayuntamiento, o una entidad suya.",
+    "Indirecta: lo hace una empresa, con un contrato. El servicio sigue siendo público."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "85",
+     "Son servicios públicos locales los que prestan las entidades locales en el ámbito de sus competencias"
+    ],
+    [
+     "LBRL",
+     "85",
+     "Sociedad mercantil local, cuyo capital social sea de titularidad pública"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cómo interviene en la actividad de la gente",
+   "puntos": [
+    {
+     "t": "Ordenanzas y bandos",
+     "d": "Reglas generales"
+    },
+    {
+     "t": "Licencia",
+     "d": "Permiso previo, solo cuando está justificado"
+    },
+    {
+     "t": "Declaración responsable",
+     "d": "La persona declara que cumple y empieza"
+    },
+    {
+     "t": "Control posterior",
+     "d": "La comprobación llega después"
+    }
+   ],
+   "voz": [
+    "El ayuntamiento también ordena lo que hacen los demás, por ejemplo cuando alguien abre una tienda.",
+    "Con normas generales: ordenanzas y bandos.",
+    "Con una licencia previa, pero solo si está justificada.",
+    "O con una declaración responsable: la persona declara que cumple, y empieza.",
+    "Y la comprobación llega después."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "84bis",
+     "el ejercicio de actividades no se someterá a la obtención de licencia u otro medio de control preventivo"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LBRL79-12aaa",
+    "q-LBRL80-12be3",
+    "q-LBRL85-fc43"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Para qué sirve",
+     "d": "Eso decide la clase de bien"
+    },
+    {
+     "t": "Qué protección tiene",
+     "d": "Ni vender, ni embargar, ni quedárselo"
+    },
+    {
+     "t": "Quién presta",
+     "d": "Gestión directa o indirecta"
+    }
+   ],
+   "voz": [
+    "La empresa ya tiene respuesta.",
+    "Mira para qué sirve el bien.",
+    "Si es de dominio público, ni se vende, ni se embarga, ni se gana por el uso.",
+    "Y los servicios se prestan de forma directa o indirecta. Ahora, practica."
+   ]
+  }
+ ]
+}

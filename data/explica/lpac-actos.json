@@ -1,0 +1,266 @@
+{
+ "tema": "lpac-actos",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El acto administrativo y los plazos",
+   "sub": "Qué es una decisión válida, cuándo hay que tomarla y cómo se comunica",
+   "voz": [
+    "Hola. Una multa, una beca y un permiso son lo mismo: actos administrativos. En este tema verás cómo se cuentan los plazos, qué pasa si nadie contesta, y cuándo un acto no vale."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la carta de Amir",
+   "puntos": [
+    {
+     "t": "¿Tienen que contestar?",
+     "d": "Sí, siempre"
+    },
+    {
+     "t": "¿En cuánto tiempo?",
+     "d": "El que diga la norma. Si no dice nada, 3 meses"
+    },
+    {
+     "t": "¿Y si no lo hacen?",
+     "d": "Silencio: como regla, positivo cuando lo pide el interesado"
+    }
+   ],
+   "voz": [
+    "Amir pidió una licencia hace meses, y no sabe nada. Tiene tres dudas.",
+    "¿Tienen que contestarle? Sí. La Administración está obligada a resolver siempre.",
+    "¿En cuánto tiempo? El que fije la norma. Si no dice nada, tres meses.",
+    "¿Y si no lo hacen? Se produce el silencio. Como regla general, si lo pidió él, significa sí. Pero hay bastantes excepciones."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Amir pidió una licencia hace meses. No sabe si contestarán, si el silencio significa sí, ni desde cuándo cuenta el plazo.",
+   "citas": [
+    [
+     "L39",
+     "21",
+     "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de tres meses"
+    ],
+    [
+     "L39",
+     "21",
+     "Este plazo no podrá exceder de seis meses salvo que una norma con rango de Ley establezca uno mayor"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "El silencio administrativo",
+   "puntos": [
+    {
+     "t": "Positivo (se entiende concedido)",
+     "l": [
+      "Regla general en lo que pide el interesado",
+      "Vale como un acto que termina el procedimiento"
+     ]
+    },
+    {
+     "t": "Negativo (se entiende denegado)",
+     "l": [
+      "Derecho de petición",
+      "Dominio o servicio público",
+      "Actividades que dañen el medio ambiente",
+      "Responsabilidad patrimonial",
+      "Recursos"
+     ]
+    }
+   ],
+   "voz": [
+    "El silencio es una garantía para la persona, no un descanso para la Administración.",
+    "El positivo vale como una respuesta afirmativa. La Administración ya no puede contestar que no.",
+    "El negativo solo sirve para poder recurrir. Se aplica, por ejemplo, si se pide usar el dominio público, o en los recursos."
+   ],
+   "ojo": "Excepción de la excepción: si recurres en alzada contra un silencio negativo y tampoco contestan, se entiende estimado, salvo en las materias excluidas.",
+   "citas": [
+    [
+     "L39",
+     "24",
+     "La estimación por silencio administrativo tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento."
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Contar plazos sin equivocarse",
+   "puntos": [
+    {
+     "t": "Días",
+     "d": "Son hábiles: no cuentan sábados, domingos ni festivos"
+    },
+    {
+     "t": "Desde cuándo",
+     "d": "Desde el día siguiente a la notificación"
+    },
+    {
+     "t": "Meses",
+     "d": "Terminan el mismo día del mes. Si no existe, el último"
+    },
+    {
+     "t": "Último día inhábil",
+     "d": "Pasa al siguiente día hábil"
+    }
+   ],
+   "voz": [
+    "Contar un plazo es fácil si sigues cuatro reglas.",
+    "Los días son hábiles. No cuentan sábados, domingos ni festivos.",
+    "Se empieza a contar el día siguiente a la notificación.",
+    "Los meses acaban el mismo día en que se notificó. Si ese día no existe, el último del mes.",
+    "Y si el último día es inhábil, pasa al siguiente hábil."
+   ],
+   "ojo": "Ejemplo: notificado el 31 de enero, un plazo de un mes termina el último día de febrero.",
+   "citas": [
+    [
+     "L39",
+     "30",
+     "excluyéndose del cómputo los sábados, los domingos y los declarados festivos"
+    ],
+    [
+     "L39",
+     "30",
+     "se entenderá que el plazo expira el último día del mes"
+    ],
+    [
+     "L39",
+     "30",
+     "se entenderá prorrogado al primer día hábil siguiente"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "La notificación",
+   "puntos": [
+    {
+     "t": "10 días",
+     "d": "Para cursarla desde que se dicta el acto"
+    },
+    {
+     "t": "Primer intento",
+     "d": "En papel: puede recogerla cualquier persona mayor de 14 años en el domicilio"
+    },
+    {
+     "t": "Segundo intento",
+     "d": "Dentro de 3 días, a otra hora"
+    },
+    {
+     "t": "Electrónica",
+     "d": "Si no se abre en 10 días naturales, se entiende rechazada"
+    }
+   ],
+   "voz": [
+    "Un acto que no se comunica no puede exigir nada. Por eso importa tanto notificar bien.",
+    "Hay diez días para enviarla.",
+    "Si es en papel, puede recogerla cualquier persona mayor de catorce años que esté en el domicilio.",
+    "Si no hay nadie, se repite una sola vez, a otra hora, en los tres días siguientes.",
+    "La electrónica se entiende rechazada si nadie la abre en diez días. Y aquí son naturales."
+   ],
+   "ojo": "Entre los dos intentos en papel tiene que haber al menos 3 horas, y uno debe ser antes y otro después de las 15:00.",
+   "citas": [
+    [
+     "L39",
+     "40",
+     "dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado"
+    ],
+    [
+     "L39",
+     "42",
+     "cualquier persona mayor de catorce años que se encuentre en el domicilio"
+    ],
+    [
+     "L39",
+     "42",
+     "intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes"
+    ],
+    [
+     "L39",
+     "43",
+     "diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Nulo o anulable",
+   "puntos": [
+    {
+     "t": "Nulo (art. 47)",
+     "l": [
+      "Los errores más graves",
+      "Lesiona derechos fundamentales",
+      "Órgano manifiestamente incompetente por materia o territorio",
+      "Contenido imposible",
+      "Prescinde totalmente del procedimiento"
+     ]
+    },
+    {
+     "t": "Anulable (art. 48)",
+     "l": [
+      "El resto de las infracciones",
+      "Incluida la desviación de poder",
+      "Se puede convalidar"
+     ]
+    }
+   ],
+   "voz": [
+    "No todos los errores pesan igual.",
+    "El nulo tiene un vicio gravísimo. Por ejemplo, lo dicta un órgano manifiestamente incompetente, o se salta todo el procedimiento. No se puede arreglar.",
+    "El anulable tiene cualquier otra infracción de la ley. Se puede convalidar, es decir, corregir. Un defecto de forma solo anula si el acto no puede alcanzar su fin, o si deja al interesado indefenso."
+   ],
+   "citas": [
+    [
+     "L39",
+     "47",
+     "Los dictados por órgano manifiestamente incompetente por razón de la materia o del territorio"
+    ],
+    [
+     "L39",
+     "48",
+     "Son anulables los actos de la Administración que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder"
+    ],
+    [
+     "L39",
+     "52",
+     "La Administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L3930-138b1",
+    "q-L3942-12b46",
+    "q-L3948-5dad"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Resolver",
+     "d": "Siempre. 3 meses si la norma calla"
+    },
+    {
+     "t": "Notificar",
+     "d": "En 10 días, y con un segundo intento"
+    },
+    {
+     "t": "Validez",
+     "d": "Nulo, lo gravísimo. Anulable, lo demás"
+    }
+   ],
+   "voz": [
+    "Amir ya sabe qué esperar.",
+    "Tienen que contestarle. Si no lo hacen, hay silencio.",
+    "Tienen que notificarle bien.",
+    "Y si el acto tiene un vicio, será nulo o anulable. Ahora, practica, que este tema cae mucho."
+   ]
+  }
+ ]
+}

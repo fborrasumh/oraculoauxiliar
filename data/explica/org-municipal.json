@@ -1,0 +1,254 @@
+{
+ "tema": "org-municipal",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Quién manda en el ayuntamiento",
+   "sub": "Alcalde, Pleno, Junta de Gobierno y los servicios mínimos",
+   "voz": [
+    "Hola. ¿Quién aprueba el presupuesto de tu pueblo? ¿Quién dicta un bando? ¿Quién debe recoger la basura? En este tema vas a poner a cada uno en su sitio."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: tres decisiones en un día",
+   "puntos": [
+    {
+     "t": "La ordenanza",
+     "d": "La aprueba el Pleno"
+    },
+    {
+     "t": "El bando",
+     "d": "Lo dicta el alcalde"
+    },
+    {
+     "t": "La sustitución",
+     "d": "Un teniente de alcalde, por orden de nombramiento"
+    }
+   ],
+   "voz": [
+    "Hoy pasan tres cosas en el ayuntamiento. Cada una le toca a alguien distinto.",
+    "La ordenanza la aprueba el Pleno.",
+    "El bando lo dicta el alcalde.",
+    "Y al alcalde enfermo lo sustituye un teniente de alcalde, según el orden de nombramiento."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Hoy se aprueba una ordenanza, se dicta un bando por las fiestas y el alcalde está enfermo.",
+   "citas": [
+    [
+     "LBRL",
+     "21",
+     "Dictar bandos."
+    ],
+    [
+     "LBRL",
+     "23",
+     "Los Tenientes de Alcalde sustituyen, por el orden de su nombramiento y en los casos de vacante, ausencia o enfermedad, al Alcalde"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Qué órganos hay",
+   "puntos": [
+    {
+     "t": "Alcalde, tenientes de alcalde y Pleno",
+     "d": "En todos",
+     "a": "art. 20"
+    },
+    {
+     "t": "Junta de Gobierno Local",
+     "d": "Más de 5.000 habitantes",
+     "a": "art. 20"
+    },
+    {
+     "t": "Comisiones de estudio",
+     "d": "Más de 5.000 habitantes",
+     "a": "art. 20"
+    },
+    {
+     "t": "Comisión Especial de Cuentas",
+     "d": "En todos",
+     "a": "art. 20"
+    }
+   ],
+   "voz": [
+    "No todos los ayuntamientos tienen los mismos órganos. Depende del tamaño.",
+    "Alcalde, tenientes de alcalde y Pleno existen en todos.",
+    "La Junta de Gobierno Local, en los de más de cinco mil habitantes. En los demás, si se decide.",
+    "Las comisiones que estudian los asuntos del Pleno, también a partir de cinco mil.",
+    "Y la Comisión Especial de Cuentas existe en todos."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "20",
+     "El Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos."
+    ],
+    [
+     "LBRL",
+     "20",
+     "La Comisión Especial de Cuentas existe en todos los municipios"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "El alcalde gestiona, el Pleno decide lo importante",
+   "puntos": [
+    {
+     "t": "Alcalde",
+     "l": [
+      "Dirige y representa",
+      "Convoca y preside las sesiones",
+      "Dicta bandos",
+      "Gestión del día a día"
+     ]
+    },
+    {
+     "t": "Pleno",
+     "l": [
+      "Controla al gobierno local",
+      "Aprueba ordenanzas y el reglamento orgánico",
+      "Aprueba el presupuesto",
+      "Aprueba la plantilla y la relación de puestos"
+     ]
+    }
+   ],
+   "voz": [
+    "Aquí se pierden muchos puntos. Piensa en qué tipo de decisión es.",
+    "El alcalde dirige, representa y resuelve el día a día.",
+    "El Pleno lo forman todos los concejales. Controla al gobierno, y aprueba las ordenanzas y el presupuesto."
+   ],
+   "ojo": "La Junta de Gobierno la forman el alcalde y concejales que él elige: como máximo, un tercio del total.",
+   "citas": [
+    [
+     "LBRL",
+     "22",
+     "El control y la fiscalización de los órganos de gobierno"
+    ],
+    [
+     "LBRL",
+     "23",
+     "un número de Concejales no superior al tercio del número legal de los mismos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los servicios mínimos",
+   "puntos": [
+    {
+     "t": "Todos",
+     "d": "Alumbrado, cementerio, basura, limpieza, agua, alcantarillado, accesos y pavimentación",
+     "a": "Básicos"
+    },
+    {
+     "t": "Más de 5.000",
+     "d": "Parque, biblioteca y tratamiento de residuos",
+     "a": "Se suman"
+    },
+    {
+     "t": "Más de 20.000",
+     "d": "Protección civil, atención social inmediata, incendios e instalaciones deportivas",
+     "a": "Se suman"
+    },
+    {
+     "t": "Más de 50.000",
+     "d": "Transporte urbano y medio ambiente urbano",
+     "a": "Se suman"
+    }
+   ],
+   "voz": [
+    "Cuantos más habitantes, más servicios obligatorios. Se van sumando.",
+    "Todos: alumbrado, cementerio, basura, limpieza, agua, alcantarillado, accesos y pavimentación.",
+    "Más de cinco mil: parque, biblioteca y tratamiento de residuos.",
+    "Más de veinte mil: protección civil, bomberos, atención social inmediata y deporte.",
+    "Más de cincuenta mil: transporte urbano y medio ambiente urbano."
+   ],
+   "ojo": "Recoger la basura es de todos los municipios. Tratarla, de los de más de 5.000 habitantes.",
+   "citas": [
+    [
+     "LBRL",
+     "26",
+     "En los Municipios con población superior a 5.000 habitantes, además: parque público, biblioteca pública y tratamiento de residuos"
+    ],
+    [
+     "LBRL",
+     "26",
+     "además: transporte colectivo urbano de viajeros y medio ambiente urbano"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La provincia ayuda y la ley valenciana completa",
+   "puntos": [
+    {
+     "t": "La Diputación",
+     "d": "Asiste a los municipios, sobre todo a los pequeños"
+    },
+    {
+     "t": "La ley valenciana",
+     "d": "Reglamento orgánico obligatorio con más de 20.000 habitantes"
+    },
+    {
+     "t": "La dispensa",
+     "d": "Se pide al Consell si un servicio es imposible o muy difícil"
+    }
+   ],
+   "voz": [
+    "¿Y si un pueblo pequeño no puede con todo? Hay dos apoyos.",
+    "La Diputación asiste a los municipios, sobre todo a los pequeños.",
+    "La ley valenciana completa la organización. Por ejemplo, obliga a tener reglamento orgánico a los ayuntamientos de más de veinte mil habitantes.",
+    "Y si un servicio mínimo es imposible, el municipio puede pedir una dispensa al Consell."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "36",
+     "La asistencia y cooperación jurídica, económica y técnica a los Municipios"
+    ],
+    [
+     "LRLCV",
+     "28",
+     "Este reglamento será obligatorio, en todo caso, para los ayuntamientos de más de 20.000 habitantes."
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LBRL20-a431",
+    "q-LBRL22-c828",
+    "q-LBRL26-5fb5"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "El alcalde gestiona",
+     "d": "Dirige, representa, dicta bandos"
+    },
+    {
+     "t": "El Pleno decide y controla",
+     "d": "Ordenanzas y presupuesto"
+    },
+    {
+     "t": "El tamaño importa",
+     "d": "5.000, 20.000 y 50.000 habitantes"
+    }
+   ],
+   "voz": [
+    "Tres frases para recordar.",
+    "El alcalde gestiona.",
+    "El Pleno decide lo importante y controla.",
+    "Y los servicios crecen con el tamaño: cinco mil, veinte mil y cincuenta mil. Ahora, practica."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "tema": "ue",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La Unión Europea",
+   "sub": "Siete instituciones, cinco actos jurídicos y una forma de decidir",
+   "voz": [
+    "Hola. La Unión Europea parece un laberinto de siglas. Con dos preguntas se ordena todo: quién representa a quién, y qué fuerza tiene cada norma."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: los nombres que se parecen",
+   "puntos": [
+    {
+     "t": "Consejo Europeo",
+     "d": "Jefes de Estado o de Gobierno. Marca el rumbo"
+    },
+    {
+     "t": "Consejo de la UE",
+     "d": "Ministros. Aprueba leyes con el Parlamento"
+    },
+    {
+     "t": "Consejo de Europa",
+     "d": "No es de la UE. Es otra organización, con sede en Estrasburgo"
+    }
+   ],
+   "voz": [
+    "Lena confunde tres nombres casi iguales. Es la trampa más famosa del tema.",
+    "Consejo Europeo: los jefes de Estado o de Gobierno. Marca el rumbo político.",
+    "Consejo de la Unión Europea, o simplemente Consejo: los ministros. Aprueba las leyes con el Parlamento.",
+    "Consejo de Europa: no pertenece a la Unión. Es otra organización, dedicada a los derechos humanos."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Lena confunde el Consejo Europeo, el Consejo de la Unión Europea y el Consejo de Europa. No es la única."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "¿A quién representa cada una?",
+   "puntos": [
+    {
+     "t": "Parlamento Europeo",
+     "d": "A la ciudadanía, que lo vota cada 5 años"
+    },
+    {
+     "t": "Consejo Europeo",
+     "d": "A los Estados, al máximo nivel"
+    },
+    {
+     "t": "Consejo",
+     "d": "A los gobiernos, por medio de sus ministros"
+    },
+    {
+     "t": "Comisión",
+     "d": "El interés general de la Unión. Propone las leyes"
+    }
+   ],
+   "voz": [
+    "Las cuatro instituciones políticas se entienden si preguntas a quién representan.",
+    "El Parlamento representa a la ciudadanía, que lo elige cada cinco años.",
+    "El Consejo Europeo reúne a los líderes de los Estados.",
+    "El Consejo representa a los gobiernos, con sus ministros.",
+    "Y la Comisión defiende el interés general. Es quien propone las leyes y vigila que se cumplan."
+   ],
+   "ojo": "El Consejo Europeo da impulso y orientación política. No aprueba leyes."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las otras tres instituciones",
+   "puntos": [
+    {
+     "t": "Tribunal de Justicia",
+     "d": "Interpreta el Derecho de la Unión. Lo forman el Tribunal de Justicia y el Tribunal General"
+    },
+    {
+     "t": "Banco Central Europeo",
+     "d": "Dirige la política monetaria del euro"
+    },
+    {
+     "t": "Tribunal de Cuentas",
+     "d": "Controla las cuentas de la Unión"
+    }
+   ],
+   "voz": [
+    "El Tratado de la Unión enumera siete instituciones. Faltan tres.",
+    "El Tribunal de Justicia, que garantiza que el Derecho se interprete igual en toda la Unión.",
+    "El Banco Central Europeo, que dirige la política monetaria del euro.",
+    "Y el Tribunal de Cuentas, que revisa cómo se gasta el dinero."
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cinco actos, distinta fuerza",
+   "puntos": [
+    {
+     "t": "Reglamento",
+     "d": "Obligatorio entero y directamente aplicable",
+     "a": "Como una ley común"
+    },
+    {
+     "t": "Directiva",
+     "d": "Obliga al resultado; cada Estado elige la forma",
+     "a": "Hay que transponerla"
+    },
+    {
+     "t": "Decisión",
+     "d": "Obliga a sus destinatarios",
+     "a": "A quien va dirigida"
+    },
+    {
+     "t": "Recomendación",
+     "d": "Sugiere una conducta",
+     "a": "No vincula"
+    },
+    {
+     "t": "Dictamen",
+     "d": "Expresa una opinión",
+     "a": "No vincula"
+    }
+   ],
+   "voz": [
+    "Las normas de la Unión tienen distinta fuerza. Están en el artículo doscientos ochenta y ocho del Tratado de Funcionamiento.",
+    "El reglamento obliga entero y se aplica directamente en todos los países.",
+    "La directiva fija un resultado. Cada Estado decide cómo llegar, con una norma propia.",
+    "La decisión obliga a quien va dirigida.",
+    "La recomendación no obliga.",
+    "Y el dictamen, tampoco."
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo se aprueba una ley europea",
+   "puntos": [
+    {
+     "t": "Propone",
+     "d": "La Comisión"
+    },
+    {
+     "t": "Debate",
+     "d": "El Parlamento fija su posición"
+    },
+    {
+     "t": "Acuerda",
+     "d": "El Consejo la aprueba o la cambia"
+    },
+    {
+     "t": "Se adopta",
+     "d": "Solo si los dos están de acuerdo"
+    }
+   ],
+   "voz": [
+    "Así se aprueba una norma en el procedimiento legislativo ordinario.",
+    "La Comisión propone.",
+    "El Parlamento fija su posición.",
+    "El Consejo la aprueba o propone cambios.",
+    "Y la norma sale adelante solo si los dos están de acuerdo. Una propone y dos deciden."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2023-0-018",
+    "age-2024-0-014",
+    "age-2026-0-016"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Quién",
+     "d": "7 instituciones: pregunta a quién representan"
+    },
+    {
+     "t": "Qué norma",
+     "d": "Reglamento directo, directiva a transponer"
+    },
+    {
+     "t": "Cómo",
+     "d": "La Comisión propone; Parlamento y Consejo deciden"
+    }
+   ],
+   "voz": [
+    "Tres ideas para Lena.",
+    "Hay siete instituciones. Pregunta siempre a quién representan.",
+    "El reglamento se aplica directamente. La directiva necesita una norma de cada Estado.",
+    "Y la Comisión propone, pero deciden el Parlamento y el Consejo. Ahora, practica."
+   ]
+  }
+ ]
+}

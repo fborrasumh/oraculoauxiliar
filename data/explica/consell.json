@@ -1,0 +1,249 @@
+{
+ "tema": "consell",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El Consell y el President",
+   "sub": "Quién dirige, quién decide y qué forma tiene cada decisión",
+   "voz": [
+    "Hola. La Ley cinco de mil novecientos ochenta y tres organiza el gobierno valenciano. Es una ley antigua, pero la idea es sencilla: el President dirige, el Consell decide en conjunto, y cada conseller lleva su área."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: una conselleria nueva",
+   "puntos": [
+    {
+     "t": "¿Quién la crea?",
+     "d": "El President"
+    },
+    {
+     "t": "¿Quién nombra a su titular?",
+     "d": "También el President"
+    },
+    {
+     "t": "¿Cómo se publica?",
+     "d": "Por decreto, en el Diari Oficial"
+    }
+   ],
+   "voz": [
+    "Se anuncia una conselleria nueva. Jordi se hace tres preguntas.",
+    "¿Quién la crea? El President, no el Consell.",
+    "¿Quién nombra al conseller? También el President.",
+    "¿Y cómo? Por decreto, publicado en el diario oficial de la Generalitat."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Se anuncia una nueva conselleria. Jordi se pregunta quién puede crearla, quién nombra a su titular y dónde se publica.",
+   "citas": [
+    [
+     "LCONSELL",
+     "12",
+     "Crear, modificar y suprimir las Consellerías"
+    ],
+    [
+     "LCONSELL",
+     "29",
+     "Los Consellers son nombrados y separados por el President de la Generalitat."
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "President y Consell no son lo mismo",
+   "puntos": [
+    {
+     "t": "El President",
+     "l": [
+      "Dirige y coordina la acción del Consell",
+      "Nombra y separa a los consellers",
+      "Crea y suprime consellerias",
+      "Convoca y preside el Consell"
+     ]
+    },
+    {
+     "t": "El Consell",
+     "l": [
+      "Decide como órgano colegiado",
+      "Aprueba los proyectos de ley",
+      "Dicta decretos",
+      "Nombra altos cargos, a propuesta del conseller"
+     ]
+    }
+   ],
+   "voz": [
+    "Esta es la distinción clave: una persona y un equipo.",
+    "El President dirige. Nombra a los consellers, organiza las consellerias, y convoca y preside las reuniones.",
+    "El Consell decide en equipo. Aprueba los proyectos de ley, dicta decretos y nombra a los altos cargos."
+   ],
+   "citas": [
+    [
+     "EACV",
+     "29",
+     "El Consell es el órgano colegiado de gobierno de la Generalitat, que ostenta la potestad ejecutiva y reglamentaria"
+    ],
+    [
+     "LCONSELL",
+     "17",
+     "Nombrar y separar a los altos cargos de la Administración de la Generalitat, a propuesta del Conseller correspondiente."
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Quién forma el Consell",
+   "puntos": [
+    {
+     "t": "President",
+     "d": "Tratamiento de muy honorable"
+    },
+    {
+     "t": "Vicepresidentes",
+     "d": "Si los hay. El President los nombra"
+    },
+    {
+     "t": "Consellers",
+     "d": "Uno por conselleria. Tratamiento de honorable"
+    }
+   ],
+   "voz": [
+    "El Consell tiene tres tipos de miembros.",
+    "El President, con tratamiento de muy honorable.",
+    "Los vicepresidentes, si los hay.",
+    "Y los consellers, con tratamiento de honorable. Los secretarios autonómicos pueden asistir si se les convoca, pero no son miembros."
+   ],
+   "citas": [
+    [
+     "LCONSELL",
+     "14",
+     "se compone del President de la Generalitat, del Vicepresidente o Vicepresidentes, en su caso, y de los Consellers"
+    ],
+    [
+     "LCONSELL",
+     "14",
+     "A las reuniones del Consell podrán asistir los Secretarios Autonómicos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "De más a menos rango",
+   "puntos": [
+    {
+     "t": "1.º",
+     "d": "Decretos del Consell",
+     "a": "art. 32"
+    },
+    {
+     "t": "2.º",
+     "d": "Decretos del President",
+     "a": "art. 32"
+    },
+    {
+     "t": "3.º",
+     "d": "Órdenes de las Comisiones Delegadas",
+     "a": "art. 32"
+    },
+    {
+     "t": "4.º",
+     "d": "Órdenes de las consellerias",
+     "a": "art. 32"
+    },
+    {
+     "t": "5.º",
+     "d": "Disposiciones de órganos inferiores",
+     "a": "art. 32"
+    }
+   ],
+   "voz": [
+    "Las normas del gobierno valenciano tienen un orden. Una inferior no puede contradecir a una superior.",
+    "Primero, los decretos del Consell.",
+    "Segundo, los decretos del President.",
+    "Tercero, las órdenes de las comisiones delegadas.",
+    "Cuarto, las órdenes de las consellerias.",
+    "Y por último, las de órganos inferiores. El equipo está por encima de la persona que lo dirige."
+   ],
+   "citas": [
+    [
+     "LCONSELL",
+     "32",
+     "Decretos del Consell."
+    ],
+    [
+     "LCONSELL",
+     "32",
+     "Órdenes de las Comisiones Delegadas del Consell."
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cómo termina el mandato del President",
+   "puntos": [
+    {
+     "t": "Elecciones",
+     "d": "Renovación de Les Corts"
+    },
+    {
+     "t": "Pérdida de apoyo",
+     "d": "Moción de censura o confianza denegada"
+    },
+    {
+     "t": "Decisión propia",
+     "d": "Dimisión o renuncia"
+    }
+   ],
+   "voz": [
+    "El President es responsable ante Les Corts. Deja el cargo, sobre todo, por estas causas.",
+    "Por unas elecciones que renuevan Les Corts.",
+    "Porque pierde el apoyo: censura o cuestión de confianza.",
+    "O porque dimite. Si cesa el President, cesan también los consellers, pero siguen en funciones hasta el nuevo Consell."
+   ],
+   "citas": [
+    [
+     "LCONSELL",
+     "7",
+     "El President de la Generalitat es responsable políticamente ante Les Corts."
+    ],
+    [
+     "LCONSELL",
+     "8",
+     "En los casos de aprobación de una moción de censura."
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LCONSELL12-12860",
+    "q-LCONSELL9-10743",
+    "q-EACV29-2c62"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "El President dirige",
+     "d": "Nombra y organiza"
+    },
+    {
+     "t": "El Consell decide",
+     "d": "Proyectos de ley y decretos"
+    },
+    {
+     "t": "Les Corts controlan",
+     "d": "Pueden retirar la confianza"
+    }
+   ],
+   "voz": [
+    "Jordi ya tiene sus respuestas.",
+    "El President dirige, nombra y organiza.",
+    "El Consell decide en equipo.",
+    "Y Les Corts controlan a los dos. Ahora te toca practicar."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "tema": "gobierno-abierto",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Gobierno abierto y Agenda 2030",
+   "sub": "Una forma de gobernar y diecisiete objetivos para el planeta",
+   "voz": [
+    "Hola. Aquí hay dos ideas distintas. El gobierno abierto trata de cómo se gobierna: de cara a la gente. La Agenda dos mil treinta trata de para qué: un mundo mejor para todos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el parque del barrio",
+   "puntos": [
+    {
+     "t": "Publica los planos",
+     "d": "Transparencia"
+    },
+    {
+     "t": "Pregunta al barrio",
+     "d": "Participación"
+    },
+    {
+     "t": "Explica el resultado",
+     "d": "Rendición de cuentas"
+    }
+   ],
+   "voz": [
+    "Un ayuntamiento reforma un parque de una forma diferente.",
+    "Publica los planos y el coste. Eso es transparencia.",
+    "Pregunta al barrio antes de decidir. Eso es participación.",
+    "Y al terminar, explica qué hizo y cuánto costó. Eso es rendir cuentas."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Un ayuntamiento quiere reformar un parque. Publica los planos, pregunta al vecindario y después explica en qué gastó el dinero."
+  },
+  {
+   "tipo": "fases",
+   "titulo": "Los pilares del gobierno abierto",
+   "puntos": [
+    {
+     "t": "Transparencia",
+     "d": "Que se pueda ver"
+    },
+    {
+     "t": "Participación",
+     "d": "Que se pueda opinar"
+    },
+    {
+     "t": "Rendición de cuentas",
+     "d": "Que se explique lo hecho"
+    },
+    {
+     "t": "Y la colaboración",
+     "d": "Administración, ciudadanía y empresas trabajan juntas",
+     "ancho": true
+    }
+   ],
+   "voz": [
+    "El gobierno abierto se apoya en estos pilares.",
+    "Transparencia: que se pueda ver lo que se hace.",
+    "Participación: que se pueda opinar antes de decidir.",
+    "Rendición de cuentas: que se explique y se responda de lo hecho.",
+    "Y la colaboración: Administración, ciudadanía y empresas trabajan juntas."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Ver no es lo mismo que participar",
+   "puntos": [
+    {
+     "t": "Transparencia",
+     "l": [
+      "La información va hacia la gente",
+      "Portal de transparencia, datos abiertos"
+     ]
+    },
+    {
+     "t": "Participación",
+     "l": [
+      "Las ideas van hacia la Administración",
+      "Consultas, presupuestos participativos"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos palabras que se confunden mucho.",
+    "En la transparencia, la información sale de la Administración hacia la gente.",
+    "En la participación, las ideas van de la gente hacia la Administración."
+   ],
+   "ojo": "Datos abiertos: información pública en un formato que cualquiera puede reutilizar, también un programa informático."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Agenda 2030",
+   "puntos": [
+    {
+     "t": "Quién",
+     "d": "Naciones Unidas, en 2015"
+    },
+    {
+     "t": "Cuánto",
+     "d": "17 Objetivos de Desarrollo Sostenible y 169 metas"
+    },
+    {
+     "t": "Cuándo",
+     "d": "Con el horizonte de 2030"
+    },
+    {
+     "t": "Para quién",
+     "d": "Para todos los países, no solo los más pobres"
+    }
+   ],
+   "voz": [
+    "Ahora, el otro bloque del tema.",
+    "La aprobó Naciones Unidas en dos mil quince.",
+    "Tiene diecisiete objetivos y ciento sesenta y nueve metas.",
+    "Su horizonte es el año dos mil treinta.",
+    "Y compromete a todos los países, no solo a los más pobres."
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Objetivos que conviene reconocer",
+   "puntos": [
+    {
+     "t": "ODS 1",
+     "d": "Fin de la pobreza",
+     "a": "El primero"
+    },
+    {
+     "t": "ODS 4",
+     "d": "Educación de calidad",
+     "a": "Personas"
+    },
+    {
+     "t": "ODS 5",
+     "d": "Igualdad de género",
+     "a": "Personas"
+    },
+    {
+     "t": "ODS 8",
+     "d": "Trabajo decente y crecimiento económico",
+     "a": "Prosperidad"
+    },
+    {
+     "t": "ODS 16",
+     "d": "Paz, justicia e instituciones sólidas",
+     "a": "El de la Administración"
+    },
+    {
+     "t": "ODS 17",
+     "d": "Alianzas para lograr los objetivos",
+     "a": "El último"
+    }
+   ],
+   "voz": [
+    "No hace falta recitar los diecisiete. Pero sí reconocer algunos, sobre todo el primero y el último.",
+    "El uno, el primero: fin de la pobreza.",
+    "El cuatro: educación de calidad.",
+    "El cinco: igualdad de género.",
+    "El ocho: trabajo decente y crecimiento económico.",
+    "El dieciséis: paz, justicia e instituciones sólidas. Es el que más toca a la Administración.",
+    "Y el diecisiete, el último: alianzas para lograr los objetivos."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2025-0-014",
+    "age-2022-0-011",
+    "age-2026-0-010"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Cómo gobernar",
+     "d": "Transparencia, participación, rendición de cuentas y colaboración"
+    },
+    {
+     "t": "Para qué",
+     "d": "17 objetivos para 2030"
+    },
+    {
+     "t": "Tu papel",
+     "d": "Informar claro y dejar rastro de lo que haces"
+    }
+   ],
+   "voz": [
+    "Dos ideas, dos preguntas.",
+    "¿Cómo se gobierna? De forma abierta.",
+    "¿Para qué? Para cumplir diecisiete objetivos.",
+    "Y tú participas cada vez que informas con claridad. Ahora, practica."
+   ]
+  }
+ ]
+}

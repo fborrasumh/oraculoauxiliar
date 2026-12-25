@@ -1,0 +1,254 @@
+{
+ "tema": "ce-derechos",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La Constitución: principios y derechos",
+   "sub": "Qué te garantiza, y quién te defiende si alguien no lo respeta",
+   "voz": [
+    "Hola. La Constitución parece una lista larga de artículos. En realidad responde a dos preguntas: qué país queremos ser, y qué no te puede quitar nadie. Vamos a verlo."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la manifestación de Omar",
+   "puntos": [
+    {
+     "t": "¿Qué derecho es?",
+     "d": "El de reunión, pacífica y sin armas"
+    },
+    {
+     "t": "¿Qué protección tiene?",
+     "d": "La más alta: es un derecho fundamental"
+    },
+    {
+     "t": "¿Necesita permiso?",
+     "d": "No. En lugares de tránsito público basta con avisar antes"
+    }
+   ],
+   "voz": [
+    "Omar quiere convocar una concentración en la plaza. Le dicen que necesita un permiso. ¿Es verdad? Para saberlo hay que hacerse tres preguntas.",
+    "¿De qué derecho hablamos? Del derecho de reunión.",
+    "¿Cuánta protección tiene? La máxima, porque es un derecho fundamental.",
+    "¿Necesita permiso? No. Si la reunión es en la calle, hay que comunicarla antes a la autoridad. Avisar no es pedir permiso."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Omar quiere convocar una concentración en la plaza de su pueblo. En el ayuntamiento le dicen que necesita permiso.",
+   "citas": [
+    [
+     "CE",
+     "21",
+     "El ejercicio de este derecho no necesitará autorización previa"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las ideas de partida",
+   "puntos": [
+    {
+     "t": "Estado social y democrático de Derecho",
+     "d": "Todos cumplen la ley, también quien gobierna"
+    },
+    {
+     "t": "Cuatro valores superiores",
+     "d": "Libertad, justicia, igualdad y pluralismo político"
+    },
+    {
+     "t": "Soberanía",
+     "d": "Reside en el pueblo español"
+    },
+    {
+     "t": "Monarquía parlamentaria",
+     "d": "Es la forma política del Estado"
+    }
+   ],
+   "voz": [
+    "El Título Preliminar contiene las ideas de partida. Quédate con cuatro.",
+    "España es un Estado social y democrático de Derecho. La ley obliga a todos, también a quien gobierna.",
+    "Sus valores superiores son cuatro: libertad, justicia, igualdad y pluralismo político.",
+    "La soberanía nacional reside en el pueblo español. No en el Rey ni en el Parlamento.",
+    "Y la forma política es la monarquía parlamentaria."
+   ],
+   "citas": [
+    [
+     "CE",
+     "1",
+     "la libertad, la justicia, la igualdad y el pluralismo político"
+    ],
+    [
+     "CE",
+     "1",
+     "La soberanía nacional reside en el pueblo español"
+    ],
+    [
+     "CE",
+     "1",
+     "La forma política del Estado español es la Monarquía parlamentaria"
+    ]
+   ],
+   "ojo": "La dignidad de la persona no es uno de los cuatro valores superiores. Aparece en el artículo 10, como fundamento del orden político."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "No todos los derechos se protegen igual",
+   "puntos": [
+    {
+     "t": "Derechos fundamentales (arts. 15 a 29)",
+     "l": [
+      "Vida, libertad, intimidad, reunión, educación, huelga",
+      "Se regulan por ley orgánica",
+      "Se pueden defender con el recurso de amparo"
+     ]
+    },
+    {
+     "t": "Principios rectores (arts. 39 a 52)",
+     "l": [
+      "Vivienda, medio ambiente, salud, cultura",
+      "Orientan a los poderes públicos",
+      "Se alegan ante los jueces según las leyes que los desarrollen"
+     ]
+    }
+   ],
+   "voz": [
+    "Aquí está la clave del tema. Los derechos están ordenados por su nivel de protección. Compara estos dos grupos.",
+    "Los fundamentales, como la vida, la intimidad o la huelga, tienen la protección más fuerte. Se desarrollan por ley orgánica, y permiten llegar al Tribunal Constitucional con el recurso de amparo.",
+    "Los principios rectores, como la vivienda o el medio ambiente, orientan a los poderes públicos. Solo puedes exigirlos ante un juez según lo que digan las leyes que los desarrollan."
+   ],
+   "ojo": "La vivienda es un principio rector, no un derecho fundamental. Es una pregunta clásica.",
+   "citas": [
+    [
+     "CE",
+     "53",
+     "Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen"
+    ],
+    [
+     "CE",
+     "81",
+     "Son leyes orgánicas las relativas al desarrollo de los derechos fundamentales"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La escalera de defensa",
+   "puntos": [
+    {
+     "t": "Jueces ordinarios",
+     "d": "Un procedimiento preferente y sumario, es decir, rápido"
+    },
+    {
+     "t": "Tribunal Constitucional",
+     "d": "El recurso de amparo, después de los jueces"
+    },
+    {
+     "t": "Defensor del Pueblo",
+     "d": "Supervisa a la Administración y da cuenta a las Cortes"
+    }
+   ],
+   "voz": [
+    "Si alguien vulnera un derecho fundamental, hay una escalera de defensa.",
+    "Primer escalón: los tribunales ordinarios, con un procedimiento preferente y sumario. Es decir, rápido.",
+    "Segundo escalón: el recurso de amparo ante el Tribunal Constitucional.",
+    "Y además está el Defensor del Pueblo, que supervisa a la Administración."
+   ],
+   "ojo": "El amparo cubre el artículo 14 (igualdad), los artículos 15 a 29 y la objeción de conciencia.",
+   "citas": [
+    [
+     "CE",
+     "53",
+     "por un procedimiento basado en los principios de preferencia y sumariedad"
+    ],
+    [
+     "CE",
+     "53",
+     "Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Datos que se preguntan",
+   "puntos": [
+    {
+     "t": "18 años",
+     "d": "Mayoría de edad",
+     "a": "art. 12"
+    },
+    {
+     "t": "72 horas",
+     "d": "Máximo de la detención preventiva",
+     "a": "art. 17"
+    },
+    {
+     "t": "Resolución judicial",
+     "d": "Necesaria para disolver una asociación",
+     "a": "art. 22"
+    },
+    {
+     "t": "Irretroactividad",
+     "d": "De las sanciones no favorables",
+     "a": "art. 9"
+    }
+   ],
+   "voz": [
+    "Unos datos concretos que aparecen en los exámenes.",
+    "La mayoría de edad, a los dieciocho años.",
+    "La detención preventiva dura, como máximo, setenta y dos horas.",
+    "Una asociación solo se disuelve o se suspende con una resolución judicial motivada.",
+    "Y una sanción más dura no se aplica a hechos anteriores."
+   ],
+   "citas": [
+    [
+     "CE",
+     "17",
+     "en el plazo máximo de setenta y dos horas"
+    ],
+    [
+     "CE",
+     "22",
+     "en virtud de resolución judicial motivada"
+    ],
+    [
+     "CE",
+     "12",
+     "Los españoles son mayores de edad a los dieciocho años"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CE21-12310",
+    "q-CE1-8637",
+    "q-CE53-14604"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Qué país",
+     "d": "Estado social y democrático de Derecho, con cuatro valores"
+    },
+    {
+     "t": "Qué derechos",
+     "d": "Fundamentales arriba, principios rectores como guía"
+    },
+    {
+     "t": "Quién te defiende",
+     "d": "Jueces, Tribunal Constitucional y Defensor del Pueblo"
+    }
+   ],
+   "voz": [
+    "Volvamos a Omar. Ya sabes responderle.",
+    "La Constitución fija qué país somos y con qué valores.",
+    "Ordena los derechos por su nivel de protección.",
+    "Y dice quién te defiende. Omar solo tiene que comunicar su concentración. Ahora, practica las preguntas del tema."
+   ]
+  }
+ ]
+}

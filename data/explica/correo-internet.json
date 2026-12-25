@@ -1,0 +1,212 @@
+{
+ "tema": "correo-internet",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Correo, internet y trabajo en equipo",
+   "sub": "Escribir a quien toca y navegar con cabeza",
+   "voz": [
+    "Hola. Enviar un correo es fácil. Enviarlo bien, no tanto. Un campo mal elegido puede enseñar los datos de cien personas."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: cien direcciones a la vista",
+   "puntos": [
+    {
+     "t": "¿Qué ha pasado?",
+     "d": "Cada persona ve las otras 99 direcciones"
+    },
+    {
+     "t": "¿Por qué importa?",
+     "d": "Son datos personales"
+    },
+    {
+     "t": "¿Qué debía usar?",
+     "d": "CCO: copia oculta"
+    }
+   ],
+   "voz": [
+    "Sonia avisa a cien personas, y pone todas las direcciones en el campo Para.",
+    "¿Qué ha pasado? Todos ven las direcciones de los demás.",
+    "¿Por qué importa? Porque son datos personales.",
+    "¿Qué debía usar? El campo de copia oculta."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Sonia avisa de un curso a cien personas. Pone todas las direcciones en «Para». Todos ven el correo de todos."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Para, CC y CCO",
+   "puntos": [
+    {
+     "t": "Para",
+     "d": "A quien tiene que actuar",
+     "a": "Lo ven todos"
+    },
+    {
+     "t": "CC",
+     "d": "A quien conviene que lo sepa",
+     "a": "Lo ven todos"
+    },
+    {
+     "t": "CCO",
+     "d": "A quien no debe aparecer ante los demás",
+     "a": "Nadie más lo ve"
+    }
+   ],
+   "voz": [
+    "Tres campos, tres intenciones.",
+    "Para: la persona que tiene que hacer algo.",
+    "CC: copia. Para quien debe saberlo. Lo ven todos.",
+    "CCO: copia oculta. Los demás no ven esa dirección."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Responder y reenviar",
+   "puntos": [
+    {
+     "t": "Responder",
+     "l": [
+      "Solo al remitente",
+      "Responder a todos: también al resto de destinatarios visibles"
+     ]
+    },
+    {
+     "t": "Reenviar",
+     "l": [
+      "A una persona nueva",
+      "Incluye los archivos adjuntos"
+     ]
+    }
+   ],
+   "voz": [
+    "Antes de pulsar, piensa quién lo va a leer.",
+    "Responder va al remitente. Responder a todos va también a los demás destinatarios visibles.",
+    "Reenviar lo manda a alguien nuevo, con los adjuntos incluidos."
+   ],
+   "ojo": "Al responder no se reenvían los adjuntos. Al reenviar, sí."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las piezas de internet",
+   "puntos": [
+    {
+     "t": "Dirección IP",
+     "d": "El número que identifica a un equipo en la red"
+    },
+    {
+     "t": "DNS",
+     "d": "Traduce el nombre de una web a su IP"
+    },
+    {
+     "t": "HTTPS",
+     "d": "Cifra la comunicación con la web"
+    },
+    {
+     "t": "Cookies",
+     "d": "Ficheros que guarda la web en tu equipo"
+    }
+   ],
+   "voz": [
+    "Unas siglas que conviene conocer.",
+    "La dirección IP: el número de cada equipo en la red.",
+    "El DNS traduce el nombre de una web a su número.",
+    "HTTPS cifra lo que envías a una web.",
+    "Y las cookies son ficheros que la web guarda en tu equipo."
+   ],
+   "ojo": "HTTPS cifra la comunicación, pero no garantiza que la web sea honrada. Una web falsa también puede usarlo."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Protocolos del correo",
+   "puntos": [
+    {
+     "t": "SMTP",
+     "d": "Envía el correo",
+     "a": "Salida"
+    },
+    {
+     "t": "IMAP",
+     "d": "Lee el correo y lo mantiene en el servidor",
+     "a": "Sincroniza tus equipos"
+    },
+    {
+     "t": "POP3",
+     "d": "Descarga el correo a un equipo",
+     "a": "Copia local"
+    }
+   ],
+   "voz": [
+    "Tres siglas del correo que se confunden.",
+    "SMTP envía.",
+    "IMAP lee, y mantiene el correo en el servidor. Lo ves igual en todos tus equipos.",
+    "POP tres lo descarga a un equipo."
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Trabajar en equipo",
+   "puntos": [
+    {
+     "t": "Chat",
+     "d": "Mensajes rápidos"
+    },
+    {
+     "t": "Canales",
+     "d": "Un espacio para cada tema del equipo"
+    },
+    {
+     "t": "@Mención",
+     "d": "Avisa a una persona o a un canal"
+    },
+    {
+     "t": "Archivos compartidos",
+     "d": "Una sola versión, entre todos"
+    }
+   ],
+   "voz": [
+    "Herramientas como Teams reúnen a un equipo en un mismo lugar.",
+    "El chat, para mensajes rápidos.",
+    "Los canales, para separar temas.",
+    "La arroba avisa a una persona concreta.",
+    "Y los archivos compartidos evitan tener diez versiones distintas."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2022-2-049",
+    "age-2025-2-044",
+    "age-2025-2-033"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Muchos destinatarios",
+     "d": "CCO"
+    },
+    {
+     "t": "Antes de enviar",
+     "d": "¿Quién lo va a ver?"
+    },
+    {
+     "t": "En la web",
+     "d": "HTTPS y sentido común"
+    }
+   ],
+   "voz": [
+    "Sonia no volverá a tropezar.",
+    "Si escribes a muchas personas, usa la copia oculta.",
+    "Antes de enviar, piensa quién lo verá.",
+    "Y al navegar, busca HTTPS, y usa el sentido común. Ahora, practica."
+   ]
+  }
+ ]
+}

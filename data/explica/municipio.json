@@ -1,0 +1,230 @@
+{
+ "tema": "municipio",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El municipio",
+   "sub": "Territorio, población y organización",
+   "voz": [
+    "Hola. El municipio es la Administración que tienes más cerca. Para entenderlo basta con tres piezas: un territorio, unas personas y una organización."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: Fatou se muda",
+   "puntos": [
+    {
+     "t": "¿Debe empadronarse?",
+     "d": "Sí. Es obligatorio para quien vive en España"
+    },
+    {
+     "t": "¿En cuál de los dos sitios?",
+     "d": "Solo en uno: donde viva más tiempo al año"
+    },
+    {
+     "t": "¿Desde cuándo es vecina?",
+     "d": "Desde que se inscribe en el padrón"
+    }
+   ],
+   "voz": [
+    "Fatou se acaba de mudar al pueblo, y tiene tres dudas.",
+    "¿Debe empadronarse? Sí. Toda persona que viva en España está obligada.",
+    "¿Dónde? Solo en un municipio: donde viva más tiempo al año.",
+    "¿Desde cuándo es vecina? Desde el mismo momento en que se inscribe."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Fatou acaba de llegar al pueblo. Alquila un piso, pero pasa los fines de semana en casa de su hermana, en otra ciudad.",
+   "citas": [
+    [
+     "LBRL",
+     "15",
+     "Toda persona que viva en España está obligada a inscribirse en el Padrón del municipio en el que resida habitualmente"
+    ],
+    [
+     "LBRL",
+     "15",
+     "La condición de vecino se adquiere en el mismo momento de su inscripción en el Padrón"
+    ]
+   ]
+  },
+  {
+   "tipo": "fases",
+   "titulo": "Los tres elementos",
+   "puntos": [
+    {
+     "t": "Territorio",
+     "d": "El término municipal"
+    },
+    {
+     "t": "Población",
+     "d": "Las personas del padrón"
+    },
+    {
+     "t": "Organización",
+     "d": "El ayuntamiento"
+    },
+    {
+     "t": "Y una sola provincia",
+     "d": "Un municipio no puede pertenecer a dos",
+     "ancho": true
+    }
+   ],
+   "voz": [
+    "Un municipio tiene tres elementos. Si te falta uno en el examen, vuelve a esta frase: dónde, quiénes y cómo.",
+    "Dónde: el territorio, que se llama término municipal.",
+    "Quiénes: la población, las personas inscritas en el padrón.",
+    "Cómo: la organización, que es el ayuntamiento.",
+    "Y cada municipio pertenece a una sola provincia."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "11",
+     "Son elementos del Municipio el territorio, la población y la organización"
+    ],
+    [
+     "LBRL",
+     "12",
+     "Cada municipio pertenecerá a una sola provincia"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El padrón, tu herramienta diaria",
+   "puntos": [
+    {
+     "t": "Qué es",
+     "d": "Un registro administrativo"
+    },
+    {
+     "t": "Qué prueba",
+     "d": "La residencia y el domicilio habitual"
+    },
+    {
+     "t": "Quién lo lleva",
+     "d": "El ayuntamiento"
+    },
+    {
+     "t": "Cuándo se renueva",
+     "d": "Cada 2 años, para extranjeros no comunitarios sin residencia de larga duración"
+    }
+   ],
+   "voz": [
+    "En el mostrador, el padrón saldrá todos los días.",
+    "Es un registro administrativo.",
+    "Prueba dónde vive una persona.",
+    "Lo lleva el ayuntamiento.",
+    "Y algunas personas extranjeras deben renovar la inscripción cada dos años."
+   ],
+   "ojo": "El padrón prueba que alguien vive en un sitio. No da, por sí solo, derecho a residir legalmente en España.",
+   "citas": [
+    [
+     "LBRL",
+     "16",
+     "Sus datos constituyen prueba de la residencia en el municipio y del domicilio habitual en el mismo"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Entidades territoriales y las demás",
+   "puntos": [
+    {
+     "t": "Territoriales",
+     "l": [
+      "Municipio",
+      "Provincia",
+      "Isla"
+     ]
+    },
+    {
+     "t": "También son entidades locales",
+     "l": [
+      "Comarcas",
+      "Áreas metropolitanas",
+      "Mancomunidades de municipios"
+     ]
+    }
+   ],
+   "voz": [
+    "No todas las entidades locales son iguales.",
+    "Las territoriales son tres: el municipio, la provincia y la isla.",
+    "Pero también son entidades locales las comarcas, las áreas metropolitanas y las mancomunidades. Una mancomunidad es una unión de municipios para prestar servicios juntos."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "3",
+     "Las Mancomunidades de Municipios."
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Competencias propias y delegadas",
+   "puntos": [
+    {
+     "t": "Propias",
+     "l": [
+      "Se las da una ley",
+      "Las ejerce con autonomía y bajo su responsabilidad"
+     ]
+    },
+    {
+     "t": "Delegadas",
+     "l": [
+      "Se las encarga el Estado o la comunidad",
+      "Las ejerce como diga la delegación"
+     ]
+    }
+   ],
+   "voz": [
+    "Un ayuntamiento puede actuar por dos razones.",
+    "Porque la competencia es suya. Se la da una ley, y la ejerce con autonomía.",
+    "O porque otra Administración se la delega. Entonces la ejerce en los términos de esa delegación."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "7",
+     "Las competencias de las Entidades Locales son propias o atribuidas por delegación"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LBRL11-9a8a",
+    "q-LBRL15-eccf",
+    "q-LBRL16-dcd8"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Dónde",
+     "d": "Término municipal, en una sola provincia"
+    },
+    {
+     "t": "Quiénes",
+     "d": "Los vecinos, inscritos en el padrón"
+    },
+    {
+     "t": "Cómo",
+     "d": "El ayuntamiento, con competencias propias y delegadas"
+    }
+   ],
+   "voz": [
+    "Fatou ya puede empadronarse.",
+    "Dónde: el término municipal.",
+    "Quiénes: los vecinos inscritos.",
+    "Cómo: con un ayuntamiento que gobierna. Lo vemos en el tema siguiente. Ahora, practica."
+   ]
+  }
+ ]
+}

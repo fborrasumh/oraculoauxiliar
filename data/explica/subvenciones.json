@@ -1,0 +1,235 @@
+{
+ "tema": "subvenciones",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Las subvenciones públicas",
+   "sub": "Dinero a cambio de cumplir un objetivo, no de un servicio",
+   "voz": [
+    "Hola. Una subvención no es un regalo. Es dinero público con condiciones: se da para un fin, se justifica, y si no se cumple, se devuelve. Vamos a seguir una."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el festival de la asociación",
+   "puntos": [
+    {
+     "t": "No hay contraprestación",
+     "d": "El ayuntamiento no recibe nada directo a cambio"
+    },
+    {
+     "t": "Hay un objetivo",
+     "d": "El dinero es para el festival"
+    },
+    {
+     "t": "Es de interés general",
+     "d": "Fomenta una utilidad pública"
+    }
+   ],
+   "voz": [
+    "Una asociación recibe dinero para organizar un festival de lectura. ¿Por qué es una subvención? Porque cumple tres rasgos.",
+    "El ayuntamiento no recibe nada directo a cambio. Si pagara por un servicio, sería un contrato.",
+    "El dinero está unido a un objetivo: el festival.",
+    "Y fomenta algo de utilidad pública o interés social."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Una asociación juvenil recibe dinero del ayuntamiento para organizar un festival de lectura.",
+   "citas": [
+    [
+     "LGS",
+     "2",
+     "Que la entrega se realice sin contraprestación directa de los beneficiarios"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Quién participa",
+   "puntos": [
+    {
+     "t": "Órgano concedente",
+     "d": "Da el dinero"
+    },
+    {
+     "t": "Beneficiario",
+     "d": "Realiza la actividad y la justifica"
+    },
+    {
+     "t": "Entidad colaboradora",
+     "d": "A veces reparte y comprueba por cuenta de la Administración"
+    }
+   ],
+   "voz": [
+    "En una subvención hay hasta tres papeles.",
+    "El órgano concedente, que da el dinero.",
+    "El beneficiario, que realiza la actividad.",
+    "Y a veces una entidad colaboradora, que reparte los fondos o ayuda a gestionarlos."
+   ],
+   "ojo": "No puede ser beneficiario, entre otros casos, quien no esté al corriente de sus obligaciones tributarias o con la Seguridad Social.",
+   "citas": [
+    [
+     "LGS",
+     "13",
+     "No hallarse al corriente en el cumplimiento de las obligaciones tributarias o frente a la Seguridad Social"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos formas de conceder",
+   "puntos": [
+    {
+     "t": "Concurrencia competitiva",
+     "l": [
+      "Es la regla",
+      "Se comparan las solicitudes",
+      "Se ordenan con criterios fijados antes"
+     ]
+    },
+    {
+     "t": "Concesión directa",
+     "l": [
+      "Es la excepción",
+      "Prevista nominativamente en los presupuestos",
+      "Impuesta por una ley",
+      "Razones de interés público"
+     ]
+    }
+   ],
+   "voz": [
+    "Hay una regla y una excepción.",
+    "La regla es la concurrencia competitiva. Se comparan las solicitudes y se ordenan con unos criterios.",
+    "La excepción es la concesión directa. Por ejemplo, si aparece con nombre propio en los presupuestos."
+   ],
+   "ojo": "El procedimiento se inicia siempre de oficio, con una convocatoria. Aunque luego la asociación presente una solicitud.",
+   "citas": [
+    [
+     "LGS",
+     "22",
+     "El procedimiento ordinario de concesión de subvenciones se tramitará en régimen de concurrencia competitiva"
+    ],
+    [
+     "LGS",
+     "23",
+     "El procedimiento para la concesión de subvenciones se inicia siempre de oficio."
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "El recorrido del dinero",
+   "puntos": [
+    {
+     "t": "Bases y convocatoria",
+     "d": "Se publican las reglas y se abre el plazo"
+    },
+    {
+     "t": "Concesión",
+     "d": "Se valora y se resuelve"
+    },
+    {
+     "t": "Actividad",
+     "d": "El beneficiario la realiza"
+    },
+    {
+     "t": "Justificación",
+     "d": "Demuestra en qué gastó el dinero"
+    }
+   ],
+   "voz": [
+    "Este es el camino completo.",
+    "Primero se publican las bases y la convocatoria.",
+    "Se valoran las solicitudes y se resuelve.",
+    "La asociación hace el festival.",
+    "Y después justifica en qué gastó el dinero. Este paso es obligatorio."
+   ],
+   "citas": [
+    [
+     "LGS",
+     "30",
+     "La rendición de la cuenta justificativa constituye un acto obligatorio del beneficiario o de la entidad colaboradora"
+    ],
+    [
+     "LGS",
+     "18",
+     "La Base de Datos Nacional de Subvenciones operará como sistema nacional de publicidad de subvenciones"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuándo hay que devolverla",
+   "puntos": [
+    {
+     "t": "Se obtuvo con engaño",
+     "d": "Falsear u ocultar condiciones"
+    },
+    {
+     "t": "No se cumplió el objetivo",
+     "d": "Total o parcialmente"
+    },
+    {
+     "t": "No se justificó",
+     "d": "O se justificó mal"
+    },
+    {
+     "t": "Límite: 4 años",
+     "d": "Prescribe el derecho a exigirlo"
+    }
+   ],
+   "voz": [
+    "Devolver el dinero se llama reintegro. Se devuelve con intereses de demora.",
+    "Si se consiguió falseando datos.",
+    "Si no se cumplió el objetivo.",
+    "O si no se justificó bien.",
+    "La Administración tiene cuatro años para reclamarlo."
+   ],
+   "citas": [
+    [
+     "LGS",
+     "37",
+     "Obtención de la subvención falseando las condiciones requeridas para ello u ocultando aquéllas que lo hubieran impedido."
+    ],
+    [
+     "LGS",
+     "39",
+     "Prescribirá a los cuatro años el derecho de la Administración a reconocer o liquidar el reintegro"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LGS22-d163",
+    "q-LGS18-8c5a",
+    "q-LGS39-b13a"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Para qué",
+     "d": "Un fin de interés general, sin contraprestación"
+    },
+    {
+     "t": "Cómo",
+     "d": "Convocatoria y comparación, como regla"
+    },
+    {
+     "t": "Y después",
+     "d": "Justificar o devolver"
+    }
+   ],
+   "voz": [
+    "Volvamos al festival.",
+    "El dinero tenía un fin.",
+    "Se dio comparando solicitudes.",
+    "Y ahora toca justificarlo, o devolverlo. Practica las preguntas."
+   ]
+  }
+ ]
+}

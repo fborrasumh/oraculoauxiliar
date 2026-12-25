@@ -1,0 +1,231 @@
+{
+ "tema": "fuentes",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "De dónde salen las normas administrativas",
+   "sub": "Qué norma manda sobre cuál y cómo nace un reglamento",
+   "voz": [
+    "Hola. Cuando dos normas dicen cosas distintas, ¿cuál se aplica? Este tema responde a esa pregunta. Y explica también cómo nace un reglamento."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la ordenanza y la ley",
+   "puntos": [
+    {
+     "t": "¿Cuál manda?",
+     "d": "La ley: tiene más rango que un reglamento"
+    },
+    {
+     "t": "¿Qué pasa con la ordenanza?",
+     "d": "Es nula si contradice la ley"
+    },
+    {
+     "t": "¿Quién lo decide?",
+     "d": "Los tribunales controlan los reglamentos"
+    }
+   ],
+   "voz": [
+    "Un vecino recibe una multa por una ordenanza municipal, pero una ley dice lo contrario. Hay que saber tres cosas.",
+    "¿Cuál manda? La ley. Tiene más rango. Una ordenanza es un reglamento.",
+    "¿Qué pasa con la ordenanza? Si contradice una ley, es nula.",
+    "¿Quién lo decide? Los tribunales, que controlan la potestad reglamentaria."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Un vecino recibe una multa basada en una ordenanza municipal. Descubre que una ley dice lo contrario.",
+   "citas": [
+    [
+     "L39",
+     "128",
+     "se ajustarán al orden de jerarquía que establezcan las leyes"
+    ],
+    [
+     "CE",
+     "106",
+     "Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "La escalera de las normas",
+   "puntos": [
+    {
+     "t": "Constitución",
+     "d": "La norma suprema"
+    },
+    {
+     "t": "Normas con rango de ley",
+     "d": "Leyes, decretos-leyes y decretos legislativos"
+    },
+    {
+     "t": "Reglamentos",
+     "d": "Los dicta el Gobierno, no el Parlamento"
+    },
+    {
+     "t": "Costumbre y principios generales",
+     "d": "Solo cuando no hay norma escrita aplicable"
+    }
+   ],
+   "voz": [
+    "Imagina una escalera. Lo de arriba manda sobre lo de abajo.",
+    "Arriba del todo, la Constitución.",
+    "Después, las leyes y las normas con rango de ley.",
+    "Después, los reglamentos. No los hace el Parlamento, sino el poder ejecutivo.",
+    "Y si no hay norma escrita, la costumbre y los principios generales del Derecho."
+   ],
+   "ojo": "La jurisprudencia no crea normas: ayuda a interpretarlas. Y un acto administrativo no es una norma, porque se agota al cumplirse."
+  },
+  {
+   "tipo": "compara",
+   "titulo": "¿Ley o reglamento?",
+   "puntos": [
+    {
+     "t": "Ley",
+     "l": [
+      "La aprueba el Parlamento",
+      "Puede crear delitos, tributos y sanciones"
+     ]
+    },
+    {
+     "t": "Reglamento",
+     "l": [
+      "Lo aprueba el Gobierno, una comunidad o una entidad local",
+      "Desarrolla la ley",
+      "No puede tipificar delitos ni establecer tributos"
+     ]
+    }
+   ],
+   "voz": [
+    "La diferencia está en quién la hace y hasta dónde llega.",
+    "La ley la aprueba el Parlamento. Solo ella puede tocar ciertas materias, como los delitos o los tributos.",
+    "El reglamento lo aprueba el Gobierno, una comunidad o un ayuntamiento. Desarrolla la ley, y no puede crear delitos ni tributos."
+   ],
+   "citas": [
+    [
+     "L39",
+     "128",
+     "El ejercicio de la potestad reglamentaria corresponde al Gobierno de la Nación"
+    ],
+    [
+     "L39",
+     "128",
+     "tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones, así como tributos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Hacer normas de buena calidad",
+   "puntos": [
+    {
+     "t": "Necesidad y eficacia",
+     "d": "Tiene que haber una razón de interés general"
+    },
+    {
+     "t": "Proporcionalidad",
+     "d": "Solo la regulación imprescindible"
+    },
+    {
+     "t": "Seguridad jurídica",
+     "d": "Coherente con el resto de normas"
+    },
+    {
+     "t": "Transparencia y eficiencia",
+     "d": "Accesible y sin cargas innecesarias"
+    }
+   ],
+   "voz": [
+    "La Administración no puede hacer normas de cualquier manera. Debe seguir los principios de buena regulación.",
+    "Necesidad y eficacia: debe haber una razón de interés general.",
+    "Proporcionalidad: solo la regulación imprescindible.",
+    "Seguridad jurídica: que encaje con las demás normas.",
+    "Transparencia y eficiencia: accesible, y sin cargas innecesarias para la gente."
+   ],
+   "citas": [
+    [
+     "L39",
+     "129",
+     "principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, y eficiencia"
+    ]
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo nace un reglamento",
+   "puntos": [
+    {
+     "t": "Consulta pública",
+     "d": "Se pregunta antes de escribir el texto, en el portal web"
+    },
+    {
+     "t": "Redacción",
+     "d": "Con memoria e informes"
+    },
+    {
+     "t": "Audiencia",
+     "d": "Se publica el texto y se escucha a los afectados"
+    },
+    {
+     "t": "Publicación",
+     "d": "Sin ella no entra en vigor"
+    }
+   ],
+   "voz": [
+    "Este es el recorrido, muy resumido.",
+    "Primero, una consulta pública, antes de redactar el texto.",
+    "Después se redacta, con sus informes.",
+    "Luego se publica el texto, y se escucha a los afectados.",
+    "Y al final se publica en el diario oficial. Sin publicación, no hay norma en vigor."
+   ],
+   "ojo": "Consulta: antes de que exista el texto. Audiencia: cuando el texto ya existe.",
+   "citas": [
+    [
+     "L39",
+     "133",
+     "Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública"
+    ],
+    [
+     "L39",
+     "131",
+     "habrán de publicarse en el diario oficial correspondiente para que entren en vigor y produzcan efectos jurídicos"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L39128-9d4f",
+    "q-L39131-9ac7",
+    "q-CE106-58cb"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Jerarquía",
+     "d": "La de arriba manda"
+    },
+    {
+     "t": "Reglamento",
+     "d": "Desarrolla la ley, no la contradice"
+    },
+    {
+     "t": "Publicación",
+     "d": "Imprescindible para que obligue"
+    }
+   ],
+   "voz": [
+    "El vecino ya sabe qué alegar.",
+    "La norma de arriba manda sobre la de abajo.",
+    "El reglamento desarrolla la ley. No la contradice.",
+    "Y ninguna norma obliga si no se publica. Ahora, practica."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "tema": "funcion-publica-cv",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La función pública valenciana",
+   "sub": "Lo que añade la Ley 4/2021 a las reglas de todo el Estado",
+   "voz": [
+    "Hola. El Estatuto Básico fija las reglas comunes. La Ley cuatro de dos mil veintiuno las concreta para la Comunitat Valenciana. Si ya conoces la primera, aquí solo tienes que fijarte en los detalles."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el puesto de Neus",
+   "puntos": [
+    {
+     "t": "¿Qué puesto tendré?",
+     "d": "Lo dice la relación de puestos de trabajo"
+    },
+    {
+     "t": "¿Cuánto cobraré?",
+     "d": "Retribuciones básicas y complementarias"
+    },
+    {
+     "t": "¿Y las vacaciones?",
+     "d": "22 días hábiles por año natural"
+    }
+   ],
+   "voz": [
+    "Neus aprueba una oposición de la Generalitat, y tiene tres preguntas.",
+    "¿Qué puesto tendré? Lo dice la relación de puestos de trabajo.",
+    "¿Cuánto cobraré? Unas retribuciones básicas y otras complementarias.",
+    "¿Y las vacaciones? Veintidós días hábiles."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Neus aprueba una oposición de la Generalitat. Quiere saber qué puesto tendrá, cuánto cobrará y qué vacaciones le tocan.",
+   "citas": [
+    [
+     "LFPV",
+     "82",
+     "unas vacaciones retribuidas de 22 días hábiles"
+    ],
+    [
+     "LFPV",
+     "85",
+     "se clasifican en básicas y complementarias"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "A quién se aplica y quién decide",
+   "puntos": [
+    {
+     "t": "El Consell",
+     "d": "Fija la política general de personal"
+    },
+    {
+     "t": "Conselleria de función pública",
+     "d": "Propone, coordina y gestiona"
+    },
+    {
+     "t": "Consell Interdepartamental de Retribucions",
+     "d": "Coordina la política retributiva"
+    }
+   ],
+   "voz": [
+    "La ley valenciana se aplica a la Generalitat, y también a las entidades locales y a las universidades públicas valencianas, con sus particularidades. En la Generalitat, los órganos ejecutivos son tres.",
+    "El Consell define la política de personal.",
+    "La conselleria competente propone y gestiona.",
+    "Y el Consell Interdepartamental de Retribucions se ocupa de los sueldos."
+   ],
+   "citas": [
+    [
+     "LFPV",
+     "6",
+     "El Consell Interdepartamental de Retribucions."
+    ],
+    [
+     "LFPV",
+     "7",
+     "Definir la política general de personal"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Personal y puestos",
+   "puntos": [
+    {
+     "t": "Clases de personal",
+     "l": [
+      "Funcionario de carrera",
+      "Funcionario interino",
+      "Laboral",
+      "Eventual"
+     ]
+    },
+    {
+     "t": "Clases de puesto",
+     "l": [
+      "Funcionarial",
+      "Laboral",
+      "Eventual"
+     ]
+    }
+   ],
+   "voz": [
+    "No confundas las personas con los puestos.",
+    "Las personas pueden ser funcionarias de carrera, interinas, laborales o eventuales.",
+    "Los puestos solo tienen tres naturalezas: funcionarial, laboral o eventual. No existe el puesto interino: interina es la persona que lo ocupa."
+   ],
+   "citas": [
+    [
+     "LFPV",
+     "43",
+     "se clasificarán exclusivamente como puestos de naturaleza funcionarial, laboral o eventual"
+    ],
+    [
+     "LFPV",
+     "20",
+     "solo lleva a cabo funciones expresamente definidas como de confianza o asesoramiento especial"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La relación de puestos de trabajo",
+   "puntos": [
+    {
+     "t": "Qué es",
+     "d": "Un instrumento técnico para ordenar el personal"
+    },
+    {
+     "t": "Para qué sirve",
+     "d": "Organizar, racionalizar y ordenar"
+    },
+    {
+     "t": "Qué no es",
+     "d": "No es la lista de las personas que trabajan"
+    }
+   ],
+   "voz": [
+    "Piensa en ella como el plano de una casa: dice qué habitaciones hay y para qué sirve cada una.",
+    "Es un instrumento técnico.",
+    "Sirve para organizar, racionalizar y ordenar los puestos.",
+    "Y no es una lista de personas. Es una lista de puestos."
+   ],
+   "citas": [
+    [
+     "LFPV",
+     "47",
+     "La relación de puestos de trabajo es el instrumento técnico"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Cómo se paga",
+   "puntos": [
+    {
+     "t": "Básicas",
+     "l": [
+      "Sueldo, según el grupo",
+      "Trienios, por antigüedad"
+     ]
+    },
+    {
+     "t": "Complementarias",
+     "l": [
+      "Carrera administrativa",
+      "Puesto de trabajo",
+      "Actividad profesional"
+     ]
+    }
+   ],
+   "voz": [
+    "El sueldo tiene dos partes.",
+    "Las básicas dependen de tu grupo y de tu antigüedad. Son el sueldo y los trienios.",
+    "Las complementarias dependen de tu carrera, de tu puesto y de cómo trabajas."
+   ],
+   "ojo": "Además hay dos pagas extraordinarias al año.",
+   "citas": [
+    [
+     "LFPV",
+     "86",
+     "Las retribuciones básicas estarán integradas exclusivamente por"
+    ],
+    [
+     "LFPV",
+     "88",
+     "Las pagas extraordinarias serán dos al año"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LFPV43-842b",
+    "q-LFPV47-608e",
+    "q-LFPV175-2064"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "El puesto",
+     "d": "En la relación de puestos"
+    },
+    {
+     "t": "El sueldo",
+     "d": "Básicas más complementarias"
+    },
+    {
+     "t": "La norma",
+     "d": "Ley 4/2021, sobre la base del TREBEP"
+    }
+   ],
+   "voz": [
+    "Neus ya puede empezar.",
+    "Su puesto está en la relación de puestos de trabajo.",
+    "Su sueldo tiene dos partes.",
+    "Y su norma es la ley valenciana, sobre la base estatal. Ahora, practica."
+   ]
+  }
+ ]
+}

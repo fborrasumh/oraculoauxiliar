@@ -1,0 +1,206 @@
+{
+ "tema": "windows",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Windows 11",
+   "sub": "Moverte rápido y encontrar tus archivos",
+   "voz": [
+    "Hola. En Windows, casi todo se puede hacer de varias maneras. El examen pregunta por los nombres y los atajos. Vamos a los que más se usan."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el documento que no aparece",
+   "puntos": [
+    {
+     "t": "Buscarlo",
+     "d": "Windows + E abre el Explorador de archivos"
+    },
+    {
+     "t": "¿Lo borró?",
+     "d": "Mira en la Papelera de reciclaje"
+    },
+    {
+     "t": "Salir un momento",
+     "d": "Windows + L bloquea el equipo"
+    }
+   ],
+   "voz": [
+    "Raúl no encuentra un informe, y tiene que salir un momento.",
+    "Para buscarlo, pulsa Windows y la letra E. Se abre el Explorador de archivos.",
+    "¿Y si lo borró? Mira en la Papelera de reciclaje.",
+    "Y antes de salir, Windows y la letra L. Bloquea el equipo."
+   ],
+   "nota": "Caso inventado para explicar el tema.",
+   "texto": "Raúl guardó un informe ayer y hoy no lo encuentra. Además, tiene que salir un momento y hay gente en la sala."
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Atajos con la tecla Windows",
+   "puntos": [
+    {
+     "t": "Windows + E",
+     "d": "Explorador de archivos",
+     "a": "E de Explorador"
+    },
+    {
+     "t": "Windows + D",
+     "d": "Mostrar el escritorio",
+     "a": "D de Desktop"
+    },
+    {
+     "t": "Windows + L",
+     "d": "Bloquear el equipo",
+     "a": "L de Lock"
+    },
+    {
+     "t": "Windows + I",
+     "d": "Abrir Configuración",
+     "a": "Ajustes"
+    },
+    {
+     "t": "Windows + Mayús + S",
+     "d": "Recortar la pantalla",
+     "a": "Captura"
+    }
+   ],
+   "voz": [
+    "Estos atajos usan la tecla del logotipo de Windows.",
+    "Windows y E: Explorador de archivos.",
+    "Windows y D: el escritorio.",
+    "Windows y L: bloquear.",
+    "Windows e I: Configuración.",
+    "Windows, Mayúsculas y S: recortar una parte de la pantalla."
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Atajos para trabajar con archivos",
+   "puntos": [
+    {
+     "t": "Ctrl + C, Ctrl + X, Ctrl + V",
+     "d": "Copiar, cortar y pegar",
+     "a": "Los tres básicos"
+    },
+    {
+     "t": "Ctrl + Z",
+     "d": "Deshacer",
+     "a": "El que te salva"
+    },
+    {
+     "t": "F2",
+     "d": "Cambiar el nombre",
+     "a": "Con el archivo seleccionado"
+    },
+    {
+     "t": "Alt + Tab",
+     "d": "Cambiar de ventana",
+     "a": "Entre las abiertas"
+    },
+    {
+     "t": "Mayús + Supr",
+     "d": "Borrar sin pasar por la Papelera",
+     "a": "Cuidado"
+    }
+   ],
+   "voz": [
+    "Y estos funcionan en casi todos los programas.",
+    "Control y C copia. Con X, corta. Con V, pega.",
+    "Control y Z deshace.",
+    "F dos cambia el nombre de un archivo.",
+    "Alt y tabulador cambia de ventana.",
+    "Mayúsculas y Suprimir borra sin pasar por la Papelera. Mucho cuidado con este."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Copiar y mover",
+   "puntos": [
+    {
+     "t": "Copiar y pegar",
+     "l": [
+      "El original se queda",
+      "Acabas con dos archivos"
+     ]
+    },
+    {
+     "t": "Cortar y pegar",
+     "l": [
+      "El original desaparece de su sitio",
+      "Tienes uno, en otro lugar"
+     ]
+    }
+   ],
+   "voz": [
+    "Una diferencia sencilla que se pregunta mucho.",
+    "Si copias, el original se queda. Tienes dos.",
+    "Si cortas, lo mueves. Tienes uno solo, en otro lugar."
+   ],
+   "ojo": "Arrastrar dentro de la misma unidad mueve el archivo. Arrastrar a otra unidad, como una memoria USB, lo copia."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las herramientas",
+   "puntos": [
+    {
+     "t": "Configuración",
+     "d": "Pantalla, red, cuentas, accesibilidad"
+    },
+    {
+     "t": "Administrador de tareas",
+     "d": "Ver y cerrar programas que no responden. Ctrl + Mayús + Esc"
+    },
+    {
+     "t": "Propiedades",
+     "d": "Tamaño, fechas, atributos y permisos de un archivo"
+    },
+    {
+     "t": "Escritorios virtuales",
+     "d": "Varios escritorios para separar tareas"
+    }
+   ],
+   "voz": [
+    "Conoce estas piezas por su nombre.",
+    "Configuración: ahí ajustas la pantalla, la red o las cuentas.",
+    "El Administrador de tareas cierra un programa que no responde.",
+    "Las propiedades de un archivo muestran su tamaño, sus fechas y sus permisos.",
+    "Y los escritorios virtuales sirven para separar tareas."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "age-2023-2-021",
+    "age-2026-2-022",
+    "age-2023-2-023"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Abrir",
+     "d": "Windows + E"
+    },
+    {
+     "t": "Proteger",
+     "d": "Windows + L"
+    },
+    {
+     "t": "Deshacer",
+     "d": "Ctrl + Z, y la Papelera"
+    }
+   ],
+   "voz": [
+    "Raúl encontró su informe.",
+    "Windows y E, para los archivos.",
+    "Windows y L, para bloquear.",
+    "Y Control Z, para volver atrás. Pruébalos ahora en tu ordenador: es la mejor forma de recordarlos."
+   ]
+  }
+ ]
+}
