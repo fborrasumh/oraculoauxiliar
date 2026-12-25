@@ -1,0 +1,34 @@
+N Hoy traigo un problema de plaza de pueblo. Omar quiere convocar una concentración, y en el ayuntamiento le dicen que necesita permiso. ¿Lo necesita?
+D No. Y con esa respuesta ya tienes medio tema. Omar ejerce el derecho de reunión, que es un derecho fundamental. Si es en la calle, tiene que avisar antes a la autoridad. Pero avisar no es pedir permiso.
+N Avisar no es pedir permiso. Me la quedo. ¿Y por qué tiene tanta fuerza ese derecho?
+D Porque la Constitución no protege todos los derechos igual. Piensa en dos cajones. En el primero están los derechos fundamentales: la vida, la intimidad, la reunión, la huelga. Tienen la protección más fuerte.
+N ¿Y en el segundo?
+D Los principios rectores. Por ejemplo, la vivienda o el medio ambiente. Orientan a los poderes públicos, pero ante un juez solo puedes exigirlos según lo que digan las leyes que los desarrollan.
+N Espera. ¿La vivienda no es un derecho fundamental?
+D No, y es una de las preguntas más clásicas. Aparece en la Constitución, pero en el cajón de los principios rectores.
+P
+N Vale. Imagina que alguien vulnera un derecho fundamental mío. ¿Adónde voy?
+D Hay una escalera. Primer escalón: los tribunales ordinarios, con un procedimiento preferente y sumario. O sea, que pasa delante y va rápido.
+N ¿Y si ahí no me dan la razón?
+D Segundo escalón: el recurso de amparo, ante el Tribunal Constitucional. Y aparte está el Defensor del Pueblo, que supervisa a la Administración.
+N ¿El amparo vale para cualquier artículo?
+D No. Cubre la igualdad, que es el artículo catorce, los artículos del quince al veintinueve, y la objeción de conciencia.
+P
+N Vamos al principio de la Constitución, que siempre cae. Los valores superiores. Yo diría libertad, justicia, igualdad y dignidad.
+D Has caído en la trampa. Son libertad, justicia, igualdad y pluralismo político. La dignidad está en otro sitio, en el artículo diez, como fundamento del orden político.
+N Libertad, justicia, igualdad y pluralismo político. Cuatro.
+D Eso es. Y dos ideas más. La soberanía nacional reside en el pueblo español. Y la forma política del Estado es la monarquía parlamentaria.
+N ¿Algún dato suelto que convenga llevar?
+D Tres. La detención preventiva dura, como máximo, setenta y dos horas. Una asociación solo se disuelve con una resolución judicial motivada. Y una sanción más dura no se aplica a hechos anteriores.
+P
+N Pregúntame.
+D Primera. ¿Cuál de estos no es un valor superior: igualdad, dignidad o pluralismo político?
+P 4
+N La dignidad. Está en el artículo diez.
+D Bien. Segunda. ¿Cuánto puede durar, como máximo, la detención preventiva?
+P 4
+N Setenta y dos horas.
+D Y tercera. El medio ambiente, ¿permite ir en amparo al Tribunal Constitucional?
+P 4
+N No. Es un principio rector, está en el segundo cajón.
+D Perfecto. Quédate con la idea: la Constitución dice qué país somos, ordena los derechos por protección, y te dice quién te defiende.

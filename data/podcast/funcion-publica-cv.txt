@@ -1,0 +1,40 @@
+N Neus ha aprobado una oposición de la Generalitat. Está feliz, y llena de dudas. ¿Qué puesto tendrá, cuánto cobrará, y cuántas vacaciones?
+D Las tres respuestas están en la ley valenciana de función pública, la Ley cuatro de dos mil veintiuno. Es la que concreta aquí las reglas comunes de todo el Estado.
+N ¿Solo vale para la Generalitat?
+D No. También se aplica a las entidades locales y a las universidades públicas valencianas, con sus particularidades.
+P
+N Vamos con el puesto. ¿Quién dice dónde se sienta?
+D La relación de puestos de trabajo. Piensa en el plano de una casa. Dice qué habitaciones hay, y para qué sirve cada una.
+N ¿Y sale mi nombre en el plano?
+D No. Esa es la trampa. No es una lista de personas. Es un instrumento técnico para organizar, racionalizar y ordenar los puestos.
+P
+N Hablando de personas y puestos. Personal: de carrera, interino, laboral y eventual. Y puestos, los mismos cuatro.
+D Casi. Los puestos solo tienen tres naturalezas: funcionarial, laboral o eventual.
+N ¿Y el interino?
+D El puesto interino no existe. Interina es la persona que lo ocupa. El puesto es funcionarial.
+N Cuatro clases de personas, tres clases de puestos.
+D Quédate con eso: cuatro y tres.
+P
+N Ahora, lo importante. ¿Cuánto cobro?
+D El sueldo tiene dos partes. Las retribuciones básicas dependen de tu grupo y de tu antigüedad: son el sueldo y los trienios.
+N Trienios, cada tres años.
+D Sí. Y las complementarias dependen de tu carrera, del puesto que ocupes y de cómo trabajes. Además hay dos pagas extraordinarias al año.
+N ¿Y vacaciones?
+D Veintidós días hábiles por año.
+P
+N ¿Quién manda en todo esto dentro de la Generalitat?
+D Tres órganos ejecutivos. El Consell define la política de personal. La conselleria competente en función pública propone y gestiona. Y el Consell Interdepartamental de Retribucions se ocupa de los sueldos.
+N Uno decide el rumbo, otro lo lleva al día a día, y otro mira las nóminas.
+D Muy bien resumido.
+P
+N Pregúntame.
+D Primera. ¿La relación de puestos de trabajo es una lista de personas?
+P 4
+N No. Es una lista de puestos, el plano de la casa.
+D Segunda. Los trienios, ¿son retribución básica o complementaria?
+P 4
+N Básica, por antigüedad.
+D Tercera. ¿Cuántas naturalezas puede tener un puesto?
+P 4
+N Tres. Funcionarial, laboral o eventual.
+D Perfecto. Neus ya puede empezar tranquila el lunes.

@@ -1,0 +1,40 @@
+N Sonia manda un aviso a cien personas. Pone las cien direcciones en el campo Para, y pulsa enviar. ¿Qué ha hecho mal?
+D Ha enseñado cien direcciones a cien personas. Y son datos personales.
+N ¿Y qué tenía que haber usado?
+D La copia oculta. Te lo ordeno. Para: quien tiene que hacer algo. Copia: quien conviene que lo sepa, y lo ven todos. Copia oculta: los demás no ven esa dirección.
+N Actuar, saber, y no aparecer.
+D Tres intenciones, tres campos.
+P
+N ¿Responder y responder a todos?
+D Responder va solo al remitente. Responder a todos llega también a los demás destinatarios visibles. Piénsalo dos veces antes de pulsar.
+N Todos hemos leído alguna vez algo que no era para nosotros.
+D Y reenviar manda el mensaje a alguien nuevo. Aquí hay un detalle de examen. Al reenviar, van los archivos adjuntos. Al responder, no.
+P
+N Siglas de internet. Miedo me dan.
+D Cuatro. La dirección IP es el número que identifica a un equipo en la red. El DNS es la agenda: traduce el nombre de una web a su número.
+N ¿Y la hache, te, te, pe, ese?
+D La ese del final quiere decir que la comunicación va cifrada. Pero ojo: no garantiza que la web sea honrada. Una web falsa también puede tenerla.
+N El candado me dice que nadie escucha. No me dice con quién hablo.
+D Perfecto. Y las cookies son ficheros que la web guarda en tu equipo.
+P
+N ¿Y los protocolos del correo? Esos sí que los mezclo.
+D El de envío es SMTP. La primera letra es una ese, de salida. Los otros dos son para recibir. IMAP lee el correo y lo deja en el servidor. Por eso lo ves igual en el móvil y en el ordenador.
+N ¿Y el POP?
+D El POP tres lo descarga a un equipo.
+N Ese de salida. IMAP, en todos mis aparatos. POP, a uno.
+P
+N ¿Y las herramientas tipo Teams?
+D Juntan al equipo en un solo sitio. El chat, para mensajes rápidos. Los canales, para separar temas. La arroba, para avisar a alguien concreto. Y los archivos compartidos, para trabajar todos sobre la misma versión.
+N Adiós al informe final, final dos, final definitivo.
+P
+N Vamos a las preguntas.
+D Primera. ¿Qué campo oculta las direcciones a los demás?
+P 4
+N La copia oculta.
+D Segunda. ¿Qué protocolo sirve para enviar correo?
+P 4
+N SMTP, con ese de salida.
+D Tercera. Al responder un mensaje, ¿van los adjuntos?
+P 4
+N No. Al reenviar, sí.
+D Muy bien. Y Sonia, la próxima vez, con copia oculta.

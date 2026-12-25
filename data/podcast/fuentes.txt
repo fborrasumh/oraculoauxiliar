@@ -1,0 +1,39 @@
+N Un vecino recibe una multa por una ordenanza municipal. Busca un poco, y encuentra una ley que dice justo lo contrario. ¿Quién gana?
+D Gana la ley. Una ordenanza es un reglamento, y un reglamento no puede contradecir una ley. Si lo hace, es nulo.
+N ¿Así, sin más?
+D Lo deciden los tribunales, que controlan la potestad reglamentaria. Pero la regla es esa.
+P
+N Dame una imagen para recordarlo.
+D Una escalera. Arriba del todo, la Constitución. Un escalón más abajo, las leyes y las normas con rango de ley. Más abajo, los reglamentos. Y si no hay norma escrita para el caso, la costumbre y los principios generales del Derecho.
+N ¿Y las sentencias, en qué escalón van?
+D En ninguno. La jurisprudencia no crea normas: ayuda a interpretarlas. Y un acto administrativo, como una licencia, tampoco es una norma. Se agota cuando se cumple.
+P
+N ¿Cómo distingo una ley de un reglamento?
+D Pregunta quién la hace. La ley la aprueba el Parlamento. El reglamento lo aprueba el poder ejecutivo: el Gobierno, una comunidad autónoma o un ayuntamiento.
+N ¿Y puede un reglamento poner un impuesto nuevo?
+D No. Ni tributos ni delitos. Hay materias que solo puede tocar la ley. El reglamento la desarrolla, le pone los detalles.
+N La ley dice qué, y el reglamento dice cómo.
+D Como primera idea, me vale.
+P
+N ¿Y la Administración puede hacer un reglamento porque sí, un martes por la tarde?
+D No. Tiene que cumplir los principios de buena regulación. Necesidad y eficacia: que haya una razón de interés general. Proporcionalidad: solo lo imprescindible. Seguridad jurídica: que encaje con las demás normas.
+N ¿Y además?
+D Transparencia, para que sea accesible. Y eficiencia, para no cargar a la gente con trámites innecesarios.
+N Cuéntame el recorrido de un reglamento.
+D Cuatro pasos. Primero, la consulta pública, cuando todavía no hay texto. Segundo, se redacta, con sus informes. Tercero, se publica el texto y se escucha a los afectados: es la audiencia. Y cuarto, se publica en el diario oficial.
+N Consulta y audiencia. Me suenan a lo mismo.
+D Y no lo son. En la consulta te preguntan antes de escribir. En la audiencia te enseñan lo escrito.
+N ¿Y si no se publica?
+D Entonces no entra en vigor. Sin publicación, no obliga.
+P
+N Venga, examíname.
+D Primera. Una ordenanza municipal, ¿es una ley o un reglamento?
+P 4
+N Un reglamento. La aprueba el ayuntamiento.
+D Segunda. Todavía no hay texto, y la Administración pide opiniones. ¿Es consulta o audiencia?
+P 4
+N Consulta. La audiencia es con el texto delante.
+D Tercera. ¿La jurisprudencia crea normas?
+P 4
+N No. Ayuda a interpretarlas.
+D Perfecto. Pues ya sabe ese vecino qué escribir en su recurso.

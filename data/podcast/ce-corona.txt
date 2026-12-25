@@ -1,0 +1,37 @@
+N Nadia está enfadada con una ley. Dice que es injusta, y pregunta: ¿por qué la firmó el Rey?
+D Porque es su función. El Rey sanciona y firma, pero no decide el contenido. Es el Jefe del Estado, y no gobierna.
+N O sea, que si la ley es mala, la culpa no es suya.
+D Exacto. Sus actos necesitan refrendo: otra firma, normalmente la del Presidente del Gobierno o la de un ministro. Y quien refrenda, responde. El Rey no responde de esos actos.
+N ¿Siempre firma el Gobierno?
+D Casi siempre. Hay una excepción muy de examen. Cuando el Rey propone y nombra al Presidente del Gobierno, refrenda la Presidencia del Congreso.
+P
+N Bien. Nadia quiere que alguien anule esa ley. ¿Quién puede?
+D El Tribunal Constitucional, si la ley es contraria a la Constitución. Recuerda tres números: doce, nueve y tres.
+N A ver. Doce miembros, supongo.
+D Doce miembros. Cuatro los propone el Congreso, cuatro el Senado, dos el Gobierno, y dos el Consejo General del Poder Judicial. Nueve años en el cargo. Y cada tres años se renueva un tercio.
+N ¿Por qué así, a trozos?
+D Para que nunca cambie entero de golpe. Y ojo a otra trampa: el Tribunal Constitucional no forma parte del Poder Judicial. Tiene su propio título en la Constitución.
+P
+N ¿Y puede ir Nadia directamente al Tribunal Constitucional a protestar por esa ley?
+D Contra la ley, no por su cuenta. Pero puede acudir al Defensor del Pueblo, que sí está legitimado para recurrirla.
+N ¿Y el Defensor puede anular cosas?
+D No. No es un juez. Lo eligen las Cortes para cinco años. Supervisa a la Administración, recomienda, sugiere y da cuenta a las Cortes. Pero no anula.
+P
+N Me falta la reforma de la Constitución. Eso de los tres quintos y los dos tercios me marea.
+D Piensa en dos puertas. La normal pide tres quintos de cada Cámara. Y solo hay referéndum si lo pide una décima parte de los miembros de cualquiera de ellas.
+N ¿Y la otra?
+D La otra está blindada. Protege lo esencial. Pide dos tercios de cada Cámara, disolver las Cortes, volver a votar por dos tercios, y un referéndum obligatorio.
+N Cuanto más importante es lo que tocas, más cerraduras.
+D Justo. Y no se puede iniciar una reforma en tiempo de guerra, ni con un estado de alarma, excepción o sitio.
+P
+N Venga, mis tres preguntas.
+D Primera. ¿Cuántos años dura el cargo en el Tribunal Constitucional?
+P 4
+N Nueve. Doce miembros, nueve años, y un tercio cada tres.
+D Segunda. ¿Puede el Defensor del Pueblo anular un acto de un ayuntamiento?
+P 4
+N No. Supervisa y recomienda, pero no es juez.
+D Tercera. En la reforma ordinaria, ¿el referéndum es obligatorio?
+P 4
+N No. Solo si lo pide una décima parte de una de las Cámaras.
+D Muy bien. El Rey firma, el Constitucional controla la ley, y el Defensor vigila.

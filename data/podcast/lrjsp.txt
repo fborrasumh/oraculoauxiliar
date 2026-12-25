@@ -1,0 +1,39 @@
+N La alcaldesa está desbordada. Unos asuntos los decide una concejala. Otros los decide ella, pero los firma otra persona. Y uno muy delicado, que llevaba un órgano inferior, se lo queda. ¿Eso es legal?
+D Es legal, y son tres figuras distintas. La primera es delegar la competencia: otro órgano decide por ti. La segunda es delegar la firma: tú decides, y otro solo firma. Y la tercera es avocar.
+N Avocar. Qué palabra.
+D Piensa en llamar hacia ti. El superior reclama un asunto concreto que llevaba un inferior. Necesita un acuerdo motivado.
+N Delegar es mandar el asunto hacia fuera, y avocar es traerlo hacia mí.
+D Eso es.
+P
+N ¿Hay más formas de mover el trabajo?
+D Dos más. La encomienda de gestión: otro hace el trabajo material o técnico, pero la decisión sigue siendo tuya. Y la suplencia: alguien te sustituye si hay vacante, ausencia o enfermedad.
+N ¿Cuáles se publican?
+D La delegación de competencias se tiene que publicar. La delegación de firma, no hace falta. Fíjate en la lógica: si cambia quien decide, la gente tiene que saberlo.
+N ¿Y puedo simplemente renunciar a mi competencia? Decir: esto no me gusta, que lo haga otro.
+D No. La competencia es irrenunciable. El trabajo se mueve solo por estas vías.
+P
+N A veces no decide una persona, sino un grupo. Un tribunal de oposición, por ejemplo.
+D Eso es un órgano colegiado. La presidencia convoca, modera y desempata con su voto. La secretaría prepara la reunión y levanta el acta.
+N ¿Cuántos hacen falta para empezar?
+D La presidencia, la secretaría, y la mitad de los miembros, al menos. Y se decide por mayoría de votos.
+N ¿Se puede sacar un tema por sorpresa?
+D No, si no está en el orden del día. Salvo que asistan todos, y la mayoría lo declare urgente.
+P
+N Caso incómodo. Me llega un expediente, y es de mi hermana.
+D No puedes intervenir. Tienes que apartarte tú, y comunicarlo a tu superior. Eso es la abstención.
+N ¿Y si me callo?
+D Entonces te puede apartar otro. La recusación la pide el interesado, por escrito, en cualquier momento de la tramitación.
+N Abstención, me aparto yo. Recusación, me apartan.
+D Y los motivos son los mismos: interés personal, parentesco, amistad íntima o enemistad manifiesta, haber sido perito o testigo, o tener una relación de servicio.
+P
+N Venga, tres.
+D Primera. Decides tú, pero firma otra persona. ¿Qué es?
+P 4
+N Delegación de firma. Y no hace falta publicarla.
+D Segunda. Tu jefa reclama un expediente que llevabas tú. ¿Cómo se llama?
+P 4
+N Avocación.
+D Tercera. Un aspirante pide que se aparte a un miembro del tribunal. ¿Abstención o recusación?
+P 4
+N Recusación, porque lo pide el interesado.
+D Perfecto. Ya puedes explicarle a cualquiera quién decide, y por qué.

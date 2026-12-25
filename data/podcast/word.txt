@@ -1,0 +1,38 @@
+N Aroa tiene dos encargos para hoy. Mandar la misma carta a cien personas, cada una con su nombre. Y entregar un informe largo, con índice. Yo lloraría.
+D Pues antes de comer lo tiene. Las cien cartas, con combinar correspondencia. El índice, con los estilos de título y una tabla de contenido.
+N ¿Word hace el índice solo?
+D Si le has dicho qué es un título, sí. Usas los estilos Título uno, Título dos, y Word construye la tabla.
+P
+N ¿Y cómo se combina la correspondencia?
+D Cuatro pasos. Escribes la carta. Eliges la lista de destinatarios, por ejemplo una hoja de Excel. Colocas los campos, como nombre y dirección. Y combinas. Salen cien cartas distintas.
+N Carta, lista, campos y combinar.
+P
+N Vamos con los atajos. Control y S, guardar.
+D Error. En Word en español, Control y S subraya.
+N ¿Cómo?
+D Es la trampa clásica. Guardar es Control y G. Negrita es Control y N. Cursiva, Control y K. Subrayado, Control y S.
+N N, negrita. S, subrayado. G, guardar. Y K, de cursiva, por el sonido.
+D Y Control y Z, deshacer, como en todas partes.
+P
+N También preguntan en qué ficha está cada botón.
+D Piensa en qué quieres hacer. Inicio: letra, párrafo y estilos. Insertar: tablas, imágenes, encabezados y pies. Disposición: márgenes, orientación y columnas.
+N ¿Las notas al pie?
+D En Referencias, junto con la tabla de contenido. Correspondencia: cartas, sobres y etiquetas. Y Revisar: ortografía, comentarios y control de cambios.
+P
+N Una duda. El informe es vertical, pero hay una tabla enorme que tiene que ir en horizontal. ¿Pongo un salto de página?
+D No te sirve. El salto de página solo pasa a la hoja siguiente. Para cambiar el formato necesitas un salto de sección.
+N ¿Y con eso puedo girar solo esa hoja?
+D Un salto antes, otro después, y esa sección va en horizontal. También puede tener otros márgenes y otro encabezado.
+N Página, solo cambia de hoja. Sección, cambia de formato.
+P
+N Mis preguntas.
+D Primera. En Word en español, ¿qué hace Control y G?
+P 4
+N Guardar.
+D Segunda. ¿En qué ficha está el control de cambios?
+P 4
+N En Revisar.
+D Tercera. Quieres una página horizontal en medio de un documento vertical. ¿Qué salto usas?
+P 4
+N Salto de sección.
+D Muy bien. Aroa ya está pidiendo mesa para comer.

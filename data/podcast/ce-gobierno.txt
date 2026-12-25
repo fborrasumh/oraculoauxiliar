@@ -1,0 +1,39 @@
+N Lucía abre el periódico y lee tres titulares: investidura fallida, moción de censura y estado de alarma. No entiende ninguno.
+D Pues los tres hablan de lo mismo: de la confianza del Congreso. Un Gobierno nace cuando la consigue, y cae cuando la pierde.
+N Empieza por la investidura.
+D Hay elecciones. El Rey consulta a los grupos políticos y propone un candidato. Ese candidato pide la confianza del Congreso. En la primera votación necesita mayoría absoluta.
+N Más de la mitad de todos los diputados.
+D Eso es. Si no llega, se vota otra vez cuarenta y ocho horas después. Y ahí basta la mayoría simple: más votos a favor que en contra.
+N ¿Y si tampoco?
+D Se pueden proponer otros candidatos. Pero si pasan dos meses desde la primera votación y nadie lo logra, se disuelven las Cámaras y hay nuevas elecciones.
+P
+N Bien. Ya hay Presidente. ¿Cómo se le puede quitar?
+D Hay dos maneras de medir la confianza, y la diferencia es quién la pide. En la cuestión de confianza, la pide el propio Presidente. Dice: ¿seguís conmigo? Y le basta la mayoría simple.
+N Y en la moción de censura la pide la oposición.
+D Sí. Al menos la décima parte de los diputados. Y tiene dos exigencias: mayoría absoluta, y llevar un candidato nuevo. Por eso se llama constructiva.
+N O sea, no vale con decir «este no». Hay que decir «este no, y este otro sí».
+D Exactamente así.
+P
+N Queda el estado de alarma. Ahí hay tres, ¿no? Alarma, excepción y sitio.
+D De menos a más grave. Y la regla es bonita: cuanto más grave, más manda el Congreso. La alarma la declara el Gobierno, quince días como máximo. Para prorrogarla necesita al Congreso.
+N ¿La excepción?
+D También la declara el Gobierno, pero el Congreso tiene que autorizarla antes. Hasta treinta días.
+N Y el sitio.
+D El sitio lo declara el propio Congreso, por mayoría absoluta.
+P
+N ¿Y la Administración? Porque el Gobierno la dirige, pero no será suya.
+D No lo es. Sirve con objetividad los intereses generales, no los del partido que gobierna. Y está sometida a la ley y al Derecho.
+N Recuérdame los principios.
+D Eficacia, jerarquía, descentralización, desconcentración y coordinación.
+P
+N Venga, tres preguntas.
+D Primera. Segunda votación de investidura, a las cuarenta y ocho horas. ¿Qué mayoría hace falta?
+P 4
+N Simple.
+D Segunda. ¿Quién declara el estado de sitio?
+P 4
+N El Congreso, por mayoría absoluta.
+D Tercera. Una moción de censura sin candidato, ¿es válida?
+P 4
+N No. Tiene que incluir un candidato.
+D Pues Lucía ya puede leer el periódico.

@@ -1,0 +1,40 @@
+N Hoy hablamos de nuestro futuro trabajo, ¿no?
+D Eso espero. Y empezamos en una oficina con cuatro personas. Hacen casi lo mismo, pero su relación con la Administración es distinta.
+N Preséntamelas.
+D Marina aprobó una oposición, y su plaza es permanente. Es funcionaria de carrera. Teo cubre una vacante durante un tiempo. Es funcionario interino. Alba firmó un contrato. Es personal laboral.
+N Falta uno.
+D Rubén. Asesor de confianza. Es personal eventual, y se va cuando se va quien lo nombró.
+N Carrera, interino, laboral y eventual.
+D Las cuatro clases. La de Rubén se confunde mucho con la de Teo. Eventual es de confianza. Interino es temporal, pero hace funciones de funcionario.
+P
+N Yo quiero ser como Marina. Apruebo, y ya está.
+D Apruebas, y te faltan tres pasos. Primero, superar el proceso. Segundo, el nombramiento, publicado en el diario oficial. Tercero, acatar la Constitución. Y cuarto, tomar posesión en plazo.
+N ¿Y si se me pasa el plazo de la toma de posesión?
+D Entonces no llegas a ser funcionaria. Apúntalo en grande cuando te toque.
+N ¿Requisitos para presentarme?
+D Capacidad para hacer las tareas, la titulación, dieciséis años cumplidos, no pasar de la edad de jubilación, y no estar inhabilitada ni separada del servicio por expediente disciplinario.
+P
+N Dame números de los que caen.
+D Tres. Siete por ciento: es la reserva mínima de vacantes para personas con discapacidad. Veintidós días hábiles: las vacaciones. Y tres años: lo máximo para un interino en una plaza vacante.
+N Siete por ciento, veintidós días, tres años.
+P
+N ¿Y qué pasa si Marina se va a cuidar a un familiar? ¿Pierde la plaza?
+D Pasa a otra situación administrativa. Hay cinco. Servicio activo, la normal. Servicios especiales, por ejemplo si ocupa un cargo político, y se le guarda la plaza. Servicio en otras Administraciones. Excedencia, como la de cuidado de familiares. Y suspensión de funciones.
+N La última suena mal.
+D Es por una sanción o una condena. La suspensión firme puede durar hasta seis años.
+P
+N Hablando de faltas, ¿también prescriben?
+D Sí. Las muy graves, a los tres años. Las graves, a los dos. Las leves, a los seis meses.
+N Tres, dos, seis meses.
+P
+N Vamos con mis preguntas.
+D Primera. Un asesor nombrado por confianza política, ¿qué tipo de personal es?
+P 4
+N Eventual.
+D Segunda. ¿Qué porcentaje mínimo de vacantes se reserva a personas con discapacidad?
+P 4
+N El siete por ciento.
+D Tercera. ¿Cuál es el último paso para ser funcionario?
+P 4
+N Tomar posesión, dentro del plazo.
+D Eso es. Se entra por igualdad, mérito y capacidad. Y tú ya vas por buen camino.

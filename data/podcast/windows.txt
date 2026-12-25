@@ -1,0 +1,39 @@
+N Raúl guardó un informe ayer, y hoy no lo encuentra. Hay gente en la sala, y además tiene que salir un momento. ¿Qué hace?
+D Dos atajos. Tecla Windows y la letra E: se abre el Explorador de archivos, y lo busca. Y antes de salir, Windows y la letra L: bloquea el equipo.
+N E de Explorador. L de... ¿largarse?
+D Es de lock, bloquear en inglés. Pero largarse también funciona.
+P
+N Dame más de esa familia.
+D Windows y D, el escritorio. De desktop. Windows e I, Configuración. Y Windows, Mayúsculas y S, para recortar una parte de la pantalla.
+N E, Explorador. D, escritorio. L, bloquear. I, Configuración.
+D Cuatro letras que caen mucho.
+P
+N ¿Y los de Control?
+D Funcionan casi en cualquier programa. Control y C, copiar. Control y X, cortar. Control y V, pegar. Y Control y Z, deshacer.
+N El que me salva la vida.
+D Y algunos sin Control. F dos cambia el nombre de un archivo. Alt y tabulador, cambia de ventana.
+N ¿Y borrar?
+D Suprimir lo manda a la Papelera. Pero Mayúsculas y Suprimir lo borra sin pasar por ella. Con ese, mucho cuidado.
+P
+N Copiar y cortar. La diferencia es fácil.
+D Fácil, pero la preguntan. Si copias, acabas con dos. Si cortas y pegas, solo hay uno, en otro sitio.
+N ¿Y si arrastro el archivo con el ratón?
+D Ahí está la trampa. Si arrastras dentro de la misma unidad, lo mueves. Si arrastras a otra unidad, por ejemplo a una memoria USB, lo copias.
+N Misma unidad, mueve. Otra unidad, copia.
+P
+N ¿Y si un programa se queda congelado?
+D Abre el Administrador de tareas, y ciérralo. Con Control, Mayúsculas y Escape llegas directo.
+N ¿Dónde veo cuánto ocupa un archivo?
+D En sus propiedades: el tamaño, las fechas y los permisos. Y si quieres separar trabajos, tienes los escritorios virtuales. Es como tener varias mesas en un solo ordenador.
+P
+N Pregúntame.
+D Primera. Te levantas de la mesa. ¿Qué pulsas?
+P 4
+N Windows y L.
+D Segunda. ¿Qué tecla sirve para cambiar el nombre de un archivo?
+P 4
+N F dos.
+D Tercera. Arrastras un archivo del disco a una memoria USB. ¿Se mueve o se copia?
+P 4
+N Se copia, porque es otra unidad.
+D Muy bien. Cuando llegues al ordenador, pruébalos. Los dedos también estudian.

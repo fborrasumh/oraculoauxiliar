@@ -1,0 +1,37 @@
+N Amparo tiene tres problemas. Quiere escribir a la Generalitat en valenciano, quejarse de un trato injusto, y saber quién revisa las cuentas.
+D El Estatut responde a los tres. Puede escribir en valenciano, porque es lengua oficial, igual que el castellano. Para quejarse, tiene al Síndic de Greuges. Y las cuentas las revisa la Sindicatura de Comptes.
+N Síndic y Sindicatura. Eso está puesto para fastidiar.
+D Un poco. Quédate con el apellido. Greuges son agravios: es el defensor de las personas. Comptes son cuentas: son los del dinero.
+P
+N Una pregunta básica. La Generalitat, ¿es el gobierno valenciano?
+D No, y mucha gente lo cree. La Generalitat es el conjunto de las instituciones. El gobierno es una parte, y se llama Consell.
+N ¿Y las otras partes?
+D En el centro hay tres piezas. Les Corts, que hacen las leyes y controlan al Consell. El President, que dirige el Consell y representa a la Comunitat. Y el Consell, que gobierna.
+N ¿Y al President quién lo elige?
+D Les Corts, de entre sus miembros. Y lo nombra el Rey.
+N ¿Cuántos diputados hay en Les Corts?
+D El Estatut dice un mínimo: noventa y nueve.
+P
+N Si lo eligen Les Corts, supongo que también lo pueden quitar.
+D Con una moción de censura. Y aquí viene el dato de oro. En Les Corts la tiene que proponer, como mínimo, la quinta parte de la cámara.
+N ¿No era la décima parte?
+D Eso es en el Congreso de los Diputados. Congreso, la décima. Les Corts, la quinta. Lo preguntan mucho.
+P
+N Quedan las otras instituciones. Eran seis, ¿no?
+D Seis. Ponle un verbo a cada una. El Síndic de Greuges defiende. La Sindicatura de Comptes revisa. La Acadèmia fija la norma del valenciano.
+N Defiende, revisa, y fija la norma.
+D Las otras tres asesoran, cada una en lo suyo. El Consell Valencià de Cultura, en cultura. El Comité Econòmic i Social, en economía y sociedad. Y el Consell Jurídic Consultiu, en Derecho.
+N ¿Y la Generalitat puede decidir sobre todo?
+D No. En algunas materias, las exclusivas, hace la ley y la aplica. Por ejemplo, el turismo o la cultura. En otras, el Estado pone la base, y ella la desarrolla. O el Estado pone la ley, y ella la ejecuta, como en la materia laboral.
+P
+N Vamos con las preguntas.
+D Primera. ¿Quién revisa las cuentas de la Generalitat?
+P 4
+N La Sindicatura de Comptes. Comptes, cuentas.
+D Segunda. ¿Qué parte de Les Corts propone una moción de censura?
+P 4
+N La quinta parte, como mínimo.
+D Tercera. ¿Quién nombra al President?
+P 4
+N El Rey. Pero lo eligen Les Corts.
+D Perfecto. Elegir y nombrar no es lo mismo.

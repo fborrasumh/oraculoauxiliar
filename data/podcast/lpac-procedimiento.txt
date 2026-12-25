@@ -1,0 +1,45 @@
+N Trabajo en un ayuntamiento, y entra Marta. Tiene un bar y quiere poner una terraza. Me deja una solicitud en la mesa. ¿Y ahora qué?
+D Ahora empieza el tema más importante de todos: el procedimiento administrativo. Son tres etapas. Iniciación, se abre el expediente. Instrucción, se reúnen los datos. Finalización, se decide.
+N ¿Y la ordenación? Me suena.
+D Es el motor. La Administración mueve el expediente por sí misma, sin que Marta tenga que pedirlo en cada paso.
+P
+N Empecemos. ¿Siempre empieza alguien como Marta?
+D No. Puede empezar a solicitud del interesado, como ella, o de oficio, cuando lo decide la Administración.
+N ¿Y si un vecino denuncia? Eso será a solicitud del vecino.
+D Trampa. La denuncia es inicio de oficio. El vecino avisa, pero quien decide empezar es la Administración. Y denunciar no lo convierte en interesado.
+P
+N Miro la solicitud, y falta un documento. ¿La rechazo?
+D No. Se le pide que lo corrija. Se llama subsanar, y tiene diez días.
+N ¿Y si no lo hace?
+D Se entiende que desiste. Pero hace falta una resolución que lo diga. No se archiva sin más.
+P
+N Lo ha traído. Ya está completa. Toca instruir.
+D Instruir es reunir lo necesario para decidir bien. Marta puede dar sus razones: son las alegaciones. Si hay hechos dudosos, se abre un período de prueba, de entre diez y treinta días.
+N ¿Y si pido un informe al técnico?
+D Tiene diez días para hacerlo. Y como norma general, los informes son facultativos y no vinculantes.
+N Traducido.
+D No es obligatorio pedirlos, y no obligan a quien decide.
+N Queda la audiencia.
+D Casi al final. Marta ve lo que se ha reunido, y puede responder. Entre diez y quince días.
+N Y la información pública, ¿es lo mismo?
+D No. La audiencia es para los interesados. La información pública es para cualquier persona, se anuncia en el diario oficial, y dura veinte días como mínimo. Piensa: cuanta más gente opina, más tiempo hace falta.
+P
+N ¿Y cómo acaba?
+D Lo normal, con una resolución. Pero hay más finales. Marta puede desistir, que es retirar esta solicitud. O renunciar, que es más serio, porque abandona el derecho.
+N Si desiste, ¿puede volver a pedirlo?
+D Como regla, sí, porque conserva el derecho. Si renuncia, lo ha dejado. Y hay otros dos finales. La caducidad: el asunto se para por culpa de Marta, se le avisa, y pasan tres meses. Y la imposibilidad de continuar, por algo que aparece después.
+P
+N Repaso los plazos. Subsanar, diez. Informe, diez. Prueba, de diez a treinta. Audiencia, de diez a quince. Información pública, veinte como mínimo. Caducidad, tres meses.
+D Impecable. Y hay una vía rápida, la tramitación simplificada, que se resuelve en treinta días.
+P
+N Pregúntame.
+D Primera. Una denuncia, ¿es inicio de oficio o a solicitud del interesado?
+P 4
+N De oficio.
+D Segunda. ¿Cuánto dura, como mínimo, la información pública?
+P 4
+N Veinte días.
+D Tercera. ¿Un informe obliga a quien decide?
+P 4
+N Como norma general, no. No es vinculante.
+D Tres de tres. Marta ya puede sacar las sillas, si se lo conceden.

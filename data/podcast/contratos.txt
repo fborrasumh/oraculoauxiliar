@@ -1,0 +1,40 @@
+N Si yo necesito una silla, voy a la tienda que me gusta y la compro. ¿Por qué un ayuntamiento no puede?
+D Porque gasta dinero de todos. Tiene que dar las mismas oportunidades a todas las empresas. Ese es el sentido de la ley de contratos.
+N Pues pongamos un ayuntamiento que necesita tres cosas: hacer un parque, comprar ordenadores y limpiar las oficinas.
+D Tres contratos distintos. El parque, contrato de obras. Los ordenadores, de suministro. La limpieza, de servicios.
+N Obras, suministro, servicios.
+D Y hay una cuarta idea que se confunde mucho: la concesión.
+P
+N ¿Qué tiene de especial una concesión?
+D El riesgo. En un contrato normal, la empresa hace su trabajo y cobra lo pactado. En una concesión, la empresa explota la obra o el servicio. Si viene poca gente, pierde ella.
+N Como quien lleva la cafetería de una estación.
+D Buena imagen. A eso se le llama riesgo operacional. Si lo asume la empresa, es concesión.
+P
+N Oye, ¿y para comprar cuatro cosas también hay que montar un procedimiento enorme?
+D No. Para eso está el contrato menor. En obras, menos de cuarenta mil euros. En suministros y servicios, menos de quince mil.
+N Cuarenta y quince. ¿Y se da directamente?
+D Se adjudica directamente, pero no sin papeles. Hace falta un informe que explique la necesidad, la aprobación del gasto y la factura. Y dura un año como máximo, sin prórroga.
+N Entonces, si necesito gastar cincuenta mil, hago cuatro contratos pequeños, y arreglado.
+D Ni se te ocurra. Partir un contrato para usar esta vía está prohibido.
+P
+N ¿Y para lo grande?
+D Hay varios procedimientos. En el abierto se presenta cualquier empresa interesada, y no se negocia. El abierto simplificado es parecido, pero más rápido.
+N ¿Y el restringido?
+D Primero se seleccionan las candidatas, y solo ellas presentan oferta. Y luego está la negociación, que solo cabe en los casos que marca la ley.
+P
+N Una más. Urgente y emergencia. ¿No es lo mismo?
+D No. En la urgencia se sigue el procedimiento, pero más deprisa. En la emergencia, por ejemplo una inundación, se actúa ya, sin tramitar el expediente antes.
+N Urgencia, corro. Emergencia, actúo.
+D Perfecto. Y un detalle final. No se puede contratar un servicio que suponga ejercer autoridad. Una empresa no puede poner multas en nombre de la Administración.
+P
+N Examen.
+D Primera. Límite del contrato menor de servicios.
+P 4
+N Menos de quince mil euros. En obras, menos de cuarenta mil.
+D Segunda. Comprar ordenadores, ¿qué contrato es?
+P 4
+N Suministro.
+D Tercera. ¿Qué diferencia a una concesión de un contrato de servicios?
+P 4
+N Que la empresa asume el riesgo operacional.
+D Muy bien. Igualdad para las empresas, y cuidado con el dinero de todos.

@@ -1,0 +1,73 @@
+N Imagina a Sara. Le deniegan una beca. Tiene la carta en la mano y está enfadada. ¿Qué hace?
+D Lo primero, respirar. Y lo segundo, buscar una frase en la carta: si esa decisión pone fin a la vía administrativa, o no.
+N Para, para. Pone fin a la vía administrativa. Eso suena a final de trayecto.
+D Es que es justo eso. Piensa en un edificio. Si por encima de quien ha decidido hay otro piso, otro jefe, todavía puedes subir. Si ya estás en la última planta, la vía administrativa se ha acabado.
+N Vale. Entonces, si queda un piso por encima, subo.
+D Subes. Y eso se llama recurso de alzada. Alzada, de alzar, de subir. Lo decide el superior jerárquico de quien dictó el acto.
+C L39 121 podrán ser recurridos en alzada ante el órgano superior jerárquico del que los dictó
+N ¿Y si estoy en la última planta?
+D Entonces tienes dos puertas. Una, pedirle al mismo órgano que se lo piense otra vez. Eso es el recurso de reposición. La otra, ir directamente al juez.
+C L39 123 podrán ser recurridos potestativamente en reposición ante el mismo órgano que los hubiera dictado
+N ¿Y puedo abrir las dos puertas a la vez?
+D No. Si pides reposición, tienes que esperar a que la resuelvan, o a que pase el plazo sin respuesta. Hasta entonces, no puedes ir al juez.
+C L39 123 No se podrá interponer recurso contencioso-administrativo hasta que sea resuelto expresamente
+N Entonces la reposición es voluntaria.
+D Exacto. La ley usa una palabra muy de examen: potestativa. Quiere decir que tú decides si la usas. La alzada, en cambio, no te la puedes saltar si quieres llegar al juez.
+P
+N Vamos con los plazos, que es donde yo me lío.
+D Son más fáciles de lo que parecen. Para presentar el recurso, siempre un mes. Un mes la alzada, y un mes la reposición.
+C L39 122 El plazo para la interposición del recurso de alzada será de un mes, si el acto fuera expreso
+C L39 124 El plazo para la interposición del recurso de reposición será de un mes, si el acto fuera expreso
+N ¿Eso es siempre, siempre?
+D Siempre que te hayan contestado por escrito. Si no te contestan, y hay silencio, puedes recurrir en cualquier momento desde que ese silencio produce efectos.
+C L39 122 podrán interponer recurso de alzada en cualquier momento a partir del día siguiente
+N ¿Y ellos cuánto tardan en resolver?
+D Ahí está la diferencia. La reposición, un mes. La alzada, tres meses.
+C L39 122 El plazo máximo para dictar y notificar la resolución será de tres meses
+C L39 124 El plazo máximo para dictar y notificar la resolución del recurso será de un mes
+N Déjame buscar un truco. La alzada sube. Y como tiene que subir escaleras, tarda más.
+D Pues ya no se te olvida. Subir cuesta tres meses. Quedarse en la misma planta, uno.
+P
+N Una duda muy práctica. Sara no sabe de leyes. Escribe un papel que dice «quiero quejarme de esto», y le pone mal el nombre al recurso. ¿Se lo tiran?
+D No. Si se entiende lo que quiere, se tramita igual. Equivocarse de nombre no es un obstáculo.
+C L39 115 no será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter
+N Menos mal. ¿Y mientras tanto? Imagina que en vez de una beca es una multa. Recurro, y ya no pago hasta que me contesten, ¿no?
+D Cuidado, que esa es la trampa más repetida. Recurrir no paraliza el acto. Esa es la regla general.
+C L39 117 no suspenderá la ejecución del acto impugnado
+N ¿Y no puedo hacer nada?
+D Puedes pedir la suspensión. Te la pueden conceder si el daño sería imposible o muy difícil de reparar, o si alegas que el acto es nulo de pleno derecho.
+C L39 117 Que la ejecución pudiera causar perjuicios de imposible o difícil reparación
+N ¿Y si pido la suspensión y nadie me contesta?
+D Buena pregunta. Si pasa un mes y no te han contestado, el acto se entiende suspendido.
+C L39 117 La ejecución del acto impugnado se entenderá suspendida si transcurrido un mes
+P
+N Me suena que hay un tercer recurso, con un nombre larguísimo.
+D El recurso extraordinario de revisión. Quédate con la palabra extraordinario. Solo sirve contra actos firmes, y solo por cuatro causas.
+C L39 125 Contra los actos firmes en vía administrativa podrá interponerse el recurso extraordinario de revisión
+N A ver, dímelas despacio.
+D Primera: un error de hecho, que se ve en los propios papeles del expediente. Segunda: aparecen documentos esenciales que demuestran el error. Tercera: una sentencia firme dice que había documentos o testimonios falsos. Y cuarta: una sentencia firme dice que hubo un delito, como el cohecho.
+N Error, documentos nuevos, falsedad y delito.
+D Perfecto. ¿Y el plazo? Para el error de hecho, cuatro años. Para las otras tres causas, tres meses.
+C L39 125 dentro del plazo de cuatro años siguientes a la fecha de la notificación de la resolución impugnada
+C L39 125 En los demás casos, el plazo será de tres meses
+P
+N ¿Y si Sara pierde la alzada? ¿Puede presentar otra alzada, un piso más arriba?
+D No. La resolución de la alzada pone fin a la vía administrativa. Contra ella solo queda ese recurso extraordinario, si se da alguna de las cuatro causas, o el juez.
+C L39 122 no cabrá ningún otro recurso administrativo, salvo el recurso extraordinario de revisión
+N Venga, ahora pregúntame tú. Y a quien nos escucha, también.
+D Vamos. Te dejo unos segundos para pensar. Primera: el acto no pone fin a la vía administrativa. ¿Qué recurso toca?
+P 4
+N Alzada. Queda un piso, así que subo.
+D Muy bien. Segunda: ¿cuánto tiempo tiene la Administración para resolver una reposición?
+P 4
+N Un mes. No sube escaleras.
+D Eso es. Tercera, y es la trampa: recurres una sanción. ¿Se paraliza automáticamente?
+P 4
+N No. Tengo que pedir la suspensión.
+D Tres de tres.
+P
+N Resumo, y nos vamos. Uno: miro si la carta pone fin a la vía administrativa.
+D Dos: si no pone fin, alzada, ante el superior. Si pone fin, reposición, ante el mismo órgano, o directamente al juez.
+N Tres: tengo un mes para recurrir. Me contestan en uno si es reposición, y en tres si es alzada.
+D Y cuatro: recurrir no paraliza nada por sí solo.
+N Sara ya sabe qué hacer con su carta. Y yo también.

@@ -1,0 +1,42 @@
+N Yo tengo Excel, y me va bien. ¿Para qué quiero Access?
+D Te lo cuenta Víctor. Tiene una hoja con solicitudes. En cada una escribe el nombre y la dirección de la persona. Una se muda, y tiene que corregir veinte filas.
+N Y se deja alguna.
+D Siempre. La solución es partir los datos. Una tabla de personas, donde cada una aparece una sola vez. Otra de solicitudes. Y una relación entre las dos.
+N Y la dirección se corrige en un solo sitio.
+D Eso es Access: guardar cada cosa una vez, y conectarla.
+P
+N ¿Qué piezas tiene?
+D Las tablas guardan los datos. Las consultas buscan, filtran y combinan. Los formularios sirven para introducir datos con comodidad. Y los informes los presentan, listos para imprimir.
+N Tabla, almacén. Consulta, pregunta. Formulario, mostrador. Informe, resultado.
+D Y además hay macros y módulos, que automatizan tareas.
+P
+N Registro y campo. Nunca sé cuál es cuál.
+D El registro es la fila: todos los datos de una persona. El campo es la columna: el mismo dato de todas, por ejemplo, el apellido.
+N Registro, fila. Campo, columna.
+P
+N ¿Y si hay dos personas que se llaman igual?
+D Para eso está la clave principal. Identifica cada registro. No se puede repetir, y no puede quedar vacía.
+N ¿Me la tengo que inventar?
+D Puedes usar el tipo Autonumeración. Access pone un número distinto a cada registro.
+P
+N Vamos con las relaciones.
+D Tres tipos. De uno a varios: una persona, muchas solicitudes. Es la más común. De uno a uno: una persona, una ficha. Y de varios a varios: alumnos y cursos.
+N Un alumno va a varios cursos, y un curso tiene varios alumnos.
+D Y esa necesita una tabla intermedia.
+N ¿Y la integridad referencial?
+D Es el vigilante. No deja que haya una solicitud de una persona que no existe.
+P
+N ¿Alguna trampa de examen?
+D Tres. El texto corto admite doscientos cincuenta y cinco caracteres. Un informe se puede hacer a partir de una tabla, y también de una consulta. Y un registro borrado no se recupera con deshacer.
+P
+N Pregúntame.
+D Primera. ¿Qué objeto sirve para introducir datos con comodidad?
+P 4
+N El formulario.
+D Segunda. ¿Puede repetirse la clave principal?
+P 4
+N No. Ni repetirse, ni quedar vacía.
+D Tercera. Alumnos y cursos. ¿Qué relación es, y qué necesita?
+P 4
+N De varios a varios, y una tabla intermedia.
+D Perfecto. Víctor corrige una vez, y se va a casa.

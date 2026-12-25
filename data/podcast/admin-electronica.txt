@@ -1,0 +1,40 @@
+N Alejandra se acuerda de presentar una solicitud un domingo, a las doce menos veinte de la noche. ¿Llega tarde?
+D No. El registro electrónico funciona todos los días del año, las veinticuatro horas.
+N Entonces, presentada el domingo.
+D Aquí viene la trampa. La puede enviar el domingo, pero a efectos de plazos, cuenta como presentada en la primera hora del siguiente día hábil. El lunes, si no es fiesta.
+P
+N ¿Y dónde la presenta? ¿En la web del ayuntamiento?
+D En la sede electrónica. No es lo mismo que el portal. El portal es para informarse, y te puede llevar a la sede. La sede es para tramitar, y su titular responde de que la información sea íntegra, veraz y actual.
+N Portal, miro. Sede, tramito.
+D Muy bien. ¿Y si no sabe hacerlo sola?
+N Que llame a un sobrino.
+D O que vaya a una oficina de asistencia en materia de registros. Están para eso.
+P
+N Ya ha dado a enviar. ¿Qué recibe?
+D Una copia, con la fecha, la hora y el número de registro. Cada Administración tiene un Registro Electrónico General. Y anota por orden de llegada o de salida.
+N ¿Y luego?
+D El documento pasa a un expediente electrónico: solicitudes, informes, acuerdos, notificaciones. Todo ordenado, y con un índice.
+N ¿También mis notas? Mis post-its.
+D No. Notas, borradores y opiniones quedan fuera. Es información auxiliar.
+P
+N En una pantalla, ¿cómo sé quién firma?
+D Depende. Si actúa una persona, usa su firma electrónica. Si actúa el sistema solo, sin que intervenga nadie directamente, es una actuación automatizada.
+N Como un justificante que sale solo.
+D Eso es. Y entonces se usa un sello electrónico, o un código seguro de verificación. Ese código largo que ves al pie de muchos documentos.
+P
+N Y por fin, la respuesta.
+D Le llega una notificación electrónica, en la sede o en la dirección electrónica habilitada única. Cuenta desde que accede al contenido.
+N ¿Y si no la abre? Por miedo.
+D Si está obligada a la vía electrónica, o la eligió, a los diez días naturales se entiende rechazada. No abrirla no sirve para esconderse.
+P
+N Examíname.
+D Primera. Solicitud enviada un sábado. ¿Cuándo cuenta?
+P 4
+N En la primera hora del siguiente día hábil.
+D Segunda. ¿Los borradores forman parte del expediente?
+P 4
+N No.
+D Tercera. Notificación sin abrir. ¿En cuántos días se entiende rechazada?
+P 4
+N Diez, y naturales.
+D Perfecto. Alejandra puede irse a dormir.

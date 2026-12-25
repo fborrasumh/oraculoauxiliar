@@ -1,0 +1,39 @@
+N Una asociación juvenil recibe dinero del ayuntamiento para montar un festival de lectura. ¿Es un regalo?
+D No. Es una subvención. Dinero público con condiciones: se da para un fin, se justifica, y si no se cumple, se devuelve.
+N ¿Y por qué no es un contrato? El ayuntamiento paga, y la asociación hace algo.
+D Porque el ayuntamiento no recibe nada directo a cambio. Si pagara por un servicio para él, sería un contrato.
+N Vale. Sin contraprestación. ¿Qué más la define?
+D Que está unida a un objetivo, el festival. Y que fomenta algo de utilidad pública o de interés social.
+P
+N ¿Quiénes salen en esta historia?
+D El órgano concedente, que da el dinero. El beneficiario, que hace la actividad. Y a veces una entidad colaboradora, que reparte los fondos o ayuda a gestionarlos.
+N ¿Puede ser beneficiario cualquiera?
+D No. Por ejemplo, no puede quien no esté al corriente con Hacienda o con la Seguridad Social.
+P
+N ¿Y cómo se elige a quién se le da?
+D Hay una regla y una excepción. La regla es la concurrencia competitiva: se comparan las solicitudes, y se ordenan con unos criterios fijados antes.
+N Como un concurso.
+D Como un concurso. Y la excepción es la concesión directa. Por ejemplo, cuando la subvención aparece con nombre propio en los presupuestos, o cuando la impone una ley.
+N Una pregunta con trampa, a ver si acierto yo. Como la asociación presenta una solicitud, el procedimiento empieza a solicitud del interesado.
+D Pues has caído. En concurrencia, empieza siempre de oficio, con una convocatoria. La solicitud viene después.
+P
+N Bien. Convocatoria, solicitudes. ¿Y luego?
+D Se valoran y se resuelve. La asociación hace el festival. Y después llega el paso que muchos olvidan: justificar.
+N Las facturas.
+D Demostrar en qué se gastó el dinero, y que se cumplió el objetivo. Es obligatorio.
+N ¿Y si no lo hace?
+D Hay que devolverlo. Se llama reintegro, y se paga con intereses de demora.
+N ¿En qué casos?
+D Los principales son tres. Si se consiguió falseando datos. Si no se cumplió el objetivo. O si no se justificó bien. Y la Administración tiene cuatro años para reclamarlo.
+P
+N Pregúntame.
+D Primera. ¿Cuál es la forma normal de conceder subvenciones?
+P 4
+N La concurrencia competitiva.
+D Segunda. ¿Cómo se inicia ese procedimiento?
+P 4
+N De oficio, con una convocatoria.
+D Tercera. ¿Cuántos años tiene la Administración para exigir el reintegro?
+P 4
+N Cuatro.
+D Perfecto. Una frase para el camino: dinero con un fin, que se justifica o se devuelve.

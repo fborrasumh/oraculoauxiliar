@@ -1,0 +1,36 @@
+N Hoy quiero seguir a una ley desde que es una idea hasta que se publica.
+D Pues empecemos por una asociación que quiere cambiar una ley y sale a la calle a pedir firmas. ¿Cuántas necesita?
+N Ni idea. ¿Cien mil?
+D Quinientas mil, como mínimo. Y no sirve para todo. Por ejemplo, quedan fuera los impuestos y las materias de ley orgánica.
+N Medio millón de firmas. Y con eso, ¿ya es ley?
+D Qué va. Con eso entra en el Congreso. Las Cortes tienen dos Cámaras: el Congreso y el Senado. Las dos se eligen por cuatro años.
+N ¿Y por qué dos?
+D Porque tienen papeles distintos. El Senado es la Cámara de representación territorial. Cada provincia elige cuatro senadores. Y el Congreso tiene la última palabra en las leyes, y elige al Presidente del Gobierno.
+N El Congreso tiene trescientos cincuenta diputados. Esa me la sé.
+D Esa es la trampa. La Constitución dice entre trescientos y cuatrocientos. El trescientos cincuenta está en la ley electoral.
+P
+N Vale, sigamos el viaje. ¿Quién puede proponer una ley, además de la gente con sus firmas?
+D El Gobierno, y entonces se llama proyecto de ley. O las propias Cámaras, y entonces es una proposición de ley.
+N Gobierno, proyecto. Cámaras, proposición.
+D Bien. El Congreso la debate y la aprueba. Después pasa al Senado, que tiene dos meses para vetarla o enmendarla. Si es urgente, veinte días.
+N ¿Y si el Senado la veta, se acabó?
+D No. El Congreso puede levantar el veto. Por último, el Rey la sanciona en quince días, la promulga, y ordena publicarla.
+P
+N Oye, ¿y las leyes orgánicas? Siempre me pregunto qué tienen de especial.
+D Regulan lo más delicado, como los derechos fundamentales. Y piden mayoría absoluta del Congreso, en una votación final. La ley ordinaria se aprueba por mayoría simple.
+N ¿Y el decreto-ley y el decreto legislativo? Esos dos son mi pesadilla.
+D Los dos los hace el Gobierno, y los dos valen como una ley. La diferencia es cuándo piden permiso. El decreto-ley es para urgencias: el Gobierno corre, lo dicta, y el Congreso lo vota después, en treinta días.
+N ¿Y el legislativo?
+D Al revés. Las Cortes se lo encargan antes, y el Gobierno lo escribe. Uno corre y pide permiso después. El otro pide permiso antes.
+P
+N Me gusta. Pregúntame.
+D Primera. El Gobierno presenta un texto en el Congreso. ¿Es proyecto o proposición?
+P 4
+N Proyecto. Proposición es la de las Cámaras.
+D Segunda. ¿Cuánto tiempo tiene el Senado, si no hay urgencia?
+P 4
+N Dos meses. Y veinte días si es urgente.
+D Tercera. Hay una inundación, y el Gobierno aprueba ayudas esa misma semana. ¿Qué norma usa?
+P 4
+N Un decreto-ley. Y el Congreso lo vota en treinta días.
+D Perfecto. Último dato, para aparcar: hay dos períodos de sesiones. De septiembre a diciembre, y de febrero a junio.

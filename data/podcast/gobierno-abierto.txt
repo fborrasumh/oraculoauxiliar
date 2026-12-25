@@ -1,0 +1,39 @@
+N Un ayuntamiento quiere reformar un parque. Pero lo hace de una forma rara: enseña los planos, pregunta al barrio, y al terminar explica en qué gastó el dinero.
+D Pues acaba de practicar el gobierno abierto, con tres pilares. Enseñar los planos es transparencia. Preguntar al barrio es participación. Y explicar el gasto es rendir cuentas.
+N Ver, opinar y responder.
+D Y hay un cuarto, la colaboración: Administración, ciudadanía y empresas trabajan juntas.
+P
+N Transparencia y participación. Yo las mezclo.
+D Mira hacia dónde va la flecha. En la transparencia, la información sale de la Administración hacia la gente. En la participación, las ideas van de la gente a la Administración.
+N Un portal con los contratos publicados.
+D Transparencia.
+N Unos presupuestos participativos.
+D Lo dice el nombre. Participación. ¿Y qué me dices de los datos abiertos?
+N Que son datos... que se pueden ver.
+D Y algo más. Se pueden reutilizar. Están en un formato que cualquiera puede usar, también un programa informático.
+P
+N Bien. Ahora el otro bloque, la Agenda dos mil treinta. ¿Quién la aprobó?
+D Naciones Unidas, en dos mil quince. No la Unión Europea, que es la respuesta falsa típica.
+N ¿Y cuántos objetivos tiene?
+D Diecisiete Objetivos de Desarrollo Sostenible. Y ciento sesenta y nueve metas.
+N Diecisiete y ciento sesenta y nueve. ¿Y es para los países pobres?
+D No. Compromete a todos los países. Y su horizonte es el año dos mil treinta.
+P
+N ¿Me tengo que saber los diecisiete?
+D De memoria, no. Pero reconoce algunos. El uno, el primero: fin de la pobreza. El cuatro, educación de calidad. El cinco, igualdad de género.
+N Uno, pobreza. Cuatro, educación. Cinco, igualdad.
+D El ocho, trabajo decente y crecimiento económico. El dieciséis, paz, justicia e instituciones sólidas.
+N Ese es el nuestro.
+D El que más toca a la Administración. Y el último, el diecisiete: alianzas para lograr los objetivos. Tiene lógica que esté al final: todo lo anterior solo sale si trabajamos juntos.
+P
+N Venga, pregúntame.
+D Primera. ¿Cuál es el objetivo número uno?
+P 4
+N Fin de la pobreza.
+D Segunda. Una consulta al vecindario antes de decidir. ¿Es transparencia o participación?
+P 4
+N Participación. Las ideas van hacia la Administración.
+D Tercera. ¿Quién aprobó la Agenda dos mil treinta?
+P 4
+N Naciones Unidas, en dos mil quince.
+D Perfecto. Gobierno abierto es cómo se gobierna. La Agenda, para qué.

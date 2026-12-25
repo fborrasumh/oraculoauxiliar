@@ -1,0 +1,39 @@
+N Pau tiene un juicio. Oye hablar del juez, de la fiscal y del Consejo General del Poder Judicial. ¿Quién decide si gana o pierde?
+D El juez. Solo el juez. La fiscal defiende la legalidad y el interés público, pero no decide. Y el Consejo gobierna a los jueces, pero no juzga a nadie.
+N Uno juzga, otra defiende la ley, y otro gobierna a los que juzgan.
+D Ya tienes el esqueleto del tema.
+P
+N ¿Y quién le dice al juez cómo tiene que decidir?
+D Nadie. Esa es la primera de sus cuatro notas. Los jueces son independientes. También son inamovibles: no se les aparta sin una causa prevista en la ley.
+N Independientes e inamovibles. Faltan dos.
+D Responsables de sus actos, y sometidos únicamente al imperio de la ley.
+N Una duda. La justicia, ¿emana del Rey? Porque las sentencias se dictan en su nombre.
+D Cuidado, que son dos cosas. La justicia emana del pueblo. Y se administra en nombre del Rey. Del pueblo nace, y en nombre del Rey se administra.
+P
+N Ahora, el lío de verdad. El Tribunal Supremo y el Consejo General del Poder Judicial.
+D Es el error más común. El Supremo juzga. Es el órgano superior en todos los órdenes. El Consejo gobierna: se ocupa de nombramientos, ascensos, inspección y disciplina.
+N El Supremo, siempre el más alto.
+D Con una excepción: las garantías constitucionales. Ahí decide el Tribunal Constitucional, que no pertenece al Poder Judicial.
+N ¿Y cuántos forman el Consejo?
+D Veinte miembros, más el Presidente del Tribunal Supremo, que también preside el Consejo. El mandato es de cinco años.
+N Veintiuno en total, entonces.
+D Sí. Y de esos veinte, doce son jueces y magistrados. De los otros ocho, cuatro los propone el Congreso y cuatro el Senado.
+P
+N Volvamos a la fiscal. ¿Es independiente, como el juez?
+D Los fiscales trabajan de otra manera. Actúan con unidad y con dependencia jerárquica. Es decir, tienen superiores que les dan instrucciones. Y siempre sujetos a la legalidad y a la imparcialidad.
+N ¿Quién nombra al Fiscal General?
+D El Rey, a propuesta del Gobierno, y después de oír al Consejo.
+N ¿Y nosotros pintamos algo en todo esto?
+D Sí. La ciudadanía participa por medio del jurado y de la acción popular.
+P
+N Hora del examen.
+D Primera. ¿De quién emana la justicia?
+P 4
+N Del pueblo. Y se administra en nombre del Rey.
+D Segunda. ¿Quién inspecciona y sanciona a los jueces, el Supremo o el Consejo?
+P 4
+N El Consejo. El Supremo juzga.
+D Tercera. ¿Cuántos miembros del Consejo propone el Senado, dentro de esos ocho juristas?
+P 4
+N Cuatro. Y otros cuatro, el Congreso.
+D Perfecto. Pau ya sabe a quién mirar en la sala.

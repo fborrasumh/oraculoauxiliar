@@ -1,0 +1,42 @@
+N Me llega un correo. «Su cuenta se cerrará hoy. Entre aquí, y escriba su contraseña.» Y parece de mi banco.
+D Para. Tiene las tres señales: mete prisa, amenaza, y te pide pulsar un enlace. Eso es phishing: alguien se hace pasar por otro para robarte datos.
+N ¿Y qué hago?
+D No pulses. Y si estás en el trabajo, avisa al servicio de informática.
+P
+N Lo confieso. Los nombres de los bichos informáticos me parecen todos iguales.
+D Cada uno hace una cosa. El virus se copia de un archivo a otro. El gusano se extiende solo por la red.
+N El gusano se arrastra solo.
+D El troyano parece un programa útil, pero esconde otra cosa. Como el caballo de Troya. Y el ransomware cifra tus archivos y te pide un rescate.
+N ¿Y el phishing?
+D Ese no ataca al ordenador. Te engaña a ti.
+P
+N Vamos a las piezas. Hardware y software.
+D Hardware, lo que se puede tocar. Software, los programas: el sistema operativo y las aplicaciones.
+N ¿Y la diferencia entre la memoria RAM y el disco?
+D Imagina tu mesa de trabajo. El procesador eres tú, que trabajas. La memoria RAM es la mesa: rápida, pero se vacía al apagar. El disco es el armario: conserva las cosas aunque apagues.
+N Por eso pierdo lo que no he guardado.
+D Porque estaba en la mesa, y no en el armario.
+N ¿Y los periféricos?
+D Conectan con el exterior. El teclado y el ratón son de entrada. La pantalla y la impresora, de salida. ¿Y una pantalla táctil?
+N De las dos.
+D Muy bien. Entrada y salida.
+P
+N Medidas. De menor a mayor.
+D Un byte son ocho bits. Y luego kilobyte, megabyte, gigabyte, terabyte, petabyte y exabyte. Cada una es unas mil veces la anterior.
+N Kilo, mega, giga, tera, peta, exa. Suena a conjuro.
+D Repítelo en un semáforo, y se te queda.
+P
+N ¿Y cómo me protejo?
+D Con cinco costumbres. Contraseñas largas, y distintas para cada servicio. Doble factor. Bloquear el equipo al levantarte. Actualizar. Y hacer copias de seguridad, en otro lugar.
+P
+N Venga, pregúntame.
+D Primera. Se corta la luz. ¿Qué se borra, la RAM o el disco?
+P 4
+N La RAM.
+D Segunda. ¿Qué va después del gigabyte?
+P 4
+N El terabyte.
+D Tercera. Un programa cifra tus archivos y pide dinero. ¿Cómo se llama?
+P 4
+N Ransomware.
+D Perfecto. Y recuerda: ante un correo con prisas, tú, con calma.

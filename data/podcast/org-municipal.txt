@@ -1,0 +1,41 @@
+N Un día normal en un ayuntamiento. Se aprueba una ordenanza, sale un bando por las fiestas, y el alcalde está en cama con fiebre. ¿Quién hace cada cosa?
+D La ordenanza, el Pleno. El bando, el alcalde. Y al alcalde enfermo lo sustituye un teniente de alcalde, por orden de nombramiento.
+N ¿Y cómo sé, en general, qué es de cada uno?
+D Hazte esta pregunta: ¿es gestión del día a día, o es una decisión de las importantes? El alcalde dirige, representa y gestiona. El Pleno decide lo importante y controla al gobierno.
+N Por ejemplo, el presupuesto.
+D Importante. Pleno. Y también las ordenanzas, el reglamento orgánico, y la plantilla.
+P
+N ¿Quién forma el Pleno?
+D Todos los concejales, con el alcalde, que lo preside.
+N ¿Y la Junta de Gobierno?
+D Esa la forman el alcalde y unos concejales que él elige. Como máximo, un tercio del total.
+N ¿Existe en todos los pueblos?
+D No. Es obligatoria con más de cinco mil habitantes. En los más pequeños, solo si se decide. Lo que existe siempre son cuatro cosas: el alcalde, los tenientes de alcalde, el Pleno, y la Comisión Especial de Cuentas.
+N La de Cuentas también, aunque sea un pueblo diminuto.
+D También. Es la que más se olvida.
+P
+N Ahora, los servicios mínimos. Sé que van por habitantes, pero siempre los mezclo.
+D Se van sumando, como capas. En todos los municipios: alumbrado, cementerio, recoger la basura, limpieza, agua, alcantarillado, accesos y pavimentación. Lo básico para vivir.
+N Más de cinco mil.
+D Parque, biblioteca y tratamiento de residuos.
+N Para, para. ¿La basura no estaba ya en todos?
+D Recogerla, sí. Tratarla, a partir de cinco mil. Ahí tienes una pregunta de examen.
+N Más de veinte mil.
+D Protección civil, bomberos, atención social inmediata e instalaciones deportivas. Y más de cincuenta mil: transporte urbano y medio ambiente urbano.
+N Cinco mil, parque y biblioteca. Veinte mil, bomberos y deporte. Cincuenta mil, autobús.
+D Tres imágenes, y lo tienes.
+P
+N ¿Y si un pueblo de trescientos habitantes no puede con todo?
+D Le ayuda la Diputación, que asiste sobre todo a los pequeños. Y según la ley valenciana, si un servicio es imposible o muy difícil, puede pedir una dispensa al Consell.
+P
+N Pregúntame.
+D Primera. ¿Quién dicta un bando?
+P 4
+N El alcalde.
+D Segunda. Un municipio de seis mil habitantes, ¿tiene que tener biblioteca pública?
+P 4
+N Sí, porque pasa de cinco mil.
+D Tercera. ¿En qué municipios existe la Comisión Especial de Cuentas?
+P 4
+N En todos.
+D Muy bien. El alcalde gestiona, el Pleno decide, y los servicios crecen con el pueblo.

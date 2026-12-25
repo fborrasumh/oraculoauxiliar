@@ -1,0 +1,37 @@
+N Leo tres ofertas de empleo. La primera dice: solo hombres. La segunda pide medir un metro ochenta para un puesto de oficina. Y en la tercera, retiran la plaza a una mujer cuando saben que está embarazada.
+D Las tres discriminan, pero no de la misma manera. ¿Cuál se ve a la primera?
+N La de solo hombres.
+D Discriminación directa: se trata peor a una persona por su sexo. ¿Y la del metro ochenta?
+N Parece igual para todos.
+D Parece. Pero deja fuera a la mayoría de las mujeres, sin una razón. Es discriminación indirecta: una regla que parece neutra, y en la práctica perjudica a un sexo, sin justificación.
+N ¿Y la del embarazo?
+D Directa. La ley lo dice expresamente: el trato desfavorable por embarazo o maternidad es discriminación directa.
+P
+N Otra pareja que se confunde: acoso sexual, y acoso por razón de sexo.
+D El acoso sexual es un comportamiento de naturaleza sexual que atenta contra la dignidad. El acoso por razón de sexo se hace en función del sexo de la persona, pero no tiene por qué ser sexual.
+N ¿Un ejemplo?
+D Humillar a una compañera porque ha sido madre. Y los dos se consideran siempre discriminatorios.
+P
+N ¿Y qué tiene que hacer la Administración, además de no discriminar?
+D Actuar. Puede adoptar acciones positivas: medidas a favor de las mujeres, para corregir una desigualdad de hecho.
+N ¿Eso no es discriminar a los hombres?
+D No, si son razonables y proporcionadas, y se mantienen mientras exista esa desigualdad. Además, la igualdad es transversal: afecta a todas las políticas. Hay que buscar una presencia equilibrada en los nombramientos. Y hacer un informe de impacto de género antes de aprobar ciertas normas y planes.
+P
+N En este tema hay más leyes, ¿no?
+D Dos más. La de violencia de género, de dos mil cuatro. Su ámbito es concreto: la violencia que ejerce sobre la mujer quien es o ha sido su pareja, aunque no hayan vivido juntos.
+N Aunque no hayan vivido juntos.
+D Eso cae. La víctima tiene derecho a información completa, a asistencia integral, y a asesoramiento jurídico gratuito, justo antes de denunciar.
+N ¿Y la otra?
+D La Ley cuatro de dos mil veintitrés, para la igualdad de las personas trans y los derechos de las personas LGTBI. Prohíbe discriminar por orientación o identidad sexual, por expresión de género, o por características sexuales.
+P
+N Vamos con las preguntas.
+D Primera. Una regla neutra que perjudica a un sexo, sin justificación. ¿Qué es?
+P 4
+N Discriminación indirecta.
+D Segunda. ¿Hace falta haber convivido para que se aplique la ley de violencia de género?
+P 4
+N No. Basta con ser o haber sido pareja.
+D Tercera. ¿Cómo deben ser las acciones positivas?
+P 4
+N Razonables y proporcionadas.
+D Muy bien. Tres leyes, y una sola idea: nadie recibe un trato peor por ser quien es.

@@ -1,0 +1,42 @@
+N Una empresa llega al ayuntamiento con la cartera abierta. Quiere comprar la plaza mayor, un monte comunal y un solar vacío.
+D Pues se va a llevar, como mucho, el solar. La plaza es de uso público. El monte comunal lo aprovechan los vecinos. Y el solar, si es patrimonial, se puede vender cumpliendo las normas.
+N Los tres son del ayuntamiento. ¿Por qué uno sí y los otros no?
+D Porque no importa solo de quién son, sino para qué sirven.
+P
+N Explícame esa diferencia.
+D Hay dos clases. Los bienes de dominio público, que están destinados a un uso o a un servicio público. Una calle, un parque, la casa consistorial. Y los comunales están en este grupo.
+N Y los otros serán los patrimoniales.
+D Los que no tienen ese destino. Se parecen más a la propiedad de cualquiera.
+P
+N Ahora vienen las tres palabras imposibles.
+D Inalienable, inembargable e imprescriptible. Vamos una a una. Inalienable: no se puede vender.
+N Inembargable: no se puede embargar. Esa sale sola.
+D E imprescriptible: nadie se hace dueño por usarlo muchos años. Aunque aparques veinte años en la misma plaza, la plaza no es tuya.
+N Ni se vende, ni se embarga, ni se gana por el uso.
+D Esas tres frases son el dominio público.
+N ¿Y si alguien lo ocupa?
+D El ayuntamiento puede recuperarlo por sí mismo. Si es de dominio público, en cualquier momento. Si es patrimonial, solo en el plazo de un año.
+P
+N Pasemos a los servicios. El autobús, el agua, la piscina. ¿Los tiene que prestar siempre el ayuntamiento?
+D No. Hay dos formas. Gestión directa: lo hace el propio ayuntamiento, o una entidad suya, como un organismo autónomo o una sociedad con todo el capital público.
+N ¿Y la indirecta?
+D Lo hace una empresa, con un contrato. Pero el servicio sigue siendo público. No deja de ser del ayuntamiento porque lo lleve otro.
+P
+N Y otra cosa. Si quiero abrir una tienda, ¿el ayuntamiento tiene algo que decir?
+D Sí, puede intervenir. Con normas generales, como las ordenanzas y los bandos. Con una licencia previa, pero solo cuando está justificada.
+N ¿Y si no hace falta licencia?
+D Entonces puede bastar una declaración responsable. Tú declaras que cumples, y empiezas. La comprobación llega después.
+N Licencia, pido y espero. Declaración responsable, declaro y abro.
+D Perfecto.
+P
+N Mis preguntas.
+D Primera. Imprescriptible. ¿Qué significa?
+P 4
+N Que nadie se hace dueño por usarlo durante años.
+D Segunda. Los bienes comunales, ¿son patrimoniales o de dominio público?
+P 4
+N De dominio público.
+D Tercera. ¿Cuánto tiempo hay para recuperar un bien patrimonial ocupado?
+P 4
+N Un año. Si fuera de dominio público, en cualquier momento.
+D Muy bien. Y la empresa, que vaya preguntando por el solar.

@@ -1,0 +1,42 @@
+N Un instituto necesita sillas. La directora llama y dice: ¿podemos comprarlas o no?
+D Hay que hacerse tres preguntas. ¿Hay crédito para eso? ¿Es suficiente? ¿Y cuándo se paga?
+N Crédito. ¿Como el del banco?
+D No. En un presupuesto, un crédito es dinero previsto para un fin. Si no está previsto, no se puede gastar. Y tampoco se puede gastar más de lo autorizado.
+P
+N ¿Y quién decide ese presupuesto?
+D Es una ley que se aprueba cada año. El Consell prepara el proyecto, y lo envía a Les Corts antes del uno de noviembre. Les Corts lo aprueban, lo enmiendan o lo devuelven.
+N ¿Y si el uno de enero no está?
+D Se prorroga el del año anterior. La Generalitat no se para.
+P
+N Me han dicho que cada gasto se clasifica de tres maneras.
+D Son tres preguntas. ¿Quién gasta? Es la clasificación orgánica. ¿Para qué se gasta? La clasificación por programas. ¿En qué se gasta? La económica.
+N Con las sillas. Quién: la conselleria de Educación. Para qué: la enseñanza. En qué: mobiliario.
+D Lo acabas de hacer perfecto.
+P
+N Vale, compramos. ¿Qué fases hay?
+D Primero, aprobar el gasto: se reserva una cantidad, aunque sea aproximada. Segundo, el compromiso: se encarga a una empresa concreta. A partir de ahí, la Generalitat está obligada.
+N ¿Tercero?
+D Reconocer la obligación. Las sillas han llegado, y se debe el dinero. Y por último, se ordena el pago y se paga.
+N Reservo, me comprometo, reconozco y pago.
+P
+N ¿Y si se acaba la tinta de la impresora? ¿Todo ese lío para un cartucho?
+D Para lo pequeño y repetitivo está la caja fija. Es un fondo permanente.
+N ¿Y el pago a justificar?
+D Es excepcional. Se paga sin tener todavía los documentos. Y luego hay que justificarlo, como regla, en tres meses.
+P
+N Última duda. Si el dinero no llega, ¿qué hacemos?
+D El presupuesto se puede modificar, pero por las vías de la ley. Si no había nada previsto, crédito extraordinario. Si había, pero no alcanza, suplemento.
+N Nada, extraordinario. Poco, suplemento.
+D También se puede mover dinero de un crédito a otro: es una transferencia. O aprovechar, en ciertos casos, lo que quedó del año anterior: es una incorporación.
+P
+N Pregúntame.
+D Primera. ¿Quién aprueba el presupuesto de la Generalitat?
+P 4
+N Les Corts. El Consell prepara el proyecto.
+D Segunda. ¿Para qué se gasta? ¿Qué clasificación responde a eso?
+P 4
+N La de programas.
+D Tercera. Hay crédito, pero no es suficiente. ¿Qué hace falta?
+P 4
+N Un suplemento de crédito.
+D Perfecto. El instituto ya tiene sus sillas.

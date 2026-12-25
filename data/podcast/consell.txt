@@ -1,0 +1,42 @@
+N En las noticias dicen que se crea una conselleria nueva. ¿Eso lo decide el Consell?
+D No. Lo decide el President. Y con esa pregunta ya has entrado en el corazón del tema: el President y el Consell no son lo mismo.
+N Uno es una persona, y el otro un equipo.
+D Exacto. El President dirige, el Consell decide en conjunto, y cada conseller lleva su área.
+P
+N Vamos a repartir tareas. Yo te digo una, y tú me dices quién. Nombrar a los consellers.
+D El President. Y por decreto, publicado en el diario oficial de la Generalitat.
+N Convocar y presidir las reuniones.
+D También el President.
+N Aprobar un proyecto de ley para llevarlo a Les Corts.
+D Eso ya es el Consell. Igual que dictar decretos y nombrar a los altos cargos.
+N O sea: nombrar consellers, el President. Nombrar altos cargos, el Consell.
+D Ahí está la trampa, y la acabas de ver tú sola.
+P
+N ¿Quién se sienta en esa mesa?
+D El President, con tratamiento de muy honorable. Los vicepresidentes, si los hay. Y los consellers, con tratamiento de honorable.
+N ¿Y los secretarios autonómicos?
+D Pueden asistir si se les convoca, pero no son miembros del Consell.
+P
+N ¿Qué normas salen de ahí? Porque he oído decretos, órdenes...
+D Van por orden. Una inferior no puede contradecir a una superior. Arriba del todo, los decretos del Consell. Segundo, los decretos del President.
+N ¿El President por debajo del Consell?
+D Sí. En las normas, el equipo está por encima de la persona que lo dirige. Tercero, las órdenes de las comisiones delegadas. Cuarto, las órdenes de las consellerias. Y por último, las de órganos inferiores.
+N Repito, que es largo. Decretos del Consell, decretos del President, comisiones delegadas, consellerias, y órganos inferiores.
+D Lo tienes.
+P
+N ¿Y cómo se acaba el mandato del President?
+D Las causas principales son tres. Porque hay elecciones que renuevan Les Corts. Porque pierde el apoyo, con una censura o una cuestión de confianza. O porque dimite.
+N Y si se va, ¿los consellers se quedan?
+D Cesan con él. Pero siguen en funciones hasta que haya un nuevo Consell. La casa no se queda vacía.
+P
+N Mis preguntas.
+D Primera. ¿Quién crea una conselleria nueva?
+P 4
+N El President.
+D Segunda. ¿Qué tiene más rango, un decreto del President o un decreto del Consell?
+P 4
+N El del Consell. El equipo, por encima.
+D Tercera. Dimite el President. ¿Qué pasa con los consellers?
+P 4
+N Cesan también, pero siguen en funciones hasta el nuevo Consell.
+D Muy bien. El President dirige, el Consell decide, y Les Corts controlan.

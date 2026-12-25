@@ -1,0 +1,47 @@
+N Inés sabe hacer los ejercicios. En casa los clava. Pero en el examen se atasca en el tercero, y deja veinte sin mirar.
+D No le falta capacidad. Le falta método. Con los psicotécnicos no se estudia de memoria: se entrena.
+N ¿Y cuál es el método?
+D Dos vueltas. En la primera, haces los fáciles sin parar. En la segunda, vuelves a los que marcaste. Y si uno no sale, lo dejas.
+N ¿Respondo al azar los que no sé?
+D Antes mira en las bases si los errores restan. Eso cambia la estrategia.
+P
+N Vamos con las series de números. Yo miro y me quedo en blanco.
+D Haz siempre las mismas pruebas, en el mismo orden. Primera: la diferencia. Tres, siete, once, quince. ¿Qué sigue?
+P 4
+N Suma cuatro cada vez. Diecinueve.
+D Segunda prueba: multiplicar o dividir. Ochenta, cuarenta, veinte.
+P 4
+N Se divide entre dos. Diez.
+D Tercera: dos operaciones a la vez. Dos, cinco, once, veintitrés. Es por dos, y más uno. Dos por dos, cuatro, y uno, cinco. ¿Cuál sigue al veintitrés?
+P 5
+N Veintitrés por dos, cuarenta y seis. Y uno, cuarenta y siete.
+D Muy bien. Y la cuarta prueba: dos series mezcladas. Uno, diez, dos, veinte, tres.
+P 4
+N Una va uno, dos, tres. Y la otra, diez, veinte. Sigue treinta.
+P
+N ¿Y las de letras?
+D Convierte las letras en números. A, uno. B, dos. Y busca el salto. A, C, E, G.
+P 4
+N De dos en dos. Sigue la I.
+D Y acuérdate de la eñe, entre la ene y la o. Lee siempre si el ejercicio la cuenta.
+P
+N Cálculo. Porcentajes.
+D El quince por ciento de ochenta. Piensa: el diez por ciento son ocho. El cinco, la mitad, cuatro.
+N Doce.
+D Ahora, una regla de tres. Si dos personas tardan seis días en pintar una casa, ¿cuánto tardan cuatro?
+N ¿Doce?
+D Antes de calcular, pregúntate: ¿tiene que salir más o menos?
+N Menos, claro. Hay más gente. Tres días.
+D Esa pregunta te ahorra la mitad de los errores.
+P
+N Y las palabras.
+D En las analogías, di la relación en voz alta. Pie es a zapato como mano es a...
+P 4
+N Guante. Porque es lo que la cubre.
+D Y si te toca comparar códigos largos, no los leas enteros. Ve de tres en tres cifras.
+P
+N Una última, para el camino.
+D Cien, noventa y cinco, ochenta y cinco, setenta. ¿Cuál sigue?
+P 6
+N Resta cinco, resta diez, resta quince. Ahora resta veinte. Cincuenta.
+D Perfecto. Un poco cada día, y con reloj. Así es como Inés va a terminar el examen.

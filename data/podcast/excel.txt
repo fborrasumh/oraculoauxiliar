@@ -1,0 +1,40 @@
+N Tomás suma los gastos del mes con la calculadora, y escribe el total a mano. Cambia una cifra, y todo mal. Otra vez a empezar.
+D Usa Excel como si fuera papel. Excel es una calculadora que recuerda cómo hiciste la cuenta. Si cambias un número, la rehace sola.
+N ¿Y cómo se lo digo?
+D Toda fórmula empieza por el signo igual. Igual, SUMA, y entre paréntesis las celdas. Y ya está.
+P
+N ¿En qué orden calcula? Porque a veces me salen cosas raras.
+D En el mismo que las matemáticas. Primero, los paréntesis. Después, multiplicar y dividir. Y al final, sumar y restar.
+N A ver. Dos más tres por cuatro.
+D Catorce. Primero tres por cuatro, doce. Y más dos, catorce. Si quieres veinte, tienes que poner el dos más tres entre paréntesis.
+P
+N Ahora, la pregunta estrella. Referencias relativas y absolutas.
+D Todo está en qué pasa al copiar la fórmula. La relativa cambia. Si apunta a la celda A uno, y la copias una fila más abajo, apunta a la A dos.
+N ¿Y la absoluta?
+D No se mueve. Se fija con el signo del dólar. Uno delante de la letra, y otro delante del número.
+N ¿Y para qué quiero que no se mueva?
+D Imagina que el IVA está en una sola celda, y calculas cien precios. Todos tienen que mirar a esa misma celda. La clavas con el dólar.
+N El dólar es una chincheta.
+D Perfecto. Y con la tecla F cuatro vas alternando.
+P
+N Funciones que hay que saber.
+D SUMA y PROMEDIO, claro. MAX y MIN. CONTAR cuenta las celdas con números. CONTARA, con una A al final, cuenta las que no están vacías.
+N CONTAR, números. CONTARA, cualquier cosa escrita.
+D Bien. La función SI elige entre dos resultados, según una condición. Y BUSCARV busca un dato en una tabla.
+P
+N ¿Y esos errores que parecen insultos?
+D Son pistas. Si pone DIV barra cero, estás dividiendo entre cero. Si pone NOMBRE, has escrito mal una función. REF, la celda ya no existe. Y VALOR, hay texto donde debería haber un número.
+N ¿Y cuando sale todo lleno de almohadillas?
+D Eso no es un error. La columna es estrecha. La ensanchas, y aparece el número.
+P
+N Venga.
+D Primera. ¿Con qué signo empieza una fórmula?
+P 4
+N Con el igual.
+D Segunda. Quieres contar las celdas que no están vacías. ¿Qué función usas?
+P 4
+N CONTARA, con A al final.
+D Tercera. ¿Cuánto es diez menos dos por tres?
+P 4
+N Cuatro. Primero dos por tres, seis. Y diez menos seis, cuatro.
+D Muy bien. Tomás ya ha guardado la calculadora en un cajón.

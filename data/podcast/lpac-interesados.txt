@@ -1,0 +1,46 @@
+N Estoy en el mostrador. Viene Hugo y me dice: quiero pedir esta ayuda para mi madre. ¿Se la recojo?
+D Hazte tres preguntas. Primera: ¿de quién es el derecho?
+N De su madre. Ella es la interesada.
+D Segunda: ¿puede actuar Hugo por ella?
+N Supongo que sí, si trae un poder o algo.
+D Sí, como representante, si lo acredita. Y la tercera es la buena: ¿y si no trae ningún papel?
+N Lo mando a casa.
+D No. La solicitud se recoge, y se le dan diez días para acreditar la representación. No se rechaza por eso.
+P
+N Entonces, ¿siempre hay que demostrar que representas a alguien?
+D No siempre. En los actos de mero trámite, la representación se presume. Por ejemplo, para preguntar o para recoger un impreso.
+N ¿Y cuándo se exige?
+D Cuando se compromete a la otra persona. Presentar solicitudes o declaraciones responsables, interponer recursos, desistir y renunciar.
+N Pedir, recurrir, retirarse, renunciar. Lo que tiene consecuencias.
+D Esa es la idea.
+P
+N Una cosa que me cuesta. ¿Quién es interesado? ¿Solo quien presenta el papel?
+D No. Hay tres formas. Una, quien inicia el procedimiento. Dos, quien tiene un derecho que puede verse afectado por la decisión. Ese es interesado aunque no aparezca.
+N ¿Y la tercera?
+D Quien tiene solo un interés legítimo. Ese también, pero tiene que presentarse antes de que haya resolución definitiva.
+N O sea: con un derecho, soy interesado aunque esté en mi casa. Con un interés, tengo que levantar la mano a tiempo.
+D Mejor no se puede decir.
+P
+N Hugo ya tiene su papel. ¿Ahora se identifica o firma?
+D Buena pregunta, porque son dos cosas. Identificarse es demostrar quién eres. Firmar es demostrar qué quieres.
+N ¿Y hace falta firmar siempre?
+D No. Para casi todo basta con identificarse. La firma es obligatoria justo en los actos que comprometen: solicitudes, declaraciones responsables, recursos, desistimiento y renuncia.
+N Los mismos de antes.
+D Los mismos. Así solo memorizas una lista. Y si Hugo no tiene certificado digital, un funcionario habilitado puede firmar por él, con su consentimiento expreso.
+P
+N ¿Y Hugo puede hacerlo en papel?
+D Sí. Una persona física puede elegir, papel o medios electrónicos. Pero hay quien está obligado a la vía electrónica.
+N Las empresas.
+D Las personas jurídicas: empresas, asociaciones. También los profesionales de colegiación obligatoria, en su actividad profesional. Quien represente a alguien que ya está obligado. Y los empleados públicos, en los trámites que hagan por serlo.
+P
+N Pregúntame.
+D Primera. Falta acreditar la representación. ¿Cuántos días se dan?
+P 4
+N Diez.
+D Segunda. Una asociación de vecinos quiere presentar un escrito en papel. ¿Puede?
+P 4
+N No. Es una persona jurídica, y está obligada a la vía electrónica.
+D Tercera. Para consultar cómo va un expediente, ¿hay que firmar?
+P 4
+N No, basta con identificarse.
+D Perfecto. Hugo se va con su solicitud presentada, y tú con el tema sabido.

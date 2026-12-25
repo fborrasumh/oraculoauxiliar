@@ -1,0 +1,43 @@
+N Dolores abre el buzón. El recibo del IBI, una tasa por el vado de su garaje, y una noticia: el presupuesto está expuesto al público. Tres papeles, y ninguno le gusta.
+D Pues con los tres nos hacemos el tema. Empecemos por lo que paga. ¿Por qué paga el IBI?
+N Por tener una casa.
+D Eso es un impuesto. Lo pagas por tener algo o por hacer algo, sin un servicio directo a cambio. ¿Y el vado?
+N Porque usa un trozo de acera para ella.
+D Eso es una tasa. Pagas por usar lo público de forma especial, o por un servicio que te afecta. Y hay un tercer tipo: las contribuciones especiales.
+N ¿Y esas?
+D Cuando una obra pública te beneficia a ti de forma especial. Te arreglan la calle, y tu casa vale más.
+N Impuestos, tasas y contribuciones especiales.
+P
+N ¿Cuántos impuestos puede cobrar un ayuntamiento?
+D Cinco. Tres son obligatorios: bienes inmuebles, actividades económicas y vehículos.
+N Casa, negocio y coche.
+D Ese es el truco. Y dos son voluntarios: el de construcciones y obras, y la plusvalía.
+N Obra y venta.
+D Casa, negocio y coche, obligatorios. Obra y venta, voluntarios.
+P
+N Ahora, el presupuesto. Dolores quiere quejarse. ¿Puede?
+D Sí. El presidente de la entidad, o sea, el alcalde, lo prepara. El Pleno lo aprueba de forma inicial, y se expone quince días. Ahí puede reclamar.
+N ¿Y si nadie reclama?
+D Queda aprobado. Ojo al número: presupuesto, quince días. Una ordenanza fiscal, treinta como mínimo.
+N ¿Y si llega enero y no hay presupuesto?
+D Se prorroga el del año anterior. Debería estar aprobado antes del treinta y uno de diciembre.
+P
+N Vamos a gastar. El ayuntamiento compra unas mesas.
+D Cuatro fases. Autorizar: podemos gastar hasta tres mil euros. Disponer: se las compramos a esta empresa, por dos mil ochocientos. Reconocer la obligación: las mesas han llegado, debemos el dinero. Y ordenar el pago.
+N Autorizo, dispongo, reconozco y pago.
+D Ordeno el pago, para ser exactos. Con esas cuatro, en ese orden.
+P
+N ¿Y cuando acaba el año?
+D El treinta y uno de diciembre se cierra. Antes del uno de marzo se hace la liquidación. Y luego viene la cuenta general, que informa la Comisión Especial de Cuentas, y también se expone al público.
+P
+N Tres preguntas, venga.
+D Primera. El impuesto sobre construcciones, ¿es obligatorio o voluntario?
+P 4
+N Voluntario. Obra y venta.
+D Segunda. ¿Cuántos días se expone el presupuesto?
+P 4
+N Quince.
+D Tercera. Han llegado las mesas, y se debe el dinero. ¿Qué fase es?
+P 4
+N Reconocer la obligación.
+D Muy bien. Dolores sigue pagando, pero ahora sabe por qué.

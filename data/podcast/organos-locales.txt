@@ -1,0 +1,42 @@
+N Trabajo en un pueblo de ocho mil habitantes, y me toca preparar el Pleno. Socorro.
+D Tranquila, son tres datos. Cada cuánto, con qué aviso, y cuántos tienen que venir.
+N ¿Cada cuánto?
+D En un pueblo de ese tamaño, un pleno ordinario cada dos meses, al menos. Si el municipio pasa de veinte mil, cada mes. Y si no pasa de cinco mil, cada tres.
+N Grande, cada mes. Mediano, cada dos. Pequeño, cada tres.
+D Uno, dos, tres. Y las Diputaciones, cada mes.
+P
+N ¿Con qué aviso convoco?
+D Con dos días hábiles, al menos.
+N ¿Y cuántos tienen que venir para que valga?
+D Un tercio de los miembros, y nunca menos de tres.
+N ¿Y si los concejales quieren un pleno ya, sin esperar?
+D Pueden pedir uno extraordinario. Hace falta la cuarta parte de los miembros. Y se tiene que celebrar en quince días hábiles, como máximo.
+P
+N Ya están sentados. Toca votar. ¿Qué mayoría?
+D La regla es la mayoría simple: más votos a favor que en contra, entre los presentes.
+N ¿Y la absoluta?
+D Más de la mitad de todos los miembros, estén o no estén. Si el Pleno tiene trece, hacen falta siete, aunque ese día vengan ocho.
+N ¿Y para qué se pide?
+D Para lo delicado. El reglamento orgánico, cambiar el término municipal, cambiar el nombre o la bandera, o crear una mancomunidad.
+P
+N En ese pleno quieren aprobar una ordenanza. ¿La votan, y ya está?
+D No. Son cuatro pasos. El Pleno la aprueba de forma inicial. Se expone al público, treinta días como mínimo. El Pleno resuelve las reclamaciones, y la aprueba de forma definitiva.
+N ¿Y si nadie reclama nada?
+D Entonces queda aprobada automáticamente. No hace falta volver a votar. Y el cuarto paso: se publica el texto completo en el Boletín Oficial de la Provincia.
+P
+N ¿Puede venir gente a mirar?
+D Al Pleno, sí. Sus sesiones son públicas. A la Junta de Gobierno Local, no. Y cualquier persona puede pedir copia de los acuerdos.
+N ¿Y si aprueban algo ilegal?
+D El Estado o la comunidad autónoma pueden pedir que lo anulen, o acudir al juez.
+P
+N Examíname.
+D Primera. Un pueblo de tres mil habitantes. ¿Cada cuánto hay pleno ordinario, como mínimo?
+P 4
+N Cada tres meses.
+D Segunda. ¿Cuántos días se expone una ordenanza?
+P 4
+N Treinta, como mínimo.
+D Tercera. Hay trece concejales, y vienen ocho. ¿Cuántos votos son la mayoría absoluta?
+P 4
+N Siete. Se cuentan todos, no solo los que han venido.
+D Perfecto. Ya puedes mandar la convocatoria.

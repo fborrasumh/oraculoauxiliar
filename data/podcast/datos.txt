@@ -1,0 +1,38 @@
+N Suena el teléfono en la oficina. «Hola, soy el hermano de Luis. ¿Me dice si ya le han concedido la ayuda?» Y suena muy simpático.
+D Por simpático que sea, no se lo puedes decir. Es un dato personal de Luis. Tendría que acreditar que lo representa.
+N ¿Y si dentro de dos años ya no trabajo ahí?
+D Tampoco. El deber de confidencialidad sigue, aunque cambies de trabajo.
+P
+N ¿Qué es exactamente un dato personal?
+D Lo que identifica a una persona, o permite identificarla. Un nombre, un teléfono, una matrícula.
+N ¿Y tratar datos?
+D Casi cualquier cosa que hagas con ellos. Recogerlos, guardarlos, borrarlos. Incluso solo mirarlos.
+N Y luego están el responsable y el encargado, que suenan igual.
+D El responsable decide para qué se usan. El encargado los trata por cuenta del responsable. Un ayuntamiento es el responsable. La empresa informática que le lleva el programa, el encargado.
+P
+N Vale. Y para usar los datos de alguien, siempre necesito su permiso.
+D Ese es el gran mito. El consentimiento es solo una de las bases posibles. La Administración casi siempre actúa por otras: una obligación legal, una misión de interés público, o el ejercicio de poderes públicos.
+N ¿Y cuando sí hace falta consentimiento?
+D Tiene que ser libre, específico, informado e inequívoco. El silencio no vale. Y el propio menor lo puede dar a partir de los catorce años.
+P
+N Luis quiere saber qué tenemos de él. ¿Puede?
+D Claro. Hay seis derechos. Te los digo como si hablara él. Acceso: ¿qué sabéis de mí? Rectificación: esto está mal. Supresión: borradlo.
+N Los otros tres serán los difíciles.
+D Limitación: guardadlo, pero no lo uséis. Portabilidad: dádmelo, que me lo llevo a otro sitio. Y oposición: no quiero que lo uséis para esto.
+N ¿Hay datos más delicados que otros?
+D Sí. La ideología, la religión, la salud, la orientación sexual, el origen racial o étnico. Con algunos de ellos, el consentimiento por sí solo no basta.
+P
+N ¿Qué hago yo en el mostrador, en la práctica?
+D Tres cosas. Comprueba quién pregunta, y con qué derecho. Pide solo los datos necesarios. Y no dejes papeles a la vista.
+P
+N Pregúntame.
+D Primera. ¿A partir de qué edad puede dar su consentimiento un menor?
+P 4
+N Catorce años.
+D Segunda. «Esto está mal, corregidlo». ¿Qué derecho es?
+P 4
+N Rectificación.
+D Tercera. Una empresa trata datos por cuenta del ayuntamiento. ¿Es responsable o encargada?
+P 4
+N Encargada.
+D Muy bien. Y al hermano de Luis, con toda la amabilidad del mundo, que no.

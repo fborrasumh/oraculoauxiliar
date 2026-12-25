@@ -1,0 +1,39 @@
+N Uno de enero. Bea oye en la radio que no hay presupuestos nuevos, y piensa: este mes no cobra nadie.
+D Que respire. Si las Cortes no los han aprobado, se prorrogan los del año anterior, de forma automática. Hasta que se aprueben los nuevos.
+N ¿Y quién los hace? ¿Las Cortes?
+D Los elabora el Gobierno. Los examinan, los enmiendan y los aprueban las Cortes. Elaborar y aprobar son dos verbos distintos, con dos dueños distintos.
+P
+N ¿Cuándo los tiene que presentar el Gobierno?
+D En el Congreso, y al menos tres meses antes de que terminen los del año anterior.
+N Si acaban en diciembre, antes de octubre.
+D Eso es. Y cuando todo termina, el Tribunal de Cuentas revisa lo que se hizo.
+N Que depende del Gobierno.
+D No. Depende de las Cortes. Imagina que quien revisa las cuentas dependiera de quien gasta.
+N No tendría mucho sentido.
+P
+N ¿Se puede aprovechar esa ley para crear un impuesto nuevo?
+D No. La Ley de Presupuestos no puede crear tributos. Puede modificarlos, pero solo si una ley tributaria lo permite.
+N No crea, pero a veces modifica.
+D Bien. Y otra regla. Si un grupo del Parlamento propone gastar más o ingresar menos, necesita la conformidad del Gobierno.
+P
+N Vamos con el gasto. ¿Son las mismas fases que en el ayuntamiento?
+D Parecidas, pero aquí la Ley General Presupuestaria distingue cinco. Aprobar el gasto. Comprometerlo. Reconocer la obligación. Ordenar el pago. Y pagar.
+N Aprobar, comprometer, reconocer, ordenar y pagar.
+D Y cuidado con una opción falsa: la ordenación del gasto. No existe. Lo que se ordena es el pago. Se preguntó en dos mil veintitrés.
+P
+N ¿Y eso de la estabilidad presupuestaria?
+D Es una regla para todas las Administraciones: hay un límite al déficit, a gastar más de lo que se ingresa. Y otra regla muy fuerte: el pago de la deuda pública tiene prioridad absoluta.
+N Primero se paga la deuda.
+D Antes que ningún otro gasto.
+P
+N Venga, examen.
+D Primera. ¿Quién elabora los Presupuestos Generales del Estado?
+P 4
+N El Gobierno. Las Cortes los aprueban.
+D Segunda. ¿Puede la Ley de Presupuestos crear un impuesto?
+P 4
+N No. Solo modificarlo, si una ley tributaria lo permite.
+D Tercera. ¿De quién depende el Tribunal de Cuentas?
+P 4
+N De las Cortes Generales.
+D Muy bien. Bea ya puede tomarse las uvas tranquila.

@@ -1,0 +1,42 @@
+N Amir pidió una licencia hace meses. Y nada. Silencio total. ¿Tienen que contestarle?
+D Sí. La Administración está obligada a resolver, siempre. En el plazo que diga la norma. Y si la norma no dice nada, en tres meses.
+N ¿Y si pasan los tres meses y siguen callados?
+D Aparece el silencio administrativo. Como regla general, si lo pidió él, el silencio es positivo. Quiere decir que sí.
+N Entonces, ¿a todos nos conviene que no contesten?
+D No corras, que hay bastantes excepciones. Es negativo, por ejemplo, si pides usar el dominio público, o en los recursos.
+P
+N ¿Qué diferencia hay, en la práctica?
+D El positivo vale como un sí de verdad. La Administración ya no puede contestar después que no. El negativo solo sirve para una cosa: para que puedas recurrir.
+N Hay una excepción rara con la alzada, ¿verdad?
+D Sí, y cae. Imagina que te callan un no. Recurres en alzada, y vuelven a callarse. Doble silencio. Pues entonces se entiende que te dan la razón, salvo en las materias excluidas.
+P
+N Vamos a contar días, que ahí siempre fallo.
+D Cuatro reglas. Una: los días son hábiles. Fuera sábados, domingos y festivos. Dos: se empieza a contar el día siguiente a la notificación.
+N ¿Y los meses?
+D Tres: el mes acaba el mismo día del mes siguiente. Te notifican un diez de marzo, y acaba el diez de abril. Y si ese día no existe, el último del mes.
+N Me notifican el treinta y uno de enero.
+D Pues acaba el último día de febrero. Y cuatro: si el final cae en inhábil, pasa al siguiente día hábil.
+P
+N ¿Y cómo me avisan? Porque si no me entero, no vale.
+D Para enviarte la notificación tienen diez días. Si es en papel, la puede recoger en tu casa cualquier persona mayor de catorce años.
+N ¿Y si no hay nadie?
+D Un segundo intento, dentro de los tres días siguientes, y a otra hora. Uno antes de las tres de la tarde, y otro después, con al menos tres horas de diferencia.
+N ¿Y la electrónica?
+D Si no la abres en diez días, se entiende rechazada. Y cuidado: esos diez son naturales, no hábiles.
+P
+N Última parte. Un acto que está mal. ¿Nulo o anulable?
+D Depende de lo grave que sea. Nulo es lo gravísimo: lo dicta un órgano manifiestamente incompetente, o se saltan todo el procedimiento. Eso no se puede arreglar.
+N Y anulable, todo lo demás.
+D Cualquier otra infracción de la ley. Y se puede convalidar, o sea, corregir. Un simple defecto de forma solo anula si el acto no puede alcanzar su fin, o si te deja indefenso.
+P
+N Venga.
+D Primera. La norma no fija plazo para resolver. ¿Cuál se aplica?
+P 4
+N Tres meses.
+D Segunda. ¿Desde qué día se cuenta un plazo?
+P 4
+N Desde el día siguiente a la notificación.
+D Tercera. Notificación electrónica sin abrir. ¿Diez días hábiles o naturales?
+P 4
+N Naturales.
+D Muy bien. Este tema cae mucho. Merece la pena volver a escucharlo otro día.

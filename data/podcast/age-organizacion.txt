@@ -1,0 +1,38 @@
+N Nico empieza a trabajar en un ministerio. Le dan un organigrama, y ve ministra, secretario de Estado, subsecretaria, director general, secretario general técnico. Quiere salir corriendo.
+D Dile que no corra. Hay una línea que divide el papel en dos. Arriba, los órganos superiores. Debajo, los directivos.
+N ¿Y quién está arriba?
+D Solo dos. Los ministros y los secretarios de Estado. Nadie más.
+N ¿El subsecretario tampoco?
+D Tampoco, y es la pregunta estrella. El subsecretario es un órgano directivo. Igual que los secretarios generales, los secretarios generales técnicos, los directores generales y los subdirectores generales.
+N Los superiores deciden la política, y los directivos la llevan a la práctica.
+D Eso es.
+P
+N Hay otra cosa que me vuelve loca. Lo de que un cargo tiene la categoría de otro.
+D Son cuatro parejas. El secretario general tiene categoría de subsecretario. El secretario general técnico, de director general.
+N Secretario general, subsecretario. Con la palabra técnico, baja a director general.
+D Muy bien visto. Y en el territorio, el delegado del Gobierno tiene rango de subsecretario. Y el subdelegado, nivel de subdirector general.
+P
+N ¿Qué hace cada uno de esos dos?
+D El delegado del Gobierno representa al Gobierno en una comunidad autónoma. Hay uno por comunidad. Lo nombra el Consejo de Ministros.
+N ¿Y el subdelegado?
+D Uno por provincia, en las comunidades que tienen varias. Lo nombra el delegado. Y tiene que ser funcionario de carrera del subgrupo A uno.
+N O sea, que en Alicante hay un subdelegado, y en València está la delegación.
+D Exacto. El delegado, para toda la Comunitat. Y el subdelegado, para la provincia.
+P
+N ¿Y el Gobierno, quién lo forma?
+D El Presidente, los vicepresidentes, si los hay, y los ministros. Se reúnen en Consejo de Ministros, y en comisiones delegadas.
+N Y los secretarios de Estado.
+D No. Otra trampa. Son órganos superiores, pero no son miembros del Gobierno. Lo apoyan.
+N Superiores, sí. Gobierno, no.
+P
+N Pregúntame.
+D Primera. ¿El subsecretario es órgano superior o directivo?
+P 4
+N Directivo. Los superiores son dos: ministros y secretarios de Estado.
+D Segunda. ¿Quién nombra al subdelegado del Gobierno?
+P 4
+N El delegado.
+D Tercera. ¿Un secretario de Estado es miembro del Gobierno?
+P 4
+N No. Es órgano superior, pero no es miembro del Gobierno.
+D Perfecto. Nico ya puede colgar el organigrama en la pared.

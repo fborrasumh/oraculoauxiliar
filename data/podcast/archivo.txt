@@ -1,0 +1,40 @@
+N Piden un expediente de hace siete años. Quien lo llevaba ya se jubiló. Abrimos tres armarios. Nada.
+D Alguien guardó, pero no archivó. Archivar es guardar de forma que otra persona lo encuentre dentro de diez años.
+N ¿Y qué falló?
+D Tres posibilidades. No se registró. No se ordenó con un criterio conocido. O no pasó al archivo que le tocaba.
+P
+N Registrar y archivar, ¿no es lo mismo?
+D No. Registrar es anotar que un documento entra o sale, con su fecha y su número. Archivar es conservarlo ordenado, para poder consultarlo.
+N El registro es el portero, que apunta quién entra. Y el archivo es la casa.
+D Me la quedo.
+P
+N ¿Por qué hay tantos archivos distintos?
+D Porque los documentos envejecen. Al principio se usan todos los días. Eso es el archivo de gestión, o de oficina. Cuando ya se usan menos, pasan al archivo central.
+N ¿Y después?
+D Al archivo intermedio. Se consultan poco, y se valora qué se conserva. Y lo que tiene valor permanente acaba en el archivo histórico.
+N Gestión, central, intermedio e histórico.
+D De más joven a más viejo. Y pasar de un archivo a otro se llama transferencia.
+P
+N ¿Cómo ordeno yo mi armario?
+D Depende de cómo lo vayas a buscar. Si buscas por nombre, alfabético. Por número de expediente, numérico. Por fecha, cronológico. Por lugar, geográfico. Y por asunto, por materias.
+N Si tengo licencias por calles, geográfico.
+D Exacto.
+P
+N ¿Y ahora que ya casi no hay papel?
+D La idea es la misma. Cada Administración mantiene un archivo electrónico único, con los documentos de los procedimientos terminados. Y en un formato que se pueda leer aunque pasen los años.
+N Que no me pase como con los disquetes.
+D Justo eso. Y otro dato: una copia auténtica tiene la misma validez que el original.
+N Entonces hago una copia, y tiro lo viejo.
+D Ni hablar. No se elimina un documento por decisión propia. Hace falta autorización, según la normativa.
+P
+N Pregúntame.
+D Primera. ¿En qué archivo están los documentos que se usan a diario?
+P 4
+N En el de gestión, o de oficina.
+D Segunda. ¿Cómo se llama el paso de un archivo a otro?
+P 4
+N Transferencia.
+D Tercera. Ordenar por fecha, ¿qué tipo de orden es?
+P 4
+N Cronológico.
+D Perfecto. Quien busque ese expediente dentro de siete años te dará las gracias.

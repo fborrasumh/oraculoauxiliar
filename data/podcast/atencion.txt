@@ -1,0 +1,39 @@
+N Joaquín viene por tercera vez, por el mismo trámite. Habla alto, está rojo, y detrás hay seis personas en la cola. Yo me escondería.
+D Y sería lo peor. Joaquín necesita tres cosas. Que lo escuches, que lo entiendas, y que le digas cuál es el siguiente paso.
+N ¿Y si lo que dice no es justo?
+D Déjale terminar. Interrumpir a alguien enfadado es echar gasolina.
+P
+N ¿Hay un método? Porque a mí me dicen «sé amable», y ya está.
+D Hay cuatro fases. Acogida: saludas y miras a la persona. Escucha: preguntas, y compruebas que has entendido. Respuesta: clara, sin palabras técnicas. Y despedida: resumes, y preguntas si queda alguna duda.
+N Acogida, escucha, respuesta y despedida.
+D En ese orden. Si empiezas por la respuesta, contestas a una pregunta que nadie te ha hecho.
+P
+N ¿Qué es eso de la escucha activa?
+D Que se note que escuchas. No interrumpes, y reformulas. «Si le he entendido bien, le falta un documento. ¿Es así?»
+N ¿Y lo contrario?
+D Mirar la pantalla mientras te hablan. Terminar sus frases. Y la peor de todas: «eso no es cosa mía».
+P
+N Llaman por teléfono y preguntan cómo va un expediente. ¿Lo digo?
+D Piensa qué tipo de información es. La general, los horarios, los requisitos, se da a cualquiera, sin pedirle nada. La particular, cómo va un expediente concreto, solo a la persona interesada o a su representante.
+N Y por teléfono no veo quién es.
+D Por eso, cuidado. No des información particular si no puedes asegurarte.
+P
+N Volvamos a Joaquín. Dice que quiere poner una queja.
+D Pues es su derecho, y una queja también es información. Cuatro pasos. Calma, sin discutir. Entiende, separa el problema del enfado. Informa, explícale cómo se presenta. Y deja constancia.
+N ¿Y cuánto tardan en contestarle?
+D En la Administración General del Estado, hay veinte días hábiles para informarle de lo que se ha hecho.
+P
+N Una última situación. Viene una persona sorda con un acompañante. ¿A quién le hablo?
+D A ella. Siempre a la persona, no a quien la acompaña. Pregunta antes de ayudar. Y adapta la forma: escribe, repite, usa frases cortas.
+P
+N Venga, mis preguntas.
+D Primera. ¿Cuáles son las cuatro fases de la atención?
+P 4
+N Acogida, escucha, respuesta y despedida.
+D Segunda. ¿A quién se le da la información particular?
+P 4
+N A la persona interesada, o a quien la represente.
+D Tercera. ¿Qué plazo hay en el Estado para responder a una queja?
+P 4
+N Veinte días hábiles.
+D Muy bien. Y Joaquín, por fin, se va con su trámite hecho.
