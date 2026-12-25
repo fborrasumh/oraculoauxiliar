@@ -140,8 +140,18 @@ function vistaTema(x) {
   return `<button class="oa-link" type="button" data-ir="${sel().length ? 'plan' : 'inicio'}">Volver al plan</button><h1>${esc(x.nombre)}</h1>
   <div class="oa-fila" style="margin-bottom:18px"><button class="btn btn-primary" type="button" data-prac="${x.id}"${n ? '' : ' disabled'}>Practicar (${n} preguntas)</button><button class="btn btn-ghost" type="button" data-ia="${x.id}">Generar con IA</button></div>
   ${ep.length ? `<details class="card"><summary><b>Qué piden tus oposiciones de este tema</b></summary><ul>${ep.join('')}</ul></details>` : ''}
+  ${D.explica[x.id] ? `<div class="card"><h3>Entiende el tema</h3><p>Explicado con un caso, esquemas y trampas de examen. Empieza por aquí y deja la ley para después.</p><p><a class="btn btn-primary" href="presentaciones/${x.id}.html">Ver la presentación (${D.explica[x.id]} diapositivas)</a></p><div id="video"></div></div>` : ''}
   ${x.ideas.length ? `<div class="card"><h3>Ideas clave</h3><ul>${x.ideas.map(i => `<li>${esc(i)}</li>`).join('')}</ul><p class="oa-mini">Resumen propio de apoyo: no sustituye a un temario completo.</p></div>` : ''}
+  ${x.preceptos.length && D.explica[x.id] ? '<h2>El texto de la ley</h2>' : ''}
   ${x.preceptos.length ? '<div id="ley" class="oa-ley"><p class="oa-mini">Cargando el articulado…</p></div>' : ''}`;
+}
+async function cargaVideo(id) {   // el vídeo solo aparece si está publicado
+  if (!D.explica[id]) return;
+  try {
+    const r = await fetch('videos/indice.json'), v = r.ok && (await r.json())[id], box = $('video');
+    if (!v || !box || arg !== id) return;
+    box.innerHTML = `<video class="oa-video" controls preload="none" aria-label="Vídeo del tema"><source src="videos/${id}.mp4" type="video/mp4"><track kind="captions" srclang="es" label="Español" src="videos/${id}.vtt" default></video><p class="oa-mini">Vídeo de ${Math.round(v.segundos / 60)} minutos con subtítulos. Voz generada con IA.</p>`;
+  } catch { /* sin conexión o sin vídeos: queda la presentación */ }
 }
 async function textos(id) { const r = await fetch(`data/textos/${id}.json`); if (!r.ok) throw new Error('No se pudo cargar el articulado.'); return r.json(); }
 async function cargaLey(id) {
@@ -219,7 +229,7 @@ function vistaResultado() {
 }
 const TRAS = {
   inicio: () => { $('muns').innerHTML = listaMun(); $('busca').oninput = $('soloConv').onchange = () => { $('muns').innerHTML = listaMun(); }; },
-  temario: () => { if (arg) cargaLey(arg); },
+  temario: () => { if (arg) { cargaLey(arg); cargaVideo(arg); } },
   simulacro: () => {
     clearInterval(reloj); const s = S.ses; if (!s || s.modo !== 'examen' || s.fin || !$('reloj')) return;
     const tic = () => { const q = s.minutos * 60 - (Date.now() - s.inicio) / 1000; if (q <= 0) { clearInterval(reloj); toast('Se acabó el tiempo'); return termina(); } if ($('reloj')) $('reloj').textContent = mmss(Math.floor(q)); };
