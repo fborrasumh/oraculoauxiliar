@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978. Estructura y contenido. Preámbulo y Título preliminar. Reforma de la Constitución. Derechos y deberes fundamentales.|ce-derechos ce-corona
+2|El Municipio: concepto y elementos. El Término municipal.|municipio
+3|La población municipal. El padrón de habitantes. La organización del municipio. Derechos de los extranjeros. Órganos necesarios y complementarios.|municipio org-municipal
+4|La Organización Municipal. El alcalde, el Pleno, los tenientes de alcalde, la Junta de Gobierno Local y las Comisiones Informativas.|org-municipal
+5|Las competencias del municipio. Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificados de acuerdos.|org-municipal organos-locales
+6|Los interesados en el procedimiento administrativo: concepto y capacidad de obrar. Sistemas de identificación y firma. Uso de medios electrónicos. Derechos y obligaciones de las personas en sus relaciones con la administración.|lpac-interesados
+7|De la actividad de las administraciones públicas. Normas generales de actuación. Términos y plazos. De los actos administrativos. Requisitos de los actos administrativos. Eficacia de los actos. Supuestos de nulidad de pleno derecho y de anulabilidad. Conversión de actos viciados, conservación de actos y trámites y convalidación|lpac-actos
+8|Iniciación del procedimiento administrativo. Clases. Medidas provisionales. Subsanación y mejora de la solicitud. Declaración responsable y comunicación.|lpac-procedimiento
+9|Ordenación del procedimiento administrativo. Instrucción del procedimiento administrativo. Finalización del procedimiento administrativo.|lpac-procedimiento
+10|Tramitación simplificada del procedimiento. La ejecución. Revisión de actos en vía administrativa. La obligación de la Administración de resolver. El Silencio administrativo. Efectos. Recursos administrativos. Objeto y clases.|lpac-actos lpac-procedimiento lpac-recursos
+11|El personal al servicio de las entidades locales: Clases, régimen jurídico, derechos y deberes. El acceso a los empleos locales: Sistema de selección y provisión. El régimen de responsabilidad civil, penal y patrimonial. Incompatibilidades.|ebep
+12|La Ley 3/2019, de 18 de febrero, de servicios sociales inclusivos de la Comunitat Valenciana (I): Título Preliminar. El Sistema Público Valenciano de Servicios Sociales. Catálogo y carteras de prestaciones del Sistema Público Valenciano de Servicios Sociales.|
+13|El presupuesto general de las entidades locales: concepto y contenido. Especial referencia a las bases de ejecución del presupuesto. La elaboración y aprobación del presupuesto general. La prórroga presupuestaria.|haciendas
+14|El Real Decreto Legislativo 2/2004, de 5 de marzo, por el cual se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales: Recursos de los municipios: concepto de tasas, contribuciones especiales, impuestos y precios públicos. Tipos de Impuestos.|haciendas
+15|Los contratos del sector público. Objeto y ámbito de aplicación de la Ley de Contratos del Sector Público.|contratos
+16|Efectos de los contratos. Prerrogativas de la Administración pública en los contratos administrativos. Ejecución de los contratos. Modificación de los contratos. Suspensión y extinción de los contratos. Cesión de los contratos y subcontratación.|contratos
+17|Tipos de contratos del sector público. Disposiciones generales sobre la contratación del sector público: racionalidad y consistencia, libertad de pactos y contenido mínimo del contrato, perfección y forma del contrato, régimen de invalidez, recurso especial en materia de contratación.|contratos
+18|Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público. Principios y órganos colegiados. Funcionamiento electrónico del sector público. Servicios y colaboración.|lrjsp
+19|Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.|datos
+20|La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: Título preliminar; Título I y Título II: Capítulo I.|igualdad

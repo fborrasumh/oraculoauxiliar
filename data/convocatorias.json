@@ -10,11 +10,11 @@
    "bop": [
     {
      "num": "202",
-     "fecha": "23 de octubre de 2026"
+     "fecha": "2026-10-23"
     },
     {
      "num": "213",
-     "fecha": "9 de noviembre de 2026"
+     "fecha": "2026-11-09"
     }
    ],
    "detalle": [
@@ -29,11 +29,11 @@
    "bop": [
     {
      "num": "162",
-     "fecha": "27 de agosto"
+     "fecha": "2026-08-27"
     },
     {
      "num": "202",
-     "fecha": "23 de octubre de 2026"
+     "fecha": "2026-10-23"
     }
    ],
    "detalle": [
@@ -49,7 +49,7 @@
    "bop": [
     {
      "num": "171",
-     "fecha": "9 de septiembre de 2026"
+     "fecha": "2026-09-09"
     }
    ],
    "detalle": [
@@ -64,7 +64,7 @@
    "bop": [
     {
      "num": "158",
-     "fecha": "21 de agosto"
+     "fecha": "2026-08-21"
     }
    ],
    "detalle": [
@@ -79,11 +79,11 @@
    "bop": [
     {
      "num": "72",
-     "fecha": "20 de abril"
+     "fecha": "2026-04-20"
     },
     {
      "num": "132",
-     "fecha": "16 de julio de 2026"
+     "fecha": "2026-07-16"
     }
    ],
    "detalle": [
@@ -98,7 +98,7 @@
    "bop": [
     {
      "num": "135",
-     "fecha": "21 de julio de 2026"
+     "fecha": "2026-07-21"
     }
    ],
    "detalle": [
@@ -113,7 +113,7 @@
    "bop": [
     {
      "num": "127",
-     "fecha": "9 de julio de 2026"
+     "fecha": "2026-07-09"
     }
    ],
    "detalle": [
@@ -128,7 +128,7 @@
    "bop": [
     {
      "num": "144",
-     "fecha": "3 de agosto de 2026"
+     "fecha": "2026-08-03"
     }
    ],
    "detalle": [
@@ -143,7 +143,7 @@
    "bop": [
     {
      "num": "72",
-     "fecha": "20 de abril de 2026"
+     "fecha": "2026-04-20"
     }
    ],
    "detalle": [
@@ -158,7 +158,7 @@
    "bop": [
     {
      "num": "104",
-     "fecha": "4 de junio de 2026"
+     "fecha": "2026-06-04"
     }
    ],
    "detalle": [
@@ -175,7 +175,7 @@
    "bop": [
     {
      "num": "96",
-     "fecha": "25 de mayo"
+     "fecha": "2026-05-25"
     }
    ],
    "detalle": [
@@ -190,7 +190,7 @@
    "bop": [
     {
      "num": "94",
-     "fecha": "21 de mayo de 2026"
+     "fecha": "2026-05-21"
     }
    ],
    "detalle": [
@@ -216,11 +216,11 @@
    "bop": [
     {
      "num": "217",
-     "fecha": "13 de noviembre de 2025"
+     "fecha": "2025-11-13"
     },
     {
      "num": "222",
-     "fecha": "20 de noviembre de 2025"
+     "fecha": "2025-11-20"
     }
    ],
    "detalle": [
@@ -236,7 +236,7 @@
    "bop": [
     {
      "num": "59",
-     "fecha": "27 de marzo de 2026"
+     "fecha": "2026-03-27"
     }
    ],
    "detalle": [
@@ -251,7 +251,7 @@
    "bop": [
     {
      "num": "41",
-     "fecha": "2 de marzo de 2026"
+     "fecha": "2026-03-02"
     }
    ],
    "detalle": [
@@ -266,7 +266,7 @@
    "bop": [
     {
      "num": "118",
-     "fecha": "25 de junio"
+     "fecha": "2025-06-25"
     }
    ],
    "detalle": [
@@ -282,7 +282,7 @@
    "bop": [
     {
      "num": "95",
-     "fecha": "21 de mayo de 2025"
+     "fecha": "2025-05-21"
     }
    ],
    "detalle": [
@@ -297,7 +297,7 @@
    "bop": [
     {
      "num": "249",
-     "fecha": "30 de diciembre"
+     "fecha": "2024-12-30"
     }
    ],
    "detalle": [
@@ -312,7 +312,7 @@
    "bop": [
     {
      "num": "6",
-     "fecha": "12 de enero de 2026"
+     "fecha": "2026-01-12"
     }
    ],
    "detalle": [
@@ -327,7 +327,7 @@
    "bop": [
     {
      "num": "240",
-     "fecha": "17 de diciembre de 2025"
+     "fecha": "2025-12-17"
     }
    ],
    "detalle": [
@@ -342,7 +342,7 @@
    "bop": [
     {
      "num": "243",
-     "fecha": "22 de diciembre de 2025"
+     "fecha": "2025-12-22"
     }
    ],
    "detalle": [
@@ -358,7 +358,7 @@
    "bop": [
     {
      "num": "227",
-     "fecha": "27 de noviembre de 2025"
+     "fecha": "2025-11-27"
     }
    ],
    "detalle": [
@@ -373,7 +373,7 @@
    "bop": [
     {
      "num": "182",
-     "fecha": "24 de septiembre de 2025"
+     "fecha": "2025-09-24"
     }
    ],
    "detalle": [
@@ -389,7 +389,7 @@
    "bop": [
     {
      "num": "185",
-     "fecha": "29 de septiembre de 2025"
+     "fecha": "2025-09-29"
     }
    ],
    "detalle": [
@@ -404,7 +404,7 @@
    "bop": [
     {
      "num": "121",
-     "fecha": "26 de junio de 2024"
+     "fecha": "2024-06-26"
     }
    ],
    "detalle": [
@@ -420,7 +420,7 @@
    "bop": [
     {
      "num": "137",
-     "fecha": "22 de julio de 2025"
+     "fecha": "2025-07-22"
     }
    ],
    "detalle": [
@@ -435,7 +435,7 @@
    "bop": [
     {
      "num": "105",
-     "fecha": "4 de junio de 2025"
+     "fecha": "2025-06-04"
     }
    ],
    "detalle": [
@@ -450,7 +450,7 @@
    "bop": [
     {
      "num": "126",
-     "fecha": "7 de julio de 2025"
+     "fecha": "2025-07-07"
     }
    ],
    "detalle": [
@@ -465,7 +465,7 @@
    "bop": [
     {
      "num": "82",
-     "fecha": "2 de mayo de 2025"
+     "fecha": "2025-05-02"
     }
    ],
    "detalle": [
@@ -481,7 +481,7 @@
    "bop": [
     {
      "num": "85",
-     "fecha": "7 de mayo de 2025"
+     "fecha": "2025-05-07"
     }
    ],
    "detalle": [
@@ -497,7 +497,7 @@
    "bop": [
     {
      "num": "38",
-     "fecha": "25 de febrero"
+     "fecha": "2025-02-25"
     }
    ],
    "detalle": [
@@ -512,7 +512,7 @@
    "bop": [
     {
      "num": "70",
-     "fecha": "11 de abril de 2025"
+     "fecha": "2025-04-11"
     }
    ],
    "detalle": [
@@ -527,7 +527,7 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "27 de diciembre de 2024"
+     "fecha": "2024-12-27"
     }
    ],
    "detalle": [
@@ -542,7 +542,7 @@
    "bop": [
     {
      "num": "231",
-     "fecha": "2 de diciembre de 2024"
+     "fecha": "2024-12-02"
     }
    ],
    "detalle": [
@@ -557,7 +557,7 @@
    "bop": [
     {
      "num": "30",
-     "fecha": "13 de febrero de 2025"
+     "fecha": "2025-02-13"
     }
    ],
    "detalle": [
@@ -572,7 +572,7 @@
    "bop": [
     {
      "num": "11",
-     "fecha": "17 de enero"
+     "fecha": "2025-01-17"
     }
    ],
    "detalle": [
@@ -588,7 +588,7 @@
    "bop": [
     {
      "num": "19",
-     "fecha": "29 de enero de 2025"
+     "fecha": "2025-01-29"
     }
    ],
    "detalle": [
@@ -604,7 +604,7 @@
    "bop": [
     {
      "num": "19",
-     "fecha": "29 de enero de 2025"
+     "fecha": "2025-01-29"
     }
    ],
    "detalle": [
@@ -619,7 +619,7 @@
    "bop": [
     {
      "num": "225",
-     "fecha": "22 de noviembre de 2024"
+     "fecha": "2024-11-22"
     }
    ],
    "detalle": [
@@ -635,7 +635,7 @@
    "bop": [
     {
      "num": "247",
-     "fecha": "29 de diciembre de 2022"
+     "fecha": "2022-12-29"
     }
    ],
    "detalle": [
@@ -650,7 +650,7 @@
    "bop": [
     {
      "num": "204",
-     "fecha": "23 de octubre"
+     "fecha": "2024-10-23"
     }
    ],
    "detalle": [
@@ -665,7 +665,7 @@
    "bop": [
     {
      "num": "213",
-     "fecha": "6 de noviembre de 2024"
+     "fecha": "2024-11-06"
     }
    ],
    "detalle": [
@@ -680,7 +680,7 @@
    "bop": [
     {
      "num": "204",
-     "fecha": "23 de octubre de 2024"
+     "fecha": "2024-10-23"
     }
    ],
    "detalle": [
@@ -695,7 +695,7 @@
    "bop": [
     {
      "num": "192",
-     "fecha": "4 de octubre de 2024"
+     "fecha": "2024-10-04"
     }
    ],
    "detalle": [
@@ -710,7 +710,7 @@
    "bop": [
     {
      "num": "195",
-     "fecha": "10 de octubre de 2024"
+     "fecha": "2024-10-10"
     }
    ],
    "detalle": [
@@ -725,11 +725,11 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "30 de diciembre de 2022"
+     "fecha": "2022-12-30"
     },
     {
      "num": "178",
-     "fecha": "16 de septiembre de 2024"
+     "fecha": "2024-09-16"
     }
    ],
    "detalle": [
@@ -744,7 +744,7 @@
    "bop": [
     {
      "num": "182",
-     "fecha": "20 de septiembre de 2024"
+     "fecha": "2024-09-20"
     }
    ],
    "detalle": [
@@ -759,7 +759,7 @@
    "bop": [
     {
      "num": "176",
-     "fecha": "12 de septiembre de 2024"
+     "fecha": "2024-09-12"
     }
    ],
    "detalle": [
@@ -774,7 +774,7 @@
    "bop": [
     {
      "num": "101",
-     "fecha": "28 de mayo"
+     "fecha": "2024-05-28"
     }
    ],
    "detalle": [
@@ -789,7 +789,7 @@
    "bop": [
     {
      "num": "161",
-     "fecha": "22 de agosto de 2024"
+     "fecha": "2024-08-22"
     }
    ],
    "detalle": [
@@ -804,7 +804,7 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "30 de diciembre de 2022"
+     "fecha": "2022-12-30"
     }
    ],
    "detalle": [
@@ -820,7 +820,7 @@
    "bop": [
     {
      "num": "148",
-     "fecha": "2 de agosto de 2024"
+     "fecha": "2024-08-02"
     }
    ],
    "detalle": [
@@ -835,19 +835,19 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "30 de diciembre de 2022"
+     "fecha": "2022-12-30"
     },
     {
      "num": "38",
-     "fecha": "23 de febrero de 2023"
+     "fecha": "2023-02-23"
     },
     {
      "num": "82",
-     "fecha": "30 de abril de 2024"
+     "fecha": "2024-04-30"
     },
     {
      "num": "141",
-     "fecha": "24 de julio de 2024"
+     "fecha": "2024-07-24"
     }
    ],
    "detalle": [
@@ -862,15 +862,15 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "30 de diciembre"
+     "fecha": "2022-12-30"
     },
     {
      "num": "82",
-     "fecha": "30 de abril de 2024"
+     "fecha": "2024-04-30"
     },
     {
      "num": "142",
-     "fecha": "25 de julio de 2024"
+     "fecha": "2024-07-25"
     }
    ],
    "detalle": [
@@ -885,7 +885,7 @@
    "bop": [
     {
      "num": "129",
-     "fecha": "8 de julio de 2024"
+     "fecha": "2024-07-08"
     }
    ],
    "detalle": [
@@ -900,7 +900,7 @@
    "bop": [
     {
      "num": "127",
-     "fecha": "4 de julio de 2024"
+     "fecha": "2024-07-04"
     }
    ],
    "detalle": [
@@ -916,11 +916,11 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "30 de diciembre de 2022"
+     "fecha": "2022-12-30"
     },
     {
      "num": "82",
-     "fecha": "30 de abril de 2024"
+     "fecha": "2024-04-30"
     }
    ],
    "detalle": [
@@ -935,11 +935,11 @@
    "bop": [
     {
      "num": "248",
-     "fecha": "30 de diciembre de 2022"
+     "fecha": "2022-12-30"
     },
     {
      "num": "82",
-     "fecha": "30 de abril de 2024"
+     "fecha": "2024-04-30"
     }
    ],
    "detalle": [
@@ -954,7 +954,7 @@
    "bop": [
     {
      "num": "112",
-     "fecha": "12 de junio de 2024"
+     "fecha": "2024-06-12"
     }
    ],
    "detalle": [
@@ -969,7 +969,7 @@
    "bop": [
     {
      "num": "113",
-     "fecha": "13 de junio de 2024"
+     "fecha": "2024-06-13"
     }
    ],
    "detalle": [
@@ -984,7 +984,7 @@
    "bop": [
     {
      "num": "245",
-     "fecha": "27 de diciembre de 2022"
+     "fecha": "2022-12-27"
     }
    ],
    "detalle": [
@@ -999,7 +999,7 @@
    "bop": [
     {
      "num": "107",
-     "fecha": "5 de junio de 2024"
+     "fecha": "2024-06-05"
     }
    ],
    "detalle": [
@@ -1014,7 +1014,7 @@
    "bop": [
     {
      "num": "97",
-     "fecha": "22 de mayo de 2024"
+     "fecha": "2024-05-22"
     }
    ],
    "detalle": [
@@ -1031,7 +1031,7 @@
    "bop": [
     {
      "num": "240",
-     "fecha": "20 de diciembre de 2022"
+     "fecha": "2022-12-20"
     }
    ],
    "detalle": [
@@ -1046,7 +1046,7 @@
    "bop": [
     {
      "num": "94",
-     "fecha": "17 de mayo de 2024"
+     "fecha": "2024-05-17"
     }
    ],
    "detalle": [
@@ -1061,7 +1061,7 @@
    "bop": [
     {
      "num": "241",
-     "fecha": "21 de diciembre de 2022"
+     "fecha": "2022-12-21"
     }
    ],
    "detalle": [
@@ -1076,11 +1076,11 @@
    "bop": [
     {
      "num": "194",
-     "fecha": "11 de octubre de 2021"
+     "fecha": "2021-10-11"
     },
     {
      "num": "42",
-     "fecha": "2 de marzo de 2022"
+     "fecha": "2022-03-02"
     }
    ],
    "detalle": [
@@ -1095,7 +1095,7 @@
    "bop": [
     {
      "num": "239",
-     "fecha": "19 de diciembre de 2022"
+     "fecha": "2022-12-19"
     }
    ],
    "detalle": [
@@ -1111,7 +1111,7 @@
    "bop": [
     {
      "num": "56",
-     "fecha": "20 de marzo de 2024"
+     "fecha": "2024-03-20"
     }
    ],
    "detalle": [
@@ -1126,11 +1126,11 @@
    "bop": [
     {
      "num": "243",
-     "fecha": "23 de diciembre de 2022"
+     "fecha": "2022-12-23"
     },
     {
      "num": "4",
-     "fecha": "5 de enero de 2023"
+     "fecha": "2023-01-05"
     }
    ],
    "detalle": [
@@ -1146,7 +1146,7 @@
    "bop": [
     {
      "num": "30",
-     "fecha": "12 de febrero de 2024"
+     "fecha": "2024-02-12"
     }
    ],
    "detalle": [

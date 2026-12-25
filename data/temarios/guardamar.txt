@@ -1,0 +1,26 @@
+1|La Constitución Española de 1978: estructura y contenido. Derechos y deberes fundamentales. Su garantía y suspensión. El Tribunal Constitucional. El Defensor del Pueblo. Reforma de la Constitución. La Jefatura del Estado. La Corona.|ce-derechos ce-corona
+2|Las Cortes Generales: composición, atribuciones y funcionamiento. El Poder Judicial. El Consejo General del Poder Judicial. El Tribunal Supremo. La organización judicial Española.|ce-cortes ce-judicial
+3|El Estatuto de Autonomía de la Comunidad Valenciana. Estructura y principios fundamentales. Competencias de la Generalitat Valenciana y su desarrollo normativo. Les Corts. El Sindic de Greuges y la Sindicatura de compets.|eacv
+4|La Administración Local: Entidades que la integran. La Provincia. La isla. El Municipio. Concepto y elementos. Competencias municipales. El Termino Municipal. La población: el empadronamiento.|municipio org-municipal
+5|Funcionamiento de los órganos colegiados locales: régimen de sesiones y acuerdos. Actas y certificaciones de acuerdos. Las resoluciones de la Presidencia de la Corporación Local.|organos-locales
+6|El personal al servicio de las Administraciones Públicas: concepto y clases. El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación. Las competencias en materia de personal.|ebep
+7|Adquisición y perdida de la condición de funcionario. Situaciones administrativas de los funcionarios. Supuestos y efectos de cada una de ellas. Las incompatibilidades. Régimen disciplinario.|ebep
+8|Las fuentes del derecho administrativo. Jerarquía normativa. La Ley. Decreto Ley y Decreto Legislativo. El reglamento: Concepto y clases. Otras fuentes del derecho administrativo.|fuentes
+9|El acto Administrativo: Concepto, clases y elementos. Eficacia y validez de los actos administrativos. Su motivación y notificación.|lpac-actos
+10|Las Leyes del Procedimiento Administrativo Común de las Administraciones Públicas y del régimen jurídico del Sector público. Procedimiento Administrativo común y su alcance: Iniciación, Ordenación, Instrucción y terminación. La revisión de los actos en vía administrativa: Revisión de Oficio y Recursos Administrativos. El Recurso Contencioso-Administrativo.|lpac-procedimiento lpac-recursos lrjsp
+11|Procedimientos y formas de la actividad administrativa. La actividad de limitación arbitral de servicios público y de fomento. Formas de gestión de los Servicios Públicos.|bienes-servicios
+12|Los contratos del Sector Público: Concepto y clases. Preparación, adjudicación, efectos, cumplimiento y exención. La revisión de precios y otras alteraciones contractuales. Régimen de invalidez y recursos.|contratos
+13|La responsabilidad patrimonial de las Administraciones Públicas. Concepto y clases. Requisitos Generales. Efectos.|sancionadora
+14|El Presupuesto de las Entidades Locales. Proceso de aprobación del presupuesto local. Principios generales de ejecución del presupuesto. Modificaciones presupuestarias; los créditos extraordinarios y los suplementos de crédito, las transferencias de crédito y otras figuras. Liquidaciones del presupuesto.|haciendas
+15|Las Haciendas Locales. Clasificación de los ingresos. Las Ordenanzas Fiscales. Régimen de Recursos.|haciendas
+16|Políticas de igualdad y contra la violencia de género. Discapacidad y dependencia.|igualdad
+17|Atención al público. Atención de personas con discapacidad. Los servicios de información Administrativa. Información general y particular al ciudadano. Iniciativas. Reclamaciones. Quejas. Peticiones.|atencion
+18|Protección de datos personales y su régimen jurídico: Principios, derechos, Responsable y Encargado del tratamiento. Delegado y Autoridades de Protección de Datos.|datos
+19|Administración electrónica y servicios al ciudadano. Servicios telemáticos. Oficinas integradas de atención al ciudadano.|admin-electronica atencion
+20|Concepto de documentos. Registro y archivo. Funciones del registro y del archivo. Clases de archivo y criterios de ordenación.|archivo
+21|Introducción al sistema operativo: el entorno Windows. Fundamentos. Trabajo en el entorno gráfico de Windows: ventanas, iconos, menús contextuales, cuadros de diálogo. El escritorio y sus elementos. El menú inicio. Cortana.|windows
+22|El explorador de Windows. Gestión de carpetas y archivos. Operaciones de búsqueda. Herramientas «Este equipo» y «Acceso rápido». Accesorios. Herramientas del sistema.|windows
+23|Procesadores de texto: Word 2019. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.|word
+24|Hojas de cálculo: Excel 2019. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.|excel
+25|Correo electrónico: Outlook 2019. Conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones.|correo-internet
+26|La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores web”.|correo-internet

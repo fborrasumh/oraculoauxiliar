@@ -17,11 +17,19 @@ AUX = re.compile(r'\baux(?:iliar(?:es)?|\.)(?:[ -]+de)?[ -]+(?:administrativ|adm
 NO = re.compile(r'biblioteca|ordenanza|edificio|inform[aá]tica|polic', re.I)
 
 
+MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+
+
+def iso(f):
+    d, m, a = f.split(' de ')
+    return f'{a}-{MESES.index(m.lower()) + 1:02}-{int(d):02}'
+
+
 def anuncio(boe, fecha, titulo, xml):
     m = re.search(r'<texto>(.*?)</texto>', xml, re.S)
     if not m:
         return None
-    x = re.sub(r'\s*\n\s*', '\n', html.unescape(re.sub(r'<[^>]+>', '\n', m.group(1))))
+    x = re.sub(r'\s*\n\s*', '\n', html.unescape(re.sub(r'<[^>]+>', '\n', m.group(1))).replace('\xa0', ' '))
     ls = [l.strip() for l in x.split('\n') if AUX.search(l) and not NO.search(l.split('perten')[0])]
     if not ls:
         return None
@@ -30,8 +38,8 @@ def anuncio(boe, fecha, titulo, xml):
     if org.startswith('Ayuntamiento'):
         c = re.sub(r'^Ayuntamiento de(l)? ', '', org).split(',')[0]
         mun = next((ALIAS[clave(v)] for v in [c] + c.split('/') if clave(v) in ALIAS), None)
-    bop = re.findall(r'Alicante»?[^\n]{0,15}n[uú]mero (\d+), de (?:fecha )?(\d+ de \w+(?: de \d{4})?)', x)
-    return {'boe': boe, 'fecha': fecha, 'organismo': org, 'mun': mun, 'bop': [{'num': n, 'fecha': f} for n, f in bop], 'detalle': ls}
+    bop = re.findall(r'Alicante»?[^\n]{0,15}n[uú]mero (\d+), de (?:fecha )?(\d+ de \w+ de \d{4})', x)
+    return {'boe': boe, 'fecha': fecha, 'organismo': org, 'mun': mun, 'bop': [{'num': n, 'fecha': iso(f)} for n, f in bop], 'detalle': ls}
 
 
 def dia(d):

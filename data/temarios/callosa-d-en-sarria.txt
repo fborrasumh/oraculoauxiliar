@@ -1,0 +1,34 @@
+I.1|La Constitución Española de 1978. Estructura y principios generales. Los derechos fundamentales en la Constitución. El modelo económico de la Constitución Española..|ce-derechos
+I.2|El Tribunal Constitucional. La reforma de la Constitución.|ce-corona
+I.3|La organización del Estado: organización institucional o política y organización territorial. La Corona. Las Cortes Generales: referencia al Defensor del Pueblo y al Tribunal de Cuentas. El Poder Judicial.|ce-corona ce-cortes ce-judicial ce-territorial
+I.4|El Gobierno y la Administración. Principios de actuación de la Administración Pública. La Administración General del Estado. Las comunidades Autónomas: especial referencia a los Estatutos de Autonomía. La Administración Local. La Administración Institucional.|ce-gobierno age-organizacion ce-territorial
+I.5|La ley 19/2013, de 9 de diciembre, de transparencia, Acceso a la Información Pública y Buen Gobierno.|transparencia
+I.6|El Régimen Local español: principios constitucionales y regulación jurídica. Relaciones entre Entes territoriales. La Autonomía local.|municipio
+I.7|El municipio: concepto y elementos. El término municipal. La población municipal:especial referencia al empadronamiento. La organización. Competencias municipales.|municipio org-municipal
+I.8|La provincia. Organización Provincial. Competencias.|org-municipal
+I.9|Otras Entidades Locales. Mancomunidades, Comarcas u otras entidades que agrupen varios Municipios. Las Áreas Metropolitanas. Las Entidades de ámbito territorial inferior al municipal.|municipio
+I.10|Sometimiento de la Administración a la Ley y al Derecho. Fuentes del Derecho Administrativo: especial referencia a la Ley y a los Reglamentos. La potestad reglamentaria en la esfera local; Ordenanzas, Reglamentos y Bandos, procedimiento de elaboración y aprobación e infracciones.|fuentes organos-locales
+I.11|El procedimiento administrativo: consideraciones generales. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Dimensión temporal del procedimiento. Referencia a los procedimientos especiales.|lpac-procedimiento
+I.12|Especialidades del procedimiento administrativo local. El Registro de entrada y salida de documentos. Funcionamiento de los órganos colegiados locales; régimen de sesiones y acuerdos. Actas y certificaciones de acuerdos. Las resoluciones del Presidente de la Corporación.|lpac-procedimiento organos-locales
+I.13|Formas de la acción administrativa, con especial referencia a la Administración Local. La actividad de Fomento: la actividad de Policía: las licencias. El servicio Público Local.|bienes-servicios
+I.14|La protección de datos de carácter personal. Regulación y definiciones. Principios de la protección de datos. Derechos de las personales. La Agencia Española de Protección de Datos.|datos
+I.15|El personal al servicio de las Entidades Locales: concepto y clases, deberes e incompatibilidades.|ebep
+I.16|Ley 31/1995 de Prevención de riesgos laborales: objeto, ámbito de aplicación y definiciones. Derechos y obligaciones. Consulta y participación de los trabajadores.|prl
+I.17|Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público: disposiciones generales. Clases de contratos. Disposiciones generales sobre la contratación del sector público. Partes en el contrato. Objeto, presupuesto base de licitación, valor estimado, precio del contrato y su revisión. Modificación de los contratos. Preparación de los contratos. Adjudicación de los contratos.|contratos haciendas
+I.18|Los Presupuestos de las Entidades Locales. Principios, integración y documentos de que constan. Proceso de aprobación del Presupuesto Local. Principios generales de ejecución del Presupuesto. Modificaciones presupuestarias: los créditos extraordinarios y los suplementos de crédito, las transferencias de créditos y otras figuras. Liquidación del Presupuesto.|haciendas
+I.19|Estudio especial de los ingresos tributarios: impuestos, Tasas y Contribuciones Especiales. Los precios Públicos.|haciendas
+I.20|Políticas de igualdad de género. La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Políticas contra la violencia de género. La Ley Orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género. Discapacidad y dependencia.|igualdad
+II.1|Atención al público: acogida e información al ciudadano. Atención de personas con discapacidad.|atencion
+II.2|Los servicios de información administrativa. Información general y particular al ciudadano. Iniciativas. Reclamaciones. Quejas. Peticiones.|atencion
+II.3|Concepto de documento, registro y archivo. Funciones del registro y del archivo. Clases de archivo y criterios de ordenación.|archivo
+II.4|Administración electrónica y servicios al ciudadano. La información administrativa. Análisis de principales páginas web de carácter público. Servicios telemáticos. Oficinas integradas de atención al ciudadano. Ventanilla única empresarial. El Punto de Acceso General de la Administración General del Estado.|admin-electronica atencion
+II.5|Informática básica: conceptos fundamentales sobre el hardware y el software. Sistemas de almacenamiento de datos. Sistemas operativos. Nociones básicas de seguridad informática.|informatica
+II.6|Introducción al sistema operativo: el entorno Windows. Fundamentos. Trabajo en el entorno gráfico de Windows: ventanas, iconos, menús contextuales, cuadros de diálogo. El escritorio y sus elementos. El menú inicio. Cortana.|windows
+II.7|El explorador de Windows. Gestión de carpetas y archivos. Operaciones de búsqueda. Herramientas “Este equipo” y “Acceso rápido”. Accesorios. Herramientas del sistema.|windows
+II.8|Procesadores de texto: Word. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.|word
+II.9|Hojas de cálculo: Excel. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.|excel
+II.10|Bases de datos: Access. Principales funciones y utilidades. Tablas. Consultas. Formularios. Informes. Relaciones. Importación, vinculación y exportación de datos.|access
+II.11|Correo electrónico: conceptos elementales y funcionamiento. El entorno de trabajo. Enviar, recibir, responder y reenviar mensajes. Creación de mensajes. Reglas de mensaje. Libreta de direcciones.|correo-internet
+II.12|La Red Internet: origen, evolución y estado actual. Conceptos elementales sobre protocolos y servicios en Internet. Funcionalidades básicas de los navegadores web.|correo-internet
+II.13|Diferentes modalidades de comunicación electrónica de la Administración Pública con particulares y empresas. Documentos electrónicos.|admin-electronica
+II.14|La firma digital.|admin-electronica

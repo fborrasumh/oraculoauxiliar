@@ -1,0 +1,20 @@
+1|La Constitución Española de 1978: características, estructura y Principios Generales. Derechos Fundamentales y Libertades Públicas.|ce-derechos
+2|El Estatuto de Autonomía de la Comunidad Valenciana. La Generalitat Valenciana. Las Cortes Valencianas. El Gobierno o Consell. Las competencias. Administración de Justicia.|eacv consell
+3|La Administración Local: concepto y características. La Ley de Bases de Régimen Local.|municipio
+4|El municipio: concepto y elementos. La Organización Municipal. Órganos de Gobierno y Complementarios. Atribuciones. El alcalde. El pleno. La junta de gobierno local. Las comisiones informativas.|municipio org-municipal
+5|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Régimen de sesiones y acuerdos. Votaciones. Actas y certificaciones de acuerdos.|organos-locales
+6|El acto administrativo: concepto, clases y elementos. Requisitos: motivación y forma.|lpac-actos
+7|La eficacia de los actos administrativos. La notificación: contenido, plazo y práctica. La publicación. La ejecutividad de los actos administrativos.|lpac-actos
+8|El procedimiento administrativo: naturaleza y fines. Los principios generales. Los interesados.|lpac-interesados lpac-procedimiento
+9|Derechos de los ciudadanos en el procedimiento. Las fases del procedimiento. El expediente administrativo. Cómputo de plazos.|lpac-procedimiento lpac-interesados
+10|El ciudadano como administrado. Nuevas tendencias. La atención al público: Reglas básicas en el trato con el ciudadano.|atencion
+11|La Administración Electrónica y el Servicio a los Ciudadanos: concepto, características, régimen jurídico. Certificación Digital. El Registro Electrónico.|admin-electronica
+12|El Texto Refundido del Estatuto Básico del Empleado Público: Clases de personal. Derechos, deberes e incompatibilidades.|ebep
+13|Los contratos del Sector Público: Concepto y clases. Estudio de sus elementos. Tipos de contratos: obras, gestión de servicios públicos, suministro, servicios, concesión de obras públicas y colaboración entre el sector público y el sector privado.|contratos bienes-servicios
+14|La prevención de riesgos laborales en la Administración: objeto y ámbito de aplicación. Nociones básicas de seguridad e higiene en el trabajo. Derechos y obligaciones.|prl
+15|El Presupuesto General de las Entidades Locales. Concepto, estructura y contenido esencial. Clasificación de ingresos y gastos. Especial referencia a la regla del gasto en las Corporaciones Locales: estabilidad presupuestaria, sostenibilidad financiera y de la deuda comercial de los entes locales.|haciendas
+16|Haciendas Locales. Clasificación de los ingresos. Ordenanzas Fiscales. Procedimiento de aprobación. La autonomía local tributaria. Límites.|organos-locales haciendas
+17|La hacienda tributaria en el ámbito de las Corporaciones Locales. Especial estudio de las tasas. La autoliquidación.|haciendas
+18|El impuesto sobre bienes inmuebles. El impuesto sobre actividades económicas. El impuesto sobre vehículos de tracción mecánica.|haciendas
+19|El impuesto sobre construcciones, instalaciones y obras. El impuesto sobre el incremento del valor de los terrenos de naturaleza urbana.|haciendas
+20|Las formas de actividad de las Entidades Locales. La intervención administrativa en la actividad privada. Procedimiento de otorgamiento de licencias.|bienes-servicios

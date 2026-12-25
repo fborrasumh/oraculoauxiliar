@@ -1,0 +1,22 @@
+1|La Constitución española de 1978: estructura y contenido. Derechos y deberes fundamentales: garantía y suspensión. La Corona: funciones constitucionales del Rey.|ce-derechos ce-corona
+2|Las Cortes Generales: Las Cámaras. Composición, atribuciones y funcionamiento. Elaboración de las leyes. Los tratados internacionales.|ce-cortes
+3|La Unión Europea. Las fuentes del Derecho Comunitario. Instituciones Comunitarias Europeas.|ue
+4|El Tribunal Constitucional. El Defensor del Pueblo. El Poder Judicial. El Tribunal Supremo. El Ministerio Fiscal. La organización judicial española.|ce-corona ce-judicial
+5|El presidente del Gobierno, los Ministros y otros altos cargos de la Administración. La Administración periférica del Estado: los delegados del Gobierno en las Comunidades Autónomas y los Subdelegados del Gobierno.|ce-gobierno age-organizacion
+6|Las comunidades autónomas. Los Estatutos de Autonomía. Las instituciones y competencias de las comunidades autónomas.|ce-territorial
+7|El Estatuto de autonomía de la Comunitat Valenciana. Procedimiento de elaboración. Estructura. Reformas. Contenido y competencias.|eacv
+8|Los órganos de Gobierno y administración de Comunidad Valenciana.|consell
+9|El acto administrativo: concepto, clases y elementos. Requisitos de los actos administrativos: motivación, notificación y publicación.|lpac-actos
+10|Eficacia de los actos administrativos. Validez de los actos administrativos. Revisión de los actos administrativos: de oficio y en vía de recurso administrativo.|lpac-actos lpac-recursos
+11|El procedimiento administrativo: principios informadores. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Referencia a los procedimientos especiales.|lpac-procedimiento
+12|El interesado: concepto y clases. Capacidad y sus causas modificativas. Derechos de los interesados.|lpac-interesados
+13|Los bienes de las entidades locales. Clases. Bienes de dominio público. Bienes comunales. Bienes patrimoniales.|bienes-servicios
+14|La Administración Electrónica: el acceso electrónico de los ciudadanos a los servicios públicos. Sede electrónica. Identificación y autentificación. Registros, comunicaciones y notificaciones electrónicas. La gestión electrónica de los procedimientos.|admin-electronica
+15|Administración Local. Régimen jurídico-administrativo de las Corporaciones Locales. El Alcalde. Los Concejales. El Pleno. La Junta de Gobierno. Los Tenientes de Alcalde. Órganos complementarios.|org-municipal
+16|Ley del Procedimiento Administrativo Común de las Administraciones Públicas I: Disposiciones generales. Interesados. Medios electrónicos. El acto administrativo. Requisitos y eficacia de los actos administrativos. Notificaciones.|lpac-interesados lpac-actos
+17|Ley del Procedimiento Administrativo Común de las Administraciones Públicas II: Fases del procedimiento administrativo. La obligación de resolver. Contenido de la resolución expresa. Terminación convencional. El silencio administrativo.|lpac-procedimiento lpac-actos
+18|Contratos del sector público. Contratos administrativos típicos. Presupuesto base de licitación. Valor estimado. Precio. Fases de la contratación. Procedimientos de adjudicación.|contratos
+19|Presupuesto de las entidades locales. Elaboración, aprobación y ejecución presupuestaria. Control y fiscalización.|haciendas
+20|La Ley orgánica 1/2004, de 28 de diciembre, de medidas de protección integral contra la violencia de género. Ley 7/2012 de la Generalitat Valenciana integral contra la violencia sobre la mujer en el ámbito de la Comunidad Valenciana.|igualdad
+21|Ley 19/2013, de 9 de diciembre, de Transparencia, acceso a la información pública y de buen gobierno. Ley 1/2022, de 13 de abril, de la Generalitat, de Transparencia y Buen Gobierno de la Comunitat Valenciana.|transparencia
+22|Funcionamiento básico de un equipo informático. Herramientas de ofimática.|informatica word excel

@@ -1,0 +1,44 @@
+1|La Constitución española de 1978.|ce-derechos ce-corona ce-cortes ce-gobierno ce-judicial ce-territorial
+2|El Gobierno y la Administración. La Administración Central del Estado. El Consejo de Ministros. El Presidente del Gobierno. Los Ministros. Los Secretarios de Estado. Los Subsecretarios y demás órganos administrativos|ce-gobierno age-organizacion
+3|El Poder Judicial. El Consejo General del Poder Judicial: composición y funciones. El Ministerio Fiscal: organización y funciones|ce-judicial
+4|La organización territorial del Estado en la Constitución española|ce-territorial
+5|Fuentes del Derecho Comunitario.|ue
+6|Las instituciones de la Unión Europea.|ue
+7|Principios de actuación de la administración pública. Sometimiento de la administración a la ley y al derecho. Fuentes del derecho administrativo|fuentes lrjsp
+8|La Ley 39/2015, del Procedimiento administrativo común de las Administraciones Públicas.|lpac-interesados lpac-actos lpac-procedimiento lpac-recursos
+9|El acto administrativo: concepto, clases y requisitos. La notificación y la publicación. La obligación de resolver: el silencio administrativo. La eficacia de los actos. Nulidad y anulabilidad. Revisión de los actos en vía administrativa: la revisión de oficio y los recursos administrativos: clases y regulación|lpac-actos lpac-recursos
+10|El procedimiento administrativo; Fases: iniciación, ordenación, instrucción, trámite de audiencia y finalización|lpac-procedimiento
+11|La potestad sancionadora de la Administración. Principios Generales. El procedimiento para el ejercicio de la potestad sancionadora. Procedimiento en materia sancionadora|sancionadora
+12|La responsabilidad patrimonial de la Administración. Responsabilidad de las autoridades y personal a su servicio|sancionadora
+13|La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.|lrjsp
+14|La Ley de Prevención de Riesgos Laborales. Riesgos y medidas preventivas asociadas al puesto de trabajo a desempeñar|prl
+15|Políticas Sociales Públicas: Política de igualdad de género. Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres. Política contra la Violencia de Género. Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género|igualdad
+16|Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016: objeto, ámbito territorial, definiciones. Condiciones para el consentimiento. Tratamiento de categorías especiales de datos personales. Tratamiento de datos personales relativos a condenas e infracciones penales. Derecho de acceso del interesado|datos
+17|La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno|transparencia
+18|La Administración Local: entidades que comprende. Régimen local español: evolución histórica. Principios constitucionales y regulación jurídica|municipio
+19|La provincia en el régimen local. Organización provincial. Competencias|municipio org-municipal
+20|El Municipio. El término municipal. La población y el empadronamiento. Competencias|municipio org-municipal
+21|Organización municipal. Especial referencia a los Municipios de gran población|org-municipal
+22|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificados de acuerdos|organos-locales
+23|Otras Entidades locales. Relaciones entre Entes Territoriales|municipio
+24|Ordenanzas, Reglamentos y Bandos de las Entidades locales. Clases. Procedimiento de elaboración y aprobación|organos-locales
+25|Los bienes de las entidades locales: concepto y regulación, clasificación, alteración de la calificación jurídica, conservación y tutela. Bienes de dominio público: concepto, clasificación, adquisición, utilización y aprovechamiento y disfrute. Bienes patrimoniales: concepto, clasificación, utilización y enajenación|bienes-servicios
+26|La Función Pública Local: concepto, plantillas orgánicas, registro de personal, selección, provisión de puestos de trabajo, adquisición y pérdida de la condición de funcionario y funciones públicas. Organización de la Función Pública Local|ebep
+27|Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.|ebep
+28|El personal laboral al servicio de las Administraciones Públicas: regulación, selección y adquisición de la condición de contratado laboral fijo. Derechos, deberes e Incompatibilidades. El contrato de trabajo: concepto y forma, características, modalidades, duración, suspensión y extinción|ebep
+29|El régimen de las retribuciones de los funcionarios de Administración Local|ebep
+30|Intervención de los Entes Locales en la actividad privada. Procedimiento de concesión de licencias|bienes-servicios
+31|Legislación vigente en materia contratos del sector público.|contratos
+32|Procedimiento administrativo local.|lpac-procedimiento
+33|Las haciendas locales.|haciendas
+34|El presupuesto: concepto y tipos. Principios presupuestarios. El ciclo presupuestario|haciendas
+35|El presupuesto en las Haciendas Locales (I): Contenido, aprobación, ejecución y liquidación|haciendas
+36|El presupuesto en las Haciendas Locales (II): Los créditos y sus modificaciones. Tesorería|haciendas
+37|El presupuesto en las Haciendas Locales (III): Control y fiscalización|haciendas
+38|El administrado. Colaboración y participación de los ciudadanos en las funciones administrativas. Derechos y deberes de los vecinos en el ámbito local. Información y participación ciudadana|lpac-interesados municipio
+39|La comunicación en la Administración: concepto, importancia, elementos y tipos de comunicación. El uso correcto del lenguaje administrativo. Manual de estilo del lenguaje administrativo|atencion
+40|La atención al público: atención personalizada e información al ciudadano. Programa de quejas y sugerencias. Organización de la información administrativa: unidades, oficinas de información y atención al ciudadano y órganos colegiados. El programa de cartas de servicios: definición, estructura y elaboración. Atención e información al ciudadano en los sitios web y aplicaciones para dispositivos móviles del sector público|atencion
+41|Los documentos administrativos.|archivo
+42|El archivo de documentos: concepto y funciones. Clases de archivo y criterios de ordenación. El archivo electrónico. El acceso a los archivos|archivo
+43|Los Sistemas Informáticos: Conceptos básicos, codificación de la información. Hardware, estructura funcional de un ordenador, componentes físicos, periféricos de entrada y salida. Software, soporte lógico de un ordenador: conceptos básicos, sistemas operativos actuales (Windows, Unix). Mantenimiento básico de los ordenadores (Preventivo y Correctivo). Nociones básicas de seguridad informática (Firewall, Anti-virus, Sistema de detección de intrusos). Conceptos básicos de dispositivos de movilidad (portátiles, tablets, móviles)|informatica windows
+44|Los sistemas ofimáticos. Procesadores de texto: concepto, funcionalidades principales, plantillas, combinación de correspondencia. Bases de Datos: concepto, funcionalidades, tablas, formularios, consultas, informes, relaciones. Hojas de Cálculo: concepto, funcionalidades, tablas dinámicas, funciones, gráficos. Presentaciones: concepto y funcionalidades principales. Internet, Intranet y Correo Electrónico: Conceptos básicos, navegadores. Búsquedas de información. Herramientas 2.0: conceptos básicos de los blogs y las plataformas virtuales de teleformación (Moodle)|word excel access correo-internet admin-electronica

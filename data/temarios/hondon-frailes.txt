@@ -1,0 +1,22 @@
+1|La Constitución Española de 1.978. Principios Generales. Derechos y Deberes fundamentales de los españoles.|ce-derechos
+2|La Corona. El Poder Legislativo.|ce-corona ce-cortes
+3|El Gobierno y la Administración del Estado. El Poder Judicial.|ce-gobierno ce-judicial age-organizacion
+4|Organización Territorial del Estado. Los Estatutos de Autonomía. Su significado. Estatuto de Autonomía de la Comunidad Valenciana.|ce-territorial eacv
+5|La Administración Pública en el ordenamiento español. Administración del Estado. Administraciones Autónomas. Administración Local. Administración Institucional y Corporativa.|lrjsp age-organizacion
+6|Principios de Actuación de la Administración Pública, Eficacia, Jerarquía, Descentralización, Desconcentración y Coordinación. Sometimiento de la Administración a la ley y al derecho.|lrjsp fuentes
+7|De los interesados. Derechos de los ciudadanos. Colaboración de los ciudadanos.|lpac-interesados
+8|Principios generales del procedimiento administrativo. Fases del procedimiento administrativo general.|lpac-procedimiento
+9|El procedimiento administrativo local. El Registro de Entrada y Salida de documentos. Requisitos en la presentación de documentos. Comunicaciones y notificaciones.|lpac-procedimiento admin-electronica
+10|El acto administrativo, concepto y clases. Motivación. Eficacia y validez de los actos.|lpac-actos
+11|El Régimen Local Español. Principios constitucionales y regulación jurídica.|municipio
+12|La provincia en el Régimen Local. Organización Provincial. Competencias.|org-municipal
+13|El Municipio. El Término Municipal. La Población. El empadronamiento. Organización Municipal. Competencias.|municipio org-municipal
+14|Funcionamiento de los Órganos Colegiados Locales. Convocatoria y Orden del Día. Actas y Certificaciones de Acuerdos.|organos-locales
+15|Personal al servicio de las Entidades Locales. La Función Pública Local y su organización. Derechos y Deberes de los funcionarios públicos locales. Derechos de Sindicación y de Seguridad Social.|ebep
+16|Los contratos administrativos en la esfera local. La selección del contratista.|contratos
+17|Haciendas Locales: Clasificación de los ingresos. Ordenanzas Fiscales.|haciendas
+18|Los presupuestos de las Entidades Locales. Definición y principios presupuestarios. Contenido, elaboración y aprobación. El presupuesto prorrogado. Estructura presupuestaria.|haciendas
+19|Los Bienes de las Entidades Locales.|bienes-servicios
+20|Intervención administrativa local en la actividad privada. Procedimiento de concesión de licencias.|bienes-servicios
+21|La igualdad efectiva entre hombres y mujeres. Políticas y planes en la administración local.|igualdad
+22|Conceptos generales de seguridad y salud laboral. Equipos de protección individual. Métodos generales de protección de accidentes.|prl

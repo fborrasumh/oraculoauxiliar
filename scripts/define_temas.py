@@ -106,8 +106,44 @@ Administración electrónica, registro y atención al público|admin-electronica
 Informática: Windows, Word, Excel, correo electrónico e Internet|windows word excel correo-internet'''
 
 
-def oficiales(nombre, mapa):
+# Bases publicadas íntegras en el BOP de Alicante. Los temas están en data/temarios/<archivo>.txt: número|texto|temas comunes.
+# clave en la app | archivo | nombre | BOP (fecha_número) | edicto | preguntas por bloque | minutos | penalización | nota
+BOP = '''diputacion provincial de alicante|diputacion|la Diputación de Alicante|2025-06-25_118|4574|60|60|1/3|60 minutos es el mínimo que fijan las bases.
+diputacion provincial de alicante consorcio provincial para el servicio de extincion de incendios y salvamento|consorcio-bomberos|el Consorcio Provincial de Bomberos de Alicante|2024-05-28_101|3715|50:1-17,25:18-20|90|1/4|Reúne los dos ejercicios de test: temario general (50 preguntas, 60 minutos) y ofimática (hasta 25 preguntas, 30 minutos).
+santa pola|santa-pola|Santa Pola|2026-04-20_72|2196|100|100|1/3|Tiempo ampliado de 60 a 100 minutos en el BOP núm. 132, de 16/7/2026. El ejercicio práctico tiene su propio temario en el anexo II.
+cox|cox|Cox|2026-08-03_144|5850|40|60|1/4|
+beniarres|beniarres|Beniarrés|2026-05-21_94|3815|40|60|1/3|
+elda|elda|Elda|2025-11-13_217|8343|50|60|1/3|El segundo ejercicio son dos supuestos prácticos tipo test. La promoción interna tiene otro temario.
+orihuela|orihuela|Orihuela|2026-03-02_41|572|50|90|1/3|Las bases dejan la penalización al tribunal: un tercio es un supuesto de esta app. El temario es el de la plaza de 2026.
+almoradi|almoradi|Almoradí|2025-05-21_95|3500|50|60|1/4|
+granja de rocamora|granja-de-rocamora|Granja de Rocamora|2026-01-12_6|83|40|60|0.4|La segunda prueba es otro test, de 10 preguntas, sobre procesador de textos y correo.
+bolulla|bolulla|Bolulla|2025-12-17_240|9262|50:I.1-I.8,50:II.1-II.12|120|1/4|Reúne los dos ejercicios de test, de 50 preguntas y una hora cada uno.
+callosa d en sarria|callosa-d-en-sarria|Callosa d'en Sarrià|2025-11-27_227|8630|50:I.1-I.20,50:II.1-II.14|120|1/4|Reúne las dos partes de test, de 50 preguntas y una hora cada una.
+montesinos los|los-montesinos|Los Montesinos|2025-09-24_182|6958|50|60|1/4|Las bases no fijan la duración: 60 minutos es un supuesto de esta app.
+benissa|benissa|Benissa|2025-09-29_185|6979|40|45|0.5|45 minutos es el mínimo que fijan las bases.
+sant joan d alacant|sant-joan-d-alacant|Sant Joan d'Alacant|2025-07-22_137|5407|40:1-10,25:11-24|105|1/3|Reúne los dos ejercicios de test: temas 1 a 10 (60 minutos) y 11 a 24 (45 minutos). Las bases no incluyen en ellos los temas 25 y 26.
+verger el|verger-el|El Verger|2025-07-07_126|4929|50|120|1/3|120 minutos es el máximo que fijan las bases.
+mutxamel|mutxamel|Mutxamel|2025-05-02_82|2907|30|45|1/3|45 minutos es el mínimo que fijan las bases.
+sax|sax|Sax|2025-05-07_85|2876|50|70|1/3|En el examen real cada pregunta tiene tres respuestas, no cuatro.
+dolores|dolores|Dolores|2024-12-27_248|10580|50|60|1/4|El segundo ejercicio es un supuesto práctico tipo test.
+canada|canada|Cañada|2025-01-29_19|559|50|60|1/4|El segundo ejercicio es otro test de 50 preguntas sobre casos prácticos.
+banyeres de mariola|banyeres|Banyeres de Mariola|2024-11-22_225|9260|50|60|0.3|60 minutos es el mínimo que fijan las bases.
+muro de alcoy|muro|Muro de Alcoy|2024-10-23_204|8108|30|60|1/3|30 preguntas y una hora son los máximos que fijan las bases.
+altea|altea|Altea|2024-08-02_148|6057|60|90|1/3|La promoción interna de 2026 tiene otro temario.
+alguena|alguena|Algueña|2022-12-30_248|11225|45|90|1/3|Los 90 minutos incluyen también los supuestos prácticos. Fue un proceso de estabilización.
+hondon de los frailes|hondon-frailes|Hondón de los Frailes|2022-12-30_248|11229|45|90|1/3|Los 90 minutos incluyen también los supuestos prácticos. Fue un proceso de estabilización.
+nucia la|la-nucia|La Nucia|2024-07-08_129|5258|50|60|1/3|
+guardamar del segura|guardamar|Guardamar del Segura|2024-07-04_127|5141|50:1-20,30:21-26|80|1/4|Reúne los dos ejercicios de test. La duración la fija el tribunal: 80 minutos es un supuesto de esta app.
+jacarilla|jacarilla|Jacarilla|2024-06-12_112|4465|40|60|0.3|Fue un proceso de estabilización.
+monforte del cid|monforte|Monforte del Cid|2024-06-13_113|2683|50|60|0|Los fallos no restan.
+polop|polop|Polop|2024-06-05_107|4350|80|100|1/4|100 minutos es el mínimo que fijan las bases.
+albatera|albatera|Albatera|2024-03-20_56|1712|75|85|1/3|'''
+
+
+def oficiales(nombre, mapa=None):
     ls = [l for l in (R/'data'/'temarios'/f'{nombre}.txt').read_text(encoding='utf-8').splitlines() if l.strip()]
+    if mapa is None:   # la correspondencia va en la tercera columna
+        ls, mapa = [l.rsplit('|', 1)[0] for l in ls], [l.rsplit('|', 1)[1] for l in ls]
     assert len(ls) == len(mapa), (nombre, len(ls), len(mapa))
     out = []
     for l, m in zip(ls, mapa):
@@ -146,6 +182,22 @@ tem = {
  'local': {'oficial': False, 'nombre': 'Temario local orientativo', 'fuente': {'txt': 'Elaboración propia a partir de los contenidos habituales en la Administración local. No es oficial.', 'url': None}, 'fecha': None,
          'examen': {'minutos': 60, 'penal': 1/3, 'bloques': [B('Test', 50)], 'nota': 'Formato supuesto (50 preguntas, 60 minutos, un tercio de penalización). Comprueba siempre las bases.'}, 'temas': local},
 }
+for l in BOP.split('\n'):
+    clave, archivo, nombre, bop, edicto, bloques, minutos, penal, nota = l.split('|')
+    ts, (f, n), bs = oficiales(archivo), bop.split('_'), []
+    nums = [t['num'] for t in ts]
+    for i, b in enumerate(bloques.split(',')):
+        k, _, r = b.partition(':')
+        de, a = (nums.index(x) for x in r.split('-')) if r else (0, len(ts) - 1)
+        for t in ts[de:a + 1]:
+            t['bloque'] = i
+        bs.append(B(f'Temas {r.replace("-", " a ")}' if r else 'Primer ejercicio · Test', int(k)))
+    for t in ts:
+        if not t['comunes']:
+            t['falta'] = 'materia sin preguntas en la app'
+    q, _, d = penal.partition('/')
+    tem[clave] = {'oficial': True, 'nombre': f'Auxiliar Administrativo de {nombre}'.replace(' de el ', ' del '), 'fuente': {'txt': f'BOP de Alicante núm. {n}, de {"/".join(str(int(x)) for x in f.split("-")[::-1])} (edicto {edicto})', 'url': f'https://www.dip-alicante.es/bop2/pdftotal/{f[:4]}/{f[5:7]}/{f[8:]}_{n}/bop.pdf'}, 'fecha': f,
+                  'examen': {'minutos': int(minutos), 'penal': float(q) / float(d or 1), 'bloques': bs, 'nota': (('' if len(bs) > 1 else 'Es solo el primer ejercicio, sin las preguntas de reserva. ') + nota).strip()}, 'temas': ts}
 usados = {c for o in tem.values() for t in o['temas'] for c in t['comunes']}
 assert usados <= IDS, usados - IDS
 assert IDS <= usados, IDS - usados

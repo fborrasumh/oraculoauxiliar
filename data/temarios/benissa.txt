@@ -1,0 +1,25 @@
+1|La Constitució Espanyola de 1978. Principis generals. Estructura.|ce-derechos
+2|Drets i deures fonamentals. El Tribunal Constitucional. El Defensor del Poble.|ce-derechos ce-corona
+3|L'organització territorial de l'Estat. Els Estatuts d'Autonomia: el seu significat.|ce-territorial
+4|L'acte administratiu: concepte, elements i classes. Termes i terminis. Requisits. Nul·litat i anul·labilitat.|lpac-actos
+5|El procediment administratiu general: les seues fases. Els drets dels ciutadans. Els recursos administratius: principis generals.|lpac-procedimiento lpac-recursos
+6|Règim local espanyol: principis constitucionals i regulació jurídica.|municipio
+7|L’organització municipal. Especial referència al règim d'organització dels municipis de gran població. Les competències municipals.|org-municipal
+8|Funcionament dels òrgans col·legiats locals. Convocatòria i orde del dia. Actes i certificacions dels acords.|organos-locales
+9|Els pressupostos locals: els principis pressupostaris clàssics. Procés d'elaboració i aprovació del Pressupost. Estructura pressupostària de les Entitats Locals: Les classificacions de gastos i ingressos. Les fases d'execució del pressupost. Modificacions de crèdits pressupostaris.|haciendas
+10|Accés i classes de personal laboral. Els contractes de treball.|ebep
+11|Drets i deures dels funcionaris públics locals. Les situacions administratives dels funcionaris locals. El dret a la carrera professional dels empleats públics.|ebep
+12|La funció pública local: Accés. Classes de funcionaris locals. Extinció i pèrdua de la condició de funcionari. El codi de conducta dels empleats públics.|ebep
+13|La llei 4/1983 de 23 de novembre, ús i ensenyament del valencià.|
+14|La Llei 31/1995, de 8 de novembre, Prevenció de Riscos Laborals: objecte i àmbit d'aplicació. Nocions bàsiques de seguretat i higiene en el treball.|prl
+15|La Llei orgànica 3/2018, de 5 de desembre, de Protecció de dades de caràcter personal i garantia dels drets digitals. Reglament general de protecció de dades.|datos
+16|Normativa estatal, autonòmica i local en matèria d'igualtat. L'obligació administrativa d'ús d'un llenguatge inclusiu.|igualdad
+17|El registre d'entrada i eixida de documents. La presentació d'instàncies i documents en les oficines públiques. La informatització dels registres. Comunicacions i notificacions. L'Arxiu. Classes d'arxius. Principals criteris d'ordenació. El dret dels ciutadans a l'accés a arxius i registres.|admin-electronica archivo
+18|La Llei 19/2013, de 9 de desembre, de Transparència, accés a la informació pública i bon govern. Publicitat activa. Dret d'accés a la informació pública. Exercici del dret d'accés a la informació pública i límits al dret d'accés. Referència a la Llei 1/2022, de 13 d'abril, de Transparència i Bon Govern de la Comunitat Valenciana.|transparencia
+19|L'Administració electrònica. El dret i el deure de relacionar-se amb les Administracions Públiques per mitjans electrònics. Registres i notificacions electròniques. Publicacions electròniques. El tauler edictal. L'arxiu electrònic.|admin-electronica
+20|Els drets econòmics del personal funcionari i personal laboral. La seguretat social del personal de l’administració pública.|ebep
+21|El règim d’incompatibilitats del personal al servei de l’administració pública. El règim disciplinari del personal.|ebep
+22|El correu electrònic: Conceptes elementals i funcionament. L'entorn de treball. Enviar, rebre, respondre i reexpedir missatges. Creació de missatges. Regles de missatge. Llibreta d'adreces.|correo-internet
+23|L’atenció al públic: acolliment i informació al ciutadà.|atencion
+24|La Llei 9/2017 de Contractes del Sector Públic. Disposicions generals. Objecte i àmbit d'aplicació de la Llei. Tipus de contractes administratius.|contratos
+25|L’expedient administratiu. Escrits i documents que ho integren: sol·licituds o instàncies, providències i diligències; dictàmens i informes; propostes i mocions; certificacions, notificacions i comunicacions d'acords, resolucions, decrets; oficis.|lpac-procedimiento archivo

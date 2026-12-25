@@ -86,7 +86,7 @@ const llano = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
 function pesos(temario, esperadas) {
   const out = {}, tot = temario.examen.bloques.reduce((a, b) => a + b.n, 0);
   temario.examen.bloques.forEach((b, i) => {
-    const ts = temario.temas.filter(x => x.bloque === i);
+    const ts = temario.temas.filter(x => x.bloque === i && x.comunes.length);   // sin materias que la app no cubre
     for (const x of ts) {
       const n = esperadas ? esperadas[x.id] || 0 : b.n / ts.length;
       for (const c of x.comunes) out[c] = (out[c] || 0) + n / x.comunes.length / tot;

@@ -1,0 +1,22 @@
+1|La Constitución Española de 1978. Principios generales. Estructura. Derechos y deberes fundamentales. El Tribunal Constitucional. El Defensor del Pueblo.|ce-derechos ce-corona
+2|La Organización territorial del Estado. Los Estatutos de Autonomía: su significado.|ce-territorial eacv
+3|La Administración Pública en el ordenamiento jurídico español. Administración del Estado. Administraciones Autónomas. Administración Local. Administración Institucional y Corporativa.|lrjsp age-organizacion
+4|El administrado: concepto y clases. La capacidad de los administrados y sus causas modificativas. Derechos de las personas en sus relaciones con las administraciones públicas. Derecho y obligación de relacionarse electrónicamente.|lpac-interesados
+5|El acto administrativo: concepto, elementos y clases. Términos y plazos. Requisitos. Nulidad y anulabilidad.|lpac-actos
+6|La eficacia de los actos administrativos I: inderogabilidad singular, ejecutividad, efectos. Suspensión.|lpac-actos
+7|La eficacia de los actos administrativos II: Términos y plazos: cómputo, ampliación y tramitación de urgencia. La notificación: contenido, plazo. Práctica de la notificación en papel y a través de medios electrónicos. La notificación defectuosa. La publicación. La aprobación por otra administración. La demora y retroactividad de la eficacia.|lpac-actos
+8|El procedimiento administrativo general: sus fases. Los derechos de los ciudadanos. Los recursos administrativos: principios generales.|lpac-procedimiento lpac-recursos
+9|Finalización o Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa: principios de congruencia y de no agravación de la situación inicial. La terminación convencional. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.|lpac-procedimiento lpac-actos
+10|Principios de actuación de la Administración Pública: eficacia, jerarquía, descentralización, desconcentración y coordinación; buena fe y confianza legítima.|lrjsp
+11|Régimen local español: principios constitucionales y regulación jurídica.|municipio
+12|Organización municipal. Organización de los municipios de régimen ordinario: El Alcalde, el Pleno, la Junta de Gobierno Local. Otros órganos de gobierno municipales.|org-municipal
+13|Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificaciones de los acuerdos.|organos-locales
+14|La función pública local: Acceso. Clases de funcionarios locales. Incompatibilidades. Régimen disciplinario. Extinción y pérdida de la condición de funcionario.|ebep
+15|Derechos y deberes de los funcionarios públicos locales. Derechos económicos de los funcionarios. Las situaciones administrativas de los funcionarios locales. La Seguridad Social.|ebep
+16|Los Presupuestos Locales: los principios presupuestarios clásicos. Proceso de elaboración y aprobación del Presupuesto. Estructura presupuestaria de las Entidades Locales: Las clasificaciones de gastos e ingresos. Las fases de ejecución del presupuesto. Modificaciones de créditos presupuestarios.|haciendas
+17|Normativa estatal, autonómica y local en materia de igualdad. La obligación administrativa de empleo de un lenguaje inclusivo. Definición de acoso sexual y acoso por razón de sexo.|igualdad
+18|El registro de entrada y salida de documentos. La presentación de instancias y documentos en las oficinas públicas. La informatización de los registros. Comunicaciones y notificaciones. El Archivo. Clases de archivos. Principales criterios de ordenación. El derecho de los ciudadanos al acceso a archivos y registros.|admin-electronica archivo
+19|La Administración Electrónica. El derecho y el deber de relacionarse con las Administraciones Públicas por medios electrónicos. Registros y notificaciones electrónicas. Publicaciones electrónicas. Los tablones edictales. El archivo electrónico.|admin-electronica
+20|Atención al público: acogida e información al ciudadano.|atencion
+21|Concepto de documento, registro y archivo. Funciones del registro y del archivo. Clases de archivo y criterios de ordenación.|archivo
+22|Expediente administrativo. Escritos y documentos que lo integran: solicitudes o instancias, providencias y diligencias; dictámenes e informes; propuestas y mociones; certificaciones, notificaciones y comunicaciones de acuerdos, resoluciones (Decretos); oficios, etc.|lpac-procedimiento archivo

@@ -19,15 +19,18 @@ Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxili
 | Crevillent | Oficial | BOP de Alicante 19, de 29/01/2025 |
 | Petrer (6 plazas, 2024) | Oficial | [Bases municipales](https://petrer.es/wp-content/uploads/2024/05/20240304_Otros_BASES-AAG-OEP-2021-Y-2022-TL-Y-TDF.pdf) |
 | Torrevieja (13 + 3 plazas, 2026) | Oficial | [Bases municipales](https://torrevieja.es/sites/default/files/repositorio-archivos/basestreceauxiliares.pdf) |
-| Resto de municipios, Diputación y entidades | **Orientativo**, elaboración propia | — |
+| Diputación, Consorcio de Bomberos y otros 28 municipios | Oficial | BOP de Alicante; número, fecha y edicto en la tabla `BOP` de `scripts/define_temas.py` |
+| Resto de municipios y entidades | **Orientativo**, elaboración propia | — |
+
+Los temarios del BOP se extrajeron de los PDF con un programa. La correspondencia con los temas de la app se hizo con reglas y ajustes a mano, no la ha revisado una persona experta.
 
 Las preguntas marcadas como «contrastadas» se redactaron con IA. El programa comprueba que la cita que las justifica figura literalmente en el texto vigente del BOE. **No las ha revisado una persona experta** y el control no detecta un enunciado mal planteado. Las oficiales son de los exámenes del Estado de 2022 a 2026 y proceden de [OráculoOposiciones](https://github.com/fborrasumh/oraculooposiciones).
 
 ## Cómo añadir el temario oficial de un municipio
-1. Guarda el programa en `data/temarios/<nombre>.txt`, un tema por línea: `número|texto`.
-2. En `scripts/define_temas.py`, añade la lista de temas comunes de cada uno (como `CREV`) y su entrada en `tem`, con fuente y formato del examen.
-   El nombre de la entrada debe ser el del municipio en minúsculas y sin tildes: la app lo asigna sola.
-3. Ejecuta los comandos de abajo. Si falta la correspondencia de algún tema, el script se detiene.
+1. Guarda el programa en `data/temarios/<archivo>.txt`, un tema por línea: `número|texto|temas comunes`. Si la app no cubre la materia, deja vacía la tercera columna.
+2. Añade una línea a la tabla `BOP` de `scripts/define_temas.py`, con el boletín y el formato del examen.
+   La clave es el nombre del municipio en minúsculas y sin tildes: la app lo asigna sola.
+3. Ejecuta los comandos de abajo. Si aparece un tema común desconocido, el script se detiene.
 
 ## Regenerar y probar
 ```bash

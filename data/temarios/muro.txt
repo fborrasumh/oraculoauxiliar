@@ -1,0 +1,20 @@
+1|La Constitució Espanyola de 1978. Estructura i principis generals. Els drets fonamentals en la Constitució Espanyola. La reforma de la Constitució.|ce-derechos ce-corona
+2|Organització Territorial de l'Estat. Els Estatuts d'Autonomia: el seu significat. L'Estatut d'Autonomia de la Comunitat Valenciana.|ce-territorial eacv
+3|El Municipi: concepte i elements. El Terme municipal. La població: especial referència a l'empadronament.|municipio
+4|L'Organització Municipal. L'Alcalde, el Ple, els Tinents d'Alcalde, la Junta de Govern Local i les Comissions Informatives. Les competències del municipi. Funcionament dels òrgans col·legiats locals. Convocatòria i orde del dia. Actes i certificats d'acords.|org-municipal organos-locales
+5|Sotmetiment de l'Administració a la Llei i al Dret. Fonts del Dret Administratiu: especial referència a la Llei i als Reglaments. La potestat reglamentària. Principis de bona regulació. Participació ciutadana en el procediment d'elaboració de normes i reglaments. La potestat reglamentària en l'esfera local; Ordenances i Reglaments. Procediments d'elaboració i aprovació.|fuentes organos-locales
+6|Els pressupostos locals: concepte, principis i estructura. Elaboració i aprovació del pressupost. La seua liquidació. La potestat tributària. Les Hisendes Locals: classificació dels ingressos. Les ordenances fiscals.|haciendas
+7|El personal al servici de les Entitats Locals: conceptes i classes. Especial referència a les retribucions dels empleats públics.|ebep
+8|Els béns de les Entitats Locals. El Patrimoni Municipal. Béns que ho integren. Les seues classes. Formes d'adquisició i alienació. L'Inventari de Béns Municipals.|bienes-servicios
+9|Les formes d'acció administrativa amb especial incidència en l'esfera local. L'activitat de foment. L'activitat de policia: les llicències. El servici públic local: formes de gestió del servici públic local.|bienes-servicios
+10|Les biblioteques públiques municipals. Els seus diferents servicis i funcions.|
+11|Els interessats en el procediment administratiu: concepte i capacitat d'obrar. Sistemes d'identificació i firma. Ús de mitjans electrònics. Drets i obligacions de les persones en les seues relacions amb l'administració.|lpac-interesados
+12|De l'activitat de les administracions públiques. Normes generals d'actuació. Termes i terminis. Dels actes administratius. Requisits dels actes administratius. Eficàcia dels actes. Suposats de nul·litat de ple dret i d'anul·labilitat. Conversió d'actes viciats, conservació d'actes i tràmits i convalidació.|lpac-actos
+13|Iniciació del procediment administratiu. Disposicions generals. Iniciació del procediment d'ofici per l'administració i sol·licitud de l'interessat. Ordenació del procediment administratiu. Instrucció del procediment administratiu.|lpac-procedimiento
+14|Finalització del procediment administratiu. Tramitació simplificada del procediment. L'execució. Revisió d'actes en via administrativa. L'obligació de l'Administració de resoldre. El Silenci administratiu. Efectes. Recursos administratius. Objecte i classes|lpac-procedimiento lpac-recursos
+15|Transparència: Subjectes obligats. Dret d'accés a la informació pública. Protecció dades: drets i deures del ciutadà.|transparencia datos
+16|Nocions bàsiques de seguretat i salut. Principis d'acció preventiva. Obligacions de l'empresari i del treballador.|prl
+17|Subvencions públiques: Procediments de concessió i gestió|subvenciones
+18|Atenció al públic: acolliment i informació al ciutadà. Les funcions d'informació administrativa i d'atenció al ciutadà. Habilitats de comunicació.|atencion
+19|La Contractació del Sector Públic: la Llei de Contractes del Sector Públic. Els contractes administratius: concepte i classes. La selecció dels contractistes: procediments d'adjudicació dels contractes. Especial referència al contracte menor.|contratos
+20|Llei Orgànica 3/2007, de 22 de març, per a la igualtat efectiva de dons i hòmens: Objecte, àmbit i polítiques per a la igualtat. Llei 9/2003, de 2 d’abril, per a la igualtat entre dones i hòmens, de la Comunitat Valenciana|igualdad

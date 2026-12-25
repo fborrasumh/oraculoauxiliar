@@ -22,9 +22,13 @@ const srv = http.createServer((q, r) => { const f = path.join(R, decodeURICompon
   assert.equal(await p.locator('.oa-o.ok').count(), 1);
   await p.reload(); await nav('Practicar'); assert.equal(await p.locator('.oa-exp').count(), 1, 'la sesión sobrevive a recargar');
   await p.click('#salir');
+  // cada temario oficial está asignado a su oposición
+  assert.deepEqual(await p.evaluate(() => Object.keys(D.temarios).filter(k => !OPS.some(o => o.tem === k))), [], 'temarios sin oposición');
+  // con el banco completo, todos los simulacros salen con su número de preguntas
+  assert.deepEqual(await p.evaluate(() => Object.entries(D.temarios).map(([k, x]) => [k, x.examen.bloques.reduce((a, b) => a + b.n, 0), montaExamen(x, PESOS[k], D.preguntas, x.examen.bloques.reduce((a, b) => a + b.n, 0), 's').length]).filter(([, a, b]) => a !== b)), [], 'simulacros incompletos');
   // simulacros: tamaño exacto y respuestas aciertas/falladas
-  await p.evaluate(() => { S.ops.push('m03104', 'm03133'); });
-  await nav('Simulacro'); const esperado = {age: 110, gva: 95, m03059: 50, m03104: 40, m03133: 50};
+  await p.evaluate(() => { S.ops.push('m03104', 'm03133', 'odiputacion-provincial-de-alicante', 'm03066'); });
+  await nav('Simulacro'); const esperado = {age: 110, gva: 95, m03059: 50, m03104: 40, m03133: 50, 'odiputacion-provincial-de-alicante': 60, m03066: 50};
   for (const [id, n] of Object.entries(esperado)) {
     await nav('Simulacro'); if (await p.locator('#otro').count()) await p.click('#otro');
     await p.click(`[data-sim=${id}] >> nth=0`); const k = await p.locator('.oa-mapa button').count(); console.log('simulacro', id, k, 'de', n); assert.equal(k, n);
