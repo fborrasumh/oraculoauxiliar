@@ -1,0 +1,262 @@
+{
+ "tema": "licencias-ambientales",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Licencias y declaraciones ambientales",
+   "sub": "Cuatro puertas según lo que molesta la actividad",
+   "voz": [
+    "Hola. No es lo mismo abrir una mercería que una fábrica. La ley valenciana lo sabe, y pone cuatro puertas. Hoy vemos cuál le toca a cada actividad."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: tres negocios en una mañana",
+   "puntos": [
+    {
+     "t": "La fábrica",
+     "d": "Mucha incidencia: anexo I"
+    },
+    {
+     "t": "El taller",
+     "d": "Incidencia media: anexo II"
+    },
+    {
+     "t": "La mercería",
+     "d": "Sin incidencia ambiental"
+    }
+   ],
+   "voz": [
+    "Tres personas llegan al mostrador el mismo día. Las tres quieren abrir un negocio.",
+    "La primera, una gran fábrica del anexo uno. Necesita autorización ambiental integrada.",
+    "La segunda, un taller del anexo dos. Licencia ambiental.",
+    "La tercera, una mercería que cumple todas las condiciones para ser inocua. Le basta una comunicación."
+   ],
+   "texto": "En la misma mañana llegan al ayuntamiento una gran fábrica, un taller y una mercería. Las tres quieren abrir. ¿Les pedimos lo mismo?",
+   "nota": "Caso inventado para explicar el tema. La clasificación real depende de los anexos de la ley.",
+   "citas": [
+    [
+     "LPCA",
+     "13",
+     "según el mayor o menor grado de potencial incidencia sobre el medio ambiente"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las cuatro puertas",
+   "puntos": [
+    {
+     "t": "Autorización ambiental integrada",
+     "d": "Actividades del anexo I",
+     "a": "La Generalitat"
+    },
+    {
+     "t": "Licencia ambiental",
+     "d": "Actividades del anexo II",
+     "a": "El ayuntamiento"
+    },
+    {
+     "t": "Declaración responsable ambiental",
+     "d": "Escasa incidencia, pero no inocuas",
+     "a": "El ayuntamiento"
+    },
+    {
+     "t": "Comunicación de actividades inocuas",
+     "d": "Sin incidencia ambiental",
+     "a": "El ayuntamiento"
+    }
+   ],
+   "voz": [
+    "De más a menos impacto, cuatro instrumentos.",
+    "Autorización ambiental integrada: anexo uno. La da la Generalitat.",
+    "Licencia ambiental: anexo dos. La da el ayuntamiento.",
+    "Declaración responsable: actividades con poca incidencia, que no llegan a ser inocuas.",
+    "Y comunicación, para las inocuas: las que cumplen todas las condiciones del anexo tres."
+   ],
+   "citas": [
+    [
+     "LPCA",
+     "13",
+     "Licencia ambiental, para las actividades no sometidas a autorización ambiental integrada y que figuran en el anexo II."
+    ],
+    [
+     "LPCA",
+     "4",
+     "la resolución escrita del órgano competente de la Generalitat"
+    ],
+    [
+     "LPCA",
+     "71",
+     "las que cumplan todas las condiciones establecidas en el anexo III"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La licencia ambiental, paso a paso",
+   "puntos": [
+    {
+     "t": "Solicitud",
+     "d": "Ante el ayuntamiento, con el proyecto de actividad"
+    },
+    {
+     "t": "Información pública",
+     "d": "20 días como mínimo, y aviso a los colindantes"
+    },
+    {
+     "t": "Dictamen ambiental",
+     "d": "Fija las condiciones"
+    },
+    {
+     "t": "Audiencia",
+     "d": "Entre 10 y 15 días"
+    },
+    {
+     "t": "Resolución",
+     "d": "6 meses como máximo"
+    }
+   ],
+   "voz": [
+    "La que más vas a ver en un ayuntamiento es la licencia ambiental.",
+    "Se pide en el ayuntamiento, con un proyecto de actividad.",
+    "Se expone al público, al menos veinte días. Y a los vecinos colindantes se les notifica en persona.",
+    "Después, el dictamen ambiental, con las condiciones.",
+    "Audiencia a los interesados: entre diez y quince días.",
+    "Y la resolución, en un máximo de seis meses."
+   ],
+   "ojo": "Con la licencia concedida todavía falta un paso: la comunicación de puesta en funcionamiento, antes de empezar.",
+   "citas": [
+    [
+     "LPCA",
+     "55",
+     "por un plazo no inferior a 20 días"
+    ],
+    [
+     "LPCA",
+     "59",
+     "en un plazo no inferior a diez días ni superior a quince"
+    ],
+    [
+     "LPCA",
+     "60",
+     "será de seis meses"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Declaración responsable y comunicación",
+   "puntos": [
+    {
+     "t": "Declaración responsable",
+     "l": [
+      "Escasa incidencia",
+      "Se abre al mes de presentarla",
+      "O antes, con acta de conformidad"
+     ]
+    },
+    {
+     "t": "Comunicación de inocuas",
+     "l": [
+      "Sin incidencia ambiental",
+      "Surte efectos desde que se presenta",
+      "El ayuntamiento comprueba después"
+     ]
+    }
+   ],
+   "voz": [
+    "Estas dos se confunden mucho.",
+    "La declaración responsable permite abrir cuando pasa un mes. O antes, si los técnicos comprueban y levantan acta de conformidad.",
+    "La comunicación de actividad inocua surte efectos desde que se presenta. Ese mismo día se puede abrir."
+   ],
+   "citas": [
+    [
+     "LPCA",
+     "69",
+     "transcurrido el plazo de un mes desde dicha presentación"
+    ],
+    [
+     "LPCA",
+     "73",
+     "surtirá efectos desde su presentación"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La licencia ambiental dura para siempre, pase lo que pase»",
+     "d": "Falso. Caduca si no empiezas en 3 años."
+    },
+    {
+     "t": "«Autorización integrada y licencia caducan igual»",
+     "d": "Falso. 5 años y 3 años para empezar."
+    },
+    {
+     "t": "«Con la licencia ya puedes abrir»",
+     "d": "Falso. Falta la comunicación de puesta en funcionamiento."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La licencia es indefinida. Pero caduca si no empiezas en tres años, o si paras más de dos, salvo fuerza mayor.",
+    "La autorización ambiental integrada da más margen para empezar: cinco años.",
+    "Y antes de abrir hay que presentar la comunicación de puesta en funcionamiento."
+   ],
+   "citas": [
+    [
+     "LPCA",
+     "65",
+     "Cuando el ejercicio de la actividad no se inicie en el plazo de tres años"
+    ],
+    [
+     "LPCA",
+     "60",
+     "La licencia ambiental se otorgará por período indefinido"
+    ],
+    [
+     "LPCA",
+     "61",
+     "con carácter previo al inicio de la actividad deberá presentarse comunicación de puesta en funcionamiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LPCA51-9a8f",
+    "q-LPCA60-7d4a",
+    "q-LPCA69-2ec5"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Mira el anexo",
+     "d": "Decide la puerta"
+    },
+    {
+     "t": "6 meses",
+     "d": "Para resolver la licencia"
+    },
+    {
+     "t": "1 mes o el mismo día",
+     "d": "Declaración o comunicación"
+    }
+   ],
+   "voz": [
+    "Las tres personas del mostrador ya saben a dónde ir.",
+    "La fábrica, a la Generalitat. El taller, a la licencia.",
+    "El ayuntamiento tiene seis meses para contestar al taller.",
+    "Y la mercería puede abrir hoy, con su comunicación. Ahora, practica."
+   ]
+  }
+ ]
+}

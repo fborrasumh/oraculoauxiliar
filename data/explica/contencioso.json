@@ -1,0 +1,254 @@
+{
+ "tema": "contencioso",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El recurso contencioso-administrativo",
+   "sub": "Cuando ya no queda más que ir al juez",
+   "voz": [
+    "Hola. Has recurrido ante el ayuntamiento y te han dicho que no. ¿Se acabó? No. Queda el juez. Hoy vemos a qué juez se va, contra qué, y con cuánto tiempo."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la licencia denegada",
+   "puntos": [
+    {
+     "t": "Qué recurre",
+     "d": "El acto que pone fin a la vía administrativa"
+    },
+    {
+     "t": "Dónde",
+     "d": "En el juzgado, no en el ayuntamiento"
+    },
+    {
+     "t": "Cuánto tiempo",
+     "d": "2 meses"
+    }
+   ],
+   "voz": [
+    "Marta pide una licencia. El ayuntamiento se la deniega con una resolución que pone fin a la vía administrativa.",
+    "Esa resolución ya se puede llevar al juez.",
+    "No lo hace en el registro municipal. Va al orden contencioso-administrativo.",
+    "Y tiene dos meses desde el día siguiente a la notificación."
+   ],
+   "texto": "A Marta le deniegan una licencia. La resolución dice que pone fin a la vía administrativa. Ella cree que no es justo.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LJCA",
+     "46",
+     "El plazo para interponer el recurso contencioso-administrativo será de dos meses"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Qué se puede recurrir y qué no",
+   "puntos": [
+    {
+     "t": "Sí",
+     "l": [
+      "Actos que ponen fin a la vía administrativa",
+      "Reglamentos y otras disposiciones generales",
+      "La inactividad de la Administración",
+      "La vía de hecho"
+     ]
+    },
+    {
+     "t": "No",
+     "l": [
+      "Asuntos civiles, penales y sociales",
+      "Actos que repiten otros firmes",
+      "Actos que confirman otros consentidos"
+     ]
+    }
+   ],
+   "voz": [
+    "No todo cabe en este recurso.",
+    "Sí se recurren los actos que ponen fin a la vía administrativa, expresos o presuntos. También los reglamentos, la inactividad y la vía de hecho, que es actuar sin el respaldo debido.",
+    "No entran los asuntos de los jueces civiles, penales o sociales. Tampoco un acto que solo repite otro anterior, definitivo y firme."
+   ],
+   "citas": [
+    [
+     "LJCA",
+     "25",
+     "También es admisible el recurso contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho"
+    ],
+    [
+     "LJCA",
+     "28",
+     "No es admisible el recurso contencioso-administrativo respecto de los actos que sean reproducción de otros anteriores definitivos y firmes"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los plazos",
+   "puntos": [
+    {
+     "t": "2 meses",
+     "d": "Acto expreso o disposición general",
+     "a": "Regla general"
+    },
+    {
+     "t": "10 días",
+     "d": "Tras acabar el plazo del requerimiento",
+     "a": "Vía de hecho"
+    },
+    {
+     "t": "20 días",
+     "d": "Desde que empezó la actuación, sin requerimiento",
+     "a": "Vía de hecho"
+    },
+    {
+     "t": "3 meses",
+     "d": "Espera tras reclamar una prestación",
+     "a": "Inactividad"
+    }
+   ],
+   "voz": [
+    "Aquí están los números del examen.",
+    "Dos meses, si el acto es expreso o si recurres un reglamento.",
+    "En la vía de hecho, si pediste que pararan, diez días desde que termina el plazo del requerimiento.",
+    "Y si no lo pediste, veinte días desde que empezó la actuación.",
+    "En la inactividad, primero reclamas y esperas tres meses. Después se abre el plazo de dos meses."
+   ],
+   "ojo": "El artículo 46 sigue diciendo seis meses para el acto presunto. El Tribunal Constitucional (sentencia 52/2014) aclaró que ese límite no se aplica al silencio negativo.",
+   "citas": [
+    [
+     "LJCA",
+     "46",
+     "el plazo para interponer el recurso será de diez días a contar desde el día siguiente a la terminación del plazo establecido en el artículo 30"
+    ],
+    [
+     "LJCA",
+     "46",
+     "Si no hubiere requerimiento, el plazo será de veinte días"
+    ],
+    [
+     "LJCA",
+     "29",
+     "Si en el plazo de tres meses desde la fecha de la reclamación"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los pasos del procedimiento",
+   "puntos": [
+    {
+     "t": "Interposición",
+     "d": "Un escrito que cita el acto y pide que se tenga por interpuesto"
+    },
+    {
+     "t": "Expediente",
+     "d": "La Administración lo envía al juzgado"
+    },
+    {
+     "t": "Demanda",
+     "d": "20 días para presentarla"
+    },
+    {
+     "t": "Sentencia",
+     "d": "Inadmite, estima o desestima"
+    }
+   ],
+   "voz": [
+    "El camino ordinario tiene cuatro momentos.",
+    "Primero, el escrito de interposición. Es breve: dice qué se recurre.",
+    "Después llega el expediente administrativo.",
+    "Con el expediente en la mano, veinte días para la demanda. Ahí van los hechos, los argumentos y lo que se pide.",
+    "Y al final, la sentencia. Puede inadmitir, estimar o desestimar. También se pronuncia sobre las costas."
+   ],
+   "ojo": "El procedimiento abreviado empieza directamente con la demanda. Se usa, por ejemplo, en cuestiones de personal y en asuntos que no superan los 30.000 euros.",
+   "citas": [
+    [
+     "LJCA",
+     "52",
+     "para que se deduzca la demanda en el plazo de veinte días"
+    ],
+    [
+     "LJCA",
+     "68",
+     "Estimación o desestimación del recurso contencioso-administrativo"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La Administración puede demandar su acto sin más»",
+     "d": "Falso. Antes lo declara lesivo."
+    },
+    {
+     "t": "«Un acto de trámite nunca se recurre»",
+     "d": "Falso. Hay excepciones, como causar indefensión."
+    },
+    {
+     "t": "«Si no presentas la demanda a tiempo, no pasa nada»",
+     "d": "Falso. El recurso caduca."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Si la Administración quiere que el juez anule un acto suyo, primero lo declara lesivo para el interés público.",
+    "Un acto de trámite sí se recurre en algunos casos. Por ejemplo, si impide continuar o produce indefensión.",
+    "Y si se pasa el plazo de la demanda, se declara la caducidad. Aunque aún se admite el mismo día en que se notifica el auto."
+   ],
+   "citas": [
+    [
+     "LJCA",
+     "43",
+     "deberá, previamente, declararlo lesivo para el interés público"
+    ],
+    [
+     "LJCA",
+     "25",
+     "determinan la imposibilidad de continuar el procedimiento, producen indefensión"
+    ],
+    [
+     "LJCA",
+     "52",
+     "declarará por auto la caducidad del recurso"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LJCA46-3363",
+    "q-LJCA43-3b20",
+    "q-LJCA70-1216a"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Qué",
+     "d": "Actos que ponen fin a la vía, inactividad y vía de hecho"
+    },
+    {
+     "t": "Cuándo",
+     "d": "2 meses como regla"
+    },
+    {
+     "t": "Cómo",
+     "d": "Escrito, expediente, demanda y sentencia"
+    }
+   ],
+   "voz": [
+    "Marta ya sabe qué hacer.",
+    "Su resolución se puede recurrir.",
+    "Apunta en el calendario los dos meses.",
+    "Y empieza por un escrito breve. La demanda viene después. Ahora, practica."
+   ]
+  }
+ ]
+}

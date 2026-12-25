@@ -1,0 +1,295 @@
+{
+ "tema": "urbanismo",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Urbanismo: planes, licencias y disciplina",
+   "sub": "Qué se puede construir, con qué permiso y qué pasa si no lo pides",
+   "voz": [
+    "Hola. Alguien quiere hacer una casa. ¿Puede? Depende de tres cosas: qué dice el plan, qué permiso necesita y qué pasa si empieza sin él. Eso es este tema."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la casa de Vicent",
+   "puntos": [
+    {
+     "t": "El plan",
+     "d": "¿Qué clase de suelo es?"
+    },
+    {
+     "t": "El permiso",
+     "d": "¿Licencia o declaración responsable?"
+    },
+    {
+     "t": "El control",
+     "d": "¿Y si empieza sin permiso?"
+    }
+   ],
+   "voz": [
+    "Vicent tiene una parcela y quiere levantar una casa nueva.",
+    "Primero mira el plan general. Ahí está la clase de suelo.",
+    "Luego, el permiso. Una casa de nueva planta necesita licencia.",
+    "Y si empieza sin ella, la alcaldía ordenará parar la obra."
+   ],
+   "texto": "Vicent hereda una parcela a las afueras del pueblo y quiere construir una casa. Llega al mostrador del ayuntamiento con una pregunta: ¿puedo?",
+   "nota": "Caso inventado para explicar el tema. Se usa la ley valenciana (Decreto Legislativo 1/2021).",
+   "citas": [
+    [
+     "LOTUP",
+     "232",
+     "Las obras de edificación, construcción"
+    ],
+    [
+     "LOTUP",
+     "252",
+     "la suspensión inmediata de las obras"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las tres clases de suelo",
+   "puntos": [
+    {
+     "t": "Urbano",
+     "d": "Los solares y las zonas ya urbanizadas"
+    },
+    {
+     "t": "Urbanizable",
+     "d": "Zonas de nuevo desarrollo o expansión"
+    },
+    {
+     "t": "No urbanizable",
+     "d": "Las zonas rurales"
+    }
+   ],
+   "voz": [
+    "El plan clasifica el suelo en tres clases.",
+    "Urbano: los solares y lo que ya está urbanizado.",
+    "Urbanizable: lo que podrá urbanizarse. Pero antes hay que programarlo.",
+    "No urbanizable: las zonas rurales."
+   ],
+   "ojo": "Un solar no es cualquier parcela del casco urbano. Necesita, entre otros servicios, acceso rodado pavimentado, agua potable y energía eléctrica.",
+   "citas": [
+    [
+     "LOTUP",
+     "28",
+     "clasifican el suelo en suelo urbano, suelo urbanizable y suelo no urbanizable"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "De lo general al detalle",
+   "puntos": [
+    {
+     "t": "Plan general estructural",
+     "d": "Ordena el municipio completo",
+     "a": "Previo y necesario"
+    },
+    {
+     "t": "Plan de ordenación pormenorizada",
+     "d": "Concreta la ordenación",
+     "a": "Lo desarrolla"
+    },
+    {
+     "t": "Plan parcial",
+     "d": "Sectores completos de suelo urbanizable",
+     "a": "Lo desarrolla"
+    },
+    {
+     "t": "Plan de reforma interior",
+     "d": "Zonas ya urbanizadas",
+     "a": "Lo desarrolla"
+    }
+   ],
+   "voz": [
+    "Los planes van de lo general al detalle.",
+    "Arriba, el plan general estructural. Ordena uno o varios municipios completos, y va antes que los demás.",
+    "El plan de ordenación pormenorizada lo concreta.",
+    "El plan parcial ordena sectores de suelo urbanizable.",
+    "Y el plan de reforma interior hace lo mismo donde ya hay ciudad."
+   ],
+   "citas": [
+    [
+     "LOTUP",
+     "20",
+     "es previa y necesaria para la aprobación de los demás instrumentos de planeamiento municipal"
+    ],
+    [
+     "LOTUP",
+     "40",
+     "Los planes parciales ordenan pormenorizadamente sectores completos en ámbitos de suelo urbanizable"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Licencia o declaración responsable",
+   "puntos": [
+    {
+     "t": "Licencia",
+     "l": [
+      "Edificios de nueva planta",
+      "Parcelaciones y divisiones de fincas",
+      "Casas prefabricadas",
+      "Hay que esperar la resolución"
+     ]
+    },
+    {
+     "t": "Declaración responsable",
+     "l": [
+      "Reformas que no exigen licencia",
+      "Con toda la documentación",
+      "Permite empezar enseguida",
+      "El ayuntamiento comprueba después"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos puertas distintas.",
+    "La licencia se pide y se espera. Es para lo importante: edificar de nueva planta, dividir fincas o colocar casas prefabricadas.",
+    "La declaración responsable es para muchas reformas y obras menores. La presentas con toda la documentación y puedes empezar. El control viene después."
+   ],
+   "citas": [
+    [
+     "LOTUP",
+     "241",
+     "estará habilitada para su inicio inmediato"
+    ],
+    [
+     "LOTUP",
+     "232",
+     "La ubicación de casas prefabricadas e instalaciones similares, ya sean provisionales o permanentes"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los plazos que se preguntan",
+   "puntos": [
+    {
+     "t": "1 mes",
+     "d": "Licencia de parcelación",
+     "a": "Resolver"
+    },
+    {
+     "t": "2 meses",
+     "d": "Obra mayor en edificio no catalogado",
+     "a": "Resolver"
+    },
+    {
+     "t": "3 meses",
+     "d": "Obras en edificio catalogado",
+     "a": "Resolver"
+    },
+    {
+     "t": "15 años",
+     "d": "Para ordenar la restauración",
+     "a": "Desde que se termina la obra"
+    },
+    {
+     "t": "4 años",
+     "d": "Prescriben las infracciones graves y muy graves",
+     "a": "Leves, 1 año"
+    }
+   ],
+   "voz": [
+    "Ahora, los números.",
+    "Un mes, para dividir terrenos.",
+    "Dos meses, para la obra mayor en un edificio no catalogado.",
+    "Tres meses, si el edificio está catalogado.",
+    "Quince años tiene la Administración para ordenar que se restaure la legalidad.",
+    "Y cuatro años tarda en prescribir la infracción grave o muy grave. La leve, un año."
+   ],
+   "citas": [
+    [
+     "LOTUP",
+     "240",
+     "Las de parcelación o división de terrenos, en el plazo de un mes."
+    ],
+    [
+     "LOTUP",
+     "255",
+     "Siempre que no hubieren transcurrido más de quince años desde la total terminación de las obras"
+    ],
+    [
+     "LOTUP",
+     "270",
+     "Las infracciones graves o muy graves, a los cuatro años."
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«A los 15 años la obra ilegal queda legalizada»",
+     "d": "Falso. Solo se cierra el plazo para ordenar la restauración."
+    },
+    {
+     "t": "«Suelo urbanizable es suelo para construir ya»",
+     "d": "Falso. Antes hay que programarlo."
+    },
+    {
+     "t": "«Quince años y cuatro años es lo mismo»",
+     "d": "Falso. Uno es restaurar, el otro es sancionar."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Pasados quince años, la obra ilegal no se vuelve legal. No se podrá reformar ni ampliar mientras siga la vulneración.",
+    "Urbanizable quiere decir apto para urbanizar, previa su programación.",
+    "Y no mezcles: restaurar la legalidad y poner la multa son cosas distintas, con plazos distintos."
+   ],
+   "citas": [
+    [
+     "LOTUP",
+     "256",
+     "no conllevará la legalización de las obras y construcciones ejecutadas"
+    ],
+    [
+     "LOTUP",
+     "28",
+     "supone la mera aptitud de los terrenos para su urbanización, previa su programación"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LOTUP20-b613",
+    "q-LOTUP240-fcd9",
+    "q-LOTUP270-4c10"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Primero, el plan",
+     "d": "Clase de suelo y qué permite"
+    },
+    {
+     "t": "Después, el permiso",
+     "d": "Licencia o declaración responsable"
+    },
+    {
+     "t": "Y si no",
+     "d": "Parar, restaurar y sancionar"
+    }
+   ],
+   "voz": [
+    "Vicent sale del ayuntamiento con las ideas claras.",
+    "Mirará la clase de suelo de su parcela.",
+    "Pedirá licencia, porque es una casa nueva.",
+    "Y no pondrá un ladrillo antes. Ahora, practica."
+   ]
+  }
+ ]
+}

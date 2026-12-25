@@ -1,0 +1,271 @@
+{
+ "tema": "otras-entidades",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La provincia, las mancomunidades y otras entidades locales",
+   "sub": "No todo lo local es un ayuntamiento",
+   "voz": [
+    "Hola. Hay pueblos de doscientos vecinos con basuras, agua y secretaría. ¿Cómo lo hacen? No lo hacen solos. Hoy vemos quién les ayuda."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el pueblo de 300 vecinos",
+   "puntos": [
+    {
+     "t": "La secretaría",
+     "d": "La garantiza la Diputación"
+    },
+    {
+     "t": "La basura",
+     "d": "La comparte con otros pueblos"
+    },
+    {
+     "t": "El parque comarcal",
+     "d": "Lo gestiona un consorcio"
+    }
+   ],
+   "voz": [
+    "Un pueblo de trescientos vecinos no tiene dinero para todo.",
+    "La Diputación garantiza la secretaría y la intervención en los municipios de menos de mil habitantes.",
+    "La basura la recoge una mancomunidad con los pueblos vecinos.",
+    "Y un consorcio reúne a varias Administraciones para un servicio común."
+   ],
+   "texto": "Un pueblo de 300 vecinos tiene que dar servicios como los demás. Solo, no puede.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LBRL",
+     "36",
+     "En todo caso garantizará en los municipios de menos de 1.000 habitantes la prestación de los servicios de secretaría e intervención"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Las dos listas de entidades locales",
+   "puntos": [
+    {
+     "t": "Territoriales",
+     "l": [
+      "El Municipio",
+      "La Provincia",
+      "La Isla, en Baleares y Canarias"
+     ]
+    },
+    {
+     "t": "También son locales",
+     "l": [
+      "Las Comarcas",
+      "Las Áreas Metropolitanas",
+      "Las Mancomunidades de Municipios"
+     ]
+    }
+   ],
+   "voz": [
+    "El artículo tres de la ley de bases separa dos listas. Es pregunta segura.",
+    "Territoriales son tres: municipio, provincia e isla.",
+    "Las otras también son entidades locales, pero no territoriales: comarcas, áreas metropolitanas y mancomunidades."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "3",
+     "Gozan, asimismo, de la condición de Entidades Locales"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Diputación por dentro",
+   "puntos": [
+    {
+     "t": "Presidente",
+     "d": "Dirige el gobierno y representa a la Diputación"
+    },
+    {
+     "t": "Vicepresidentes",
+     "d": "Sustituyen al Presidente por su orden"
+    },
+    {
+     "t": "Junta de Gobierno",
+     "d": "El Presidente y, como mucho, un tercio de los Diputados"
+    },
+    {
+     "t": "Pleno",
+     "d": "El Presidente y todos los Diputados"
+    }
+   ],
+   "voz": [
+    "A la provincia la gobierna la Diputación. Cuatro órganos existen en todas.",
+    "El Presidente dirige y representa.",
+    "Los Vicepresidentes lo sustituyen por su orden.",
+    "La Junta de Gobierno no puede pasar de un tercio de los Diputados.",
+    "Y el Pleno aprueba las ordenanzas y los presupuestos, y controla a los demás."
+   ],
+   "ojo": "El fin de la provincia es garantizar la solidaridad y el equilibrio entre los municipios.",
+   "citas": [
+    [
+     "LBRL",
+     "32",
+     "El Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno existen en todas las Diputaciones."
+    ],
+    [
+     "LBRL",
+     "35",
+     "un número de Diputados no superior al tercio del número legal de los mismos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Mancomunidad, área metropolitana, comarca y consorcio",
+   "puntos": [
+    {
+     "t": "Mancomunidad",
+     "d": "Municipios que se asocian para obras y servicios",
+     "a": "Estatutos"
+    },
+    {
+     "t": "Área metropolitana",
+     "d": "Municipios de grandes aglomeraciones urbanas",
+     "a": "Ley autonómica"
+    },
+    {
+     "t": "Comarca",
+     "d": "Agrupa municipios con intereses comunes",
+     "a": "Comunidad Autónoma"
+    },
+    {
+     "t": "Consorcio",
+     "d": "Varias Administraciones, y a veces entidades privadas",
+     "a": "Convenio"
+    }
+   ],
+   "voz": [
+    "Cuatro figuras que se confunden. Fíjate en cómo nace cada una.",
+    "La mancomunidad es voluntaria. Se asocian municipios y se rige por sus estatutos.",
+    "El área metropolitana se crea por ley de la Comunidad Autónoma.",
+    "La comarca también la crea la Comunidad Autónoma, y los municipios pueden oponerse.",
+    "El consorcio se crea por convenio. Y no es solo de municipios: caben varias Administraciones."
+   ],
+   "citas": [
+    [
+     "LBRL",
+     "44",
+     "Se reconoce a los municipios el derecho a asociarse con otros en mancomunidades"
+    ],
+    [
+     "LBRL",
+     "43",
+     "podrán crear, modificar y suprimir, mediante Ley, áreas metropolitanas"
+    ],
+    [
+     "L40",
+     "123",
+     "Los consorcios se crearán mediante convenio"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Las mancomunidades valencianas",
+   "puntos": [
+    {
+     "t": "Voluntarias",
+     "d": "Asociaciones voluntarias de municipios"
+    },
+    {
+     "t": "Duración",
+     "d": "Indefinida, si los estatutos no dicen otra cosa"
+    },
+    {
+     "t": "Gobierno",
+     "d": "Un pleno y una presidencia"
+    }
+   ],
+   "voz": [
+    "La Comunitat Valenciana tiene su propia ley de mancomunidades, de dos mil dieciocho.",
+    "Las define como asociaciones voluntarias.",
+    "Duran de forma indefinida, salvo que los estatutos fijen otra cosa.",
+    "Y las gobiernan un pleno, con representantes de todos los municipios, y una presidencia."
+   ],
+   "citas": [
+    [
+     "LMCV",
+     "2",
+     "Las mancomunidades son asociaciones voluntarias de municipios"
+    ],
+    [
+     "LMCV",
+     "5",
+     "la duración y vigencia de las mancomunidades sería indefinida"
+    ],
+    [
+     "LMCV",
+     "19",
+     "El gobierno y la administración de la mancomunidad corresponden al pleno"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La mancomunidad es una entidad territorial»",
+     "d": "Falso. Es entidad local, pero no territorial."
+    },
+    {
+     "t": "«A un municipio se le obliga a mancomunarse»",
+     "d": "Falso. Es voluntario."
+    },
+    {
+     "t": "«Un consorcio es una mancomunidad grande»",
+     "d": "Falso. Nace de un convenio entre Administraciones."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La mancomunidad es entidad local. Pero no está en la lista de las territoriales.",
+    "Mancomunarse es un derecho del municipio, no una obligación.",
+    "Y el consorcio es otra cosa: lo crean varias Administraciones con un convenio."
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LBRL3-3711",
+    "q-LBRL35-e32e",
+    "q-L40123-d058"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Territoriales",
+     "d": "Municipio, provincia e isla"
+    },
+    {
+     "t": "Diputación",
+     "d": "Ayuda sobre todo a los pequeños"
+    },
+    {
+     "t": "Cómo nace",
+     "d": "Estatutos, ley o convenio"
+    }
+   ],
+   "voz": [
+    "El pueblo de trescientos vecinos ya no está solo.",
+    "Es una entidad territorial, como la provincia.",
+    "La Diputación le garantiza lo básico.",
+    "Y elige con quién compartir el resto. Ahora, practica."
+   ]
+  }
+ ]
+}

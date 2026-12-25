@@ -1,0 +1,247 @@
+{
+ "tema": "control-tesoreria",
+ "revisado": "20261225",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Tesorería, contabilidad y control interno",
+   "sub": "Quién paga, quién apunta y quién vigila",
+   "voz": [
+    "Hola. En un ayuntamiento, el que decide gastar no es el que controla el gasto. Hoy vemos quién guarda el dinero, quién lo apunta y quién levanta la mano cuando algo no cuadra."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: la factura sin crédito",
+   "puntos": [
+    {
+     "t": "El reparo",
+     "d": "La interventora lo pone por escrito"
+    },
+    {
+     "t": "El freno",
+     "d": "El pago se para"
+    },
+    {
+     "t": "La decisión",
+     "d": "La toma el Pleno"
+    }
+   ],
+   "voz": [
+    "A la interventora le llega un gasto. No hay crédito suficiente.",
+    "No está de acuerdo. Lo dice por escrito, antes de que se apruebe. Eso es un reparo.",
+    "Como afecta a un gasto y falta crédito, el expediente se para.",
+    "Y si el órgano que quiere gastar no está de acuerdo, decide el Pleno."
+   ],
+   "texto": "A la interventora le llega un expediente de gasto. Revisa el presupuesto: no hay crédito suficiente.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LRHL",
+     "215",
+     "deberá formular sus reparos por escrito antes de la adopción del acuerdo o resolución"
+    ],
+    [
+     "LRHL",
+     "217",
+     "Se basen en insuficiencia o inadecuación de crédito"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tres funciones distintas",
+   "puntos": [
+    {
+     "t": "Tesorería",
+     "d": "Cobra, paga y guarda los fondos"
+    },
+    {
+     "t": "Contabilidad",
+     "d": "La lleva la Intervención"
+    },
+    {
+     "t": "Control interno",
+     "d": "Lo ejerce el órgano interventor"
+    }
+   ],
+   "voz": [
+    "Separa bien tres funciones.",
+    "La tesorería recauda los derechos y paga las obligaciones. Junta todo el dinero: es el principio de unidad de caja.",
+    "La contabilidad la lleva la Intervención. Apunta lo que pasa.",
+    "Y el control interno revisa si la gestión se ajusta a las normas."
+   ],
+   "ojo": "La tesorería son todos los recursos financieros: dinero, valores o créditos. No solo el dinero en efectivo.",
+   "citas": [
+    [
+     "LRHL",
+     "196",
+     "Recaudar los derechos y pagar las obligaciones."
+    ],
+    [
+     "LRHL",
+     "204",
+     "A la Intervención de las entidades locales le corresponde llevar y desarrollar la contabilidad financiera"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Las dos caras del control interno",
+   "puntos": [
+    {
+     "t": "Función interventora",
+     "l": [
+      "Revisa actos concretos",
+      "Reconocimiento de derechos y gastos",
+      "Puede acabar en un reparo"
+     ]
+    },
+    {
+     "t": "Control financiero",
+     "l": [
+      "Mira cómo funciona el servicio",
+      "Control permanente y auditoría pública",
+      "Incluye el control de eficacia"
+     ]
+    }
+   ],
+   "voz": [
+    "El control interno se ejerce de dos formas.",
+    "La función interventora revisa actos concretos: un gasto, un pago, un ingreso.",
+    "El control financiero mira el conjunto. Se hace con control permanente y con auditoría pública."
+   ],
+   "citas": [
+    [
+     "RCIL",
+     "3",
+     "mediante el ejercicio de la función interventora y el control financiero"
+    ],
+    [
+     "RCIL",
+     "29",
+     "se ejercerá mediante el ejercicio del control permanente y la auditoría pública"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Fechas y plazos",
+   "puntos": [
+    {
+     "t": "10 días hábiles",
+     "d": "Plazo del interventor para fiscalizar",
+     "a": "Regla general"
+    },
+    {
+     "t": "5 días hábiles",
+     "d": "Si la tramitación es urgente",
+     "a": "Excepción"
+    },
+    {
+     "t": "Antes del 15 de mayo",
+     "d": "El presidente rinde los estados y cuentas",
+     "a": "Cuenta general"
+    },
+    {
+     "t": "Antes del 15 de octubre",
+     "d": "La cuenta general se rinde al Tribunal de Cuentas",
+     "a": "Control externo"
+    }
+   ],
+   "voz": [
+    "Cuatro datos que se preguntan mucho.",
+    "El interventor tiene diez días hábiles para fiscalizar un expediente.",
+    "Cinco días hábiles, si es urgente.",
+    "El presidente rinde las cuentas antes del quince de mayo del año siguiente.",
+    "Y se rinden al Tribunal de Cuentas antes del quince de octubre."
+   ],
+   "citas": [
+    [
+     "RCIL",
+     "10",
+     "Este plazo se reducirá a cinco días hábiles cuando se haya declarado urgente la tramitación del expediente"
+    ],
+    [
+     "LRHL",
+     "212",
+     "antes del día 15 de mayo del ejercicio siguiente"
+    ],
+    [
+     "LRHL",
+     "223",
+     "antes del día 15 de octubre de cada año"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Todo reparo para el expediente»",
+     "d": "Falso. Si es sobre ingresos, nunca lo suspende."
+    },
+    {
+     "t": "«El interventor tiene la última palabra»",
+     "d": "Falso. Deciden el presidente o el Pleno."
+    },
+    {
+     "t": "«Los contratos menores pasan intervención previa»",
+     "d": "Falso. La ley los excluye."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Si el reparo afecta a derechos a favor de la entidad, no se suspende la tramitación.",
+    "La discrepancia la resuelve el presidente. Y el Pleno, si falta crédito o si el gasto es de su competencia.",
+    "Y los contratos menores no están sometidos a intervención previa."
+   ],
+   "citas": [
+    [
+     "LRHL",
+     "216",
+     "en ningún caso, suspenderá la tramitación del expediente"
+    ],
+    [
+     "LRHL",
+     "219",
+     "No estarán sometidos a intervención previa los gastos de material no inventariable, contratos menores"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LRHL196-16716",
+    "q-LRHL217-173ee",
+    "q-LRHL223-f1bf"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Tesorería",
+     "d": "Cobra y paga. Unidad de caja"
+    },
+    {
+     "t": "Intervención",
+     "d": "Apunta y controla"
+    },
+    {
+     "t": "Tribunal de Cuentas",
+     "d": "Vigila desde fuera"
+    }
+   ],
+   "voz": [
+    "La factura sin crédito ha servido para algo.",
+    "El tesorero no la paga hasta que se resuelva.",
+    "La interventora hizo su trabajo: un reparo por escrito.",
+    "Y el año que viene, el Tribunal de Cuentas podrá mirar la cuenta general. Ahora, practica."
+   ]
+  }
+ ]
+}
