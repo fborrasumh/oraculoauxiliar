@@ -1,0 +1,48 @@
+N Yo tengo una duda de pueblo. Uno de trescientos vecinos. ¿Tiene secretaria, basuras, agua y todo lo demás?
+D Tiene que tenerlo. Pero no lo hace solo. Y eso es el tema de hoy: quién le echa una mano.
+N ¿La capital?
+D La provincia. Que no es un trozo de mapa. Es una entidad local, con personalidad propia. Y la gobierna la Diputación.
+P
+N ¿Y qué hace la Diputación por ese pueblo?
+D Coordina, asesora y presta servicios que un pueblo pequeño no puede pagar. Y un dato de examen: garantiza la secretaría y la intervención en los municipios de menos de mil habitantes.
+C LBRL 36 En todo caso garantizará en los municipios de menos de 1.000 habitantes la prestación de los servicios de secretaría e intervención
+N Mil habitantes. Apuntado. Bueno, apuntado no, que voy conduciendo.
+P
+N ¿Cómo se organiza una Diputación?
+D Se parece a un ayuntamiento. Hay un Presidente, que hace el papel del alcalde. Vicepresidentes, que lo sustituyen. Una Junta de Gobierno. Y un Pleno.
+N ¿Los cuatro son obligatorios?
+D Existen en todas las Diputaciones. Y ojo a la Junta de Gobierno: el Presidente y, como mucho, un tercio de los Diputados.
+P
+N Me hago un lío con las listas. Municipio, comarca, mancomunidad...
+D Son dos listas. La primera, las entidades locales territoriales. Son tres: el municipio, la provincia y la isla.
+N Municipio, provincia, isla.
+D La segunda, las que también son entidades locales, pero no territoriales. Otras tres: las comarcas, las áreas metropolitanas y las mancomunidades.
+N Entonces, si me preguntan si la mancomunidad es territorial...
+D Dices que no. Es la trampa de siempre.
+P
+N ¿Qué es exactamente una mancomunidad?
+D Municipios que se juntan porque quieren, para compartir obras o servicios. Tres pueblos y un solo camión de la basura.
+N ¿Porque quieren? ¿Nadie los obliga?
+D Nadie. Es un derecho. Y se rigen por sus estatutos.
+N ¿Y en la Comunitat Valenciana hay algo especial?
+D Una ley propia, de dos mil dieciocho. Dos ideas. Si los estatutos no dicen otra cosa, la mancomunidad dura de forma indefinida. Y la gobiernan un pleno y una presidencia.
+C LMCV 19 El gobierno y la administración de la mancomunidad corresponden al pleno
+P
+N ¿Y el área metropolitana?
+D Es para las grandes aglomeraciones. Municipios tan pegados que necesitan planificar juntos. Pero esta no nace de los municipios. La crea la Comunidad Autónoma, por ley.
+N ¿Y el consorcio? Que me suena de los bomberos.
+D Muy bien traído. Un consorcio lo crean varias Administraciones, con un convenio. No tienen que ser solo municipios. Hasta pueden participar entidades privadas.
+N A ver si lo tengo. Mancomunidad, estatutos. Área metropolitana, ley. Consorcio, convenio.
+D Clavado.
+P
+N Mis preguntas.
+D Primera. Las tres entidades locales territoriales.
+P 4
+N Municipio, provincia e isla.
+D Segunda. ¿Cuántos Diputados caben en la Junta de Gobierno de la Diputación?
+P 4
+N Un tercio como máximo, además del Presidente.
+D Tercera. ¿Cómo se crea un consorcio?
+P 4
+N Con un convenio.
+D Perfecto. Nuestro pueblo de trescientos vecinos ya no está solo.

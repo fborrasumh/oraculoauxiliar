@@ -1,0 +1,48 @@
+N Mostrador del ayuntamiento, nueve de la mañana. Entran tres personas. Una quiere abrir una fábrica. Otra, un taller. Y otra, una mercería.
+D Y las tres dicen lo mismo: vengo a abrir un negocio.
+N ¿Les pides los mismos papeles?
+D No sería justo. Una fábrica puede contaminar. Una mercería, poco. Por eso la ley valenciana pone cuatro puertas. Cuanto más impacto, más control.
+P
+N La primera puerta, para la fábrica.
+D Se llama autorización ambiental integrada. Es para las actividades del anexo uno de la ley. Y no la da el ayuntamiento. La da la Generalitat.
+N ¿Y el taller?
+D Segunda puerta: la licencia ambiental. Es para el anexo dos, y la da el ayuntamiento.
+N Anexo uno, Generalitat. Anexo dos, ayuntamiento.
+D Muy bien. La tercera puerta es la declaración responsable ambiental. Para actividades con poco impacto, pero que no llegan a ser inocuas. Y la cuarta, la comunicación de actividades inocuas.
+N Inocua quiere decir que no molesta.
+D Eso es. Que no tiene incidencia ambiental, porque cumple todas las condiciones del anexo tres. Vamos a suponer que nuestra mercería las cumple.
+P
+N Cuéntame la del taller, que es la que más se verá en un ayuntamiento.
+D Presenta la solicitud con un proyecto de actividad. El ayuntamiento lo expone al público, veinte días como mínimo. Y a los vecinos de al lado les avisa personalmente.
+N Porque son los que van a oír los martillazos.
+D Exacto. Después viene el dictamen ambiental, que pone las condiciones. Se escucha a los interesados. Y se resuelve.
+N ¿En cuánto tiempo?
+D Seis meses como máximo.
+C LPCA 60 El plazo máximo para resolver y notificar la licencia ambiental será de seis meses
+N Y al día siguiente, abre.
+D Todavía no. Le falta un papel: la comunicación de puesta en funcionamiento. Es una trampa muy buena para un examen.
+P
+N ¿Y las otras dos puertas? Que yo las confundo.
+D Normal. Quédate con el tiempo. La declaración responsable: abres cuando pasa un mes. O antes, si van los técnicos y levantan acta de conformidad.
+N ¿Y la comunicación?
+D Desde que la presentas. La mercería puede abrir esa misma mañana.
+C LPCA 73 surtirá efectos desde su presentación
+N Declaración, un mes. Comunicación, ya.
+D Perfecto.
+P
+N Una duda. Si el taller tiene su licencia y no abre, ¿se la guardan?
+D La licencia es indefinida, pero caduca. Si no empiezas en tres años. O si empiezas y paras más de dos años, salvo fuerza mayor.
+N ¿Y la fábrica?
+D Para la autorización integrada, el plazo de empezar es de cinco años. Tres la licencia, cinco la integrada.
+P
+N Pregúntame.
+D Primera. ¿Quién da la licencia ambiental?
+P 4
+N El ayuntamiento.
+D Segunda. ¿Cuánto tiempo hay para resolverla?
+P 4
+N Seis meses.
+D Tercera. Presento una comunicación de actividad inocua. ¿Cuándo puedo abrir?
+P 4
+N Desde que la presento.
+D Eso es. Ya puedes ir a comprar botones.

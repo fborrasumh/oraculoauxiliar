@@ -1,0 +1,52 @@
+N Vicent hereda una parcela a las afueras del pueblo. Quiere hacerse una casa. Llega al ayuntamiento y pregunta: ¿puedo?
+D Y la respuesta es la de siempre: depende. Pero depende de tres cosas muy claras. Qué dice el plan, qué permiso necesita, y qué pasa si empieza sin él.
+N Pues por orden. El plan.
+D El plan general le dice qué clase de suelo tiene. Hay tres. Urbano, urbanizable y no urbanizable.
+N Urbano es el del pueblo.
+D El que ya está urbanizado. El no urbanizable son las zonas rurales. Y el del medio, el urbanizable, es el que puede llegar a ser ciudad.
+N Entonces, si es urbanizable, Vicent ya puede construir.
+D Pues no, y ahí cae mucha gente. Urbanizable significa que se podrá urbanizar. Antes hay que programarlo.
+C LOTUP 28 supone la mera aptitud de los terrenos para su urbanización, previa su programación
+P
+N ¿Y qué es un solar? Porque yo digo solar a cualquier descampado.
+D Todos lo decimos. Pero para la ley, un solar tiene que tener servicios. Calle pavimentada, agua potable y luz, entre otros.
+P
+N Has dicho plan general. ¿Hay más planes?
+D Van de lo grande a lo pequeño. El plan general estructural ordena el municipio entero, y va antes que los demás. Después, el plan parcial ordena un sector de suelo urbanizable. Y el plan de reforma interior, una zona que ya es ciudad.
+N Parcial, para lo nuevo. Reforma interior, para lo que ya existe.
+D Perfecto.
+P
+N Vamos al permiso. ¿Vicent necesita licencia?
+D Sí. Una casa de nueva planta, siempre licencia. También para dividir una finca. Y hasta para colocar una casa prefabricada.
+N ¿La prefabricada también? Si se pone y se quita.
+D También. Aunque sea provisional.
+C LOTUP 232 La ubicación de casas prefabricadas e instalaciones similares, ya sean provisionales o permanentes
+N ¿Y si solo quiere cambiar el baño?
+D Eso es otra puerta: la declaración responsable. La presenta con toda la documentación, y puede empezar. El ayuntamiento comprueba después.
+N Una se espera, y la otra no.
+D Esa es la diferencia.
+P
+N ¿Cuánto se espera?
+D Para dividir terrenos, un mes. Para una obra mayor en un edificio normal, dos meses. Y si el edificio está catalogado, tres.
+N Uno, dos y tres.
+D Facilísimo. Un mes, dividir. Dos, construir. Tres, si está protegido.
+P
+N Y ahora, lo feo. Vicent se cansa de esperar y empieza sin licencia.
+D La alcaldía ordena parar la obra, de inmediato. Y si ya está terminada, la Administración tiene quince años para ordenar que se restaure la legalidad.
+N Quince años y un día, y la casa es legal.
+D ¡No! Es la gran trampa del tema. Se acaba el plazo para ordenar la restauración. Pero la casa sigue sin ser legal. Ni reformarla, ni ampliarla.
+C LOTUP 256 no conllevará la legalización de las obras y construcciones ejecutadas
+N ¿Y la multa?
+D Va por otro lado. La infracción grave o muy grave prescribe a los cuatro años. La leve, al año. Quince para restaurar, cuatro para sancionar.
+P
+N Mis preguntas.
+D Primera. Las tres clases de suelo.
+P 4
+N Urbano, urbanizable y no urbanizable.
+D Segunda. ¿En qué plazo se resuelve una licencia para dividir terrenos?
+P 4
+N Un mes.
+D Tercera. Pasan quince años. ¿La obra ilegal queda legalizada?
+P 4
+N No.
+D Pues díselo a Vicent, que lo veo comprando cemento.

@@ -1,0 +1,51 @@
+N Imagina que en tu casa uno decide qué se compra, otro guarda el dinero y otro revisa los tiques.
+D En mi casa sería un drama. En un ayuntamiento es justo lo que tiene que pasar.
+N ¿No se fían?
+D Es dinero de todos. Por eso se reparten los papeles. Y hoy vemos tres: la tesorería, la contabilidad y el control interno.
+P
+N Empieza por la que guarda el dinero.
+D La tesorería. Cobra lo que se debe al ayuntamiento, y paga lo que el ayuntamiento debe. Y lo junta todo. Eso se llama principio de unidad de caja.
+N ¿La tesorería es la caja fuerte, entonces?
+D Es más. Son todos los recursos financieros: el dinero, los valores y los créditos.
+C LRHL 194 todos los recursos financieros, sean dinero, valores o créditos, de la entidad local
+P
+N ¿Y quién apunta las cuentas? ¿La tesorería?
+D Eso parece lógico, y es la trampa. La contabilidad la lleva la Intervención.
+N La Intervención. Que también controla, ¿no?
+D También. Y vamos con un caso. A la interventora le llega un gasto. Mira el presupuesto y no hay crédito suficiente. ¿Qué hace?
+N Llamar al alcalde y decírselo.
+D Eso, si quiere. Pero lo que tiene que hacer es ponerlo por escrito, y antes de que se apruebe. Se llama reparo.
+P
+N ¿Y el gasto se para?
+D En este caso, sí. Falta crédito, y se suspende hasta que se resuelva.
+N Entonces, siempre que hay un reparo se para todo.
+D No. Otra trampa. Si el reparo es sobre dinero que entra, sobre derechos a favor del ayuntamiento, nunca se suspende.
+N Tiene sentido. No vas a parar un cobro.
+D Exacto.
+C LRHL 216 en ningún caso, suspenderá la tramitación del expediente
+N ¿Y si el alcalde no está de acuerdo con la interventora?
+D Hay una discrepancia. Por regla general, la resuelve el propio presidente de la entidad. Pero si lo que falta es crédito, o si el gasto es competencia del Pleno, decide el Pleno.
+P
+N Eso es mirar papel por papel.
+D Sí. Es la función interventora. Pero hay otra forma de controlar: el control financiero. Ese no mira una factura. Mira si el servicio funciona bien en lo económico, y si cumple sus objetivos.
+N Como quien revisa la factura de la luz, y como quien se pregunta si la casa gasta demasiado.
+D Me lo quedo.
+P
+N ¿Y a la interventora quién la vigila?
+D Desde fuera, el Tribunal de Cuentas. Le llega la cuenta general, que resume todo el año.
+N ¿Con fechas?
+D Dos. El presidente rinde las cuentas antes del quince de mayo. Y la cuenta general se rinde al Tribunal antes del quince de octubre. Siempre, las del año anterior.
+N Quince de mayo dentro. Quince de octubre fuera.
+D Muy bien.
+P
+N Pregúntame.
+D Primera. ¿Quién lleva la contabilidad?
+P 4
+N La Intervención.
+D Segunda. ¿Cuántos días tiene el interventor para revisar un expediente normal?
+P 4
+N Esa no la hemos dicho.
+D Cierto. Diez días hábiles. Cinco, si es urgente. Ahora sí, tercera. Falta crédito y hay discrepancia. ¿Quién decide?
+P 4
+N El Pleno.
+D Eso es. Uno decide, otro paga, y otro levanta la mano.

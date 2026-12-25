@@ -1,0 +1,50 @@
+N Marta pidió una licencia y el ayuntamiento le ha dicho que no. Ha recurrido, y le han vuelto a decir que no. ¿Ya está? ¿Se acabó?
+D No. Se acabó la vía administrativa. Ahora empieza la del juez. Se llama recurso contencioso-administrativo.
+N Vaya nombre.
+D Quédate con la idea. Un juez, de fuera, revisa si la Administración ha cumplido la ley.
+P
+N ¿Y se puede llevar al juez cualquier cosa?
+D Casi. La condición más importante es que el acto ponga fin a la vía administrativa. Es decir, que dentro de la Administración ya no haya nadie por encima a quien reclamar.
+N O sea, primero se acaba en casa, y luego se sale a la calle.
+D Muy bien visto. También puedes recurrir un reglamento. Y dos cosas más curiosas. Una: la inactividad. La Administración tiene que darte algo, y no te lo da.
+N ¿Y la otra?
+D La vía de hecho. La Administración actúa por las bravas, sin el respaldo que necesita. Por ejemplo, entra con una máquina en tu terreno, sin ningún procedimiento.
+C LJCA 25 También es admisible el recurso contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho
+P
+N ¿Y qué queda fuera?
+D Lo que es de otros jueces: lo civil, lo penal y lo social. Y un truco que no cuela: dejar pasar el plazo, pedir lo mismo otra vez y recurrir la segunda respuesta. Si el acto solo repite otro anterior, ya firme, el recurso no se admite.
+P
+N Vamos a los plazos. Marta tiene la carta en la mano.
+D Dos meses. Se cuentan desde el día siguiente a la notificación.
+C LJCA 46 El plazo para interponer el recurso contencioso-administrativo será de dos meses
+N ¿Y en la vía de hecho? La de la máquina en el terreno.
+D Mucho menos, porque es urgente. Puedes pedir a la Administración que pare. Si en diez días no te hace caso, tienes otros diez para ir al juez.
+N ¿Y si no le pido nada?
+D Veinte días desde que empezó la actuación.
+N ¿Y si lo que pasa es que no hacen nada?
+D Entonces reclamas y esperas tres meses. Si siguen sin cumplir, se abre el plazo de dos meses.
+P
+N ¿Qué hace Marta el primer día en el juzgado?
+D Presenta un escrito corto. Solo dice qué recurre. Eso es la interposición.
+N ¿Y sus argumentos?
+D Después. Primero el juzgado pide el expediente a la Administración. Cuando se lo entregan, Marta tiene veinte días para presentar la demanda. Ahí sí va todo.
+N Yo lo habría puesto todo el primer día.
+D Eso pasa en el procedimiento abreviado, que empieza con la demanda. Es para cuestiones de personal, por ejemplo, y para asuntos que no pasan de treinta mil euros.
+N ¿Y al final?
+D La sentencia. O no admite el recurso, o le da la razón, o se la quita.
+P
+N Una rareza. ¿Puede el ayuntamiento llevar al juez su propio acto?
+D Puede. Pero antes tiene que declararlo lesivo para el interés público. Es una pregunta clásica.
+C LJCA 43 deberá, previamente, declararlo lesivo para el interés público
+P
+N Venga, pregúntame.
+D Primera. ¿Cuánto tiempo hay para recurrir un acto expreso?
+P 4
+N Dos meses.
+D Segunda. ¿Cuánto tiempo hay para la demanda, cuando ya tienes el expediente?
+P 4
+N Veinte días.
+D Tercera. ¿Qué tiene que hacer la Administración antes de demandar un acto suyo?
+P 4
+N Declararlo lesivo.
+D Perfecto. Una frase para el camino: primero se acaba la vía administrativa, y luego, dos meses para el juez.
