@@ -84,14 +84,14 @@ const llano = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
 /* Peso de cada tema común en un temario (suma 1). Dentro de cada bloque se usa «esperadas» ({idTemaOficial: n}, de la predicción)
    o, si no hay exámenes detrás, un reparto a partes iguales. */
 function pesos(temario, esperadas) {
-  const out = {}, tot = temario.examen.bloques.reduce((a, b) => a + b.n, 0);
-  temario.examen.bloques.forEach((b, i) => {
-    const ts = temario.temas.filter(x => x.bloque === i && x.comunes.length);   // sin materias que la app no cubre
-    for (const x of ts) {
-      const n = esperadas ? esperadas[x.id] || 0 : b.n / ts.length;
-      for (const c of x.comunes) out[c] = (out[c] || 0) + n / x.comunes.length / tot;
-    }
-  });
+  const bl = temario.examen.bloques.map((b, i) => ({n: b.n, ts: temario.temas.filter(x => x.bloque === i && x.comunes.length)}));   // sin materias que la app no cubre
+  const fuera = temario.temas.filter(x => x.bloque == null && x.comunes.length), en = bl.reduce((a, b) => a + b.ts.length, 0);
+  bl.push({n: bl.reduce((a, b) => a + b.n, 0) * fuera.length / en, ts: fuera});   // temas de otros ejercicios: pesan como la media de los del test
+  const out = {}, tot = bl.reduce((a, b) => a + b.n, 0);
+  for (const {n: nb, ts} of bl) for (const x of ts) {
+    const n = esperadas ? esperadas[x.id] || 0 : nb / ts.length;
+    for (const c of x.comunes) out[c] = (out[c] || 0) + n / x.comunes.length / tot;
+  }
   return out;
 }
 

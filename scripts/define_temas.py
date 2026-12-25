@@ -137,7 +137,14 @@ guardamar del segura|guardamar|Guardamar del Segura|2024-07-04_127|5141|50:1-20,
 jacarilla|jacarilla|Jacarilla|2024-06-12_112|4465|40|60|0.3|Fue un proceso de estabilización.
 monforte del cid|monforte|Monforte del Cid|2024-06-13_113|2683|50|60|0|Los fallos no restan.
 polop|polop|Polop|2024-06-05_107|4350|80|100|1/4|100 minutos es el mínimo que fijan las bases.
-albatera|albatera|Albatera|2024-03-20_56|1712|75|85|1/3|'''
+albatera|albatera|Albatera|2024-03-20_56|1712|75|85|1/3|
+pilar de la horadada|pilar-de-la-horadada|Pilar de la Horadada|2026-04-20_72|2512|50|70|1/3|
+campello el|el-campello|El Campello|2026-08-27_162|6378|50|60|1/3|Las bases permiten hasta 180 minutos: 60 es un supuesto de esta app. El segundo ejercicio incluye 10 supuestos tipo test y competencias digitales.
+denia|denia|Dénia|2025-12-22_243|9139|40:1-10|60|1/4|60 minutos es el mínimo que fijan las bases. El test cubre los temas 1 a 10; la segunda prueba, supuestos sobre los temas 11 a 24.'''
+# El BOP solo publica el extracto: el temario procede de las bases íntegras que enlaza el ayuntamiento
+BASES = {'pilar de la horadada': 'https://sede.pilardelahoradada.org/portal/gdConecta/CUD:16343026033152073126.pdf',
+         'campello el': 'https://www.elcampello.es/upload/convocatorias_ficheros/20260813_publicacin_edictos_20260071_anuncio_312026_bases_especificas_3_plazas_de_auxiliar_administrativo_1.pdf',
+         'denia': 'https://denia.convoca.online/processDetail.html?id=5a47b39f-41df-47f0-0b8a-08de3ece0205&type=0'}
 
 
 def oficiales(nombre, mapa=None):
@@ -198,6 +205,9 @@ for l in BOP.split('\n'):
     q, _, d = penal.partition('/')
     tem[clave] = {'oficial': True, 'nombre': f'Auxiliar Administrativo de {nombre}'.replace(' de el ', ' del '), 'fuente': {'txt': f'BOP de Alicante núm. {n}, de {"/".join(str(int(x)) for x in f.split("-")[::-1])} (edicto {edicto})', 'url': f'https://www.dip-alicante.es/bop2/pdftotal/{f[:4]}/{f[5:7]}/{f[8:]}_{n}/bop.pdf'}, 'fecha': f,
                   'examen': {'minutos': int(minutos), 'penal': float(q) / float(d or 1), 'bloques': bs, 'nota': (('' if len(bs) > 1 else 'Es solo el primer ejercicio, sin las preguntas de reserva. ') + nota).strip()}, 'temas': ts}
+for clave, url in BASES.items():
+    f = tem[clave]['fuente']
+    f['txt'], f['url'] = 'Bases íntegras del ayuntamiento. Extracto en el ' + f['txt'], url
 usados = {c for o in tem.values() for t in o['temas'] for c in t['comunes']}
 assert usados <= IDS, usados - IDS
 assert IDS <= usados, IDS - usados

@@ -7762,5 +7762,610 @@
     "bloque": 0
    }
   ]
+ },
+ "pilar de la horadada": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo de Pilar de la Horadada",
+  "fuente": {
+   "txt": "Bases íntegras del ayuntamiento. Extracto en el BOP de Alicante núm. 72, de 20/4/2026 (edicto 2512)",
+   "url": "https://sede.pilardelahoradada.org/portal/gdConecta/CUD:16343026033152073126.pdf"
+  },
+  "fecha": "2026-04-20",
+  "examen": {
+   "minutos": 70,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Primer ejercicio · Test",
+     "n": 50
+    }
+   ],
+   "nota": "Es solo el primer ejercicio, sin las preguntas de reserva."
+  },
+  "temas": [
+   {
+    "num": "1",
+    "texto": "La Constitución Española de 1978. Estructura y Principios Fundamentales, Derechos y Deberes: Garantía y Suspensión. Principios rectores de la política social y económica. La Corona. La reforma constitucional.",
+    "comunes": [
+     "ce-derechos",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "2",
+    "texto": "El Estatuto de Autonomía de la Comunidad Valenciana. Estructura y Contenido. Ley Orgánica 1/2006, de 10 de abril, de Reforma de la Ley Orgánica 5/1982 Reforma del Estatuto de Autonomía de la Comunidad Valenciana.",
+    "comunes": [
+     "eacv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "3",
+    "texto": "El Municipio: concepto y elementos. El término municipal. La población: especial referencia al empadronamiento. La organización. Competencias municipales.",
+    "comunes": [
+     "municipio",
+     "org-municipal"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "4",
+    "texto": "La provincia como entidad local. Organización y competencias. El Pleno Provincial: composición y atribuciones. El Presidente: competencias, delegación de las mismas, y sus resoluciones. La Junta de Gobierno y las Comisiones Informativas.",
+    "comunes": [
+     "org-municipal"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "5",
+    "texto": "Régimen de sesiones y acuerdos de los órganos de gobierno locales. Actas, certificaciones, comunicaciones, notificaciones y publicación de los acuerdos. El registro de Documentos. La utilización de medios telemáticos.",
+    "comunes": [
+     "organos-locales",
+     "admin-electronica"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "6",
+    "texto": "El acto administrativo: concepto, clases y elementos. Requisitos de los actos administrativos: motivación, notificación y publicación. Eficacia y validez de los actos administrativos.",
+    "comunes": [
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "7",
+    "texto": "Disposiciones generales sobre los procedimientos administrativos y normas reguladoras de los distintos procedimientos. La iniciación del procedimiento: clases, subsanación y mejora de solicitudes. Presentación de solicitudes, escritos y comunicaciones. Los registros administrativos.",
+    "comunes": [
+     "lpac-procedimiento",
+     "admin-electronica"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "8",
+    "texto": "Términos y plazos del procedimiento administrativo: cómputo, ampliación y tramitación de urgencia. Ordenación. Instrucción: intervención de los interesados, prueba e informes. Singularidades del procedimiento de las Entidades Locales.",
+    "comunes": [
+     "lpac-procedimiento",
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "9",
+    "texto": "Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa: principios de congruencia y de no agravación de la situación inicial. La terminación convencional. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.",
+    "comunes": [
+     "lpac-procedimiento",
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "10",
+    "texto": "El personal al servicio de las Entidades Locales: Clases y régimen jurídico. Los instrumentos de organización del personal: plantillas y relaciones de puestos de trabajo. Los instrumentos reguladores de los recursos humanos: la oferta de empleo, los planes de empleo y otros sistemas de racionalización.",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "11",
+    "texto": "Los derechos de los funcionarios locales. Derechos individuales. Especial referencia a la carrera administrativa y a las retribuciones. El régimen de Seguridad Social. Los deberes de los funcionarios locales. El régimen disciplinario. El régimen de responsabilidad civil, penal y patrimonial. El régimen de incompatibilidades.",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "12",
+    "texto": "Recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos. Clases de recursos.",
+    "comunes": [
+     "lpac-recursos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "13",
+    "texto": "Los contratos administrativos en la esfera local. Disposiciones generales: objeto y ámbito de aplicación de la Ley. Clasificación de los contratos administrativos. Disposiciones generales sobre la contratación del sector público. Los contratos menores.",
+    "comunes": [
+     "contratos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "14",
+    "texto": "Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.",
+    "comunes": [
+     "bienes-servicios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "15",
+    "texto": "Los Presupuestos de las Entidades Locales. Principios, integración y documentos de que constan. Proceso de aprobación del Presupuesto Local. Principios generales de ejecución del Presupuesto. Modificaciones presupuestarias: los créditos extraordinarios y los suplementos de crédito, las transferencias de créditos y otras figuras. Liquidación del Presupuesto.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "16",
+    "texto": "Haciendas Locales: Clasificación de los ingresos. Ordenanzas Fiscales.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "17",
+    "texto": "La Ley de Prevención de Riesgos Laborales: Objeto y ámbito de aplicación. Nociones básicas de seguridad e higiene en el trabajo. Derechos y obligaciones. Consulta y participación de los trabajadores.",
+    "comunes": [
+     "prl"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "18",
+    "texto": "La protección de datos de carácter personal. Regulación y definiciones. Principios de la protección de datos. Derechos de las personas. La Agencia Española de Protección de Datos.",
+    "comunes": [
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "19",
+    "texto": "Políticas de Igualdad de Género. La Ley Orgánica para la igualdad efectiva de Mujeres y Hombres: principios generales. Acción administrativa para la igualdad. Igualdad y medios de comunicación. Igualdad de trato y de oportunidades en el ámbito laboral. El principio de igualdad en el empleo público.",
+    "comunes": [
+     "igualdad"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "20",
+    "texto": "La Ley de Transparencia, acceso a la información pública y buen gobierno. El derecho de acceso a la información pública. Buen Gobierno. El Consejo de Transparencia y buen gobierno.",
+    "comunes": [
+     "transparencia"
+    ],
+    "bloque": 0
+   }
+  ]
+ },
+ "campello el": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo de El Campello",
+  "fuente": {
+   "txt": "Bases íntegras del ayuntamiento. Extracto en el BOP de Alicante núm. 162, de 27/8/2026 (edicto 6378)",
+   "url": "https://www.elcampello.es/upload/convocatorias_ficheros/20260813_publicacin_edictos_20260071_anuncio_312026_bases_especificas_3_plazas_de_auxiliar_administrativo_1.pdf"
+  },
+  "fecha": "2026-08-27",
+  "examen": {
+   "minutos": 60,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Primer ejercicio · Test",
+     "n": 50
+    }
+   ],
+   "nota": "Es solo el primer ejercicio, sin las preguntas de reserva. Las bases permiten hasta 180 minutos: 60 es un supuesto de esta app. El segundo ejercicio incluye 10 supuestos tipo test y competencias digitales."
+  },
+  "temas": [
+   {
+    "num": "1",
+    "texto": "La Constitución Española de 1978. Estructura y principios generales. Los derechos fundamentales en la Constitución Española. La reforma de la Constitución.",
+    "comunes": [
+     "ce-derechos",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "2",
+    "texto": "Organización Territorial del Estado. Los Estatutos de Autonomía: su significado. El Estatuto de Autonomía de la Comunidad Valenciana.",
+    "comunes": [
+     "ce-territorial",
+     "eacv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "3",
+    "texto": "El Municipio: concepto y elementos. El Término municipal. La población: especial referencia al empadronamiento.",
+    "comunes": [
+     "municipio"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "4",
+    "texto": "La Organización Municipal. El Alcalde, el Pleno, los Tenientes de Alcalde, la Junta de Gobierno Local y las Comisiones Informativas. Las competencias del municipio. Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificados de acuerdos.",
+    "comunes": [
+     "org-municipal",
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "5",
+    "texto": "Organización Funcional de los Servicios municipales del Ayuntamiento de El Campello (Resolución de Alcaldía nº 1506-2025, de fecha 08-04-2025 y sus modificaciones)",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "materia sin preguntas en la app"
+   },
+   {
+    "num": "6",
+    "texto": "Sometimiento de la Administración a la Ley y al Derecho. Fuentes del Derecho Administrativo: especial referencia a la Ley y a los Reglamentos. La potestad reglamentaria. Principios de buena regulación. Participación ciudadana en el procedimiento de elaboración de normas y reglamentos. La potestad reglamentaria en la esfera local; Ordenanzas y Reglamentos. Procedimientos de elaboración y aprobación.",
+    "comunes": [
+     "fuentes",
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "7",
+    "texto": "Los interesados en el procedimiento administrativo: concepto y capacidad de obrar. Sistemas de identificación y firma. Uso de medios electrónicos. Derechos y obligaciones de las personas en sus relaciones con la administración.",
+    "comunes": [
+     "lpac-interesados"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "8",
+    "texto": "De la actividad de las administraciones públicas. Normas generales de actuación. Términos y plazos. De los actos administrativos. Requisitos de los actos administrativos. Eficacia de los actos. Supuestos de nulidad de pleno derecho y de anulabilidad. Conversión de actos viciados, conservación de actos y trámites y convalidación.",
+    "comunes": [
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "9",
+    "texto": "Iniciación del procedimiento administrativo. Disposiciones generales. Iniciación del procedimiento de oficio por la administración y solicitud del interesado. Ordenación del procedimiento administrativo. Instrucción del procedimiento administrativo. Finalización del procedimiento administrativo.",
+    "comunes": [
+     "lpac-procedimiento"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "10",
+    "texto": "Tramitación simplificada del procedimiento. La ejecución. Revisión de actos en vía administrativa. La obligación de la Administración de resolver. El Silencio administrativo. Efectos. Recursos administrativos. Objeto y clases. Reposición. Alzada. Revisión. Extraordinario de Revisión.",
+    "comunes": [
+     "lpac-procedimiento",
+     "lpac-actos",
+     "lpac-recursos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "11",
+    "texto": "Los bienes de las Entidades Locales. El dominio público. El patrimonio privado de las mismas.",
+    "comunes": [
+     "bienes-servicios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "12",
+    "texto": "El Presupuesto de las Entidades Locales. Contenido y aprobación. Los créditos y sus modificaciones. Ejecución y Liquidación. La potestad tributaria. Las Haciendas Locales: clasificación de los ingresos. Las ordenanzas fiscales.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "13",
+    "texto": "La tesorería de las Entidades Locales. Definición. Control. Funciones. Caja y cuentas bancarias. Medios de ingresos y pago. Gestión de la tesorería.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "14",
+    "texto": "La Contabilidad de las Entidades Locales. Disposiciones generales. Estados de cuentas anuales de las Entidades Locales. Control y Fiscalización de las Entidades Locales.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "15",
+    "texto": "El personal al servicio de las Entidades Locales: conceptos y clases. Especial referencia a las retribuciones de los empleados públicos. El principio de igualdad en el empleo público. Planes de Igualdad municipales e internos.",
+    "comunes": [
+     "ebep",
+     "igualdad"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "16",
+    "texto": "Subvenciones públicas: Procedimientos de concesión y gestión.",
+    "comunes": [
+     "subvenciones"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "17",
+    "texto": "Contratación administrativa: El Contrato Menor.",
+    "comunes": [
+     "contratos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "18",
+    "texto": "Transparencia: Sujetos obligados. Derecho de acceso a la información pública. Protección datos: derechos y deberes del ciudadano.",
+    "comunes": [
+     "transparencia",
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "19",
+    "texto": "Nociones básicas de seguridad y salud. Principios de acción preventiva. Obligaciones del empresario y del trabajador.",
+    "comunes": [
+     "prl"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "20",
+    "texto": "Competencias digitales básicas en la Administración Pública. Información y alfabetización digital. Comunicación y colaboración mediante herramientas digitales. Creación y edición básica de contenidos. Protección de datos y seguridad digital.",
+    "comunes": [
+     "informatica",
+     "datos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "21",
+    "texto": "Herramientas ofimáticas y colaborativas para la gestión administrativa. Procesadores de texto, hojas de cálculo, presentaciones, almacenamiento digital y trabajo en la nube. Funcionalidades básicas de Microsoft Office y Google Workspace.",
+    "comunes": [
+     "word",
+     "excel",
+     "correo-internet"
+    ],
+    "bloque": 0
+   }
+  ]
+ },
+ "denia": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo de Dénia",
+  "fuente": {
+   "txt": "Bases íntegras del ayuntamiento. Extracto en el BOP de Alicante núm. 243, de 22/12/2025 (edicto 9139)",
+   "url": "https://denia.convoca.online/processDetail.html?id=5a47b39f-41df-47f0-0b8a-08de3ece0205&type=0"
+  },
+  "fecha": "2025-12-22",
+  "examen": {
+   "minutos": 60,
+   "penal": 0.25,
+   "bloques": [
+    {
+     "nombre": "Temas 1 a 10",
+     "n": 40
+    }
+   ],
+   "nota": "Es solo el primer ejercicio, sin las preguntas de reserva. 60 minutos es el mínimo que fijan las bases. El test cubre los temas 1 a 10; la segunda prueba, supuestos sobre los temas 11 a 24."
+  },
+  "temas": [
+   {
+    "num": "1",
+    "texto": "La Constitución Española de 1978. Estructura y contenido esencial. Principios constitucionales y valores superiores. Derechos y deberes fundamentales: garantía y suspensión. La reforma constitucional.",
+    "comunes": [
+     "ce-derechos",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "2",
+    "texto": "El Estatuto de Autonomía de la Comunitat Valenciana: estructura, principios fundamentales y derechos de los valencianos y valencianas.",
+    "comunes": [
+     "eacv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "3",
+    "texto": "La organización territorial del Estado: principios generales que regulan las relaciones entre el Estado y las Comunidades Autónomas.",
+    "comunes": [
+     "ce-territorial"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "4",
+    "texto": "La potestad normativa de las entidades locales: Reglamentos y Ordenanzas. Bandos. Procedimiento de elaboración de los reglamentos. El Reglamento orgánico. Límites de los reglamentos.",
+    "comunes": [
+     "fuentes",
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "5",
+    "texto": "El municipio: concepto y elementos. El término municipal. La población municipal. Organización municipal: órganos necesarios y órganos complementarios. Régimen de sesiones y acuerdos de los órganos de gobierno local. Atribuciones de los distintos órganos.",
+    "comunes": [
+     "municipio",
+     "org-municipal",
+     "organos-locales"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "6",
+    "texto": "Las competencias municipales: competencias propias, delegadas y competencias distintas de las propias. Los servicios mínimos.",
+    "comunes": [
+     "org-municipal"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "7",
+    "texto": "El acto administrativo: concepto, requisitos, elementos y clases. Registro y archivo administrativo. Documentos aportados por los interesados en el procedimiento administrativo, validez y eficacia de las copias.",
+    "comunes": [
+     "lpac-actos",
+     "archivo"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "8",
+    "texto": "Presupuesto General de las Entidades Locales: estructura, elaboración y aprobación. Principios tributarios y enumeración de los recursos de las entidades locales.",
+    "comunes": [
+     "haciendas"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "9",
+    "texto": "El personal al servicio de las corporaciones locales: estructura y clases. Derechos y deberes del personal al servicio de las entidades públicas. Régimen disciplinario.",
+    "comunes": [
+     "ebep"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "10",
+    "texto": "Transparencia, acceso a la información pública y buen gobierno: publicidad activa y derecho de acceso a la información pública.",
+    "comunes": [
+     "transparencia"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "11",
+    "texto": "El acto administrativo. Eficacia del acto administrativo. Notificación y publicación. El silencio administrativo.",
+    "comunes": [
+     "lpac-actos"
+    ]
+   },
+   {
+    "num": "12",
+    "texto": "El acto administrativo. La invalidez del acto administrativo: clases y vicios y sus efectos. La revisión de oficio de los actos administrativos.",
+    "comunes": [
+     "lpac-actos",
+     "lpac-recursos"
+    ]
+   },
+   {
+    "num": "13",
+    "texto": "Las personas interesadas en el procedimiento administrativo: concepto, capacidad, representación, identificación y firma. Derechos y obligaciones de las personas en el procedimiento administrativo.",
+    "comunes": [
+     "lpac-interesados"
+    ]
+   },
+   {
+    "num": "14",
+    "texto": "Disposiciones generales sobre el procedimiento administrativo. Los medios electrónicos aplicados al procedimiento administrativo común.",
+    "comunes": [
+     "lpac-procedimiento",
+     "admin-electronica"
+    ]
+   },
+   {
+    "num": "15",
+    "texto": "El procedimiento administrativo común. Iniciación de oficio y a solicitud del interesado. Subsanación. Declaración responsable y comunicación.",
+    "comunes": [
+     "lpac-procedimiento"
+    ]
+   },
+   {
+    "num": "16",
+    "texto": "El procedimiento administrativo común. Ordenación e instrucción del procedimiento.",
+    "comunes": [
+     "lpac-procedimiento"
+    ]
+   },
+   {
+    "num": "17",
+    "texto": "El procedimiento administrativo común. Terminación del procedimiento. Formas de terminación. Obligación de resolver. Términos y plazos. Silencio administrativo.",
+    "comunes": [
+     "lpac-procedimiento",
+     "lpac-actos"
+    ]
+   },
+   {
+    "num": "18",
+    "texto": "Los recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos. Clases de recursos.",
+    "comunes": [
+     "lpac-recursos"
+    ]
+   },
+   {
+    "num": "19",
+    "texto": "La responsabilidad patrimonial. Caracteres. Los presupuestos de la responsabilidad. Daños resarcibles. La acción de responsabilidad. Especialidades del procedimiento administrativo en materia de responsabilidad.",
+    "comunes": [
+     "sancionadora"
+    ]
+   },
+   {
+    "num": "20",
+    "texto": "Aspectos generales de los ingresos de derecho público municipal: concepto y clases. Ordenanzas fiscales: concepto y procedimiento de aprobación.",
+    "comunes": [
+     "haciendas"
+    ]
+   },
+   {
+    "num": "21",
+    "texto": "Aspectos generales de contratos administrativos del sector público: definición y clasificación de los tipos contractuales. Capacidad y solvencia. Prohibición de contratar. Contenido de los contratos. Expediente de contratación. Contrato menor. Sistema dinámico de adquisición.",
+    "comunes": [
+     "contratos"
+    ]
+   },
+   {
+    "num": "22",
+    "texto": "Aspectos generales del patrimonio de las entidades locales: bienes y derechos que lo conforman. Clases. Bienes de dominio público. Bienes patrimoniales.",
+    "comunes": [
+     "bienes-servicios"
+    ]
+   },
+   {
+    "num": "23",
+    "texto": "Aspectos generales de las subvenciones: procedimientos de concesión y gestión de las subvenciones. Reintegro. Infracciones y sanciones administrativas en materia de subvenciones.",
+    "comunes": [
+     "subvenciones"
+    ]
+   },
+   {
+    "num": "24",
+    "texto": "Atención al ciudadano: las funciones de información administrativa y de atención al ciudadano.",
+    "comunes": [
+     "atencion"
+    ]
+   },
+   {
+    "num": "25",
+    "texto": "Actividad administrativa y ofimática: Procesadores de texto y hojas de cálculo (nivel usuario): principales funciones y utilidades. Correo electrónico. Red Internet. Página web del Ayuntamiento de Dénia (información y procedimientos relacionados con la ciudadanía).",
+    "comunes": [
+     "word",
+     "excel",
+     "correo-internet"
+    ]
+   }
+  ]
  }
 }

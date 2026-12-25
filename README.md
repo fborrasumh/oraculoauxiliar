@@ -19,7 +19,7 @@ Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxili
 | Crevillent | Oficial | BOP de Alicante 19, de 29/01/2025 |
 | Petrer (6 plazas, 2024) | Oficial | [Bases municipales](https://petrer.es/wp-content/uploads/2024/05/20240304_Otros_BASES-AAG-OEP-2021-Y-2022-TL-Y-TDF.pdf) |
 | Torrevieja (13 + 3 plazas, 2026) | Oficial | [Bases municipales](https://torrevieja.es/sites/default/files/repositorio-archivos/basestreceauxiliares.pdf) |
-| Diputación, Consorcio de Bomberos y otros 28 municipios | Oficial | BOP de Alicante; número, fecha y edicto en la tabla `BOP` de `scripts/define_temas.py` |
+| Diputación, Consorcio de Bomberos y otros 31 municipios | Oficial | BOP de Alicante (en Dénia, El Campello y Pilar de la Horadada, bases del ayuntamiento); número, fecha y edicto en la tabla `BOP` de `scripts/define_temas.py` |
 | Resto de municipios y entidades | **Orientativo**, elaboración propia | — |
 
 Los temarios del BOP se extrajeron de los PDF con un programa. La correspondencia con los temas de la app se hizo con reglas y ajustes a mano, no la ha revisado una persona experta.

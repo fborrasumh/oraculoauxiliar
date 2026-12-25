@@ -1,0 +1,25 @@
+1|La Constitución Española de 1978. Estructura y contenido esencial. Principios constitucionales y valores superiores. Derechos y deberes fundamentales: garantía y suspensión. La reforma constitucional.|ce-derechos ce-corona
+2|El Estatuto de Autonomía de la Comunitat Valenciana: estructura, principios fundamentales y derechos de los valencianos y valencianas.|eacv
+3|La organización territorial del Estado: principios generales que regulan las relaciones entre el Estado y las Comunidades Autónomas.|ce-territorial
+4|La potestad normativa de las entidades locales: Reglamentos y Ordenanzas. Bandos. Procedimiento de elaboración de los reglamentos. El Reglamento orgánico. Límites de los reglamentos.|fuentes organos-locales
+5|El municipio: concepto y elementos. El término municipal. La población municipal. Organización municipal: órganos necesarios y órganos complementarios. Régimen de sesiones y acuerdos de los órganos de gobierno local. Atribuciones de los distintos órganos.|municipio org-municipal organos-locales
+6|Las competencias municipales: competencias propias, delegadas y competencias distintas de las propias. Los servicios mínimos.|org-municipal
+7|El acto administrativo: concepto, requisitos, elementos y clases. Registro y archivo administrativo. Documentos aportados por los interesados en el procedimiento administrativo, validez y eficacia de las copias.|lpac-actos archivo
+8|Presupuesto General de las Entidades Locales: estructura, elaboración y aprobación. Principios tributarios y enumeración de los recursos de las entidades locales.|haciendas
+9|El personal al servicio de las corporaciones locales: estructura y clases. Derechos y deberes del personal al servicio de las entidades públicas. Régimen disciplinario.|ebep
+10|Transparencia, acceso a la información pública y buen gobierno: publicidad activa y derecho de acceso a la información pública.|transparencia
+11|El acto administrativo. Eficacia del acto administrativo. Notificación y publicación. El silencio administrativo.|lpac-actos
+12|El acto administrativo. La invalidez del acto administrativo: clases y vicios y sus efectos. La revisión de oficio de los actos administrativos.|lpac-actos lpac-recursos
+13|Las personas interesadas en el procedimiento administrativo: concepto, capacidad, representación, identificación y firma. Derechos y obligaciones de las personas en el procedimiento administrativo.|lpac-interesados
+14|Disposiciones generales sobre el procedimiento administrativo. Los medios electrónicos aplicados al procedimiento administrativo común.|lpac-procedimiento admin-electronica
+15|El procedimiento administrativo común. Iniciación de oficio y a solicitud del interesado. Subsanación. Declaración responsable y comunicación.|lpac-procedimiento
+16|El procedimiento administrativo común. Ordenación e instrucción del procedimiento.|lpac-procedimiento
+17|El procedimiento administrativo común. Terminación del procedimiento. Formas de terminación. Obligación de resolver. Términos y plazos. Silencio administrativo.|lpac-procedimiento lpac-actos
+18|Los recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos. Clases de recursos.|lpac-recursos
+19|La responsabilidad patrimonial. Caracteres. Los presupuestos de la responsabilidad. Daños resarcibles. La acción de responsabilidad. Especialidades del procedimiento administrativo en materia de responsabilidad.|sancionadora
+20|Aspectos generales de los ingresos de derecho público municipal: concepto y clases. Ordenanzas fiscales: concepto y procedimiento de aprobación.|haciendas
+21|Aspectos generales de contratos administrativos del sector público: definición y clasificación de los tipos contractuales. Capacidad y solvencia. Prohibición de contratar. Contenido de los contratos. Expediente de contratación. Contrato menor. Sistema dinámico de adquisición.|contratos
+22|Aspectos generales del patrimonio de las entidades locales: bienes y derechos que lo conforman. Clases. Bienes de dominio público. Bienes patrimoniales.|bienes-servicios
+23|Aspectos generales de las subvenciones: procedimientos de concesión y gestión de las subvenciones. Reintegro. Infracciones y sanciones administrativas en materia de subvenciones.|subvenciones
+24|Atención al ciudadano: las funciones de información administrativa y de atención al ciudadano.|atencion
+25|Actividad administrativa y ofimática: Procesadores de texto y hojas de cálculo (nivel usuario): principales funciones y utilidades. Correo electrónico. Red Internet. Página web del Ayuntamiento de Dénia (información y procedimientos relacionados con la ciudadanía).|word excel correo-internet
