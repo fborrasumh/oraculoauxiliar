@@ -2,12 +2,12 @@
 
 **https://fborrasumh.github.io/oraculoauxiliar/**
 
-Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxiliar administrativo**: Administración del Estado, Generalitat Valenciana y los 141 municipios de Alicante.
+Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxiliar administrativo**: Administración del Estado, Generalitat Valenciana y los 542 municipios de Alicante, Castellón y Valencia.
 
 ## Qué hace
 - **Plan**: cruza los temarios elegidos y ordena los temas por su peso en el examen y por lo que ya dominas.
 - **Temario**: el programa de cada oposición y el articulado vigente del BOE.
-- **Entiende el tema**: presentación con un caso, esquemas y trampas de examen, y vídeo con subtítulos. En los 43 temas (guiones en `data/explica/`). Los temas sin ley de referencia son de elaboración propia.
+- **Entiende el tema**: presentación con un caso, esquemas y trampas de examen, y vídeo con subtítulos. En los 48 temas (guiones en `data/explica/`). Los temas sin ley de referencia son de elaboración propia.
 - **Pódcast**: cada tema, conversado entre dos voces para escucharlo en el coche. En la ficha del tema, en `podcast.html` y por RSS (guiones en `data/podcast/`).
 - **Practicar**: preguntas con su artículo y repaso de fallos a los 1, 3, 7, 21 y 60 días.
 - **Simulacro**: número de preguntas, tiempo y penalización de cada convocatoria.
@@ -22,6 +22,8 @@ Web gratuita y sin cuentas para preparar a la vez varias oposiciones de **auxili
 | Petrer (6 plazas, 2024) | Oficial | [Bases municipales](https://petrer.es/wp-content/uploads/2024/05/20240304_Otros_BASES-AAG-OEP-2021-Y-2022-TL-Y-TDF.pdf) |
 | Torrevieja (13 + 3 plazas, 2026) | Oficial | [Bases municipales](https://torrevieja.es/sites/default/files/repositorio-archivos/basestreceauxiliares.pdf) |
 | Diputación, Consorcio de Bomberos y otros 56 municipios | Oficial (en Benidorm, Busot, Gata de Gorgos y Teulada, solo promoción interna) | BOP de Alicante (en Alicante, Dénia, El Campello, Elche, l'Alfàs del Pi, Monòver, Pilar de la Horadada, Rojales, Salinas y Xixona, bases del ayuntamiento); número, fecha y edicto en la tabla `BOP` de `scripts/define_temas.py` |
+| Valencia: 87 municipios y 7 entidades | Oficial (en Cheste, Cullera, Meliana y Paterna, solo promoción interna) | BOP de Valencia; número, fecha y anuncio en `data/bop_46.txt` |
+| Castellón: 16 municipios | Oficial | BOP de Castellón, con la copia de las webs y sedes municipales; número, fecha y enlace en `data/bop_12.txt` |
 | Resto de municipios y entidades | **Orientativo**, elaboración propia | — |
 
 Los temarios del BOP se extrajeron de los PDF con un programa. La correspondencia con los temas de la app se hizo con reglas y ajustes a mano, no la ha revisado una persona experta.
@@ -30,7 +32,7 @@ Las preguntas marcadas como «contrastadas» se redactaron con IA. El programa c
 
 ## Cómo añadir el temario oficial de un municipio
 1. Guarda el programa en `data/temarios/<archivo>.txt`, un tema por línea: `número|texto|temas comunes`. Si la app no cubre la materia, deja vacía la tercera columna.
-2. Añade una línea a la tabla `BOP` de `scripts/define_temas.py`, con el boletín y el formato del examen.
+2. Añade una línea a la tabla `BOP` de `scripts/define_temas.py`, con el boletín y el formato del examen. Para Valencia o Castellón, añade la línea a `data/bop_46.txt` o `data/bop_12.txt`; las columnas están explicadas en ese mismo script.
    La clave es el nombre del municipio en minúsculas y sin tildes: la app lo asigna sola.
 3. Ejecuta los comandos de abajo. Si aparece un tema común desconocido, el script se detiene.
 
