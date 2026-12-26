@@ -4960,6 +4960,1478 @@
 "correcta": 1,
 "cita": "se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento",
 "desde": "20181207"
+},
+{
+"id": "q-EUMH7-2f93",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "7",
+"enunciado": "Según los Estatutos de la UMH, ¿qué forma adoptan las decisiones de los órganos colegiados?",
+"opciones": [
+"Acuerdos",
+"Resoluciones",
+"Decretos",
+"Instrucciones"
+],
+"correcta": 1,
+"cita": "Las decisiones de los órganos colegiados de la Universidad adoptarán la forma de acuerdos, y las de los órganos unipersonales la de resoluciones",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH10-6a8f",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "10",
+"enunciado": "¿Quién acuerda la creación de una facultad de la UMH?",
+"opciones": [
+"La Comunitat Valenciana",
+"El Rector",
+"El Claustro Universitario",
+"El Consejo Social"
+],
+"correcta": 1,
+"cita": "La creación, modificación o supresión de las facultades y escuelas serán acordadas por la Comunitat Valenciana",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH13-12d63",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "13",
+"enunciado": "¿Quién acuerda la creación de un centro específico de la UMH?",
+"opciones": [
+"El Consejo de Gobierno, a propuesta del Rector",
+"El Claustro, a propuesta del Consejo Social",
+"El Consell, a propuesta del Gerente",
+"El Rector, a propuesta del Consejo Consultivo"
+],
+"correcta": 1,
+"cita": "Su creación, modificación o supresión será acordada por el Consejo de Gobierno de la Universidad, a propuesta del Rector",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH25-11725",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "25",
+"enunciado": "Además de los miembros natos, ¿cuántos miembros tiene el Claustro de la UMH?",
+"opciones": [
+"147",
+"300",
+"76",
+"81"
+],
+"correcta": 1,
+"cita": "y por 147 miembros más, representantes de los distintos sectores de la comunidad universitaria",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH26-492c",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "26",
+"enunciado": "¿Con qué frecuencia mínima se reúne el Consejo Consultivo de la UMH?",
+"opciones": [
+"Una vez al año",
+"Una vez al mes",
+"Una vez al trimestre",
+"Dos veces al año"
+],
+"correcta": 1,
+"cita": "El Consejo Consultivo se reunirá, como mínimo, una vez al año",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH27-cb15",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "27",
+"enunciado": "¿Entre cuántos miembros electos puede tener la Junta de una Facultad o Escuela de la UMH?",
+"opciones": [
+"Entre 21 y 81",
+"Entre 10 y 40",
+"Entre 40 y 147",
+"Entre 5 y 21"
+],
+"correcta": 1,
+"cita": "por un mínimo de 21 y un máximo de 81 miembros más que se elegirán",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH34-83ad",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "34",
+"enunciado": "¿Cuál es el número máximo de vicerrectores en la UMH?",
+"opciones": [
+"Doce",
+"Ocho",
+"Diez",
+"Quince"
+],
+"correcta": 1,
+"cita": "Los vicerrectores, en un número máximo de doce, serán nombrados por el rector",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH36-5b47",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "36",
+"enunciado": "¿Qué dicen los Estatutos de la UMH sobre el Gerente?",
+"opciones": [
+"No podrá desempeñar funciones docentes",
+"Lo elige el Claustro por seis años",
+"Tiene que ser catedrático",
+"Preside el Consejo Social"
+],
+"correcta": 1,
+"cita": "Se dedicará a tiempo completo a las funciones propias de su cargo y no podrá desempeñar funciones docentes",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH123-10cca",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "123",
+"enunciado": "¿Quién confecciona el anteproyecto de presupuesto de la UMH?",
+"opciones": [
+"El Gerente",
+"El Rector",
+"El Consejo Social",
+"El Secretario General"
+],
+"correcta": 1,
+"cita": "El Gerente confeccionará el anteproyecto de presupuesto",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH134-1739a",
+"tema": "umh-estatutos",
+"ley": "EUMH",
+"art": "134",
+"enunciado": "¿Cuánto tiempo debe pasar para poder modificar los Estatutos de la UMH desde su última modificación?",
+"opciones": [
+"Dos años",
+"Un año",
+"Cuatro años",
+"Seis años"
+],
+"correcta": 1,
+"cita": "no podrán modificarse hasta que hayan transcurrido dos años desde su entrada en vigor por primera vez o de sus posteriores modificaciones",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH131-1678f",
+"tema": "umh-organizacion",
+"ley": "EUMH",
+"art": "131",
+"enunciado": "¿Quién elige al Defensor de la Comunidad Universitaria de la UMH?",
+"opciones": [
+"El Claustro Universitario",
+"El Consejo de Gobierno",
+"El Rector",
+"El Consejo Social"
+],
+"correcta": 1,
+"cita": "comisionado por la UMH, a través de su elección por el Claustro Universitario",
+"desde": "20121113"
+},
+{
+"id": "q-DEFEN10-5995",
+"tema": "umh-organizacion",
+"ley": "DEFEN",
+"art": "10",
+"enunciado": "¿Qué hace el Defensor Universitario de la UMH con una queja anónima?",
+"opciones": [
+"La rechaza y la archiva",
+"La tramita de oficio",
+"La envía al Rector",
+"La publica en el BOUMH"
+],
+"correcta": 1,
+"cita": "El Defensor Universitario rechazará y archivará las quejas y reclamaciones anónimas",
+"desde": "20161130"
+},
+{
+"id": "q-DEFEN13-1311b",
+"tema": "umh-organizacion",
+"ley": "DEFEN",
+"art": "13",
+"enunciado": "¿En qué plazo máximo se remiten los informes que pide el Defensor Universitario de la UMH?",
+"opciones": [
+"Quince días",
+"Cinco días",
+"Un mes",
+"Dos meses"
+],
+"correcta": 1,
+"cita": "le serán remitidos en el plazo máximo de quince días a contar desde la recepción de su solicitud de emisión",
+"desde": "20161130"
+},
+{
+"id": "q-DEFEN6-1659d",
+"tema": "umh-organizacion",
+"ley": "DEFEN",
+"art": "6",
+"enunciado": "¿A qué cargo está asimilado el Defensor Universitario de la UMH?",
+"opciones": [
+"Al de vicerrector",
+"Al de decano",
+"Al de gerente",
+"Al de director de departamento"
+],
+"correcta": 1,
+"cita": "El cargo de Defensor Universitario estará asimilado al de vicerrector a todos los efectos",
+"desde": "20161130"
+},
+{
+"id": "q-EUMH68-6b51",
+"tema": "umh-organizacion",
+"ley": "EUMH",
+"art": "68",
+"enunciado": "¿Qué órgano propio representa al personal funcionario de administración y servicios de la UMH?",
+"opciones": [
+"La Junta de Personal",
+"El Comité de Empresa",
+"La Junta Electoral",
+"El Consejo de Dirección"
+],
+"correcta": 1,
+"cita": "la Junta de Personal para el personal funcionario, y el Comité de Empresa para el personal laboral",
+"desde": "20121113"
+},
+{
+"id": "q-EUMH76-d9d3",
+"tema": "umh-organizacion",
+"ley": "EUMH",
+"art": "76",
+"enunciado": "¿Quién nombra al Delegado General de Estudiantes de la UMH?",
+"opciones": [
+"El Rector",
+"El Claustro Universitario",
+"El Consejo de Gobierno",
+"El Defensor Universitario"
+],
+"correcta": 1,
+"cita": "Será nombrado por el Rector y elegido de entre y por los miembros de la Delegación de Estudiantes",
+"desde": "20121113"
+},
+{
+"id": "q-DELEG10-18478",
+"tema": "umh-organizacion",
+"ley": "DELEG",
+"art": "10",
+"enunciado": "¿Cuántas veces, como mínimo, se convoca el pleno de la delegación de estudiantes de un centro de la UMH?",
+"opciones": [
+"Dos por semestre lectivo",
+"Una por curso",
+"Una por mes",
+"Cuatro por semestre lectivo"
+],
+"correcta": 1,
+"cita": "como mínimo dos veces por semestre lectivo",
+"desde": "20240216"
+},
+{
+"id": "q-CAMPUS2-13ea0",
+"tema": "umh-organizacion",
+"ley": "CAMPUS",
+"art": "2",
+"enunciado": "¿Dónde está la Escuela Politécnica Superior de Orihuela (EPSO)?",
+"opciones": [
+"En la sede de Desamparados",
+"En la sede de Salesas",
+"En el campus de Altea",
+"En el campus de Sant Joan"
+],
+"correcta": 1,
+"cita": "En la sede de Desamparados está ubicada la Escuela Politécnica Superior de Orihuela (EPSO)",
+"desde": "20261226"
+},
+{
+"id": "q-CAMPUS3-18412",
+"tema": "umh-organizacion",
+"ley": "CAMPUS",
+"art": "3",
+"enunciado": "¿Qué facultades de la UMH están en el campus de Sant Joan d’Alacant?",
+"opciones": [
+"Medicina y Farmacia",
+"Bellas Artes y Medicina",
+"Farmacia y Ciencias Experimentales",
+"Ciencias Sociosanitarias y Medicina"
+],
+"correcta": 1,
+"cita": "El campus de Sant Joan d’Alacant acoge la Facultad de Medicina y la de Farmacia",
+"desde": "20261226"
+},
+{
+"id": "q-PD71-3e34",
+"tema": "umh-calidad",
+"ley": "PD7",
+"art": "1",
+"enunciado": "¿Cuál es el periodo del VII Plan Director de la UMH?",
+"opciones": [
+"2026-2029",
+"2021-2025",
+"2025-2030",
+"2024-2027"
+],
+"correcta": 1,
+"cita": "2026-2029 VII Plan Director",
+"desde": "20251029"
+},
+{
+"id": "q-PD72-c349",
+"tema": "umh-calidad",
+"ley": "PD7",
+"art": "2",
+"enunciado": "¿Qué cumplimiento global mínimo exige el VII Plan Director de la UMH para optar a los incentivos a la calidad?",
+"opciones": [
+"El 75 %",
+"El 50 %",
+"El 60 %",
+"El 100 %"
+],
+"correcta": 1,
+"cita": "Alcanzar un nivel de cumplimiento de al menos el 75% global",
+"desde": "20251029"
+},
+{
+"id": "q-PD72-ad26",
+"tema": "umh-calidad",
+"ley": "PD7",
+"art": "2",
+"enunciado": "¿Cada cuánto se revisan las Cartas de Servicio de la UMH?",
+"opciones": [
+"Cada tres años",
+"Cada año",
+"Cada dos años",
+"Cada cinco años"
+],
+"correcta": 1,
+"cita": "las Cartas de Servicio se revisarán y actualizarán periódicamente cada tres años",
+"desde": "20251029"
+},
+{
+"id": "q-PD73-170cc",
+"tema": "umh-calidad",
+"ley": "PD7",
+"art": "3",
+"enunciado": "¿Entre cuántas personas puede tener un Equipo de Mejora de la UMH?",
+"opciones": [
+"Entre 3 y 10",
+"Entre 2 y 5",
+"Entre 5 y 15",
+"Entre 10 y 20"
+],
+"correcta": 1,
+"cita": "sin ser inferior a 3 ni superior a 10",
+"desde": "20251029"
+},
+{
+"id": "q-EVD7-18115",
+"tema": "umh-calidad",
+"ley": "EVD",
+"art": "7",
+"enunciado": "¿A qué periodo se refiere la evaluación del desempeño en la UMH?",
+"opciones": [
+"Al año natural",
+"Al curso académico",
+"A cada semestre",
+"A dos años naturales"
+],
+"correcta": 1,
+"cita": "se referirá a periodo anual natural",
+"desde": "20260904"
+},
+{
+"id": "q-EVD9-118a2",
+"tema": "umh-calidad",
+"ley": "EVD",
+"art": "9",
+"enunciado": "¿Qué peso tienen las competencias en la evaluación del desempeño de la UMH?",
+"opciones": [
+"El 30 %",
+"El 70 %",
+"El 50 %",
+"El 24 %"
+],
+"correcta": 1,
+"cita": "La valoración de las competencias supondrá un 30 % de la evaluación de desempeño",
+"desde": "20260904"
+},
+{
+"id": "q-EVD10-d0ea",
+"tema": "umh-calidad",
+"ley": "EVD",
+"art": "10",
+"enunciado": "¿Cuántos objetivos se asignan a cada persona en la evaluación del desempeño de la UMH?",
+"opciones": [
+"Entre 3 y 5",
+"Entre 1 y 3",
+"Entre 5 y 10",
+"Solo uno"
+],
+"correcta": 1,
+"cita": "asignará a sus colaboradores hasta 5 objetivos (mínimo 3)",
+"desde": "20260904"
+},
+{
+"id": "q-EVD6-c8ae",
+"tema": "umh-calidad",
+"ley": "EVD",
+"art": "6",
+"enunciado": "¿Cuánto tiempo mínimo hay que haber trabajado en el periodo para que la UMH evalúe el desempeño?",
+"opciones": [
+"Seis meses",
+"Tres meses",
+"Un mes",
+"Nueve meses"
+],
+"correcta": 1,
+"cita": "durante un periodo mínimo igual o superior a seis meses dentro del período objeto de evaluación",
+"desde": "20260904"
+},
+{
+"id": "q-EVD18-103df",
+"tema": "umh-calidad",
+"ley": "EVD",
+"art": "18",
+"enunciado": "¿Ante quién se reclama la propuesta de evaluación del desempeño en la UMH?",
+"opciones": [
+"Ante la Comisión de Garantías y Seguimiento del Plan de Carrera Profesional",
+"Ante el Defensor Universitario",
+"Ante el Consejo Social",
+"Ante la Junta Electoral"
+],
+"correcta": 1,
+"cita": "para formular reclamación ante la Comisión de Garantías y Seguimiento del Plan de Carrera Profesional",
+"desde": "20260904"
+},
+{
+"id": "q-PERM2-63ff",
+"tema": "umh-grados",
+"ley": "PERM",
+"art": "2",
+"enunciado": "¿Cuántos créditos hay que superar como mínimo el primer año para seguir en los mismos estudios en la UMH?",
+"opciones": [
+"6 ECTS",
+"12 ECTS",
+"30 ECTS",
+"18 ECTS"
+],
+"correcta": 1,
+"cita": "deberá superar, como mínimo, 6 créditos ECTS para tener derecho a continuar cursando los mismos estudios",
+"desde": "20210727"
+},
+{
+"id": "q-PERM1-41d6",
+"tema": "umh-grados",
+"ley": "PERM",
+"art": "1",
+"enunciado": "En la UMH, ¿cuántos créditos tiene la matrícula a tiempo parcial en el primer curso de grado?",
+"opciones": [
+"30 ECTS",
+"12 ECTS",
+"60 ECTS",
+"36 ECTS"
+],
+"correcta": 1,
+"cita": "La matrícula a tiempo parcial en el primer curso será de 30 ECTS",
+"desde": "20210727"
+},
+{
+"id": "q-PERM3-dce0",
+"tema": "umh-grados",
+"ley": "PERM",
+"art": "3",
+"enunciado": "¿A quién no se aplican las normas de permanencia de la UMH?",
+"opciones": [
+"A quien ha superado el 80 % de los créditos del plan",
+"A quien ha superado el 50 % de los créditos del plan",
+"A quien estudia a tiempo parcial",
+"A quien viene de otra universidad"
+],
+"correcta": 1,
+"cita": "No se aplicarán estas normas de permanencia al estudiantado que haya superado el 80 % de los créditos del plan de estudios",
+"desde": "20210727"
+},
+{
+"id": "q-RECON7-f9dd",
+"tema": "umh-grados",
+"ley": "RECON",
+"art": "7",
+"enunciado": "¿Qué cuesta en la UMH un crédito reconocido por asignaturas ya superadas?",
+"opciones": [
+"El 25 % del precio en primera matrícula",
+"El 50 % del precio en primera matrícula",
+"El precio completo",
+"Nada"
+],
+"correcta": 1,
+"cita": "el coste del crédito reconocido es del 25 % del precio del crédito en primera matrícula",
+"desde": "20250408"
+},
+{
+"id": "q-RECON5-2fc2",
+"tema": "umh-grados",
+"ley": "RECON",
+"art": "5",
+"enunciado": "¿Cuántas horas de dedicación pide la UMH por cada ECTS reconocido por actividades solidarias?",
+"opciones": [
+"25 horas",
+"10 horas",
+"15 horas",
+"30 horas"
+],
+"correcta": 1,
+"cita": "Se requerirá la dedicación de 25 horas por ECTS reconocido",
+"desde": "20250408"
+},
+{
+"id": "q-D10113-aba8",
+"tema": "umh-grados",
+"ley": "D101",
+"art": "13",
+"enunciado": "¿Qué bonificación tiene en la matrícula una familia numerosa de categoría general, según el Decreto 101/2024?",
+"opciones": [
+"El 50 %",
+"El 25 %",
+"El 75 %",
+"El 100 %"
+],
+"correcta": 1,
+"cita": "una bonificación del cincuenta por ciento (50%) del importe de los precios públicos establecidos en el presente decreto, el estudiantado que acredite formar parte, al inicio del curso académico, de una familia numerosa de categoría general",
+"desde": "20260810"
+},
+{
+"id": "q-D1017-7476",
+"tema": "umh-grados",
+"ley": "D101",
+"art": "7",
+"enunciado": "Según el Decreto 101/2024, ¿en cuántos plazos como máximo se puede fraccionar la matrícula con carácter general?",
+"opciones": [
+"Ocho",
+"Dos",
+"Cuatro",
+"Doce"
+],
+"correcta": 1,
+"cita": "De forma fraccionada en un máximo de hasta ocho plazos",
+"desde": "20260810"
+},
+{
+"id": "q-D1018-814a",
+"tema": "umh-grados",
+"ley": "D101",
+"art": "8",
+"enunciado": "Según el Decreto 101/2024, ¿qué ocurre si no se paga la matrícula en tiempo y forma?",
+"opciones": [
+"Se anula automáticamente, sin devolver lo ya pagado",
+"Se anula y se devuelve lo ya pagado",
+"Se convierte en matrícula a tiempo parcial",
+"Se cobra con un recargo del 20 %"
+],
+"correcta": 1,
+"cita": "comportará la anulación automática de la correspondiente matrícula, sin derecho al reintegro de las cantidades que, en su caso, se hubiesen satisfecho",
+"desde": "20260810"
+},
+{
+"id": "q-CAMPUS4-f4be",
+"tema": "umh-grados",
+"ley": "CAMPUS",
+"art": "4",
+"enunciado": "¿En qué campus se imparte el grado en Bellas Artes de la UMH?",
+"opciones": [
+"En Altea",
+"En Elche",
+"En Orihuela",
+"En Sant Joan d’Alacant"
+],
+"correcta": 1,
+"cita": "Campus de Altea: Bellas Artes",
+"desde": "20261226"
+},
+{
+"id": "q-BUMH16-57f4",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "16",
+"enunciado": "En las bases de la UMH, ¿qué acto reserva la totalidad o parte de un crédito para un gasto de cuantía cierta o aproximada?",
+"opciones": [
+"La autorización (fase A)",
+"La disposición o compromiso (fase D)",
+"El reconocimiento de la obligación (fase O)",
+"La ordenación del pago"
+],
+"correcta": 1,
+"cita": "acuerda la realización de un gasto, por una cuantía cierta o aproximada, reservando a tal fin la totalidad o parte de un crédito presupuestario",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH19-163a4",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "19",
+"enunciado": "¿Cuándo se puede usar el procedimiento abreviado «AD» en la UMH?",
+"opciones": [
+"Cuando se conoce la cuantía exacta y el perceptor",
+"Cuando no hay crédito suficiente",
+"Cuando el gasto no llega a 100 euros",
+"Cuando el gasto es plurianual"
+],
+"correcta": 1,
+"cita": "Cuando para la realización de un gasto, se conozca su cuantía exacta y el nombre del perceptor, en su caso",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH7-5404",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "7",
+"enunciado": "En la UMH, un gasto no puede esperar al año siguiente y no existe crédito adecuado. ¿Qué modificación procede?",
+"opciones": [
+"Un crédito extraordinario",
+"Un suplemento de crédito",
+"Una baja por anulación",
+"Una incorporación de remanentes"
+],
+"correcta": 1,
+"cita": "podrá autorizarse la concesión de un crédito extraordinario, en el primer caso, o de un suplemento de crédito, en el segundo",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH5-1057d",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "5",
+"enunciado": "¿Qué parte máxima del crédito puede gastar una unidad de la UMH en el último trimestre?",
+"opciones": [
+"El 40 %",
+"El 25 %",
+"El 50 %",
+"El 60 %"
+],
+"correcta": 1,
+"cita": "no podrán ser superiores al 40% del crédito de financiación general definitivo asignado a cada Unidad Orgánica",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH52-dd77",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "52",
+"enunciado": "¿Cuál es el importe máximo de cada orden de pago «a justificar» en la UMH?",
+"opciones": [
+"5.000 euros",
+"1.500 euros",
+"3.000 euros",
+"15.000 euros"
+],
+"correcta": 1,
+"cita": "El importe máximo de pagos a justificar será de 5.000 Euros por cada orden",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH52-37c8",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "52",
+"enunciado": "¿En qué plazo máximo se justifica un pago «a justificar» en la UMH?",
+"opciones": [
+"Tres meses desde la expedición de la orden",
+"Un mes desde la expedición de la orden",
+"Seis meses desde la expedición de la orden",
+"Quince días desde la expedición de la orden"
+],
+"correcta": 1,
+"cita": "sin que en ningún caso aquél sobrepase los tres meses a partir de la fecha de expedición de la orden de pago",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH59-85bb",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "59",
+"enunciado": "¿Qué no se puede pagar nunca con la caja fija de la UMH?",
+"opciones": [
+"Material inventariable",
+"Gastos corrientes",
+"Facturas de menos de 5.000 euros",
+"Gastos repetitivos"
+],
+"correcta": 1,
+"cita": "En ningún caso con cargo a las cajas fijas podrán realizarse gastos en material inventariable",
+"desde": "20261218"
+},
+{
+"id": "q-BUMH71-14124",
+"tema": "umh-presupuesto",
+"ley": "BUMH",
+"art": "71",
+"enunciado": "En la UMH, ¿en qué plazo se justifica una comisión de servicio que recibió un anticipo?",
+"opciones": [
+"En los 5 días siguientes a su finalización",
+"En los 15 días siguientes a su finalización",
+"En los 30 días siguientes a su finalización",
+"En los 3 meses siguientes a su finalización"
+],
+"correcta": 1,
+"cita": "se realizarán dentro de los 5 días siguientes a la finalización de la Comisión",
+"desde": "20261218"
+},
+{
+"id": "q-ARUMH10-6a46",
+"tema": "umh-presupuesto",
+"ley": "ARUMH",
+"art": "10",
+"enunciado": "¿Cuál es el periodo máximo de ejecución de una actividad PAR de la UMH?",
+"opciones": [
+"4 anualidades",
+"1 anualidad",
+"2 anualidades",
+"6 anualidades"
+],
+"correcta": 1,
+"cita": "Periodo de Ejecución: máximo de 4 anualidades",
+"desde": "20261218"
+},
+{
+"id": "q-SUBV3-c639",
+"tema": "umh-ayudas-convenios",
+"ley": "SUBV",
+"art": "3",
+"enunciado": "¿Cuál es el procedimiento ordinario para conceder subvenciones en la UMH?",
+"opciones": [
+"La concurrencia competitiva",
+"La concesión directa",
+"El sorteo",
+"La subasta"
+],
+"correcta": 1,
+"cita": "el procedimiento ordinario de concesión de subvenciones se tramitará en régimen de concurrencia competitiva",
+"desde": "20261218"
+},
+{
+"id": "q-SUBV5-5ba0",
+"tema": "umh-ayudas-convenios",
+"ley": "SUBV",
+"art": "5",
+"enunciado": "¿Quién convoca y concede las subvenciones de la UMH?",
+"opciones": [
+"El Rector",
+"El Gerente",
+"El Consejo Social",
+"La comisión de valoración"
+],
+"correcta": 1,
+"cita": "El Rector es el órgano competente para convocar y conceder subvenciones",
+"desde": "20261218"
+},
+{
+"id": "q-SUBV5-ea0c",
+"tema": "umh-ayudas-convenios",
+"ley": "SUBV",
+"art": "5",
+"enunciado": "¿Qué plazo da la UMH para subsanar una solicitud de subvención excluida?",
+"opciones": [
+"10 días hábiles",
+"5 días hábiles",
+"15 días naturales",
+"Un mes"
+],
+"correcta": 1,
+"cita": "en el plazo máximo e improrrogable de 10 días hábiles",
+"desde": "20261218"
+},
+{
+"id": "q-SUBV5-10db3",
+"tema": "umh-ayudas-convenios",
+"ley": "SUBV",
+"art": "5",
+"enunciado": "En la UMH, ¿cuál es el plazo máximo general para resolver y notificar una subvención?",
+"opciones": [
+"6 meses",
+"3 meses",
+"1 mes",
+"12 meses"
+],
+"correcta": 1,
+"cita": "El plazo máximo para resolver y notificar la resolución del procedimiento no podrá exceder de 6 meses",
+"desde": "20261218"
+},
+{
+"id": "q-PES2-e4d",
+"tema": "umh-ayudas-convenios",
+"ley": "PES",
+"art": "2",
+"enunciado": "¿Qué carácter tiene el Plan Estratégico de Subvenciones de la UMH?",
+"opciones": [
+"Programático: no crea derechos ni obligaciones",
+"Vinculante para la UMH",
+"Reglamentario: crea derecho a la ayuda",
+"Contractual entre la UMH y los beneficiarios"
+],
+"correcta": 1,
+"cita": "El PES tiene carácter programático, sus contenidos no son vinculantes y no se derivan derechos ni obligaciones",
+"desde": "20261218"
+},
+{
+"id": "q-CONV5-4514",
+"tema": "umh-ayudas-convenios",
+"ley": "CONV",
+"art": "5",
+"enunciado": "¿Quién puede ser promotor de un convenio en la UMH?",
+"opciones": [
+"Cualquier miembro del personal, PAS o PDI",
+"Solo el Rector",
+"Solo los vicerrectores",
+"Solo el Consejo de Gobierno"
+],
+"correcta": 1,
+"cita": "Puede ser promotor cualquier miembro del personal de la Universidad, PAS o PDI",
+"desde": "20221214"
+},
+{
+"id": "q-CONV7-1812a",
+"tema": "umh-ayudas-convenios",
+"ley": "CONV",
+"art": "7",
+"enunciado": "¿Desde qué contenido económico necesita un convenio de la UMH la aprobación previa del Consejo Social?",
+"opciones": [
+"Si supera los 100.000 euros",
+"Si supera los 15.000 euros",
+"Si supera los 50.000 euros",
+"Si supera el millón de euros"
+],
+"correcta": 1,
+"cita": "Los convenios de contenido económico superior a 100.000 euros deberán ser previamente aprobados por el Consejo Social",
+"desde": "20221214"
+},
+{
+"id": "q-CONV10-ba69",
+"tema": "umh-ayudas-convenios",
+"ley": "CONV",
+"art": "10",
+"enunciado": "¿Cuál es la duración máxima general de un convenio de la UMH, sin contar la prórroga?",
+"opciones": [
+"Cuatro años",
+"Dos años",
+"Cinco años",
+"Diez años"
+],
+"correcta": 1,
+"cita": "no podrá ser superior a cuatro años, salvo que normativamente se prevea un plazo superior",
+"desde": "20221214"
+},
+{
+"id": "q-BOUMH3-5866",
+"tema": "umh-tramites",
+"ley": "BOUMH",
+"art": "3",
+"enunciado": "¿Qué órgano coordina el funcionamiento del Boletín Oficial de la UMH?",
+"opciones": [
+"La Secretaría General",
+"La Gerencia",
+"El Consejo Social",
+"El Servicio de Comunicación"
+],
+"correcta": 1,
+"cita": "Corresponde a la Secretaría General de la Universidad coordinar el funcionamiento del BOUMH",
+"desde": "20200101"
+},
+{
+"id": "q-BOUMH4-11355",
+"tema": "umh-tramites",
+"ley": "BOUMH",
+"art": "4",
+"enunciado": "¿En cuántas secciones se ordena el Boletín Oficial de la UMH?",
+"opciones": [
+"En cinco",
+"En tres",
+"En cuatro",
+"En seis"
+],
+"correcta": 1,
+"cita": "V. Información publicada en otros boletines",
+"desde": "20200101"
+},
+{
+"id": "q-BOUMH5-d7f",
+"tema": "umh-tramites",
+"ley": "BOUMH",
+"art": "5",
+"enunciado": "¿Cómo es el acceso al Boletín Oficial de la UMH?",
+"opciones": [
+"Libre y gratuito",
+"Solo con certificado electrónico",
+"Solo para la comunidad universitaria",
+"De pago por anuncio consultado"
+],
+"correcta": 1,
+"cita": "Se garantizará el acceso libre y gratuito a los contenidos del BOUMH",
+"desde": "20200101"
+},
+{
+"id": "q-BOUMH7-179a4",
+"tema": "umh-tramites",
+"ley": "BOUMH",
+"art": "7",
+"enunciado": "¿Cómo se envía a la Secretaría General un documento para publicarlo en el BOUMH?",
+"opciones": [
+"Solo por el sistema de tramitación electrónica",
+"Por correo certificado",
+"En papel, en cualquier registro",
+"Por correo electrónico del interesado"
+],
+"correcta": 1,
+"cita": "única y exclusivamente a través del sistema de tramitación electrónica de procedimientos administrativos de la Universidad",
+"desde": "20200101"
+},
+{
+"id": "q-BOUMH8-448a",
+"tema": "umh-tramites",
+"ley": "BOUMH",
+"art": "8",
+"enunciado": "Una disposición general de la UMH no dice cuándo entra en vigor. ¿Cuándo lo hace?",
+"opciones": [
+"El día de su publicación en el BOUMH",
+"A los veinte días de su publicación en el BOUMH",
+"Al día siguiente de firmarla el Rector",
+"Al mes de su publicación en el BOUMH"
+],
+"correcta": 1,
+"cita": "entrarán en vigor en el momento en que en ellas se determine o, en su defecto, el día de su publicación",
+"desde": "20200101"
+},
+{
+"id": "q-EUMH125-5e0",
+"tema": "umh-contratos",
+"ley": "EUMH",
+"art": "125",
+"enunciado": "¿Quién es el órgano de contratación de la UMH?",
+"opciones": [
+"El Rector",
+"El Gerente",
+"El Consejo Social",
+"El Consejo de Gobierno"
+],
+"correcta": 1,
+"cita": "El Rector es el órgano de contratación de la Universidad",
+"desde": "20121113"
+},
+{
+"id": "q-CMUMH11-ab52",
+"tema": "umh-contratos",
+"ley": "CMUMH",
+"art": "11",
+"enunciado": "En la UMH, con cargo a créditos generales, ¿por debajo de qué importe es menor un contrato de suministro?",
+"opciones": [
+"15.000 euros, sin IVA",
+"5.000 euros, sin IVA",
+"40.000 euros, sin IVA",
+"50.000 euros, sin IVA"
+],
+"correcta": 1,
+"cita": "servicio y suministro < 15.000",
+"desde": "20261218"
+},
+{
+"id": "q-CMUMH11-dad1",
+"tema": "umh-contratos",
+"ley": "CMUMH",
+"art": "11",
+"enunciado": "¿Pueden ser contratos menores en la UMH los que se repiten año tras año?",
+"opciones": [
+"No: hay que planificar la compra de otra forma",
+"Sí, siempre",
+"Sí, si no superan 5.000 euros",
+"Sí, con permiso del Consejo Social"
+],
+"correcta": 1,
+"cita": "No se pueden considerar contratos menores los recurrentes en el tiempo que se suscriban año tras año",
+"desde": "20261218"
+},
+{
+"id": "q-CMUMH15-953d",
+"tema": "umh-contratos",
+"ley": "CMUMH",
+"art": "15",
+"enunciado": "¿Hasta qué valor estimado se puede tramitar un contrato menor de la UMH por caja fija?",
+"opciones": [
+"5.000 euros, sin IVA",
+"1.500 euros, sin IVA",
+"15.000 euros, sin IVA",
+"3.000 euros, sin IVA"
+],
+"correcta": 1,
+"cita": "Valor estimado del contrato que no exceda de 5.000 euros, IVA excluido",
+"desde": "20261218"
+},
+{
+"id": "q-CMUMH15-f4b1",
+"tema": "umh-contratos",
+"ley": "CMUMH",
+"art": "15",
+"enunciado": "¿Cuál es la duración máxima de un contrato menor en la UMH?",
+"opciones": [
+"Un año, sin prórroga",
+"Un año, con una prórroga",
+"Dos años, sin prórroga",
+"Seis meses, con prórroga"
+],
+"correcta": 1,
+"cita": "la duración máxima del contrato menor no sea superior a un año, sin posibilidad de prórroga",
+"desde": "20261218"
+},
+{
+"id": "q-CMUMH16-168f4",
+"tema": "umh-contratos",
+"ley": "CMUMH",
+"art": "16",
+"enunciado": "¿Cada cuánto publica la UMH sus contratos menores en el perfil de contratante?",
+"opciones": [
+"Al menos cada trimestre",
+"Al menos cada mes",
+"Una vez al año",
+"Cada dos años"
+],
+"correcta": 1,
+"cita": "Los contratos menores se publicarán en el perfil de contratante (Plataforma de Contratación del Sector Público) de la universidad, al menos trimestralmente",
+"desde": "20261218"
+},
+{
+"id": "q-CMUMH12-13f1b",
+"tema": "umh-contratos",
+"ley": "CMUMH",
+"art": "12",
+"enunciado": "¿Por debajo de qué importe excluye la UMH del contrato menor un gasto pequeño y urgente?",
+"opciones": [
+"100 euros, sin IVA",
+"500 euros, sin IVA",
+"1.000 euros, sin IVA",
+"5.000 euros, sin IVA"
+],
+"correcta": 1,
+"cita": "por su necesidad inmediata o urgente (inferior en todo caso a 100€ IVA excluido)",
+"desde": "20261218"
+},
+{
+"id": "q-EUV2-b2b4",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "2",
+"enunciado": "¿Qué naturaleza tiene la Universitat de València según sus Estatutos?",
+"opciones": [
+"Institución de derecho público",
+"Fundación privada",
+"Organismo autónomo del Estado",
+"Sociedad mercantil pública"
+],
+"correcta": 1,
+"cita": "es una institución de derecho público, con personalidad jurídica y patrimonio propios",
+"desde": "20260716"
+},
+{
+"id": "q-EUV17-139f0",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "17",
+"enunciado": "¿Quién crea los departamentos en la Universitat de València?",
+"opciones": [
+"El Consejo de Gobierno",
+"El Claustro",
+"La Generalitat",
+"El Consejo Social"
+],
+"correcta": 1,
+"cita": "La creación, modificación y supresión de departamentos corresponde al Consejo de Gobierno",
+"desde": "20260716"
+},
+{
+"id": "q-EUV19-28b",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "19",
+"enunciado": "¿Cuánto profesorado a tiempo completo hace falta, como mínimo, para crear un departamento en la Universitat de València?",
+"opciones": [
+"18, o el número superior que exija la normativa",
+"8, o el número superior que exija la normativa",
+"12, o el número superior que exija la normativa",
+"25, o el número superior que exija la normativa"
+],
+"correcta": 1,
+"cita": "en número igual o superior a 18 o el número superior exigido por la normativa vigente",
+"desde": "20260716"
+},
+{
+"id": "q-EUV24-5a7b",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "24",
+"enunciado": "¿Qué órganos tiene cada departamento de la Universitat de València?",
+"opciones": [
+"Consejo, director o directora y junta permanente",
+"Claustro, decanato y gerencia",
+"Consejo, decanato y junta electoral",
+"Junta, rectorado y secretaría"
+],
+"correcta": 1,
+"cita": "En cada departamento habrá los siguientes órganos: consejo, director o directora y junta permanente",
+"desde": "20260716"
+},
+{
+"id": "q-EUV28-33fa",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "28",
+"enunciado": "¿Cuánto dura el cargo de director o directora de departamento en la Universitat de València?",
+"opciones": [
+"Seis años, no renovables",
+"Cuatro años, renovables una vez",
+"Tres años, renovables",
+"Seis años, renovables una vez"
+],
+"correcta": 1,
+"cita": "La duración del cargo es de seis años improrrogables y no renovables",
+"desde": "20260716"
+},
+{
+"id": "q-EUV32-f34f",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "32",
+"enunciado": "¿Quién acuerda la creación de una facultad de la Universitat de València?",
+"opciones": [
+"La Generalitat",
+"El Consejo de Gobierno de la Universitat",
+"El Claustro",
+"El Consejo Social"
+],
+"correcta": 1,
+"cita": "La creación, modificación o supresión de facultades y/o escuelas será acordada por la Generalitat",
+"desde": "20260716"
+},
+{
+"id": "q-EUV36-137e3",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "36",
+"enunciado": "¿Cuántos miembros puede tener como máximo el consejo de una facultad de la Universitat de València, además de quien lo preside?",
+"opciones": [
+"60",
+"81",
+"300",
+"40"
+],
+"correcta": 1,
+"cita": "y un máximo de 60 miembros distribuidos de la siguiente manera",
+"desde": "20260716"
+},
+{
+"id": "q-EUV77-37e3",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "77",
+"enunciado": "¿Qué hace falta para suprimir un servicio general de la Universitat de València?",
+"opciones": [
+"El acuerdo favorable del Claustro",
+"Una ley de la Generalitat",
+"Una resolución de la Gerencia",
+"El acuerdo del Consejo Social"
+],
+"correcta": 1,
+"cita": "La supresión de un servicio general requiere el acuerdo favorable",
+"desde": "20260716"
+},
+{
+"id": "q-EUV80-5294",
+"tema": "uv-estatutos-1",
+"ley": "EUV",
+"art": "80",
+"enunciado": "¿De quién dependen los Servicios Centrales Administrativos y Económicos de la Universitat de València?",
+"opciones": [
+"De la Gerencia",
+"Del Claustro",
+"Del Consejo Social",
+"De la Sindicatura de Greuges"
+],
+"correcta": 1,
+"cita": "Bajo la dependencia orgánica y funcional de la Gerencia",
+"desde": "20260716"
+},
+{
+"id": "q-EUV81-12910",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "81",
+"enunciado": "¿Cuántos miembros elegidos tiene el Claustro de la Universitat de València?",
+"opciones": [
+"300",
+"147",
+"153",
+"60"
+],
+"correcta": 1,
+"cita": "por trescientos miembros elegidos con arreglo a la siguiente distribución",
+"desde": "20260716"
+},
+{
+"id": "q-EUV85-3567",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "85",
+"enunciado": "¿Cada cuánto se convoca, como mínimo, el Claustro de la Universitat de València?",
+"opciones": [
+"Una vez al año",
+"Una vez al trimestre",
+"Dos veces al año",
+"Una vez cada dos años"
+],
+"correcta": 1,
+"cita": "El Claustro será convocado por la rectora o el rector, como mínimo una vez al año",
+"desde": "20260716"
+},
+{
+"id": "q-EUV87-5d3",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "87",
+"enunciado": "¿Cuál es el máximo órgano colegiado de gobierno de la Universitat de València?",
+"opciones": [
+"El Consejo de Gobierno",
+"El Claustro",
+"El Consejo Social",
+"El Equipo de Gobierno"
+],
+"correcta": 1,
+"cita": "El Consejo de Gobierno es el máximo órgano colegiado de gobierno de la Universitat de València",
+"desde": "20260716"
+},
+{
+"id": "q-EUV96-530",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "96",
+"enunciado": "¿Cuántos sexenios de investigación necesita quien se presente a rector o rectora de la Universitat de València?",
+"opciones": [
+"Tres, como mínimo",
+"Uno, como mínimo",
+"Dos, como mínimo",
+"Cinco, como mínimo"
+],
+"correcta": 1,
+"cita": "con, como mínimo, tres sexenios de investigación, tres quinquenios docentes y cuatro años de experiencia de gestión universitaria",
+"desde": "20260716"
+},
+{
+"id": "q-EUV101-10082",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "101",
+"enunciado": "¿Qué peso tiene el voto del personal técnico, de gestión y de administración y servicios en la elección de rector o rectora de la Universitat de València?",
+"opciones": [
+"El 10 %",
+"El 25 %",
+"El 12,67 %",
+"El 1,33 %"
+],
+"correcta": 1,
+"cita": "El voto del personal técnico, de gestión y de administración y servicios tiene el valor de un 10%",
+"desde": "20260716"
+},
+{
+"id": "q-EUV104-84fa",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "104",
+"enunciado": "¿Qué mayoría del Claustro de la Universitat de València revoca al rector o rectora?",
+"opciones": [
+"Dos tercios de sus miembros",
+"La mayoría simple",
+"La mayoría absoluta",
+"Un tercio de sus miembros"
+],
+"correcta": 1,
+"cita": "mediante la aprobación, por las dos terceras partes de sus miembros, de una moción de censura",
+"desde": "20260716"
+},
+{
+"id": "q-EUV225-2486",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "225",
+"enunciado": "En la Universitat de València, ¿cómo se llaman las normas internas de organización y funcionamiento?",
+"opciones": [
+"Reglamentos",
+"Decretos",
+"Circulares",
+"Órdenes de servicio"
+],
+"correcta": 1,
+"cita": "se denominan reglamentos, van precedidos de una exposición de las razones que justifican su contenido",
+"desde": "20260716"
+},
+{
+"id": "q-EUV235-12ff3",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "235",
+"enunciado": "¿Quién elige al síndico o síndica de Greuges de la Universitat de València?",
+"opciones": [
+"El Claustro",
+"El Consejo de Gobierno",
+"El Consejo Social",
+"El rector o la rectora"
+],
+"correcta": 1,
+"cita": "La síndica o el síndico es elegida o elegido por el Claustro entre los miembros de la comunidad universitaria",
+"desde": "20260716"
+},
+{
+"id": "q-EUV237-ed0d",
+"tema": "uv-estatutos-2",
+"ley": "EUV",
+"art": "237",
+"enunciado": "¿Qué plazo tiene el órgano afectado para informar a la Sindicatura de Greuges de la Universitat de València?",
+"opciones": [
+"15 días",
+"10 días",
+"Un mes",
+"Dos meses"
+],
+"correcta": 1,
+"cita": "Si en el plazo de 15 días desde la recepción de esta solicitud el informe no fuera emitido, continuará el procedimiento",
+"desde": "20260716"
+},
+{
+"id": "q-RUV20-17bce",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "20",
+"enunciado": "En la Universitat de València, ¿qué fase del gasto vincula a la Universitat ante terceros?",
+"opciones": [
+"La disposición o compromiso (fase D)",
+"La autorización (fase A)",
+"La retención de crédito (RC)",
+"La propuesta de pago (fase K)"
+],
+"correcta": 1,
+"cita": "Constitueix el perfeccionament del compromís davant de tercers",
+"desde": "20260101"
+},
+{
+"id": "q-RUV20-d36b",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "20",
+"enunciado": "En la Universitat de València, ¿a quién corresponde autorizar el gasto sin límite de importe, por delegación del Rectorado?",
+"opciones": [
+"A la Gerencia",
+"Al Consejo Social",
+"A los decanatos",
+"Al Claustro"
+],
+"correcta": 1,
+"cita": "l’autorització i la disposició de la despesa correspon sense límit d’import a la Gerència",
+"desde": "20260101"
+},
+{
+"id": "q-RUV19-1024",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "19",
+"enunciado": "¿Qué valor tiene un acuerdo de gasto de la Universitat de València sin crédito adecuado y suficiente?",
+"opciones": [
+"Es nulo de pleno derecho",
+"Es anulable",
+"Es válido si lo firma el Rectorado",
+"Es válido con un crédito posterior"
+],
+"correcta": 1,
+"cita": "Són nuls de ple dret els acords, les resolucions o els actes administratius en general que s’adopten sense que hi haja crèdit pressupostari adequat i suficient",
+"desde": "20260101"
+},
+{
+"id": "q-RUV21-1704c",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "21",
+"enunciado": "¿Cuántas personas, como máximo, tienen acceso a una cuenta de caja fija de la Universitat de València?",
+"opciones": [
+"Cuatro",
+"Dos",
+"Tres",
+"Seis"
+],
+"correcta": 1,
+"cita": "Només hi poden tindre accés als comptes de caixa com a màxim quatre persones",
+"desde": "20260101"
+},
+{
+"id": "q-RUV22-a09b",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "22",
+"enunciado": "¿En qué plazo máximo se justifica un pago a justificar de la Universitat de València, si no hay viaje al extranjero?",
+"opciones": [
+"Tres meses",
+"Un mes",
+"Seis meses",
+"Quince días"
+],
+"correcta": 1,
+"cita": "en un termini màxim de tres mesos",
+"desde": "20260101"
+},
+{
+"id": "q-RUV13-b415",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "13",
+"enunciado": "¿Quién aprueba en la Universitat de València las transferencias de operaciones corrientes a operaciones de capital?",
+"opciones": [
+"El Consejo Social",
+"La Gerencia",
+"El Claustro",
+"La persona titular del Rectorado, por delegación"
+],
+"correcta": 1,
+"cita": "El Consell Social té atribuïda la competència per aprovar les transferències de crèdit següents",
+"desde": "20260101"
+},
+{
+"id": "q-RUV23-1415a",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "23",
+"enunciado": "¿Con cuántos criterios se codifica cada gasto en la Universitat de València?",
+"opciones": [
+"Cuatro",
+"Dos",
+"Tres",
+"Cinco"
+],
+"correcta": 1,
+"cita": "cada una de les despeses que s’executen s’han de codificar d’acord amb quatre criteris",
+"desde": "20260101"
+},
+{
+"id": "q-RUV51-f591",
+"tema": "uv-presupuesto",
+"ley": "RUV",
+"art": "51",
+"enunciado": "¿Qué ocurre si el 1 de enero no está aprobado el nuevo presupuesto de la Universitat de València?",
+"opciones": [
+"Se prorroga automáticamente el anterior",
+"Se paralizan todos los gastos",
+"Lo aprueba la Gerencia por urgencia",
+"Lo aprueba la Generalitat por decreto"
+],
+"correcta": 1,
+"cita": "es considerarà automàticament prorrogat el de l’any anterior",
+"desde": "20260101"
 }
 ]
 }

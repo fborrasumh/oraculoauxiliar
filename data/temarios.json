@@ -36226,9 +36226,10 @@
     "num": "I.4",
     "texto": "Administración electrónica en la UMH: sede electrónica. Registro electrónico y oficinas de asistencia en materia de registro. Catálogo de procedimientos y servicios electrónicos. Sistemas de identificación y firma electrónica. Tramitación electrónica por los interesados. Boletín Oficial de la Universidad Miguel Hernández de Elche. Gestión de expedientes electrónicos.",
     "comunes": [
+     "umh-tramites",
      "admin-electronica"
     ],
-    "falta": "los trámites y el boletín electrónico de la UMH"
+    "falta": "cómo funcionan la sede electrónica, el registro y el catálogo de procedimientos de la UMH"
    },
    {
     "num": "I.5",
@@ -36300,39 +36301,46 @@
    {
     "num": "II.7",
     "texto": "Estatutos de la Universidad Miguel Hernández de Elche.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "Estatutos de la UMH (Decreto 208/2004, del Consell)"
+    "comunes": [
+     "umh-estatutos"
+    ],
+    "bloque": 0
    },
    {
     "num": "II.8",
     "texto": "Universidad Miguel Hernández de Elche: organización: órganos de gobierno, estructuras docentes, estructuras de investigación, estructuras de gestión.",
     "comunes": [
+     "umh-estatutos",
      "losu-gobierno"
     ],
-    "bloque": 0,
-    "falta": "la organización propia de la UMH"
+    "bloque": 0
    },
    {
     "num": "II.9",
     "texto": "Universidad Miguel Hernández de Elche: organización: otras estructuras; defensor universitario; delegación de protección de datos; delegación general de estudiantes; órganos de representación laboral; representación sindical.",
-    "comunes": [],
+    "comunes": [
+     "umh-organizacion",
+     "datos"
+    ],
     "bloque": 0,
-    "falta": "la organización propia de la UMH"
+    "falta": "la delegación de protección de datos de la UMH"
    },
    {
     "num": "II.10",
     "texto": "Universidad Miguel Hernández de Elche: organización: campus de Altea, campus de Elche, campus de Orihuela, campus de Sant Joan d’Alacant.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "los campus de la UMH"
+    "comunes": [
+     "umh-organizacion"
+    ],
+    "bloque": 0
    },
    {
     "num": "II.11",
     "texto": "VI Plan director de la Universidad Miguel Hernández de Elche.",
-    "comunes": [],
+    "comunes": [
+     "umh-calidad"
+    ],
     "bloque": 0,
-    "falta": "VI Plan Director de la UMH"
+    "falta": "VI Plan Director de la UMH (2021-2025); aquí se explica el VII, que lo sustituye"
    },
    {
     "num": "II.12",
@@ -36345,39 +36353,43 @@
    {
     "num": "II.13",
     "texto": "Estudios de grado en la Universidad Miguel Hernández de Elche (UMH): campus, centro de impartición, duración y carga lectiva. Normativas de reconocimiento de créditos y progreso y permanencia en la UMH. Decreto 101/2024, de 2 de agosto, del Consell, por el que se regulan los precios públicos de los servicios académicos y complementarios universitarios.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "los grados y las normativas de la UMH, y el Decreto 101/2024, del Consell"
+    "comunes": [
+     "umh-grados"
+    ],
+    "bloque": 0
    },
    {
     "num": "II.14",
     "texto": "Bases de Ejecución y Funcionamiento del Presupuesto de la UMH: «De los créditos del presupuesto de gastos e ingresos», «Ejecución y Liquidación del Presupuesto», «Norma General de Tramitación de Gastos» y «Normas Especiales de Tramitación de Gastos», «Indemnizaciones por razón del servicio y asistencias y servicios específicos», «Pagos a justificar y anticipos de caja fija», «Codificación Presupuestaria, Créditos Financiación General y Finalistas». Normativa sobre la Gestión Eficiente del Programa de Actividades asociadas a Remanentes (AR).",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "Bases de ejecución del presupuesto de la UMH"
+    "comunes": [
+     "umh-presupuesto"
+    ],
+    "bloque": 0
    },
    {
     "num": "II.15",
     "texto": "Bases de Ejecución y Funcionamiento del Presupuesto de la UMH: ayudas, subvenciones y becas en el ámbito de la Universidad Miguel Hernández de Elche; Normativa para la tramitación de subvenciones, becas, ayudas y premios a conceder por la Universidad Miguel Hernández de Elche; Normativa PES (Plan Estratégico de Subvenciones); Normativa por la que se regula la tramitación de convenios en la Universidad Miguel Hernández.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "Bases de ejecución del presupuesto y normativa de ayudas y convenios de la UMH"
+    "comunes": [
+     "umh-ayudas-convenios"
+    ],
+    "bloque": 0
    },
    {
     "num": "II.16",
     "texto": "La contratación en el sector público en el ámbito de la Universidad Miguel Hernández de Elche. Gastos sujetos a la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. Tramitación de expedientes de gasto sujetos a la Ley de Contratos del Sector Público en el ámbito de la Universidad Miguel Hernández de Elche. Regulación de los contratos menores en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.",
     "comunes": [
+     "umh-contratos",
      "contratos"
     ],
-    "bloque": 0,
-    "falta": "la tramitación de contratos propia de la UMH"
+    "bloque": 0
    },
    {
     "num": "II.17",
     "texto": "Evaluación del Desempeño de la Universidad Miguel Hernández de Elche.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "la evaluación del desempeño de la UMH"
+    "comunes": [
+     "umh-calidad"
+    ],
+    "bloque": 0
    },
    {
     "num": "II.18",
@@ -36497,9 +36509,10 @@
    {
     "num": "7",
     "texto": "Reglamento de ejecución presupuestaria de la Universitat de València para el año 2024. La gestión económica de la Universitat de València. Autorización del gasto y autorización del pago. Gestión del gasto: fases del procedimiento. Esta información está disponible en el enlace: https://www.uv.es/contab/documents/Reglamento/2024/R24_1_Reglament_D1.pdf",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "Reglamento de ejecución presupuestaria de la Universitat de València"
+    "comunes": [
+     "uv-presupuesto"
+    ],
+    "bloque": 0
    },
    {
     "num": "8",
@@ -36552,16 +36565,18 @@
    {
     "num": "14",
     "texto": "Los Estatutos de la Universitat de València (I): Título Preliminar: De la naturaleza y fines de la Universitat de València. Título Primero: De la estructura de la Universitat de València. Capítulo primero: de los departamentos. Capítulo Segundo: De las facultades y escuelas. Sección primera: De las facultades y escuelas propias. Capítulo Tercero: De los institutos universitarios de investigación. Capítulo Séptimo: De los Servicios generales. Capítulo Octavo: De los Servicios Centrales Administrativos y Económicos.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "Estatutos de la Universitat de València"
+    "comunes": [
+     "uv-estatutos-1"
+    ],
+    "bloque": 0
    },
    {
     "num": "15",
     "texto": "Los Estatutos de la Universitat de València (II). Título Segundo: De los órganos centrales de la Universitat. Título Tercero: De los estudios y de la investigación. Título Sexto: Del régimen jurídico de la universitat y de las garantías internas de los derechos e intereses. Capítulo Cuarto: De la Sindicatura Universitària de Greuges.",
-    "comunes": [],
-    "bloque": 0,
-    "falta": "Estatutos de la Universitat de València"
+    "comunes": [
+     "uv-estatutos-2"
+    ],
+    "bloque": 0
    },
    {
     "num": "16",

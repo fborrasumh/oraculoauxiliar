@@ -143,5 +143,153 @@
   "boe": "BOE-A-2011-9617",
   "nombre": "Ley 14/2011, de la Ciencia, la Tecnología y la Innovación",
   "corto": "Ley 14/2011"
+ },
+ "EUMH": {
+  "norma": "EUMH",
+  "nombre": "Estatutos de la Universidad Miguel Hernández de Elche",
+  "corto": "Estatutos UMH",
+  "url": "https://secretariageneral.umh.es/files/2024/11/Estatutos-UMH-1.pdf",
+  "desde": "20121113",
+  "version": "Decreto 208/2004, del Consell, modificado por el Decreto 105/2012 (texto refundido de la UMH de 13 de noviembre de 2012)"
+ },
+ "DEFEN": {
+  "norma": "DEFEN",
+  "nombre": "Reglamento del Defensor Universitario de la UMH",
+  "corto": "Reglamento del Defensor UMH",
+  "url": "https://secretariageneral.umh.es/files/2025/11/Reglamento-Defensor-Universitario.pdf",
+  "desde": "20161130",
+  "version": "Acuerdo del Consejo de Gobierno de 30 de noviembre de 2016"
+ },
+ "DELEG": {
+  "norma": "DELEG",
+  "nombre": "Reglamento de la Delegación de Estudiantes de la UMH",
+  "corto": "Reglamento de la Delegación UMH",
+  "url": "https://secretariageneral.umh.es/files/2026/01/Reglamento-de-la-organizacion-y-funcionamiento-de-la-Delegacion-de-Estudiantes.pdf",
+  "desde": "20240216",
+  "version": "Boletín Oficial de la UMH de 16 de febrero de 2024"
+ },
+ "CAMPUS": {
+  "norma": "CAMPUS",
+  "nombre": "Los campus y los grados de la UMH, según sus páginas oficiales",
+  "corto": "Web de la UMH",
+  "url": "https://campuselche.umh.es/",
+  "desde": "20261226",
+  "version": "páginas de los campus y lista de grados del curso 2026/2027, consultadas el 26 de diciembre de 2026",
+  "parte": "apartado"
+ },
+ "PD7": {
+  "norma": "PD7",
+  "nombre": "VII Plan Director de la UMH (2026-2029)",
+  "corto": "VII Plan Director UMH",
+  "url": "https://calidad.umh.es/files/2026/03/VII-PLAN-DIRECTOR-1.pdf",
+  "desde": "20251029",
+  "version": "extracto del plan aprobado el 29 de octubre de 2025. El temario de 2025 pide el VI (2021-2025), que la UMH ya no publica",
+  "parte": "apartado"
+ },
+ "EVD": {
+  "norma": "EVD",
+  "nombre": "Normativa de evaluación del desempeño del PTGAS de la UMH",
+  "corto": "Normativa de evaluación UMH",
+  "url": "https://boumh.umh.es/files/2026/09/bil-RCOGO-179-26-Not-acu-Modificacion-Normt-EVD_PTGASgerente-copia-autentica.pdf",
+  "desde": "20260904",
+  "version": "Boletín Oficial de la UMH de 4 de septiembre de 2026"
+ },
+ "PERM": {
+  "norma": "PERM",
+  "nombre": "Normativa de progreso y permanencia de la UMH",
+  "corto": "Normativa de permanencia UMH",
+  "url": "https://dogv.gva.es/datos/2021/02/22/pdf/2021_1425.pdf",
+  "desde": "20210727",
+  "version": "DOGV de 22 de febrero de 2021, con la corrección de julio de 2021"
+ },
+ "RECON": {
+  "norma": "RECON",
+  "nombre": "Normativa de reconocimiento y transferencia de créditos de la UMH",
+  "corto": "Normativa de reconocimiento UMH",
+  "url": "https://secretariageneral.umh.es/files/2026/01/Normativa-de-Reconocimiento-y-Transferencia-de-Creditos-en-Titulos-oficiales.pdf",
+  "desde": "20250408",
+  "version": "Boletín Oficial de la UMH de 8 de abril de 2025"
+ },
+ "D101": {
+  "norma": "D101",
+  "nombre": "Decreto 101/2024, del Consell, de precios públicos universitarios",
+  "corto": "Decreto 101/2024",
+  "url": "https://dogv.gva.es/datos/consolidacion/2024/2024_8314_20251218_es.pdf",
+  "desde": "20260810",
+  "version": "texto consolidado por el DOGV, al que se ha añadido el Decreto 122/2026 (DOGV de 10 de agosto de 2026)"
+ },
+ "BUMH": {
+  "norma": "BUMH",
+  "nombre": "Bases de ejecución y funcionamiento del Presupuesto de la UMH",
+  "corto": "Bases del Presupuesto UMH",
+  "url": "https://presupuestoypatrimonio.umh.es/files/2026/12/10.-Bases-de-Ejecucion-y-Funcionamiento.pdf",
+  "desde": "20261218",
+  "version": "Presupuesto de 2027, aprobado por el Consejo Social el 18 de diciembre de 2026"
+ },
+ "ARUMH": {
+  "norma": "ARUMH",
+  "nombre": "Normativa de la UMH sobre actividades finalistas asociadas a remanentes",
+  "corto": "Normativa AR UMH",
+  "url": "https://presupuestoypatrimonio.umh.es/files/2026/12/10.-Bases-de-Ejecucion-y-Funcionamiento.pdf",
+  "desde": "20261218",
+  "version": "anexo N-XXII de las Bases. Presupuesto de 2027, aprobado por el Consejo Social el 18 de diciembre de 2026"
+ },
+ "SUBV": {
+  "norma": "SUBV",
+  "nombre": "Normativa de la UMH para la tramitación de subvenciones",
+  "corto": "Normativa de subvenciones UMH",
+  "url": "https://presupuestoypatrimonio.umh.es/files/2026/12/10.-Bases-de-Ejecucion-y-Funcionamiento.pdf",
+  "desde": "20261218",
+  "version": "anexo N-XXV de las Bases. Presupuesto de 2027, aprobado por el Consejo Social el 18 de diciembre de 2026"
+ },
+ "PES": {
+  "norma": "PES",
+  "nombre": "Normativa del Plan Estratégico de Subvenciones de la UMH",
+  "corto": "PES UMH",
+  "url": "https://presupuestoypatrimonio.umh.es/files/2026/12/10.-Bases-de-Ejecucion-y-Funcionamiento.pdf",
+  "desde": "20261218",
+  "version": "extracto del anexo B-XXII de las Bases. Presupuesto de 2027, aprobado por el Consejo Social el 18 de diciembre de 2026",
+  "parte": "apartado"
+ },
+ "CMUMH": {
+  "norma": "CMUMH",
+  "nombre": "Tramitación de contratos menores en la UMH",
+  "corto": "Contratos menores UMH",
+  "url": "https://presupuestoypatrimonio.umh.es/files/2026/12/10.-Bases-de-Ejecucion-y-Funcionamiento.pdf",
+  "desde": "20261218",
+  "version": "extracto del anexo B-XVI de las Bases (el apartado 1.1 lleva aquí el número 11, y así los demás). Presupuesto de 2027, aprobado por el Consejo Social el 18 de diciembre de 2026",
+  "parte": "apartado"
+ },
+ "CONV": {
+  "norma": "CONV",
+  "nombre": "Normativa de la UMH para la tramitación de convenios",
+  "corto": "Normativa de convenios UMH",
+  "url": "https://secretariageneral.umh.es/files/2026/01/Normativa-tramitacion-de-convenios.pdf",
+  "desde": "20221214",
+  "version": "Boletín Oficial de la UMH de 14 de diciembre de 2022"
+ },
+ "BOUMH": {
+  "norma": "BOUMH",
+  "nombre": "Reglamento del Boletín Oficial de la UMH",
+  "corto": "Reglamento del BOUMH",
+  "url": "https://secretariageneral.umh.es/files/2025/04/Reglamento-BOUMH.pdf",
+  "desde": "20200101",
+  "version": "texto publicado por la Secretaría General de la UMH"
+ },
+ "EUV": {
+  "norma": "EUV",
+  "nombre": "Estatutos de la Universitat de València",
+  "corto": "Estatutos UV",
+  "url": "https://www.uv.es/comunicacio/estatutos.pdf",
+  "desde": "20260716",
+  "version": "con la reforma del Decreto 86/2026, del Consell (BOE de 16 de julio de 2026)"
+ },
+ "RUV": {
+  "norma": "RUV",
+  "nombre": "Reglament d’execució pressupostària de la Universitat de València",
+  "corto": "Reglament pressupostari UV",
+  "url": "https://www.uv.es/contab/documents/Reglamento/2026/R26_1_Reglament_D1.pdf",
+  "desde": "20260101",
+  "version": "edición de 2026, en valenciano. El temario de 2024 cita la de ese año"
  }
 }

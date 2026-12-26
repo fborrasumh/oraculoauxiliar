@@ -587,6 +587,190 @@
   "ideas": []
  },
  {
+  "id": "umh-estatutos",
+  "area": "Universidad",
+  "nombre": "Los Estatutos y los órganos de gobierno de la UMH",
+  "preceptos": [
+   {
+    "ley": "EUMH",
+    "arts": "1,2,7,8,10-13,17,22-27,33-36,38,83,117,123-126,134"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-organizacion",
+  "area": "Universidad",
+  "nombre": "UMH: Defensor, representación y campus",
+  "preceptos": [
+   {
+    "ley": "EUMH",
+    "arts": "61-62,68,74-76,131-133"
+   },
+   {
+    "ley": "DEFEN",
+    "arts": "1-21"
+   },
+   {
+    "ley": "DELEG",
+    "arts": "1-4,10,16,19,22"
+   },
+   {
+    "ley": "CAMPUS",
+    "arts": "1-3"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-calidad",
+  "area": "Universidad",
+  "nombre": "UMH: Plan Director y evaluación del desempeño",
+  "preceptos": [
+   {
+    "ley": "PD7",
+    "arts": "1-5"
+   },
+   {
+    "ley": "EVD",
+    "arts": "1-21"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-grados",
+  "area": "Universidad",
+  "nombre": "UMH: grados, permanencia, créditos y precios",
+  "preceptos": [
+   {
+    "ley": "CAMPUS",
+    "arts": "4"
+   },
+   {
+    "ley": "PERM",
+    "arts": "1-8"
+   },
+   {
+    "ley": "RECON",
+    "arts": "1-9"
+   },
+   {
+    "ley": "D101",
+    "arts": "1-13"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-presupuesto",
+  "area": "Universidad",
+  "nombre": "UMH: bases de ejecución del presupuesto",
+  "preceptos": [
+   {
+    "ley": "BUMH",
+    "arts": "1-20,28-29,36-37,46-59,65,69-71"
+   },
+   {
+    "ley": "ARUMH",
+    "arts": "1-12"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-ayudas-convenios",
+  "area": "Universidad",
+  "nombre": "UMH: subvenciones y convenios",
+  "preceptos": [
+   {
+    "ley": "BUMH",
+    "arts": "23"
+   },
+   {
+    "ley": "SUBV",
+    "arts": "1-8"
+   },
+   {
+    "ley": "PES",
+    "arts": "1-5"
+   },
+   {
+    "ley": "CONV",
+    "arts": "1-12"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-tramites",
+  "area": "Universidad",
+  "nombre": "UMH: el Boletín Oficial (BOUMH)",
+  "preceptos": [
+   {
+    "ley": "BOUMH",
+    "arts": "1-8"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "umh-contratos",
+  "area": "Universidad",
+  "nombre": "UMH: contratos menores",
+  "preceptos": [
+   {
+    "ley": "BUMH",
+    "arts": "21"
+   },
+   {
+    "ley": "CMUMH",
+    "arts": "11-16"
+   },
+   {
+    "ley": "EUMH",
+    "arts": "125"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "uv-estatutos-1",
+  "area": "Universidad",
+  "nombre": "Estatutos de la Universitat de València: estructura",
+  "preceptos": [
+   {
+    "ley": "EUV",
+    "arts": "1-4,14-20,24,25,27,28,32,34-38,51-58,77-80"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "uv-estatutos-2",
+  "area": "Universidad",
+  "nombre": "Estatutos de la Universitat de València: gobierno y Sindicatura",
+  "preceptos": [
+   {
+    "ley": "EUV",
+    "arts": "81-90,95-101,103-107,116-118,120-124,142-144,224-228,234-237"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "uv-presupuesto",
+  "area": "Universidad",
+  "nombre": "Universitat de València: ejecución del presupuesto",
+  "preceptos": [
+   {
+    "ley": "RUV",
+    "arts": "1-8,10-15,18-23,33,50-52"
+   }
+  ],
+  "ideas": []
+ },
+ {
   "id": "informatica",
   "area": "Informática",
   "nombre": "Informática básica y seguridad digital",

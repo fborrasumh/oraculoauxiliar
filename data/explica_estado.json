@@ -199,8 +199,52 @@
   "diapos": 8,
   "revisar": []
  },
+ "umh-ayudas-convenios": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "umh-calidad": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "umh-contratos": {
+  "diapos": 9,
+  "revisar": []
+ },
+ "umh-estatutos": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "umh-grados": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "umh-organizacion": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "umh-presupuesto": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "umh-tramites": {
+  "diapos": 8,
+  "revisar": []
+ },
  "urbanismo": {
   "diapos": 9,
+  "revisar": []
+ },
+ "uv-estatutos-1": {
+  "diapos": 10,
+  "revisar": []
+ },
+ "uv-estatutos-2": {
+  "diapos": 11,
+  "revisar": []
+ },
+ "uv-presupuesto": {
+  "diapos": 10,
   "revisar": []
  },
  "windows": {
