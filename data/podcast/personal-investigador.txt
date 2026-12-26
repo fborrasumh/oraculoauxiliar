@@ -1,0 +1,46 @@
+N Marc llega a tu mesa. Ha terminado un Máster, va a hacer la tesis y quiere firmar su contrato. ¿Qué papel sacas del cajón?
+D El contrato predoctoral. El de quien investiga mientras hace el doctorado.
+N ¿Y qué le pido?
+D El escrito que demuestra que lo han admitido en un programa de doctorado.
+C LCTI 21 deberá acompañarse de escrito de admisión al programa de doctorado
+N ¿Cuánto dura?
+D Como poco, un año. Como mucho, cuatro, contando las prórrogas. Y a tiempo completo.
+C LCTI 21 La duración del contrato no podrá ser inferior a un año, ni exceder de cuatro años
+P
+N Un momento. ¿Quién es, para la ley, personal investigador?
+D Quien hace un trabajo creativo, de forma sistemática, para que sepamos más. No importa si es de física o de historia.
+N ¿Son funcionarios?
+D Unos sí, y otros no. La relación puede ser administrativa o laboral.
+C LCTI 13 mediante una relación sujeta al derecho administrativo o al derecho laboral
+P
+N Sigamos con Marc. Ya es doctor. ¿Y ahora?
+D Ahora puede firmar el contrato de acceso de personal investigador doctor. Tres años, al menos. Con prórrogas, hasta seis.
+C LCTI 22 La duración del contrato será al menos de tres años, y podrá prorrogarse hasta el límite máximo de seis años
+N Uno a cuatro para la tesis. Tres a seis para después.
+D Y si se firma con una persona con discapacidad, los topes suben. Seis en el primero, y ocho en el segundo.
+P
+N Pasan los años. Marc es una eminencia mundial.
+D Pues hay un contrato para eso: el de investigador distinguido. Dura lo que acuerden las partes.
+N ¿Y el cuarto?
+D El de actividades científico-técnicas. Es para trabajar en una línea de investigación. Y es indefinido.
+C LCTI 23bis Los contratos de actividades científico-técnicas, de duración indefinida
+N Este no tiene fecha de caducidad.
+D Otra curiosidad: no entra en la Oferta de Empleo Público.
+P
+N Si Marc inventa algo y se vende, ¿se lleva una parte?
+D Puede participar en los beneficios. Pero ojo: eso no es salario. En ningún caso.
+C LCTI 14 no tendrá en ningún caso la consideración de retribución o salario
+N ¿Y sus obligaciones?
+D Trabajar con ética, no copiar, avisar si descubre algo que se pueda proteger, y rendir cuentas del dinero.
+P
+N Pregúntame los plazos.
+D Primera. ¿Máximo del contrato predoctoral, como regla?
+P 4
+N Cuatro años.
+D Segunda. ¿Y el del contrato de acceso de doctor?
+P 4
+N Seis años.
+D Tercera. ¿Cuánto dura el de actividades científico-técnicas?
+P 4
+N Es indefinido.
+D Muy bien. Para el camino: la tesis, hasta cuatro. Después, hasta seis. La estrella, lo que pacte. Y las líneas de investigación, sin fecha.

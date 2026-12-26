@@ -1,0 +1,52 @@
+N Imagina que mañana empiezas a trabajar en una universidad. Te dicen: esto lo aprueba el Consejo. ¿Cuál? Porque hay varios.
+D Tres, y un Claustro. Vamos a ponerle a cada uno una sola palabra.
+N Me gusta. Empieza por el Claustro.
+D Representar. Es la gran asamblea. Hay profesorado, estudiantado y personal de administración. Y elabora los Estatutos.
+C LOSU 45 es el máximo órgano de representación y participación de la comunidad universitaria
+N ¿Y el Consejo de Gobierno?
+D Gobernar. Fija las políticas, aprueba la programación docente y las convocatorias de plazas.
+C LOSU 46 El Consejo de Gobierno es el máximo órgano de gobierno de la universidad
+N Uno es el máximo de representación, y el otro el máximo de gobierno.
+D Esa es una pregunta segura. No los cruces.
+P
+N Falta el Consejo Social.
+D Su palabra es sociedad. Es la mesa donde la universidad se sienta con la gente de fuera: empresas, sindicatos, instituciones.
+N ¿Y qué aprueba?
+D El dinero. El presupuesto y las cuentas. El Consejo de Gobierno propone el presupuesto, y el Consejo Social lo aprueba.
+C LOSU 46 Proponer al Consejo Social para su aprobación los presupuestos de la universidad
+N Uno propone, y el otro dispone.
+D Y el tercero es el Consejo de Estudiantes, que representa al estudiantado.
+P
+N Vamos al sillón grande. El Rector o la Rectora. ¿Quién vota?
+D Toda la comunidad universitaria. También tú, si trabajas allí. Pero el voto es ponderado: cada sector pesa distinto.
+N ¿Y cuánto dura?
+D Seis años. No se prorroga y no se repite.
+C LOSU 44 de seis años improrrogables y no renovables
+N Seis años, y a casa.
+D O de vuelta a clase. Otro detalle: sus resoluciones ponen fin a la vía administrativa. No hay nadie por encima ante quien recurrir en alzada.
+P
+N ¿Y quién lleva el día a día de los papeles?
+D La Gerencia. Los servicios administrativos y económicos, y los recursos humanos. Seguramente dependerás de ella.
+N ¿Puede ser un profesor que siga dando clase?
+D No. Quien asume la Gerencia no puede dar clase ni investigar.
+C LOSU 50 no podrá, una vez asumido el cargo, ejercer funciones docentes ni investigadoras
+P
+N Hablemos de mí. ¿Cómo se llama mi grupo?
+D Personal técnico, de gestión y de administración y servicios. Hay funcionarios y laborales. Se entra con pruebas selectivas.
+N ¿Y para cambiar de puesto?
+D Por concurso. La libre designación queda para algunos puestos concretos.
+C LOSU 92 se realizará mediante el sistema de concurso
+N ¿Y tenemos voz?
+D Al menos un diez por ciento del Consejo de Gobierno. El estudiantado, otro diez. Y en el Claustro, el estudiantado tiene como mínimo el veinticinco.
+P
+N Pregúntame.
+D Primera. ¿Quién aprueba el presupuesto?
+P 4
+N El Consejo Social.
+D Segunda. ¿Cuánto dura el mandato del Rector o la Rectora?
+P 4
+N Seis años, sin renovación.
+D Tercera. ¿Cuál es el máximo órgano de representación?
+P 4
+N El Claustro.
+D Perfecto. Para el camino: el Claustro representa, el Consejo de Gobierno gobierna, y el Consejo Social aprueba el dinero.

@@ -1,0 +1,47 @@
+N Una pregunta tonta. ¿Quién puede crear una universidad? ¿Un ministro, con una firma?
+D Ni con una firma, ni con diez. Hace falta una ley.
+N ¿Una ley del Congreso?
+D Normalmente, no. Una ley de la Comunidad Autónoma donde va a estar. Las Cortes Generales solo entran si la universidad tiene características especiales.
+C LOSU 4 Por ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse
+N ¿Y antes de la ley hay que preguntar a alguien?
+D Sí. Hay que pedir un informe a la Conferencia General de Política Universitaria. Es preceptivo, o sea, obligatorio pedirlo.
+P
+N Vale, ya existe. ¿Para qué sirve, según la ley?
+D Tres palabras: docencia, investigación y transferencia.
+N Transferencia. ¿De dinero?
+D De conocimiento. Que lo que se descubre dentro llegue a la gente de fuera.
+C LOSU 2 mediante la docencia, la investigación y la transferencia del conocimiento
+P
+N Siempre se habla de la autonomía universitaria. ¿Qué es, exactamente?
+D El derecho de la universidad a gobernarse. Aprueba sus normas, diseña sus estudios, elige a su personal. Y es un derecho fundamental. Está en el artículo veintisiete, apartado diez, de la Constitución.
+C LOSU 3 en virtud del derecho fundamental reconocido en el artículo 27.10 de la Constitución Española
+N ¿Y puede hacer lo que quiera?
+D No. Tiene que rendir cuentas de cómo usa sus recursos. Autonomía, sí. Barra libre, no.
+N ¿Y la libertad de cátedra?
+D Esa es del profesorado. Libertad en la docencia, en la investigación y en el estudio.
+P
+N Ahora viene lo que siempre confundo. La Conferencia y el Consejo.
+D Piensa en quién se sienta a la mesa. En la Conferencia General de Política Universitaria se sientan los políticos: el Ministerio y las Comunidades Autónomas.
+N ¿Y en el Consejo de Universidades?
+D Los Rectores y las Rectoras, con cinco miembros más. Es la mesa académica.
+C LOSU 16 es el órgano de coordinación académica del sistema universitario español
+N Conferencia, política. Consejo, académico.
+D Exacto. Por eso la Conferencia aprueba cada curso la oferta de plazas, y el Consejo verifica los planes de estudios.
+N ¿Y quién preside cada uno?
+D Aquí está la trampa. Los dos los preside la misma persona: quien esté al frente del Ministerio de Universidades.
+P
+N ¿Y quién controla que todo eso tenga calidad?
+D Lo hacen entre todos. Las universidades, las agencias de evaluación y las Administraciones. Es una responsabilidad compartida. La agencia estatal se llama Aneca.
+C LOSU 5 es responsabilidad compartida por las universidades, las agencias de evaluación y las Administraciones Públicas con competencias en esta materia
+P
+N Venga, pregúntame.
+D Primera. ¿Cómo se crea, normalmente, una universidad pública?
+P 4
+N Por ley de la Comunidad Autónoma.
+D Segunda. ¿Quién verifica los planes de estudios?
+P 4
+N El Consejo de Universidades.
+D Tercera. ¿Y quién aprueba cada curso la oferta general de plazas?
+P 4
+N La Conferencia General de Política Universitaria.
+D Muy bien. Quédate con esto: en la Conferencia hablan los gobiernos, y en el Consejo hablan las universidades.

@@ -1,0 +1,50 @@
+N Primer día en la secretaría de una facultad. Llega Nerea al mostrador. Ha trabajado ocho años y quiere que se lo cuenten en la carrera. ¿Puede?
+D Puede pedirlo. Si su experiencia tiene mucho que ver con el título.
+N ¿Y se libra de media carrera?
+D No. Hay un tope general: el quince por ciento de los créditos. Y en ese tope también entran los títulos propios.
+C RDEU 10 no podrá superar, globalmente, el 15 por ciento del total de créditos que configuran el plan de estudios
+N ¿Con nota?
+D Sin nota. Suman créditos, pero no cuentan para la media.
+P
+N Hablas de créditos. ¿Cuántos tiene una carrera?
+D El Grado, doscientos cuarenta. A sesenta por curso, salen cuatro años.
+C RDEU 14 tendrán 240 créditos ECTS
+N ¿Todos los Grados?
+D Casi. Algunos llegan a trescientos o a trescientos sesenta, porque lo pide su normativa.
+N ¿Y el Máster?
+D Sesenta, noventa o ciento veinte. Un curso, curso y medio, o dos.
+C RDEU 17 contarán con 60, 90 o 120 créditos ECTS
+N ¿Y después?
+D El Doctorado. Esos son los tres ciclos: Grado, Máster y Doctorado. El primero da formación general. El segundo especializa. El tercero investiga.
+P
+N Mi primo tiene un Diploma de Experto. ¿Eso es oficial?
+D Es un título propio. Lo crea la universidad. Está muy bien, pero no es un título oficial.
+N ¿En qué se nota la diferencia?
+D El oficial vale en todo el Estado, se inscribe en un registro y se expide en nombre del Rey.
+N ¿Lo firma el Rey?
+D No. Lo expide el Rector o la Rectora, en nombre del Rey.
+C LOSU 8 serán expedidos, en nombre del Rey, por el Rector o Rectora de la universidad
+P
+N ¿Y los derechos de quien estudia?
+D Muchos. Saber cómo es la asignatura antes de matricularse. Una evaluación objetiva, con revisión. Tener representantes.
+N ¿Y hacer huelga?
+D La ley lo llama paro académico. Lo declara el órgano de representación del estudiantado. No el Rectorado.
+C LOSU 33 que será efectuada por el órgano de representación del estudiantado
+N Otra cosa. ¿Se guardan plazas para personas con discapacidad?
+D Al menos un cinco por ciento de las plazas.
+P
+N ¿Las prácticas en empresa son un trabajo?
+D No. Son formación. No crean una relación laboral, y no pueden sustituir a un trabajador.
+C RDEU 11 no se derivarán, en ningún caso, obligaciones propias de una relación laboral
+P
+N Venga, examíname.
+D Primera. ¿Cuántos créditos tiene, por regla general, un Grado?
+P 4
+N Doscientos cuarenta.
+D Segunda. ¿En nombre de quién se expide un título oficial?
+P 4
+N En nombre del Rey.
+D Tercera. ¿Cuál es el tope general para reconocer experiencia laboral?
+P 4
+N El quince por ciento.
+D Estupendo. Acuérdate de Nerea: quince por ciento, y sin nota.

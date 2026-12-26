@@ -1,0 +1,48 @@
+N Confieso una cosa. El otro día le pedí a una inteligencia artificial que me escribiera un correo. Tardó tres segundos.
+D ¿Y lo leíste antes de enviarlo?
+N Bueno. Por encima.
+D Pues ese es el tema de hoy. Son rápidas, escriben muy bien, y a veces se inventan las cosas.
+P
+N ¿Por qué se las inventan?
+D Porque no buscan la verdad. Calculan qué palabra encaja después de la anterior. Casi siempre aciertan. Cuando fallan, lo dicen con la misma seguridad.
+N Como un cuñado en Navidad.
+D Tiene un nombre más fino: alucinación. Un dato falso que suena perfecto. Un artículo de una ley que no existe, por ejemplo.
+P
+N En el temario de una universidad salen cuatro nombres. Explícamelos.
+D Vamos. ChatGPT es de una empresa que se llama OpenAI. Gemini es de Google. Copilot es de Microsoft. Los tres son asistentes para casi todo.
+N ¿Y el cuarto?
+D NotebookLM, también de Google. Es distinto. Tú le das tus documentos, y él contesta a partir de ellos. Además te señala de dónde lo saca.
+N O sea, los otros hablan de todo, y este habla de mis papeles.
+D Eso es. Y Copilot aparece dentro de Word o de Excel, si la licencia lo incluye.
+P
+N ¿Cómo se le piden bien las cosas?
+D A la instrucción se le llama prompt. Mete cuatro ingredientes: qué quieres, para quién, en qué formato, y qué no debe hacer.
+N Ponme un ejemplo.
+D Escribe un correo para un estudiante. Dile que falta un documento. Cien palabras, tono amable. Si te falta un dato, no lo inventes.
+N Mucho mejor que: hazme un correo.
+P
+N Ahora, lo serio. Tengo veinte solicitudes con nombres y DNI. ¿Las pego y que me las resuma?
+D No. Son datos personales. Si la herramienta no está autorizada por tu organización, no salen de tu ordenador. Quien trata datos tiene un deber de confidencialidad.
+C LOPD 5 estarán sujetas al deber de confidencialidad
+N ¿Y si dejo ese trabajo?
+D El deber sigue. No caduca cuando te vas.
+P
+N ¿Puede una máquina resolver un expediente ella sola?
+D La ley habla de actuación administrativa automatizada. Es la que se hace entera por medios electrónicos, sin que intervenga directamente un empleado público.
+C L40 41 en la que no haya intervenido de forma directa un empleado público
+N ¿Y quién responde?
+D Siempre tiene que haber un órgano responsable. Está previsto antes de empezar.
+N Entonces, si yo pido un borrador y lo reviso, ¿eso es actuación automatizada?
+D No. Ahí estás tú. La máquina propone, y la persona responde.
+P
+N Venga, pregúntame.
+D Primera. ¿Cómo se llama un dato falso que la máquina da como cierto?
+P 4
+N Alucinación.
+D Segunda. ¿Qué herramienta trabaja con los documentos que tú le das?
+P 4
+N NotebookLM.
+D Tercera. ¿Qué no debes pegar nunca en una herramienta no autorizada?
+P 4
+N Datos personales.
+D Perfecto. Tres verbos para el camino: pide bien, protege los datos, y comprueba siempre.
