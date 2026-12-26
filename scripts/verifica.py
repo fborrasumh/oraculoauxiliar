@@ -22,7 +22,7 @@ def main():
         tema, ref, preg, *ops, cita = p
         ley, art = ref.split(':')
         if ley not in cache:
-            cache[ley] = articulos(LEYES[ley]['boe'], refrescar)
+            cache[ley] = articulos(LEYES[ley], refrescar)
         a = cache[ley].get(art)
         fallo = ('tema desconocido' if tema not in TEMAS else 'artículo inexistente' if not a
                  else 'la cita ya no está en el artículo' if normaliza(cita) not in normaliza(texto(a))

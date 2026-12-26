@@ -9,7 +9,7 @@ for t in json.loads((R/'data'/'temas.json').read_text(encoding='utf-8')):
     out = []
     for p in t['preceptos']:
         try:
-            A = cache.get(p['ley']) or cache.setdefault(p['ley'], articulos(LEYES[p['ley']]['boe']))
+            A = cache.get(p['ley']) or cache.setdefault(p['ley'], articulos(LEYES[p['ley']]))
         except RuntimeError as x:      # el BOE no responde: valen los últimos textos comprobados, que están en el repositorio
             print(f'::warning::{x}. Se usan los textos guardados; se volverá a comprobar en la próxima ejecución.')
             sys.exit(0 if all((D/f"{z['id']}.json").exists() for z in json.loads((R/'data'/'temas.json').read_text(encoding='utf-8')) if z['preceptos']) else 1)

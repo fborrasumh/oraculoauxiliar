@@ -19,7 +19,7 @@ MODELO = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fi
 FICHEROS = {'kokoro-v1.0.onnx': '7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5', 'voices-v1.0.bin': 'bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d'}
 PRON = {'BUSCARV': 'buscar uve', 'La función SI ': 'La función sí ', 'DIV': 'div', 'POP': 'pop', 'Teams': 'Tims', 'Access': 'Ácses', 'cookies': 'cuquis', 'ransomware': 'ránsomuer', 'phishing': 'físhing',
         'byte': 'bait', 'desktop': 'désctop', 'Desktop': 'Désctop',
-        'ChatGPT': 'Chat ge pe té', 'OpenAI': 'Open ei ai', 'Gemini': 'Yéminai', 'Copilot': 'Copáilot', 'NotebookLM': 'Nóutbuc ele eme', 'prompt': 'prómpt', 'DNI': 'de ene i'}     # se escribe bien en el guion y se pronuncia así
+        'ChatGPT': 'Chat ge pe té', 'OpenAI': 'Open ei ai', 'Gemini': 'Yéminai', 'Copilot': 'Copáilot', 'NotebookLM': 'Nóutbuc ele eme', 'prompt': 'prómpt', 'DNI': 'de ene i', 'BOUMH': 'boletín oficial de la u eme hache', 'UMH': 'u eme hache'}     # se escribe bien en el guion y se pronuncia así
 lee = lambda p: json.loads((R/p).read_text(encoding='utf-8'))
 titulo = lambda t: lee(f'data/explica/{t}.json')['diapos'][0]['titulo']
 

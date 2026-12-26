@@ -49,6 +49,17 @@ losu-sistema|Universidad|El sistema universitario y la autonomía de las univers
 losu-gobierno|Universidad|El gobierno y la gestión de las universidades públicas (LOSU)|LOSU:38-54,57,89-94
 losu-estudios|Universidad|Los títulos universitarios y los derechos del estudiantado|LOSU:7-9,31-37;RDEU:3-5,9-20,36-37
 personal-investigador|Universidad|El personal investigador (Ley 14/2011)|LCTI:12-16,20-23
+umh-estatutos|Universidad|Los Estatutos y los órganos de gobierno de la UMH|EUMH:1,2,7,8,10-13,17,22-27,33-36,38,83,117,123-126,134
+umh-organizacion|Universidad|UMH: Defensor, representación y campus|EUMH:61-62,68,74-76,131-133;DEFEN:1-21;DELEG:1-4,10,16,19,22;CAMPUS:1-3
+umh-calidad|Universidad|UMH: Plan Director y evaluación del desempeño|PD7:1-5;EVD:1-21
+umh-grados|Universidad|UMH: grados, permanencia, créditos y precios|CAMPUS:4;PERM:1-8;RECON:1-9;D101:1-13
+umh-presupuesto|Universidad|UMH: bases de ejecución del presupuesto|BUMH:1-20,28-29,36-37,46-59,65,69-71;ARUMH:1-12
+umh-ayudas-convenios|Universidad|UMH: subvenciones y convenios|BUMH:23;SUBV:1-8;PES:1-5;CONV:1-12
+umh-tramites|Universidad|UMH: el Boletín Oficial (BOUMH)|BOUMH:1-8
+umh-contratos|Universidad|UMH: contratos menores|BUMH:21;CMUMH:11-16;EUMH:125
+uv-estatutos-1|Universidad|Estatutos de la Universitat de València: estructura|EUV:1-4,14-20,24,25,27,28,32,34-38,51-58,77-80
+uv-estatutos-2|Universidad|Estatutos de la Universitat de València: gobierno y Sindicatura|EUV:81-90,95-101,103-107,116-118,120-124,142-144,224-228,234-237
+uv-presupuesto|Universidad|Universitat de València: ejecución del presupuesto|RUV:1-8,10-15,18-23,33,50-52
 informatica|Informática|Informática básica y seguridad digital|
 windows|Informática|Windows 11 y gestión de archivos|
 word|Informática|Procesador de textos: Word|
@@ -276,12 +287,11 @@ for cod, prov in (('46', 'Valencia'), ('12', 'Castellón')):
         if 'n' in marcas:
             tem[clave]['entidad'], tem[clave]['prov'] = nombre, cod
 # Universidades: data/universidades.txt, con las mismas columnas que bop_46.txt; en vez de «marcas» lleva «sigla provincia».
-#   En los bloques, «todo» indica una prueba sobre el temario completo.  En FALTA_UNI, lo que es normativa propia de cada universidad.
+#   En los bloques, «todo» indica una prueba sobre el temario completo.  En FALTA_UNI, lo que la app no cubre de cada universidad.
 FALTA_UNI = {
- 'umh': {'I.4': 'los trámites y el boletín electrónico de la UMH', 'II.7': 'Estatutos de la UMH (Decreto 208/2004, del Consell)', 'II.8': 'la organización propia de la UMH', 'II.9': 'la organización propia de la UMH', 'II.10': 'los campus de la UMH',
-         'II.11': 'VI Plan Director de la UMH', 'II.13': 'los grados y las normativas de la UMH, y el Decreto 101/2024, del Consell', 'II.14': 'Bases de ejecución del presupuesto de la UMH', 'II.15': 'Bases de ejecución del presupuesto y normativa de ayudas y convenios de la UMH',
-         'II.16': 'la tramitación de contratos propia de la UMH', 'II.17': 'la evaluación del desempeño de la UMH', 'II.20': 'Drive, Chat, Meet y Calendar'},
- 'uv': {'7': 'Reglamento de ejecución presupuestaria de la Universitat de València', '14': 'Estatutos de la Universitat de València', '15': 'Estatutos de la Universitat de València'}}
+ 'umh': {'I.4': 'cómo funcionan la sede electrónica, el registro y el catálogo de procedimientos de la UMH', 'II.9': 'la delegación de protección de datos de la UMH',
+         'II.11': 'VI Plan Director de la UMH (2021-2025); aquí se explica el VII, que lo sustituye', 'II.20': 'Drive, Chat, Meet y Calendar'},
+ 'uv': {}}
 for l in (R/'data'/'universidades.txt').read_text(encoding='utf-8').splitlines():
     clave, archivo, nombre, dogv, anuncio, bloques, minutos, penal, sigla, nota, url = l.split('|')
     f, n = dogv.split('_')

@@ -1,5 +1,6 @@
-"""Lee los textos consolidados del BOE (API de datos abiertos) y devuelve la versión vigente de cada artículo."""
-import datetime, pathlib, re, time, urllib.request, xml.etree.ElementTree as ET
+"""Lee los textos consolidados del BOE (API de datos abiertos) y devuelve la versión vigente de cada artículo.
+Las normas que el BOE no publica (las de las universidades) se leen de data/normas/<CLAVE>.json, extraídas de su PDF oficial."""
+import datetime, json, pathlib, re, time, urllib.request, xml.etree.ElementTree as ET
 
 CACHE = pathlib.Path(__file__).resolve().parent.parent / '.cache'
 API = 'https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/'
@@ -43,8 +44,12 @@ def num_articulo(titulo):
     return str(n) if n else None
 
 
-def articulos(boe, refrescar=False):
-    """{número: {titulo, parrafos, desde}} con la última versión que ya está en vigor."""
+def articulos(ley, refrescar=False):
+    """{número: {titulo, parrafos, desde}} con la última versión que ya está en vigor. «ley» es la entrada de data/leyes.json."""
+    if 'norma' in ley:
+        a = json.loads((CACHE.parent/'data'/'normas'/f"{ley['norma']}.json").read_text(encoding='utf-8'))
+        return {n: x | {'desde': ley['desde'], 'bloque': None} for n, x in a.items()}
+    boe = ley['boe']
     CACHE.mkdir(exist_ok=True)
     f = CACHE / (boe + '.xml')
     if refrescar or not f.exists():

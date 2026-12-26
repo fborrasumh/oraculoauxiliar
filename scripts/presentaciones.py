@@ -31,6 +31,15 @@ def revisa(g):
     return sorted(set(malo))
 
 
+def parte(ley, n, larga=False):
+    """«art. 5», o «apartado 5» en los documentos sin artículos."""
+    return f"{'apartado' if ley.get('parte') else 'artículo' if larga else 'art.'} {n}"
+
+
+def enlace(ley, n):
+    return ley['url'] if 'url' in ley else f"https://www.boe.es/buscar/act.php?id={ley['boe']}#a{n}"
+
+
 def punto(d, p, k):
     t, a = d['tipo'], f'class="it" data-k="{k}"'
     if t == 'compara':
@@ -51,7 +60,7 @@ def diapo(d, i, leyes, banco):
             giro = (sum(map(ord, qid)) + n) % len(q['opciones'])          # la correcta no sale siempre la primera
             ops = [(x, j == q['correcta'] - 1) for j, x in enumerate(q['opciones'])]
             ops = ops[giro:] + ops[:giro]
-            sol = f"«{q['cita']}» ({leyes[q['ley']]['corto']}, art. {q['art']})" if 'cita' in q else f"Respuesta oficial del examen del Estado de {q['anio']}, pregunta {q['n']}."
+            sol = f"«{q['cita']}» ({leyes[q['ley']]['corto']}, {parte(leyes[q['ley']], q['art'])})" if 'cita' in q else f"Respuesta oficial del examen del Estado de {q['anio']}, pregunta {q['n']}."
             cuerpo += (f"<fieldset class='q'><legend>{e(q['enunciado'])}</legend>{''.join(f'<button type=button data-ok={int(ok)}>{e(x)}</button>' for x, ok in ops)}"
                        f"<p class='sol' role='status' hidden>{e(sol)}</p></fieldset>")
     else:
@@ -64,7 +73,7 @@ def diapo(d, i, leyes, banco):
         cuerpo += f"<details class='exp' open><summary>Explicación</summary><p>{e(' '.join(d['voz']))}</p></details>"
     if d.get('citas'):
         cuerpo += "<details class='exp ley'><summary>Dónde lo dice la ley</summary>" + ''.join(
-            f"<p>«{e(t)}» <small>{e(leyes[l]['corto'])}, <a target=_blank rel=noopener href='https://www.boe.es/buscar/act.php?id={leyes[l]['boe']}#a{e(n)}'>art. {e(n)}</a></small></p>" for l, n, t in d['citas']) + '</details>'
+            f"<p>«{e(t)}» <small>{e(leyes[l]['corto'])}, <a target=_blank rel=noopener href='{e(enlace(leyes[l], n))}'>{e(parte(leyes[l], n))}</a></small></p>" for l, n, t in d['citas']) + '</details>'
     return f"<article class='d {d['tipo']}-d' id='d{i}' aria-label='{e(d['titulo'])}'>{cuerpo}</article>"
 
 
@@ -82,7 +91,8 @@ def genera():
         estado[f.stem] = {'diapos': len(g['diapos']), 'revisar': malo}
         aviso = "<p class='aviso'>La ley ha cambiado desde que se preparó este tema. Está pendiente de revisión: comprueba el texto vigente en la app.</p>" if malo else ''
         con = any(d.get('citas') for d in g['diapos'])
-        pie = f"El programa comprueba que las citas figuran en el texto del BOE. Contrastado el {g['revisado'][6:]}/{g['revisado'][4:6]}/{g['revisado'][:4]}." if con else 'Este tema es de elaboración propia: no tiene citas legales que el programa pueda comprobar.'
+        propias = any('norma' in leyes[c[0]] for d in g['diapos'] for c in d.get('citas', []))
+        pie = f"El programa comprueba que las citas figuran en {'el texto oficial de cada norma' if propias else 'el texto del BOE'}. Contrastado el {g['revisado'][6:]}/{g['revisado'][4:6]}/{g['revisado'][:4]}." if con else 'Este tema es de elaboración propia: no tiene citas legales que el programa pueda comprobar.'
         v = {'TITULO': e(t['nombre']), 'TEMA': f.stem, 'AVISO': aviso, 'PIE': e(pie),
              'DIAPOS': '\n'.join(diapo(d, i, leyes, banco) for i, d in enumerate(g['diapos'], 1))}
         out = plantilla
