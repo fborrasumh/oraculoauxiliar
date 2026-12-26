@@ -99,6 +99,10 @@
   "diapos": 9,
   "revisar": []
  },
+ "ia-generativa": {
+  "diapos": 9,
+  "revisar": []
+ },
  "igualdad": {
   "diapos": 9,
   "revisar": []
@@ -109,6 +113,18 @@
  },
  "licencias-ambientales": {
   "diapos": 8,
+  "revisar": []
+ },
+ "losu-estudios": {
+  "diapos": 9,
+  "revisar": []
+ },
+ "losu-gobierno": {
+  "diapos": 9,
+  "revisar": []
+ },
+ "losu-sistema": {
+  "diapos": 9,
   "revisar": []
  },
  "lpac-actos": {
@@ -145,6 +161,10 @@
  },
  "otras-entidades": {
   "diapos": 9,
+  "revisar": []
+ },
+ "personal-investigador": {
+  "diapos": 8,
   "revisar": []
  },
  "presupuesto-estado": {

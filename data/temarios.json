@@ -36175,5 +36175,437 @@
     "bloque": 1
    }
   ]
+ },
+ "universidad miguel hernandez de elche": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo (C2) de la Universidad Miguel Hernández de Elche",
+  "fuente": {
+   "txt": "DOGV núm. 10109, de 16/5/2025 (resoluciones 25/93846 y 25/93839)",
+   "url": "https://dogv.gva.es/datos/2025/05/16/pdf/2025_15645_es.pdf"
+  },
+  "fecha": "2025-05-16",
+  "examen": {
+   "minutos": 210,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Temas II.1 a II.21",
+     "n": 80
+    },
+    {
+     "nombre": "Todo el temario",
+     "n": 40,
+     "todo": true
+    }
+   ],
+   "nota": "Ejercicio único. Reúne sus dos partes: temario específico (80 preguntas, 120 minutos) y todo el temario (40 preguntas, 90 minutos). El mismo temario y el mismo examen sirven para las dos convocatorias, de 19 y 12 plazas. Las bases no dicen cuántas respuestas tiene cada pregunta: con cuatro, cada fallo resta un tercio."
+  },
+  "temas": [
+   {
+    "num": "I.1",
+    "texto": "Constitución Española: título preliminar y título I «De los derechos y deberes fundamentales».",
+    "comunes": [
+     "ce-derechos"
+    ]
+   },
+   {
+    "num": "I.2",
+    "texto": "Estatuto de Autonomía de la Comunitat Valenciana: título primero «La Comunitat Valenciana» y capítulo primero del título tercero «La Generalitat».",
+    "comunes": [
+     "eacv"
+    ]
+   },
+   {
+    "num": "I.3",
+    "texto": "Ley orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: título preliminar, título I «El principio de igualdad y la tutela contra la discriminación» y título II «Políticas públicas para la igualdad».",
+    "comunes": [
+     "igualdad"
+    ]
+   },
+   {
+    "num": "I.4",
+    "texto": "Administración electrónica en la UMH: sede electrónica. Registro electrónico y oficinas de asistencia en materia de registro. Catálogo de procedimientos y servicios electrónicos. Sistemas de identificación y firma electrónica. Tramitación electrónica por los interesados. Boletín Oficial de la Universidad Miguel Hernández de Elche. Gestión de expedientes electrónicos.",
+    "comunes": [
+     "admin-electronica"
+    ],
+    "falta": "los trámites y el boletín electrónico de la UMH"
+   },
+   {
+    "num": "I.5",
+    "texto": "La contratación en el sector público: las universidades en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. Delimitación de los tipos contractuales. Procedimientos de adjudicación de los contratos. Referencia a los sistemas de racionalización de la contratación: acuerdos marco, sistemas dinámicos de adquisición y centrales de compras.",
+    "comunes": [
+     "contratos"
+    ]
+   },
+   {
+    "num": "I.6",
+    "texto": "El Reglamento 2016/679, de 27 de abril de 2016, del Parlamento Europeo y el Consejo relativo al tratamiento y libre circulación de datos personales: capítulo I «Disposiciones generales», capítulo II «Principios», capítulo III «Derechos del interesado».",
+    "comunes": [
+     "datos"
+    ]
+   },
+   {
+    "num": "II.1",
+    "texto": "Objetivos y ámbito de aplicación de las leyes 39/2015 y 40/2015; de los interesados en el procedimiento; de la actividad de las Administraciones Públicas; principios generales; órganos administrativos, competencia y órganos colegiados de las distintas administraciones públicas; funcionamiento electrónico del sector público; los actos administrativos y el procedimiento administrativo común (iniciación, ordenación, instrucción y finalización de los procedimientos); así como la revisión de actos en vía administrativa: la revisión de oficio y los recursos administrativos.",
+    "comunes": [
+     "lpac-interesados",
+     "lpac-actos",
+     "lpac-procedimiento",
+     "lpac-recursos",
+     "lrjsp",
+     "admin-electronica"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.2",
+    "texto": "Ley 4/2021, de 16 de abril, de la Función Pública Valenciana: «Objeto, principios y ámbito de aplicación de la Ley», «Personal al servicio de las administraciones públicas», «Estructura y ordenación del empleo público», «Nacimiento y extinción de la relación de servicio», «Derechos, deberes e incompatibilidades del personal empleado público», «Provisión de puestos y movilidad», «Promoción profesional» y «Situaciones administrativas del personal funcionario de carrera».",
+    "comunes": [
+     "funcion-publica-cv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.3",
+    "texto": "Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación: «Recursos humanos dedicados a la investigación»: «Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas».",
+    "comunes": [
+     "personal-investigador"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.4",
+    "texto": "Ley orgánica 2/2023, de 22 de marzo, del Sistema Universitario: «Funciones del sistema universitario y autonomía de las universidades», «Creación y reconocimiento de las universidades y calidad del sistema universitario», «Cooperación, coordinación y participación en el sistema universitario».",
+    "comunes": [
+     "losu-sistema"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.5",
+    "texto": "Ley orgánica 2/2023, de 22 de marzo, del Sistema Universitario: «Régimen específico de las universidades públicas».",
+    "comunes": [
+     "losu-gobierno"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.6",
+    "texto": "Ley orgánica 2/2023, de 22 de marzo, del Sistema Universitario: «Internacionalización del sistema universitario», «El estudiantado en el Sistema Universitario», «Organización de enseñanzas».",
+    "comunes": [
+     "losu-estudios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.7",
+    "texto": "Estatutos de la Universidad Miguel Hernández de Elche.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "Estatutos de la UMH (Decreto 208/2004, del Consell)"
+   },
+   {
+    "num": "II.8",
+    "texto": "Universidad Miguel Hernández de Elche: organización: órganos de gobierno, estructuras docentes, estructuras de investigación, estructuras de gestión.",
+    "comunes": [
+     "losu-gobierno"
+    ],
+    "bloque": 0,
+    "falta": "la organización propia de la UMH"
+   },
+   {
+    "num": "II.9",
+    "texto": "Universidad Miguel Hernández de Elche: organización: otras estructuras; defensor universitario; delegación de protección de datos; delegación general de estudiantes; órganos de representación laboral; representación sindical.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "la organización propia de la UMH"
+   },
+   {
+    "num": "II.10",
+    "texto": "Universidad Miguel Hernández de Elche: organización: campus de Altea, campus de Elche, campus de Orihuela, campus de Sant Joan d’Alacant.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "los campus de la UMH"
+   },
+   {
+    "num": "II.11",
+    "texto": "VI Plan director de la Universidad Miguel Hernández de Elche.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "VI Plan Director de la UMH"
+   },
+   {
+    "num": "II.12",
+    "texto": "Real decreto 822/2021, de 28 de septiembre, por el que se establece la organización de las enseñanzas universitarias y del procedimiento de aseguramiento de su calidad: disposiciones generales; organización de las enseñanzas universitarias; organización básica de las enseñanzas universitarias de grado, máster y doctorado; las enseñanzas propias de las universidades.",
+    "comunes": [
+     "losu-estudios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.13",
+    "texto": "Estudios de grado en la Universidad Miguel Hernández de Elche (UMH): campus, centro de impartición, duración y carga lectiva. Normativas de reconocimiento de créditos y progreso y permanencia en la UMH. Decreto 101/2024, de 2 de agosto, del Consell, por el que se regulan los precios públicos de los servicios académicos y complementarios universitarios.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "los grados y las normativas de la UMH, y el Decreto 101/2024, del Consell"
+   },
+   {
+    "num": "II.14",
+    "texto": "Bases de Ejecución y Funcionamiento del Presupuesto de la UMH: «De los créditos del presupuesto de gastos e ingresos», «Ejecución y Liquidación del Presupuesto», «Norma General de Tramitación de Gastos» y «Normas Especiales de Tramitación de Gastos», «Indemnizaciones por razón del servicio y asistencias y servicios específicos», «Pagos a justificar y anticipos de caja fija», «Codificación Presupuestaria, Créditos Financiación General y Finalistas». Normativa sobre la Gestión Eficiente del Programa de Actividades asociadas a Remanentes (AR).",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "Bases de ejecución del presupuesto de la UMH"
+   },
+   {
+    "num": "II.15",
+    "texto": "Bases de Ejecución y Funcionamiento del Presupuesto de la UMH: ayudas, subvenciones y becas en el ámbito de la Universidad Miguel Hernández de Elche; Normativa para la tramitación de subvenciones, becas, ayudas y premios a conceder por la Universidad Miguel Hernández de Elche; Normativa PES (Plan Estratégico de Subvenciones); Normativa por la que se regula la tramitación de convenios en la Universidad Miguel Hernández.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "Bases de ejecución del presupuesto y normativa de ayudas y convenios de la UMH"
+   },
+   {
+    "num": "II.16",
+    "texto": "La contratación en el sector público en el ámbito de la Universidad Miguel Hernández de Elche. Gastos sujetos a la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. Tramitación de expedientes de gasto sujetos a la Ley de Contratos del Sector Público en el ámbito de la Universidad Miguel Hernández de Elche. Regulación de los contratos menores en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.",
+    "comunes": [
+     "contratos"
+    ],
+    "bloque": 0,
+    "falta": "la tramitación de contratos propia de la UMH"
+   },
+   {
+    "num": "II.17",
+    "texto": "Evaluación del Desempeño de la Universidad Miguel Hernández de Elche.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "la evaluación del desempeño de la UMH"
+   },
+   {
+    "num": "II.18",
+    "texto": "El entorno de trabajo de sistemas Microsoft Windows 11. internet. Navegación. Búsquedas de información. La página Web de la Universidad Miguel Hernández de Elche. Concepto de virus, malware, ransomware, spyware y phishing. Antivirus.",
+    "comunes": [
+     "windows",
+     "correo-internet",
+     "informatica"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.19",
+    "texto": "Generación de documentos con Microsoft Office 2021. Word: edición e impresión, formatos, ortografía y gramática, diseño de páginas, tablas, estilos, imágenes y gráficos. Excel: generación, edición e impresión de hojas, operaciones básicas, funciones, gráficos. Introducción Access: tablas y consultas.",
+    "comunes": [
+     "word",
+     "excel",
+     "access"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "II.20",
+    "texto": "Herramientas colaborativas de Google: Drive, Chrome, Gmail, Chat, Meet, Calendar.",
+    "comunes": [
+     "correo-internet"
+    ],
+    "bloque": 0,
+    "falta": "Drive, Chat, Meet y Calendar"
+   },
+   {
+    "num": "II.21",
+    "texto": "Uso de Inteligencia artificial generativa en tareas de gestión administrativa. Uso de ChatGPT, Gemini, Copilot y NotebookLM.",
+    "comunes": [
+     "ia-generativa"
+    ],
+    "bloque": 0
+   }
+  ],
+  "entidad": "Universidad Miguel Hernández de Elche",
+  "prov": "03",
+  "uni": "umh"
+ },
+ "universitat de valencia": {
+  "oficial": true,
+  "nombre": "Auxiliar Administrativo (C2) de la Universitat de València",
+  "fuente": {
+   "txt": "DOGV núm. 9858, de 28/5/2024 (referencia 2024/4557)",
+   "url": "https://www.uv.es/pas/nuevaWEB/Oposiciones/C2-EAB%20SUPORT%20ADMIN%20%28TLOC23_C2_27%29/DOGV_C2_ESC_AUX_BAS.pdf"
+  },
+  "fecha": "2024-05-28",
+  "examen": {
+   "minutos": 90,
+   "penal": 0.3333333333333333,
+   "bloques": [
+    {
+     "nombre": "Ejercicio único · Test",
+     "n": 100
+    }
+   ],
+   "nota": "Ejercicio único. 90 minutos es el máximo que fijan las bases (entre 60 y 90). La escala se llama auxiliar básica de soporte administrativo. Los temas 18 a 20 piden Word 2016."
+  },
+  "temas": [
+   {
+    "num": "1",
+    "texto": "La Constitución española de 1978 (I). Título preliminar. Título I: De los derechos y de los deberes fundamentales. Título II: De la Corona.",
+    "comunes": [
+     "ce-derechos",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "2",
+    "texto": "La Constitución española de 1978 (II). Título III: De las Cortes Generales. Capítulo Primero: De las Cámaras. Título IV: Del Gobierno y de la Administración.",
+    "comunes": [
+     "ce-cortes",
+     "ce-gobierno"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "3",
+    "texto": "La Constitución española de 1978 (III). Título VIII: De la organización territorial del Estado. Título X: De la reforma constitucional.",
+    "comunes": [
+     "ce-territorial",
+     "ce-corona"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "4",
+    "texto": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones públicas (I). Título preliminar. Título I: De los interesados en el procedimiento. Título II: De la actividad de las Administraciones Públicas.",
+    "comunes": [
+     "lpac-interesados",
+     "lpac-actos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "5",
+    "texto": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones públicas (II). Título III: De los actos administrativos. Título IV: De las disposiciones sobre el procedimiento administrativo común.",
+    "comunes": [
+     "lpac-actos",
+     "lpac-procedimiento"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "6",
+    "texto": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones públicas (III). Título V: De la revisión de los actos en vía administrativa.",
+    "comunes": [
+     "lpac-recursos"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "7",
+    "texto": "Reglamento de ejecución presupuestaria de la Universitat de València para el año 2024. La gestión económica de la Universitat de València. Autorización del gasto y autorización del pago. Gestión del gasto: fases del procedimiento. Esta información está disponible en el enlace: https://www.uv.es/contab/documents/Reglamento/2024/R24_1_Reglament_D1.pdf",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "Reglamento de ejecución presupuestaria de la Universitat de València"
+   },
+   {
+    "num": "8",
+    "texto": "La Ley 4/2021, de 16 de abril, de la Generalitat, de la función pública valenciana (I). Título I: Objeto, principios y ámbito de aplicación de la ley. Título III: Personal al servicio de las administraciones públicas. Título IV: Estructura y ordenación de la ocupación pública.",
+    "comunes": [
+     "funcion-publica-cv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "9",
+    "texto": "La Ley 4/2021, de 16 de abril, de la Generalitat, de la función pública valenciana (II). Título V: Nacimiento y extinción de la relación de servicio. Título VI: Derechos, deberes e incompatibilidades del personal empleado público (excepto capítulo III y sección 2a del capítulo IV).",
+    "comunes": [
+     "funcion-publica-cv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "10",
+    "texto": "La Ley 4/2021, de 16 de abril, de la Generalitat, de la función pública valenciana (III). Título VII: Provisión de puestos de trabajo y movilidad. Título VIII: Promoción profesional. Título IX: Situaciones administrativas del personal funcionario de carrera.",
+    "comunes": [
+     "funcion-publica-cv"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "11",
+    "texto": "La Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario (I): Título Preliminar. Título I: Funciones del sistema universitario y autonomía de las universidades.",
+    "comunes": [
+     "losu-sistema"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "12",
+    "texto": "La Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario (II): Título III: Organización de enseñanzas. Título VIII: El estudiantado en el Sistema Universitario.",
+    "comunes": [
+     "losu-estudios"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "13",
+    "texto": "La Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario (III): Título IX: Régimen específico de las universidades públicas.",
+    "comunes": [
+     "losu-gobierno"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "14",
+    "texto": "Los Estatutos de la Universitat de València (I): Título Preliminar: De la naturaleza y fines de la Universitat de València. Título Primero: De la estructura de la Universitat de València. Capítulo primero: de los departamentos. Capítulo Segundo: De las facultades y escuelas. Sección primera: De las facultades y escuelas propias. Capítulo Tercero: De los institutos universitarios de investigación. Capítulo Séptimo: De los Servicios generales. Capítulo Octavo: De los Servicios Centrales Administrativos y Económicos.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "Estatutos de la Universitat de València"
+   },
+   {
+    "num": "15",
+    "texto": "Los Estatutos de la Universitat de València (II). Título Segundo: De los órganos centrales de la Universitat. Título Tercero: De los estudios y de la investigación. Título Sexto: Del régimen jurídico de la universitat y de las garantías internas de los derechos e intereses. Capítulo Cuarto: De la Sindicatura Universitària de Greuges.",
+    "comunes": [],
+    "bloque": 0,
+    "falta": "Estatutos de la Universitat de València"
+   },
+   {
+    "num": "16",
+    "texto": "La Ley orgánica 3/2007, de 22 de marzo, para la Igualdad Efectiva de Mujeres y Hombres.",
+    "comunes": [
+     "igualdad"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "17",
+    "texto": "La Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales (excepto los capítulos VI y VII).",
+    "comunes": [
+     "prl"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "18",
+    "texto": "Word 2016 (I): Crear, abrir y guardar un documento. Edición básica: seleccionar. Eliminar, deshacer y rehacer. Copiar, cortar y pegar. Buscar y reemplazar. Formato, carácter y párrafo. Diseño de página. Impresión.",
+    "comunes": [
+     "word"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "19",
+    "texto": "Word 2016 (II): Insertar tablas, encabezado y pie de página. Imágenes, imágenes en línea y formas.",
+    "comunes": [
+     "word"
+    ],
+    "bloque": 0
+   },
+   {
+    "num": "20",
+    "texto": "Word 2016 (III): Combinación de correspondencia. Revisión, ortografía y gramática.",
+    "comunes": [
+     "word"
+    ],
+    "bloque": 0
+   }
+  ],
+  "entidad": "Universitat de València",
+  "prov": "46",
+  "uni": "uv"
  }
 }

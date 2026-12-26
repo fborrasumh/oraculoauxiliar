@@ -128,5 +128,20 @@
   "boe": "BOE-A-2017-5192",
   "nombre": "Real Decreto 424/2017, de control interno en el sector público local",
   "corto": "RD 424/2017"
+ },
+ "LOSU": {
+  "boe": "BOE-A-2023-7500",
+  "nombre": "Ley Orgánica 2/2023, del Sistema Universitario",
+  "corto": "LO 2/2023"
+ },
+ "RDEU": {
+  "boe": "BOE-A-2021-15781",
+  "nombre": "Real Decreto 822/2021, de organización de las enseñanzas universitarias",
+  "corto": "RD 822/2021"
+ },
+ "LCTI": {
+  "boe": "BOE-A-2011-9617",
+  "nombre": "Ley 14/2011, de la Ciencia, la Tecnología y la Innovación",
+  "corto": "Ley 14/2011"
  }
 }

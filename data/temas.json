@@ -535,6 +535,58 @@
   ]
  },
  {
+  "id": "losu-sistema",
+  "area": "Universidad",
+  "nombre": "El sistema universitario y la autonomía de las universidades (LOSU)",
+  "preceptos": [
+   {
+    "ley": "LOSU",
+    "arts": "1-5,14-17"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "losu-gobierno",
+  "area": "Universidad",
+  "nombre": "El gobierno y la gestión de las universidades públicas (LOSU)",
+  "preceptos": [
+   {
+    "ley": "LOSU",
+    "arts": "38-54,57,89-94"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "losu-estudios",
+  "area": "Universidad",
+  "nombre": "Los títulos universitarios y los derechos del estudiantado",
+  "preceptos": [
+   {
+    "ley": "LOSU",
+    "arts": "7-9,31-37"
+   },
+   {
+    "ley": "RDEU",
+    "arts": "3-5,9-20,36-37"
+   }
+  ],
+  "ideas": []
+ },
+ {
+  "id": "personal-investigador",
+  "area": "Universidad",
+  "nombre": "El personal investigador (Ley 14/2011)",
+  "preceptos": [
+   {
+    "ley": "LCTI",
+    "arts": "12-16,20-23"
+   }
+  ],
+  "ideas": []
+ },
+ {
   "id": "informatica",
   "area": "Informática",
   "nombre": "Informática básica y seguridad digital",
@@ -604,6 +656,27 @@
    "Responder a todos escribe al remitente y al resto de destinatarios visibles.",
    "HTTPS cifra la comunicación entre el navegador y el sitio web.",
    "En Teams, @mención avisa a una persona o a un canal."
+  ]
+ },
+ {
+  "id": "ia-generativa",
+  "area": "Informática",
+  "nombre": "Inteligencia artificial generativa en la oficina",
+  "preceptos": [
+   {
+    "ley": "LOPD",
+    "arts": "5,11"
+   },
+   {
+    "ley": "L40",
+    "arts": "41"
+   }
+  ],
+  "ideas": [
+   "Una IA generativa produce texto, imágenes o tablas a partir de una instrucción, llamada prompt.",
+   "Puede inventar datos con total seguridad: eso se llama alucinación. Comprueba siempre cifras, nombres y artículos.",
+   "No escribas datos personales ni confidenciales en una herramienta que tu organización no haya autorizado.",
+   "NotebookLM responde a partir de los documentos que tú le das; ChatGPT, Gemini y Copilot son asistentes de uso general."
   ]
  },
  {
