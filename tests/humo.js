@@ -25,6 +25,9 @@ const srv = http.createServer((q, r) => { const f = path.join(R, decodeURICompon
   await p.click('#salir');
   // cada temario oficial está asignado a su oposición
   assert.deepEqual(await p.evaluate(() => Object.keys(D.temarios).filter(k => !OPS.some(o => o.tem === k))), [], 'temarios sin oposición');
+  // universidades: apartado propio, sus convocatorias del BOE y la segunda parte del examen sobre todo el temario
+  assert.deepEqual(await p.evaluate(() => OPS.filter(o => o.nivel === 'Universitaria').map(o => [o.nombre, o.prov, o.conv.length > 0])), [['Universidad Miguel Hernández de Elche', '03', true], ['Universitat de València', '46', true]]);
+  assert(await p.evaluate(() => { const x = D.temarios['universidad miguel hernandez de elche']; return Math.abs(Object.values(PESOS['universidad miguel hernandez de elche']).reduce((a, b) => a + b, 0) - 1) < 1e-9 && PESOS['universidad miguel hernandez de elche'].eacv > 0 && x.temas.length === 27; }), 'pesos de la UMH');
   // con el banco completo, todos los simulacros salen con su número de preguntas
   assert.deepEqual(await p.evaluate(() => Object.entries(D.temarios).map(([k, x]) => [k, x.examen.bloques.reduce((a, b) => a + b.n, 0), montaExamen(x, PESOS[k], D.preguntas, x.examen.bloques.reduce((a, b) => a + b.n, 0), 's').length]).filter(([, a, b]) => a !== b)), [], 'simulacros incompletos');
   // simulacros: tamaño exacto y respuestas aciertas/falladas
