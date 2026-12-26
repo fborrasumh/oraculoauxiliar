@@ -25,6 +25,7 @@ jobs:
         run: |
           python scripts/verifica.py --refrescar | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/textos.py
+          python scripts/fuentes.py | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/convocatorias.py | tee -a "$GITHUB_STEP_SUMMARY"
       - run: python build.py && node tests/test_nucleo.js
       - name: Guardar los datos nuevos
