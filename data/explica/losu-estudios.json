@@ -1,0 +1,296 @@
+{
+ "tema": "losu-estudios",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Títulos y estudiantes",
+   "sub": "Grado, Máster, Doctorado y los derechos de quien estudia",
+   "voz": [
+    "Hola. En una secretaría de facultad te preguntarán cada día por créditos, títulos y reconocimientos. Son también las preguntas del examen. Vamos con ellas."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: Nerea quiere que le cuenten su trabajo",
+   "puntos": [
+    {
+     "t": "Qué pide",
+     "d": "Reconocer su experiencia laboral"
+    },
+    {
+     "t": "El tope",
+     "d": "El 15 % de los créditos"
+    },
+    {
+     "t": "La nota",
+     "d": "No llevan calificación"
+    }
+   ],
+   "voz": [
+    "Nerea empieza un Grado. Ha trabajado ocho años en lo mismo y pide que se lo reconozcan.",
+    "Puede pedirlo, si la experiencia está estrechamente relacionada con el título.",
+    "Hay un tope general: el quince por ciento de los créditos. Ahí se suman también los estudios propios.",
+    "Y esos créditos no tienen nota. No cuentan para la media."
+   ],
+   "texto": "Nerea se matricula en un Grado y pide reconocer sus ocho años de experiencia laboral.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "RDEU",
+     "10",
+     "no podrá superar, globalmente, el 15 por ciento del total de créditos que configuran el plan de estudios"
+    ],
+    [
+     "RDEU",
+     "10",
+     "Estos créditos reconocidos no contarán con calificación numérica"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los tres ciclos",
+   "puntos": [
+    {
+     "t": "Grado",
+     "d": "Formación básica y generalista",
+     "a": "240 créditos"
+    },
+    {
+     "t": "Máster Universitario",
+     "d": "Formación avanzada",
+     "a": "60, 90 o 120 créditos"
+    },
+    {
+     "t": "Doctorado",
+     "d": "Investigación",
+     "a": "Tesis doctoral"
+    }
+   ],
+   "voz": [
+    "Las enseñanzas oficiales tienen tres pisos.",
+    "El Grado: doscientos cuarenta créditos, a sesenta por curso. Son cuatro años. Algunos tienen trescientos o trescientos sesenta por su normativa.",
+    "El Máster: sesenta, noventa o ciento veinte.",
+    "Y el Doctorado, que termina con la tesis."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "9",
+     "se estructuran en tres ciclos: Grado, Máster Universitario y Doctorado"
+    ],
+    [
+     "RDEU",
+     "14",
+     "tendrán 240 créditos ECTS"
+    ],
+    [
+     "RDEU",
+     "17",
+     "contarán con 60, 90 o 120 créditos ECTS"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Título oficial y título propio",
+   "puntos": [
+    {
+     "t": "Oficial",
+     "l": [
+      "Vale en todo el Estado",
+      "Se inscribe en el Registro de Universidades, Centros y Títulos",
+      "Lo expide el Rector o la Rectora, en nombre del Rey"
+     ]
+    },
+    {
+     "t": "Propio",
+     "l": [
+      "Lo crea cada universidad",
+      "Ejemplo: un Diploma de Experto",
+      "No puede confundirse con uno oficial"
+     ]
+    }
+   ],
+   "voz": [
+    "No todos los títulos valen lo mismo.",
+    "El oficial tiene validez en todo el Estado. Se inscribe en el registro y se expide en nombre del Rey.",
+    "El propio lo crea la universidad. Y debe dejar claro que no es oficial."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "8",
+     "serán expedidos, en nombre del Rey, por el Rector o Rectora de la universidad"
+    ],
+    [
+     "LOSU",
+     "7",
+     "deberán evitar que la denominación o el formato de sus títulos propios puedan inducir a confusión"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Derechos del estudiantado",
+   "puntos": [
+    {
+     "t": "Evaluación objetiva",
+     "d": "Con revisión y reclamación"
+    },
+    {
+     "t": "Información",
+     "d": "Planes docentes antes de matricularse"
+    },
+    {
+     "t": "Representación",
+     "d": "En los órganos de gobierno"
+    },
+    {
+     "t": "Paro académico",
+     "d": "Lo declara el órgano de representación"
+    }
+   ],
+   "voz": [
+    "Cuatro derechos que conviene saber.",
+    "A una evaluación objetiva, y a revisarla.",
+    "A conocer los planes docentes de las asignaturas antes de matricularse.",
+    "A estar representado en los órganos de la universidad.",
+    "Y al paro académico. Lo declara el órgano de representación del estudiantado, no el Rectorado."
+   ],
+   "ojo": "También hay deberes: participar, respetar la normativa y respetar a las personas de la comunidad universitaria.",
+   "citas": [
+    [
+     "LOSU",
+     "33",
+     "A una evaluación objetiva y a la publicidad de las normas"
+    ],
+    [
+     "LOSU",
+     "33",
+     "que será efectuada por el órgano de representación del estudiantado"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Más números de examen",
+   "puntos": [
+    {
+     "t": "5 %",
+     "d": "Plazas reservadas a estudiantes con discapacidad",
+     "a": "Mínimo"
+    },
+    {
+     "t": "60 créditos",
+     "d": "Un curso completo",
+     "a": "Grado y Máster"
+    },
+    {
+     "t": "6 a 30 créditos",
+     "d": "Trabajo de fin de Máster",
+     "a": "Mínimo y máximo"
+    },
+    {
+     "t": "25 %",
+     "d": "Prácticas externas en el Grado",
+     "a": "Máximo general"
+    }
+   ],
+   "voz": [
+    "Cuatro números más.",
+    "Al menos el cinco por ciento de las plazas se reserva a estudiantes con discapacidad.",
+    "Un curso son sesenta créditos.",
+    "El trabajo de fin de Máster tiene entre seis y treinta.",
+    "Y las prácticas externas del Grado no pasan, como regla, del veinticinco por ciento."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "31",
+     "al menos, un 5 por ciento de las plazas ofertadas"
+    ],
+    [
+     "RDEU",
+     "17",
+     "un mínimo de 6 créditos ECTS y un máximo de 30"
+    ],
+    [
+     "RDEU",
+     "14",
+     "una extensión máxima equivalente al 25 por ciento del total de los créditos del título"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Las prácticas externas son un contrato de trabajo»",
+     "d": "Falso. No crean relación laboral."
+    },
+    {
+     "t": "«El TFG se puede reconocer siempre»",
+     "d": "Falso. Solo en programas de movilidad."
+    },
+    {
+     "t": "«Un Máster siempre tiene 60 créditos»",
+     "d": "Falso. También 90 o 120."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Las prácticas son formación. No crean una relación laboral ni sustituyen a un trabajador.",
+    "El trabajo de fin de Grado no se reconoce, salvo que se haga en un programa de movilidad.",
+    "Y el Máster tiene sesenta, noventa o ciento veinte créditos."
+   ],
+   "citas": [
+    [
+     "RDEU",
+     "11",
+     "no se derivarán, en ningún caso, obligaciones propias de una relación laboral"
+    ],
+    [
+     "RDEU",
+     "10",
+     "no podrán ser reconocidos los créditos que corresponden a trabajos de fin de Grado o de Máster"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-RDEU14-12860",
+    "q-LOSU8-9d0f",
+    "q-RDEU10-4909"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Los ciclos",
+     "d": "Grado, Máster y Doctorado"
+    },
+    {
+     "t": "Los créditos",
+     "d": "60 por curso, 240 por Grado"
+    },
+    {
+     "t": "El reconocimiento",
+     "d": "15 %, sin nota"
+    }
+   ],
+   "voz": [
+    "Nerea ya tiene respuesta.",
+    "Su título es del primer ciclo.",
+    "Tendrá que sumar doscientos cuarenta créditos.",
+    "Y su experiencia le puede ahorrar hasta un quince por ciento. Ahora, practica."
+   ]
+  }
+ ]
+}

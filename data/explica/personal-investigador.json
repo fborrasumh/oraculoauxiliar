@@ -1,0 +1,254 @@
+{
+ "tema": "personal-investigador",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El personal investigador",
+   "sub": "Derechos, deberes y cuatro contratos",
+   "voz": [
+    "Hola. En un servicio de investigación tramitarás contratos con nombres largos y plazos distintos. La Ley de la Ciencia los ordena. Son cuatro."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el contrato de Marc",
+   "puntos": [
+    {
+     "t": "Qué contrato",
+     "d": "Predoctoral"
+    },
+    {
+     "t": "Cuánto dura",
+     "d": "De 1 a 4 años"
+    },
+    {
+     "t": "Qué necesita",
+     "d": "Estar admitido en un programa de doctorado"
+    }
+   ],
+   "voz": [
+    "Marc ha terminado un Máster y va a hacer la tesis. Llega a tu mesa para firmar.",
+    "Su contrato es el predoctoral.",
+    "Dura entre uno y cuatro años, a tiempo completo.",
+    "Y debe traer el escrito de admisión al programa de doctorado."
+   ],
+   "texto": "Marc tiene un Máster, ha sido admitido en un programa de doctorado y va a firmar su contrato.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LCTI",
+     "21",
+     "La duración del contrato no podrá ser inferior a un año, ni exceder de cuatro años"
+    ],
+    [
+     "LCTI",
+     "21",
+     "deberá acompañarse de escrito de admisión al programa de doctorado"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Quién es personal investigador",
+   "puntos": [
+    {
+     "t": "Qué hace",
+     "d": "Trabajo creativo y sistemático para ampliar el conocimiento"
+    },
+    {
+     "t": "Funcionarial",
+     "d": "De carrera o interino"
+    },
+    {
+     "t": "Laboral",
+     "d": "Fijo o temporal"
+    }
+   ],
+   "voz": [
+    "No es solo quien lleva bata.",
+    "Es quien hace una actividad investigadora de forma sistemática, con la titulación exigida.",
+    "Puede tener una relación administrativa: funcionario de carrera o interino.",
+    "O una relación laboral: fijo o temporal."
+   ],
+   "citas": [
+    [
+     "LCTI",
+     "13",
+     "mediante una relación sujeta al derecho administrativo o al derecho laboral"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los cuatro contratos",
+   "puntos": [
+    {
+     "t": "Predoctoral",
+     "d": "Hacer la tesis",
+     "a": "1 a 4 años"
+    },
+    {
+     "t": "Acceso de doctor",
+     "d": "Perfeccionarse tras la tesis",
+     "a": "3 a 6 años"
+    },
+    {
+     "t": "Investigador distinguido",
+     "d": "Prestigio internacional",
+     "a": "Lo que se acuerde"
+    },
+    {
+     "t": "Actividades científico-técnicas",
+     "d": "Líneas de investigación",
+     "a": "Indefinido"
+    }
+   ],
+   "voz": [
+    "Esta tabla es media pregunta de examen.",
+    "Predoctoral: de uno a cuatro años.",
+    "Acceso de personal investigador doctor: al menos tres, y hasta seis con prórrogas.",
+    "Investigador distinguido: lo que acuerden las partes.",
+    "Y actividades científico-técnicas: indefinido."
+   ],
+   "ojo": "Con una persona con discapacidad, los topes suben: seis años en el predoctoral y ocho en el de acceso de doctor.",
+   "citas": [
+    [
+     "LCTI",
+     "22",
+     "La duración del contrato será al menos de tres años, y podrá prorrogarse hasta el límite máximo de seis años"
+    ],
+    [
+     "LCTI",
+     "23",
+     "El contrato tendrá la duración que las partes acuerden"
+    ],
+    [
+     "LCTI",
+     "23bis",
+     "Los contratos de actividades científico-técnicas, de duración indefinida"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Derechos y deberes",
+   "puntos": [
+    {
+     "t": "Derechos",
+     "l": [
+      "Que se reconozca su autoría",
+      "Medios adecuados para investigar",
+      "Participar en los beneficios de sus resultados",
+      "Movilidad"
+     ]
+    },
+    {
+     "t": "Deberes",
+     "l": [
+      "Seguir prácticas éticas",
+      "Evitar el plagio",
+      "Comunicar los hallazgos que se puedan proteger",
+      "Rendir cuentas"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos listas largas en la ley. Estas son las ideas.",
+    "Tiene derecho a firmar lo que hace, a contar con medios y a participar en los beneficios.",
+    "Y debe investigar con ética, no plagiar, comunicar los hallazgos y rendir cuentas del dinero."
+   ],
+   "citas": [
+    [
+     "LCTI",
+     "14",
+     "A ser reconocido y amparado en la autoría o coautoría de los trabajos de carácter científico en los que participe"
+    ],
+    [
+     "LCTI",
+     "15",
+     "Evitar el plagio y la apropiación indebida de la autoría de trabajos científicos o tecnológicos de terceros"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Los beneficios de una patente son salario»",
+     "d": "Falso. Nunca se consideran retribución."
+    },
+    {
+     "t": "«El contrato predoctoral es a tiempo parcial»",
+     "d": "Falso. Es a tiempo completo."
+    },
+    {
+     "t": "«El científico-técnico depende de la Oferta de Empleo Público»",
+     "d": "Falso. No forma parte de ella."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La participación en beneficios no es salario, en ningún caso.",
+    "El predoctoral tiene dedicación a tiempo completo.",
+    "Y el contrato de actividades científico-técnicas no entra en la Oferta de Empleo Público."
+   ],
+   "citas": [
+    [
+     "LCTI",
+     "14",
+     "no tendrá en ningún caso la consideración de retribución o salario"
+    ],
+    [
+     "LCTI",
+     "21",
+     "El contrato será de duración determinada, con dedicación a tiempo completo"
+    ],
+    [
+     "LCTI",
+     "23bis",
+     "no formarán parte de la Oferta de Empleo Público"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LCTI21-13740",
+    "q-LCTI22-7054",
+    "q-LCTI23bis-5d7b"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Predoctoral",
+     "d": "1 a 4 años"
+    },
+    {
+     "t": "Doctor",
+     "d": "3 a 6 años"
+    },
+    {
+     "t": "Distinguido",
+     "d": "Lo pactado"
+    },
+    {
+     "t": "Científico-técnico",
+     "d": "Indefinido"
+    }
+   ],
+   "voz": [
+    "Marc firma, y tú te llevas cuatro plazos.",
+    "Uno a cuatro.",
+    "Tres a seis.",
+    "Lo que se pacte.",
+    "Y sin fecha de fin. Ahora, practica."
+   ]
+  }
+ ]
+}

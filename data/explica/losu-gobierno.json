@@ -1,0 +1,304 @@
+{
+ "tema": "losu-gobierno",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Quién manda en la universidad pública",
+   "sub": "Claustro, Consejo de Gobierno, Consejo Social y Rectorado",
+   "voz": [
+    "Hola. En una universidad hay cuatro nombres que siempre caen en el examen: Claustro, Consejo de Gobierno, Consejo Social y Rector o Rectora. Hoy sabrás qué hace cada uno."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el presupuesto de la universidad",
+   "puntos": [
+    {
+     "t": "Lo propone",
+     "d": "El Consejo de Gobierno"
+    },
+    {
+     "t": "Lo aprueba",
+     "d": "El Consejo Social"
+    },
+    {
+     "t": "Lo gestiona",
+     "d": "La Gerencia"
+    }
+   ],
+   "voz": [
+    "Pau trabaja en el servicio económico. Prepara el presupuesto del año que viene. ¿Quién firma qué?",
+    "El Consejo de Gobierno lo propone.",
+    "El Consejo Social lo aprueba. Ahí está representada la sociedad.",
+    "Y la Gerencia gestiona los servicios económicos durante el año."
+   ],
+   "texto": "Pau trabaja en el servicio económico de una universidad pública y prepara el presupuesto.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LOSU",
+     "46",
+     "Proponer al Consejo Social para su aprobación los presupuestos de la universidad"
+    ],
+    [
+     "LOSU",
+     "50",
+     "tendrá como función la gestión de los servicios administrativos y económicos de la universidad y de recursos humanos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los órganos colegiados",
+   "puntos": [
+    {
+     "t": "Claustro",
+     "d": "Máximo órgano de representación",
+     "a": "Elabora los Estatutos"
+    },
+    {
+     "t": "Consejo de Gobierno",
+     "d": "Máximo órgano de gobierno",
+     "a": "Fija las políticas"
+    },
+    {
+     "t": "Consejo Social",
+     "d": "Representa a la sociedad",
+     "a": "Aprueba el presupuesto"
+    },
+    {
+     "t": "Consejo de Estudiantes",
+     "d": "Representa al estudiantado",
+     "a": "Defiende sus intereses"
+    }
+   ],
+   "voz": [
+    "Cada órgano tiene una palabra clave.",
+    "Claustro: representación. Elabora los Estatutos.",
+    "Consejo de Gobierno: gobierno. Aprueba la programación docente y las convocatorias de plazas.",
+    "Consejo Social: sociedad. Aprueba el presupuesto y las cuentas.",
+    "Consejo de Estudiantes: el estudiantado."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "45",
+     "es el máximo órgano de representación y participación de la comunidad universitaria"
+    ],
+    [
+     "LOSU",
+     "46",
+     "El Consejo de Gobierno es el máximo órgano de gobierno de la universidad"
+    ],
+    [
+     "LOSU",
+     "47",
+     "es el órgano de participación y representación de la sociedad"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Rector o la Rectora",
+   "puntos": [
+    {
+     "t": "Quién vota",
+     "d": "Toda la comunidad universitaria"
+    },
+    {
+     "t": "Cómo se vota",
+     "d": "Sufragio universal ponderado"
+    },
+    {
+     "t": "Cuánto dura",
+     "d": "6 años, sin prórroga ni renovación"
+    },
+    {
+     "t": "Quién nombra",
+     "d": "La Comunidad Autónoma"
+    }
+   ],
+   "voz": [
+    "Es la cara visible de la universidad.",
+    "Le vota toda la comunidad: profesorado, estudiantado y personal técnico y de administración.",
+    "El voto es ponderado: no todos los sectores pesan igual.",
+    "Son seis años. Ni prórroga, ni segundo mandato.",
+    "Y el nombramiento lo hace la Comunidad Autónoma."
+   ],
+   "ojo": "Las resoluciones del Rector o la Rectora ponen fin a la vía administrativa.",
+   "citas": [
+    [
+     "LOSU",
+     "51",
+     "mediante elección directa por sufragio universal ponderado por todos los miembros de la comunidad universitaria"
+    ],
+    [
+     "LOSU",
+     "44",
+     "de seis años improrrogables y no renovables"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los porcentajes que caen",
+   "puntos": [
+    {
+     "t": "51 %",
+     "d": "Profesorado permanente en el Claustro",
+     "a": "Fijo"
+    },
+    {
+     "t": "25 %",
+     "d": "Estudiantado en el Claustro",
+     "a": "Mínimo"
+    },
+    {
+     "t": "10 %",
+     "d": "Estudiantado en el Consejo de Gobierno",
+     "a": "Mínimo"
+    },
+    {
+     "t": "10 %",
+     "d": "Personal técnico y de administración, en el Consejo de Gobierno",
+     "a": "Mínimo"
+    }
+   ],
+   "voz": [
+    "Apunta cuatro cifras.",
+    "El profesorado permanente tiene el cincuenta y uno por ciento del Claustro.",
+    "El estudiantado, al menos el veinticinco.",
+    "En el Consejo de Gobierno, el estudiantado tiene al menos el diez.",
+    "Y tu futuro sector, el personal técnico, de gestión y de administración y servicios, otro diez como mínimo."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "45",
+     "asegurando un mínimo del 25 por ciento de representación del estudiantado"
+    ],
+    [
+     "LOSU",
+     "46",
+     "otro mínimo del 10 por ciento deberán ser representantes del personal técnico, de gestión y de administración y servicios"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tu puesto: el PTGAS",
+   "puntos": [
+    {
+     "t": "Quiénes son",
+     "d": "Funcionarios y laborales"
+    },
+    {
+     "t": "Cómo se entra",
+     "d": "Con pruebas selectivas"
+    },
+    {
+     "t": "Cómo se cambia de puesto",
+     "d": "Por concurso"
+    },
+    {
+     "t": "La excepción",
+     "d": "Libre designación, solo en algunos puestos"
+    }
+   ],
+   "voz": [
+    "Las siglas son PTGAS: personal técnico, de gestión y de administración y servicios.",
+    "Hay funcionarios y hay laborales.",
+    "Se entra superando pruebas selectivas. La convocatoria sale en el BOE y en el diario autonómico.",
+    "Los puestos se cubren por concurso.",
+    "Y la libre designación queda para los puestos que determine la universidad por sus funciones."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "89",
+     "estará formado por personal funcionario y laboral"
+    ],
+    [
+     "LOSU",
+     "91",
+     "deberán publicarse en el «Boletín Oficial del Estado» y en el diario oficial de la respectiva Comunidad Autónoma"
+    ],
+    [
+     "LOSU",
+     "92",
+     "se realizará mediante el sistema de concurso"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«El Claustro aprueba el presupuesto»",
+     "d": "Falso. Lo aprueba el Consejo Social."
+    },
+    {
+     "t": "«El Rector puede repetir mandato»",
+     "d": "Falso. No es renovable."
+    },
+    {
+     "t": "«La Gerencia puede dar clase»",
+     "d": "Falso. No puede ejercer funciones docentes."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "El Claustro elabora los Estatutos. El presupuesto lo aprueba el Consejo Social.",
+    "El mandato es de seis años y se acaba.",
+    "Y quien asume la Gerencia no puede dar clase ni investigar."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "50",
+     "no podrá, una vez asumido el cargo, ejercer funciones docentes ni investigadoras"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LOSU47-c894",
+    "q-LOSU44-6e77",
+    "q-LOSU46-d894"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Claustro",
+     "d": "Representa"
+    },
+    {
+     "t": "Consejo de Gobierno",
+     "d": "Gobierna"
+    },
+    {
+     "t": "Consejo Social",
+     "d": "Aprueba el dinero"
+    },
+    {
+     "t": "Rectorado",
+     "d": "Dirige 6 años"
+    }
+   ],
+   "voz": [
+    "Una frase para cada uno.",
+    "El Claustro representa.",
+    "El Consejo de Gobierno gobierna.",
+    "El Consejo Social aprueba el dinero.",
+    "Y el Rectorado dirige, seis años y ni uno más. Ahora, practica."
+   ]
+  }
+ ]
+}

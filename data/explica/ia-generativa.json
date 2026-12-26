@@ -1,0 +1,245 @@
+{
+ "tema": "ia-generativa",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "La inteligencia artificial en la oficina",
+   "sub": "Una ayudante rápida que a veces se inventa cosas",
+   "voz": [
+    "Hola. ChatGPT, Gemini, Copilot. Escriben un correo en segundos. También se inventan un artículo de una ley con toda tranquilidad. Hoy aprendemos a usarlas sin meternos en un lío."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el informe de Lidia",
+   "puntos": [
+    {
+     "t": "Lo que hizo bien",
+     "d": "Pedir un borrador"
+    },
+    {
+     "t": "Lo que hizo mal",
+     "d": "Pegar nombres y DNI"
+    },
+    {
+     "t": "Lo que faltó",
+     "d": "Comprobar la ley citada"
+    }
+   ],
+   "voz": [
+    "Lidia tiene que resumir veinte solicitudes. Las pega en un asistente gratuito y le pide un informe.",
+    "Pedir un borrador es un buen uso.",
+    "Pegar datos personales en una herramienta no autorizada, no.",
+    "Y el informe citaba un artículo que no existe. Nadie lo comprobó."
+   ],
+   "texto": "Lidia pega veinte solicitudes, con nombre y DNI, en un asistente de IA gratuito y le pide un informe.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LOPD",
+     "5",
+     "estarán sujetas al deber de confidencialidad"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Cuatro palabras clave",
+   "puntos": [
+    {
+     "t": "IA generativa",
+     "d": "Crea texto, imágenes o tablas nuevas"
+    },
+    {
+     "t": "Prompt",
+     "d": "La instrucción que le escribes"
+    },
+    {
+     "t": "Alucinación",
+     "d": "Un dato falso dicho con seguridad"
+    },
+    {
+     "t": "Modelo de lenguaje",
+     "d": "El motor: predice cómo sigue un texto"
+    }
+   ],
+   "voz": [
+    "Primero, el vocabulario.",
+    "Generativa, porque crea contenido nuevo.",
+    "El prompt es tu instrucción.",
+    "La alucinación es una respuesta falsa que suena muy bien.",
+    "¿Por qué pasa? Porque el modelo predice qué texto encaja. No consulta la verdad."
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las cuatro herramientas",
+   "puntos": [
+    {
+     "t": "ChatGPT",
+     "d": "Asistente general",
+     "a": "OpenAI"
+    },
+    {
+     "t": "Gemini",
+     "d": "Asistente general, también en Gmail y Documentos",
+     "a": "Google"
+    },
+    {
+     "t": "Copilot",
+     "d": "Asistente, también en Word, Excel y Outlook",
+     "a": "Microsoft"
+    },
+    {
+     "t": "NotebookLM",
+     "d": "Trabaja con los documentos que tú le das",
+     "a": "Google"
+    }
+   ],
+   "voz": [
+    "Las cuatro del temario.",
+    "ChatGPT es de OpenAI.",
+    "Gemini es de Google. Según la licencia, aparece dentro de Gmail y Documentos.",
+    "Copilot es de Microsoft. Según la licencia, aparece en Word, Excel y Outlook.",
+    "Y NotebookLM responde a partir de tus documentos, y señala de dónde sale cada idea."
+   ],
+   "ojo": "Las funciones y los planes de estas herramientas cambian a menudo. Comprueba la versión que use tu universidad."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Un buen prompt",
+   "puntos": [
+    {
+     "t": "Papel y tarea",
+     "d": "«Redacta un correo a…»"
+    },
+    {
+     "t": "Contexto",
+     "d": "Para quién y para qué"
+    },
+    {
+     "t": "Formato",
+     "d": "Largo, tono, lista o tabla"
+    },
+    {
+     "t": "Límites",
+     "d": "«Si no lo sabes, dilo»"
+    }
+   ],
+   "voz": [
+    "Una instrucción vaga da una respuesta vaga. Incluye cuatro cosas.",
+    "La tarea, con un verbo claro.",
+    "El contexto: a quién va dirigido.",
+    "El formato: por ejemplo, cien palabras y tono cordial.",
+    "Y los límites: que no invente y que avise si no lo sabe."
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Qué sí y qué no",
+   "puntos": [
+    {
+     "t": "Sí",
+     "l": [
+      "Borradores de correos",
+      "Resumir un texto público",
+      "Ordenar ideas",
+      "Explicar una fórmula de Excel"
+     ]
+    },
+    {
+     "t": "No",
+     "l": [
+      "Pegar datos personales sin autorización",
+      "Copiar una cita legal sin mirarla",
+      "Dejar que decida por ti",
+      "Usar cuentas no autorizadas"
+     ]
+    }
+   ],
+   "voz": [
+    "La regla es sencilla: la máquina propone, la persona responde.",
+    "Úsala para borradores, resúmenes e ideas.",
+    "No le des datos personales ni confidenciales si no está autorizada. Y no firmes nada que no hayas revisado."
+   ],
+   "ojo": "El Reglamento europeo de inteligencia artificial, el 2024/1689, clasifica los usos según su riesgo. Algunos están prohibidos.",
+   "citas": [
+    [
+     "L40",
+     "41",
+     "se indicará el órgano que debe ser considerado responsable a efectos de impugnación"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Si lo dice con seguridad, es correcto»",
+     "d": "Falso. Puede ser una alucinación."
+    },
+    {
+     "t": "«Resumir con IA es actuación automatizada»",
+     "d": "Falso. Hay una persona que interviene."
+    },
+    {
+     "t": "«Al dejar el puesto, puedo contar los datos»",
+     "d": "Falso. La confidencialidad se mantiene."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La seguridad con la que habla no prueba nada.",
+    "La actuación administrativa automatizada es la que se hace entera por medios electrónicos, sin que intervenga de forma directa un empleado público. Un borrador que tú revisas no lo es.",
+    "Y el deber de confidencialidad sigue aunque cambies de trabajo."
+   ],
+   "citas": [
+    [
+     "L40",
+     "41",
+     "en la que no haya intervenido de forma directa un empleado público"
+    ],
+    [
+     "LOPD",
+     "5",
+     "se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-L4041-bdf1",
+    "q-LOPD5-4aad",
+    "q-LOPD5-14c89"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Pide bien",
+     "d": "Tarea, contexto, formato y límites"
+    },
+    {
+     "t": "Protege",
+     "d": "Sin datos personales"
+    },
+    {
+     "t": "Comprueba",
+     "d": "Cifras, nombres y artículos"
+    }
+   ],
+   "voz": [
+    "Lidia ya sabe cómo hacerlo.",
+    "Pide con detalle.",
+    "Quita los datos personales, o usa la herramienta autorizada.",
+    "Y comprueba todo antes de firmar. Ahora, practica."
+   ]
+  }
+ ]
+}

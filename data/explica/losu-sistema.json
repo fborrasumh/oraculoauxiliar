@@ -1,0 +1,266 @@
+{
+ "tema": "losu-sistema",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El sistema universitario",
+   "sub": "Quién decide qué en la universidad española",
+   "voz": [
+    "Hola. La universidad se gobierna sola, pero no vive sola. La crea una ley, la evalúa una agencia y la coordinan dos órganos con nombres muy parecidos. Hoy los separamos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: una universidad nueva",
+   "puntos": [
+    {
+     "t": "Quién la crea",
+     "d": "Una ley autonómica"
+    },
+    {
+     "t": "Qué informe hace falta",
+     "d": "El de la Conferencia General de Política Universitaria"
+    },
+    {
+     "t": "Quién la autoriza a empezar",
+     "d": "La Comunidad Autónoma"
+    }
+   ],
+   "voz": [
+    "Una Comunidad Autónoma quiere una universidad pública nueva. ¿Basta un decreto?",
+    "No. Hace falta una ley de su Asamblea Legislativa.",
+    "Antes debe informar la Conferencia General de Política Universitaria. Ese informe es preceptivo: hay que pedirlo.",
+    "Y para abrir las puertas, la Comunidad comprueba los requisitos y da la autorización."
+   ],
+   "texto": "Una Comunidad Autónoma quiere crear una universidad pública en su territorio.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "LOSU",
+     "4",
+     "Por ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para qué sirve la universidad",
+   "puntos": [
+    {
+     "t": "Docencia",
+     "d": "Formar al estudiantado"
+    },
+    {
+     "t": "Investigación",
+     "d": "Generar conocimiento"
+    },
+    {
+     "t": "Transferencia",
+     "d": "Llevarlo a la sociedad"
+    }
+   ],
+   "voz": [
+    "La ley resume la misión en tres palabras.",
+    "Docencia: enseñar y preparar para una profesión.",
+    "Investigación: crear conocimiento nuevo.",
+    "Y transferencia: que ese conocimiento llegue a las empresas y a la gente."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "2",
+     "mediante la docencia, la investigación y la transferencia del conocimiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "La autonomía universitaria",
+   "puntos": [
+    {
+     "t": "La universidad decide",
+     "l": [
+      "Sus Estatutos, si es pública",
+      "Sus planes de estudio",
+      "La selección de su personal",
+      "Sus relaciones de puestos de trabajo"
+     ]
+    },
+    {
+     "t": "Y a cambio debe",
+     "l": [
+      "Rendir cuentas a la sociedad",
+      "Gestionar con transparencia",
+      "Ofrecer un servicio público de calidad"
+     ]
+    }
+   ],
+   "voz": [
+    "La autonomía es un derecho fundamental. Está en el artículo 27.10 de la Constitución.",
+    "La universidad aprueba sus normas, diseña sus estudios y elige a su personal.",
+    "A cambio, rinde cuentas del uso de sus recursos."
+   ],
+   "ojo": "La libertad de cátedra es del profesorado: libertad en la docencia, la investigación y el estudio.",
+   "citas": [
+    [
+     "LOSU",
+     "3",
+     "en virtud del derecho fundamental reconocido en el artículo 27.10 de la Constitución Española"
+    ],
+    [
+     "LOSU",
+     "3",
+     "las universidades deberán rendir cuentas a la sociedad"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos órganos que se confunden",
+   "puntos": [
+    {
+     "t": "Conferencia General de Política Universitaria",
+     "l": [
+      "Une a las Administraciones",
+      "Ministerio y Comunidades Autónomas",
+      "Informa la creación de universidades",
+      "Aprueba cada curso la oferta de plazas"
+     ]
+    },
+    {
+     "t": "Consejo de Universidades",
+     "l": [
+      "Une a las universidades",
+      "Rectores, Rectoras y cinco miembros más",
+      "Coordinación académica",
+      "Verifica los planes de estudios"
+     ]
+    }
+   ],
+   "voz": [
+    "Este es el punto que más se pregunta.",
+    "La Conferencia es política: se sientan el Ministerio y las Comunidades. Informa las universidades nuevas y aprueba la oferta de plazas.",
+    "El Consejo es académico: se sientan los Rectores y las Rectoras. Verifica los planes de estudios."
+   ],
+   "ojo": "Los dos los preside la misma persona: el Ministro o la Ministra de Universidades.",
+   "citas": [
+    [
+     "LOSU",
+     "15",
+     "es el órgano de cooperación y coordinación de la política universitaria entre las distintas Administraciones Públicas"
+    ],
+    [
+     "LOSU",
+     "16",
+     "es el órgano de coordinación académica del sistema universitario español"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La calidad",
+   "puntos": [
+    {
+     "t": "Quién responde",
+     "d": "Universidades, agencias y Administraciones, a la vez"
+    },
+    {
+     "t": "Quién evalúa",
+     "d": "ANECA y las agencias autonómicas"
+    },
+    {
+     "t": "Quién participa",
+     "d": "El Consejo de Estudiantes Universitario del Estado"
+    }
+   ],
+   "voz": [
+    "La calidad no es cosa de uno solo.",
+    "Es una responsabilidad compartida entre universidades, agencias y Administraciones.",
+    "Las agencias evalúan los títulos y acreditan al profesorado. La estatal es la ANECA.",
+    "Y el estudiantado tiene su propio órgano ante el Ministerio."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "5",
+     "es responsabilidad compartida por las universidades, las agencias de evaluación y las Administraciones Públicas con competencias en esta materia"
+    ],
+    [
+     "LOSU",
+     "17",
+     "es el órgano de participación, deliberación y consulta del estudiantado universitario ante el Ministerio de Universidades"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Una universidad pública se crea por decreto»",
+     "d": "Falso. Por ley."
+    },
+    {
+     "t": "«La Conferencia verifica los planes de estudios»",
+     "d": "Falso. Lo hace el Consejo de Universidades."
+    },
+    {
+     "t": "«Las universidades privadas aprueban Estatutos»",
+     "d": "Falso. Tienen normas de organización y funcionamiento."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La creación es por ley. Casi siempre autonómica, y de las Cortes si la universidad tiene características especiales.",
+    "Los planes de estudios los verifica el Consejo de Universidades.",
+    "Y los Estatutos son de las públicas. Las privadas tienen normas de organización y funcionamiento."
+   ],
+   "citas": [
+    [
+     "LOSU",
+     "16",
+     "Verificar la adecuación de los planes de estudios"
+    ],
+    [
+     "LOSU",
+     "3",
+     "La elaboración de sus Estatutos, en el caso de las universidades públicas, y de sus normas de organización y funcionamiento, en el caso de las universidades privadas"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-LOSU16-147c8",
+    "q-LOSU4-fffc",
+    "q-LOSU3-a20c"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Se crea",
+     "d": "Por ley, con informe preceptivo"
+    },
+    {
+     "t": "Se gobierna",
+     "d": "Con autonomía y rindiendo cuentas"
+    },
+    {
+     "t": "Se coordina",
+     "d": "Conferencia: política. Consejo: académico"
+    }
+   ],
+   "voz": [
+    "Tres ideas para cerrar.",
+    "Una universidad nace por ley.",
+    "Es autónoma, pero responde ante la sociedad.",
+    "Conferencia para la política, Consejo para lo académico. Ahora, practica."
+   ]
+  }
+ ]
+}
