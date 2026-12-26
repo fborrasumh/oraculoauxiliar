@@ -45,12 +45,17 @@ prl|Derechos y prevención|La prevención de riesgos laborales|LPRL:1-4,14-29,33
 admin-electronica|Oficina y atención|Administración electrónica, registro y sede|L39:16,31,41,43,70;L40:38-46
 atencion|Oficina y atención|La atención al público y la información administrativa|
 archivo|Oficina y atención|Documento, registro y archivo|L39:16,17,26,27
+losu-sistema|Universidad|El sistema universitario y la autonomía de las universidades (LOSU)|LOSU:1-5,14-17
+losu-gobierno|Universidad|El gobierno y la gestión de las universidades públicas (LOSU)|LOSU:38-54,57,89-94
+losu-estudios|Universidad|Los títulos universitarios y los derechos del estudiantado|LOSU:7-9,31-37;RDEU:3-5,9-20,36-37
+personal-investigador|Universidad|El personal investigador (Ley 14/2011)|LCTI:12-16,20-23
 informatica|Informática|Informática básica y seguridad digital|
 windows|Informática|Windows 11 y gestión de archivos|
 word|Informática|Procesador de textos: Word|
 excel|Informática|Hoja de cálculo: Excel|
 access|Informática|Bases de datos: Access|
 correo-internet|Informática|Correo, Teams e Internet|
+ia-generativa|Informática|Inteligencia artificial generativa en la oficina|LOPD:5,11;L40:41
 psicotecnicos|Psicotécnicos|Pruebas psicotécnicas|'''
 
 # Ideas clave de los temas que no se estudian en una ley (elaboración propia, sin valor oficial)
@@ -66,6 +71,7 @@ IDEAS = {
  'excel': ['Toda fórmula empieza por =.', 'Referencia relativa: A1. Absoluta: $A$1. F4 alterna entre ellas.', 'Funciones básicas: SUMA, PROMEDIO, CONTAR, CONTARA, MAX, MIN, SI, BUSCARV.', 'Errores: #¡DIV/0! (división por cero), #¿NOMBRE? (nombre no reconocido), #¡REF! (referencia no válida).'],
  'access': ['Objetos: tablas, consultas, formularios, informes, macros y módulos.', 'La clave principal identifica cada registro sin repeticiones.', 'Las relaciones pueden ser de uno a uno, de uno a varios o de varios a varios.'],
  'correo-internet': ['CC envía copia visible; CCO, copia oculta a los demás destinatarios.', 'Responder a todos escribe al remitente y al resto de destinatarios visibles.', 'HTTPS cifra la comunicación entre el navegador y el sitio web.', 'En Teams, @mención avisa a una persona o a un canal.'],
+ 'ia-generativa': ['Una IA generativa produce texto, imágenes o tablas a partir de una instrucción, llamada prompt.', 'Puede inventar datos con total seguridad: eso se llama alucinación. Comprueba siempre cifras, nombres y artículos.', 'No escribas datos personales ni confidenciales en una herramienta que tu organización no haya autorizado.', 'NotebookLM responde a partir de los documentos que tú le das; ChatGPT, Gemini y Copilot son asistentes de uso general.'],
  'psicotecnicos': ['Practica con tiempo: no te atasques en una pregunta.', 'Series: prueba diferencias, multiplicaciones y series intercaladas.', 'Orden alfabético: compara letra a letra; lo más corto va antes si es igual hasta ahí.'],
  'presupuesto-estado': ['Elaboración: el Gobierno. Examen, enmienda y aprobación: las Cortes Generales (art. 134 CE).', 'Fases del gasto: aprobación, compromiso, reconocimiento de la obligación, ordenación del pago y pago material.'],
  'archivo': ['Por su etapa: archivo de gestión, archivo intermedio y archivo histórico.', 'Sistemas de ordenación habituales: alfabético, numérico, cronológico, geográfico y por materias.'],
@@ -233,6 +239,9 @@ def anade(clave, archivo, nombre, bloques, minutos, penal, nota, fecha, fuente):
     nums = [t['num'] for t in ts]
     for i, b in enumerate(bloques.split(',')):
         k, _, r = b.partition(':')
+        if r == 'todo':
+            bs.append({'nombre': 'Todo el temario', 'n': int(k), 'todo': True})
+            continue
         de, a = (nums.index(x) for x in r.split('-')) if r else (0, len(ts) - 1)
         for t in ts[de:a + 1]:
             t['bloque'] = i
@@ -266,6 +275,24 @@ for cod, prov in (('46', 'Valencia'), ('12', 'Castellón')):
             SIN_TEST.add(clave)
         if 'n' in marcas:
             tem[clave]['entidad'], tem[clave]['prov'] = nombre, cod
+# Universidades: data/universidades.txt, con las mismas columnas que bop_46.txt; en vez de «marcas» lleva «sigla provincia».
+#   En los bloques, «todo» indica una prueba sobre el temario completo.  En FALTA_UNI, lo que es normativa propia de cada universidad.
+FALTA_UNI = {
+ 'umh': {'I.4': 'los trámites y el boletín electrónico de la UMH', 'II.7': 'Estatutos de la UMH (Decreto 208/2004, del Consell)', 'II.8': 'la organización propia de la UMH', 'II.9': 'la organización propia de la UMH', 'II.10': 'los campus de la UMH',
+         'II.11': 'VI Plan Director de la UMH', 'II.13': 'los grados y las normativas de la UMH, y el Decreto 101/2024, del Consell', 'II.14': 'Bases de ejecución del presupuesto de la UMH', 'II.15': 'Bases de ejecución del presupuesto y normativa de ayudas y convenios de la UMH',
+         'II.16': 'la tramitación de contratos propia de la UMH', 'II.17': 'la evaluación del desempeño de la UMH', 'II.20': 'Drive, Chat, Meet y Calendar'},
+ 'uv': {'7': 'Reglamento de ejecución presupuestaria de la Universitat de València', '14': 'Estatutos de la Universitat de València', '15': 'Estatutos de la Universitat de València'}}
+for l in (R/'data'/'universidades.txt').read_text(encoding='utf-8').splitlines():
+    clave, archivo, nombre, dogv, anuncio, bloques, minutos, penal, sigla, nota, url = l.split('|')
+    f, n = dogv.split('_')
+    sigla, prov = sigla.split()
+    anade(clave, archivo, nombre, bloques, minutos, penal, nota, f, {'txt': f'DOGV núm. {n}, de {dia(f)} ({anuncio})', 'url': url})
+    x = tem[clave]
+    x.update(nombre=f'Auxiliar Administrativo (C2) de {nombre}', entidad=nombre.removeprefix('la '), prov=prov, uni=sigla)
+    for t in x['temas']:
+        if t['num'] in FALTA_UNI[sigla]:
+            t['falta'] = FALTA_UNI[sigla][t['num']]
+        assert t['comunes'] or t.get('falta', '').find('materia') < 0, (clave, t['num'])
 for clave, url in BASES.items():
     f = tem[clave]['fuente']
     f['txt'], f['url'] = 'Bases íntegras del ayuntamiento. Extracto en el ' + f['txt'], url
