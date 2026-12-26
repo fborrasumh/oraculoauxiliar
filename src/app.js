@@ -12,6 +12,8 @@ const fechaLey = f => fecha(`${f.slice(0, 4)}-${f.slice(4, 6)}-${f.slice(6, 8)}`
 const urlLey = (ley, b) => `https://www.boe.es/buscar/act.php?id=${D.leyes[ley].boe}${b ? '#' + b : ''}`;
 
 /* ── catálogo de oposiciones ── */
+const UNIS = {umh: 'Universidad Miguel Hernández de Elche', ua: 'Universidad de Alicante', uv: 'Universitat de València', upv: 'Universitat Politècnica de València', uji: 'Universitat Jaume I'};
+const convUni = u => D.conv.anuncios.filter(a => a.uni === u);
 const PROVS = {'03': 'Alicante', '12': 'Castellón', '46': 'Valencia'};
 const BOPS = {   // boletín de cada provincia; solo el de Alicante tiene un enlace fijo por número
   '03': b => `https://www.dip-alicante.es/bop2/pdftotal/${b.fecha.replace(/-/g, '/')}_${b.num}/bop.pdf`, '12': () => 'https://bop.dipcas.es/', '46': () => 'https://bop.dival.es/bop/'};
@@ -19,9 +21,9 @@ const OPS = (() => {
   const o = [{id: 'age', nombre: 'Administración del Estado', nivel: 'Estatal', tem: 'age', conv: []}, {id: 'gva', nombre: 'Generalitat Valenciana', nivel: 'Autonómica', tem: 'gva', conv: []}];
   for (const m of D.municipios) o.push({id: 'm' + m.id, nombre: m.nombre, nivel: 'Municipal', prov: m.id.slice(0, 2), tem: D.temarios[norm(m.nombre)] ? norm(m.nombre) : 'local', conv: D.conv.anuncios.filter(a => a.mun === m.id)});
   const otros = {};
-  for (const a of D.conv.anuncios.filter(x => !x.mun)) { const n = a.organismo.replace('Diputacion', 'Diputación').replace('/Alacant', ''); (otros[n] = otros[n] || []).push(a); }
+  for (const a of D.conv.anuncios.filter(x => !x.mun && !x.uni)) { const n = a.organismo.replace('Diputacion', 'Diputación').replace('/Alacant', ''); (otros[n] = otros[n] || []).push(a); }
   for (const n in otros) o.push({id: 'o' + norm(n).replace(/ /g, '-'), nombre: n, nivel: 'Provincial', prov: otros[n][0].prov || '03', tem: D.temarios[norm(n)] ? norm(n) : 'local', conv: otros[n]});
-  for (const [k, x] of Object.entries(D.temarios)) if (x.entidad) o.push({id: 'o' + k.replace(/ /g, '-'), nombre: x.entidad, nivel: 'Provincial', prov: x.prov, tem: k, conv: []});
+  for (const [k, x] of Object.entries(D.temarios)) if (x.entidad) o.push({id: 'o' + k.replace(/ /g, '-'), nombre: x.entidad, nivel: x.uni ? 'Universitaria' : 'Provincial', prov: x.prov, tem: k, conv: x.uni ? convUni(x.uni) : []});
   return o;
 })();
 const OP = Object.fromEntries(OPS.map(o => [o.id, o]));
@@ -59,10 +61,16 @@ function listaMun() {
 }
 const pieInicio = () => S.ops.length ? `<b>${S.ops.length === 1 ? '1 oposición elegida' : S.ops.length + ' oposiciones elegidas'}</b><button class="btn btn-primary" type="button" data-ir="plan">Ver mi plan</button>` : '<span class="oa-mini">Marca al menos una oposición para ver tu plan.</span>';
 
+const otrasUnis = () => {   // las que no tienen temario: última convocatoria del BOE, si la hay
+  const l = Object.keys(UNIS).filter(u => !Object.values(D.temarios).some(x => x.uni === u)), con = l.filter(u => convUni(u).length), sin = l.filter(u => !convUni(u).length).map(u => UNIS[u]);
+  return `<p class="oa-mini" style="margin-top:12px;max-width:80ch">Sin temario en la app: ${con.map(u => { const c = convUni(u)[0]; return `${esc(UNIS[u])} (<a href="https://www.boe.es/diario_boe/txt.php?id=${c.boe}" target="_blank" rel="noopener">última convocatoria, ${fecha(c.fecha)}</a>${/Sistema selectivo: Concurso\./i.test(c.detalle[0]) ? ', por concurso de méritos, sin examen' : ''})`; }).concat(sin.length ? `${sin.join(' y ')} (ninguna plaza de auxiliar administrativo en el BOE desde ${fecha(D.conv.desde)})` : []).join('; ')}.</p>`;
+};
+
 const VISTAS = {
   inicio: () => `<h1>Prepara varias oposiciones de auxiliar administrativo a la vez</h1>
     <p class="oa-lede">Marca las que te interesan. Los temarios se parecen mucho: aquí estudias cada tema una vez y ves para cuáles te sirve. ¿Vas en coche? <a href="podcast.html">Escucha los temas en el pódcast</a>.</p>
     <h2>Estado y Generalitat</h2><div class="oa-ops">${OPS.filter(o => o.tem === 'age' || o.tem === 'gva').map(tarjetaOp).join('')}</div>
+    <h2>Universidades públicas</h2><div class="oa-ops">${OPS.filter(o => o.nivel === 'Universitaria').map(tarjetaOp).join('')}</div>${otrasUnis()}
     <h2>Municipios de Alicante, Castellón y Valencia</h2>
     <div class="oa-fila" style="margin-bottom:14px"><input class="oa-in" id="busca" type="search" placeholder="Busca entre los ${D.municipios.length} municipios" aria-label="Buscar municipio"><select class="oa-sel" id="prov" aria-label="Provincia"><option value="">Las tres provincias</option>${Object.entries(PROVS).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select><label class="oa-fila"><input type="checkbox" id="soloConv" checked> Solo con convocatoria desde 2024</label></div>
     <div class="oa-ops" id="muns"></div>
@@ -88,7 +96,7 @@ const VISTAS = {
     if (!sel().length) return sinSel();
     return `<h1>Temario</h1><p class="oa-lede">El programa de cada oposición y los temas en los que se estudia aquí.</p>${sel().map((o, i) => { const x = D.temarios[o.tem]; return `<details class="card"${i ? '' : ' open'}><summary><b>${esc(o.nombre)}</b> ${etiqueta(o)}</summary>
       <p class="oa-mini">Fuente: ${x.fuente.url ? `<a href="${x.fuente.url}" target="_blank" rel="noopener">${esc(x.fuente.txt)}</a>` : esc(x.fuente.txt)}</p>
-      ${x.temas.map(z => `<div class="oa-tema" style="grid-template-columns:minmax(0,1fr)"><div><b>${esc(z.num)}. ${esc(z.texto)}</b>${z.falta ? `<p class="oa-mini"><span class="oa-tag or">Estudia aparte: ${esc(z.falta)}</span> ${z.comunes.length ? 'No está en el texto consolidado del BOE; búscala' : 'Prepáralo con la documentación que encuentres'} en la web o el boletín de quien convoca.</p>` : ''}<p class="oa-mini">${z.comunes.map(c => `<button class="oa-link" type="button" data-tema="${c}">${esc(TEMA[c].nombre)}</button>`).join(' · ')}</p></div></div>`).join('')}</details>`; }).join('')}`;
+      ${x.temas.map(z => `<div class="oa-tema" style="grid-template-columns:minmax(0,1fr)"><div><b>${esc(z.num)}. ${esc(z.texto)}</b>${z.falta ? `<p class="oa-mini"><span class="oa-tag or">Estudia aparte: ${esc(z.falta)}</span> ${o.nivel === 'Universitaria' ? 'La app no lo cubre: búscalo' : z.comunes.length ? 'No está en el texto consolidado del BOE; búscala' : 'Prepáralo con la documentación que encuentres'} en la web o el boletín de quien convoca.</p>` : ''}<p class="oa-mini">${z.comunes.map(c => `<button class="oa-link" type="button" data-tema="${c}">${esc(TEMA[c].nombre)}</button>`).join(' · ')}</p></div></div>`).join('')}</details>`; }).join('')}`;
   },
 
   practica: () => {
@@ -125,8 +133,8 @@ const VISTAS = {
     <p class="oa-mini">Preguntas distintas respondidas: ${Object.keys(S.hist).length}. Simulacros: ${S.examenes.length}. Preguntas generadas: ${S.gen.length}. La copia no incluye tu clave de IA.</p>`,
 
   metodo: () => `<h1>Cómo se hace y qué no garantiza</h1><div class="card" style="max-width:820px">
-    <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV), ${OPS.filter(o => o.nivel === 'Provincial' && D.temarios[o.tem].oficial).length} entidades provinciales y ${Object.entries(PROVS).map(([k, n]) => `${D.municipios.filter(m => m.id.startsWith(k) && D.temarios[norm(m.nombre)]).length} municipios de ${n}`).join(', ')} (sus bases, casi todas en el BOP de su provincia). El vínculo de cada uno lleva a su boletín. Si esa convocatoria ya terminó, sirve de referencia: la siguiente puede cambiar. Los demás municipios usan un temario orientativo de elaboración propia.</p>
-    <h3>Convocatorias</h3><p>Se rastrean en el BOE los anuncios de Alicante, Castellón y Valencia desde el ${fecha(D.conv.desde)} hasta el ${fecha(D.conv.hasta)}. Puede faltar alguna que no se anunciara allí, como las bolsas de empleo.</p>
+    <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV), ${OPS.filter(o => o.nivel === 'Provincial' && D.temarios[o.tem].oficial).length} entidades provinciales, ${OPS.filter(o => o.nivel === 'Universitaria').length} universidades (DOGV) y ${Object.entries(PROVS).map(([k, n]) => `${D.municipios.filter(m => m.id.startsWith(k) && D.temarios[norm(m.nombre)]).length} municipios de ${n}`).join(', ')} (sus bases, casi todas en el BOP de su provincia). El vínculo de cada uno lleva a su boletín. Si esa convocatoria ya terminó, sirve de referencia: la siguiente puede cambiar. Los demás municipios usan un temario orientativo de elaboración propia.</p>
+    <h3>Convocatorias</h3><p>Se rastrean en el BOE los anuncios de Alicante, Castellón y Valencia, y los de sus cinco universidades públicas, desde el ${fecha(D.conv.desde)} hasta el ${fecha(D.conv.hasta)}. Puede faltar alguna que no se anunciara allí, como las bolsas de empleo.</p>
     <h3>Preguntas</h3><p>${D.preguntas.filter(q => q.origen.tipo === 'age').length} son de exámenes oficiales del Estado de 2022 a 2026, con la respuesta de la plantilla publicada. Una ley o un programa pueden haber cambiado desde entonces.</p>
     <p>${D.preguntas.filter(q => q.origen.tipo === 'ley').length} están redactadas con IA y contrastadas automáticamente: un programa comprueba que la frase de la ley que justifica cada respuesta sigue, literal, en el texto vigente del BOE. Último contraste: ${fecha(D.contrastado)}. No las ha revisado una persona experta, y el control no detecta una pregunta mal planteada.</p>
     <h3>Predicción</h3><p>Solo el Estado tiene bastantes exámenes publicados para estimar cuántas preguntas caerán de cada tema. Nunca predice preguntas concretas.</p></div>`

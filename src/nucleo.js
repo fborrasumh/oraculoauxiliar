@@ -84,8 +84,8 @@ const llano = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
 /* Peso de cada tema común en un temario (suma 1). Dentro de cada bloque se usa «esperadas» ({idTemaOficial: n}, de la predicción)
    o, si no hay exámenes detrás, un reparto a partes iguales. */
 function pesos(temario, esperadas) {
-  const bl = temario.examen.bloques.map((b, i) => ({n: b.n, ts: temario.temas.filter(x => x.bloque === i && x.comunes.length)}));   // sin materias que la app no cubre
-  const fuera = temario.temas.filter(x => x.bloque == null && x.comunes.length), en = bl.reduce((a, b) => a + b.ts.length, 0);
+  const bl = temario.examen.bloques.map((b, i) => ({n: b.n, ts: temario.temas.filter(x => (b.todo || x.bloque === i) && x.comunes.length)}));   // sin materias que la app no cubre
+  const fuera = bl.some((_, i) => temario.examen.bloques[i].todo) ? [] : temario.temas.filter(x => x.bloque == null && x.comunes.length), en = bl.reduce((a, b) => a + b.ts.length, 0);
   bl.push({n: bl.reduce((a, b) => a + b.n, 0) * fuera.length / en, ts: fuera});   // temas de otros ejercicios: pesan como la media de los del test
   const out = {}, tot = bl.reduce((a, b) => a + b.n, 0);
   for (const {n: nb, ts} of bl) for (const x of ts) {
@@ -108,7 +108,7 @@ function montaExamen(temario, pesosTemario, banco, n, semilla, prefiere = () => 
   const r = rng(semilla), usados = new Set(), sel = [], tot = temario.examen.bloques.reduce((a, b) => a + b.n, 0);
   const npb = reparto(temario.examen.bloques.map((b, i) => ({id: i, cuota: b.n / tot})), n);
   temario.examen.bloques.forEach((b, i) => {
-    const ids = [...new Set(temario.temas.filter(x => x.bloque === i).flatMap(x => x.comunes))];
+    const ids = [...new Set(temario.temas.filter(x => b.todo || x.bloque === i).flatMap(x => x.comunes))];
     const orden = baraja(banco.filter(q => q.temas.some(x => ids.includes(x))), r).sort((x, y) => prefiere(y, i) - prefiere(x, i));
     const w = ids.reduce((a, x) => a + (pesosTemario[x] || 0), 0) || 1, rep = reparto(ids.map(x => ({id: x, cuota: (pesosTemario[x] || 0) / w})), npb[i]), bl = [];
     const toma = q => { usados.add(q.id); bl.push(q); };
