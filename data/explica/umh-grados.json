@@ -1,0 +1,345 @@
+{
+ "tema": "umh-grados",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Estudiar en la UMH",
+   "sub": "Grados, permanencia, créditos y precios",
+   "voz": [
+    "Hola. En una secretaría de la universidad te van a preguntar cuatro cosas: qué puedo estudiar, si me pueden echar, qué me convalidan y cuánto cuesta. Hoy tendrás las cuatro respuestas."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: Hugo cambia de carrera",
+   "puntos": [
+    {
+     "t": "Aprobó 24 créditos",
+     "d": "Pasa el mínimo de primero"
+    },
+    {
+     "t": "Pide reconocimiento",
+     "d": "De las asignaturas que ya superó"
+    },
+    {
+     "t": "Paga",
+     "d": "El 25 % de cada crédito reconocido"
+    }
+   ],
+   "voz": [
+    "Hugo cursó primero de un grado en Elche y quiere cambiarse a otro. ¿Qué le decimos en ventanilla?",
+    "Aprobó veinticuatro créditos. Superó el mínimo de primero, que son seis.",
+    "En el grado nuevo puede pedir que le reconozcan asignaturas.",
+    "Por cada crédito reconocido se paga el veinticinco por ciento. Pero hay exenciones: el primer cambio de grado dentro de la misma universidad, para los créditos básicos."
+   ],
+   "texto": "Hugo quiere dejar un grado de la UMH y empezar otro en la misma universidad.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "PERM",
+     "2",
+     "deberá superar, como mínimo, 6 créditos ECTS"
+    ],
+    [
+     "RECON",
+     "7",
+     "el coste del crédito reconocido es del 25 % del precio del crédito en primera matrícula"
+    ],
+    [
+     "D101",
+     "11",
+     "Esta exención se aplicará para un único cambio de titulación y en un único sentido"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Dónde se estudia cada cosa",
+   "puntos": [
+    {
+     "t": "Altea",
+     "d": "Bellas Artes",
+     "a": "Artes"
+    },
+    {
+     "t": "Sant Joan d’Alacant",
+     "d": "Medicina, Farmacia, Enfermería, Fisioterapia…",
+     "a": "Salud"
+    },
+    {
+     "t": "Orihuela",
+     "d": "ADE, Políticas, Alimentos, Agroambiental…",
+     "a": "Empresa y campo"
+    },
+    {
+     "t": "Elche",
+     "d": "La oferta más amplia",
+     "a": "Derecho, Psicología, ingenierías…"
+    }
+   ],
+   "voz": [
+    "Primera pregunta: qué se estudia y dónde. Es la oferta del curso 2026 a 2027.",
+    "En Altea, Bellas Artes.",
+    "En Sant Joan, las ciencias de la salud.",
+    "En Orihuela, empresa, ciencias políticas, alimentos y agroambiental.",
+    "Y en Elche, la mayoría: derecho, periodismo, psicología, biotecnología y las ingenierías."
+   ],
+   "ojo": "Administración y Dirección de Empresas se imparte en dos campus: Elche y Orihuela. Seguridad Pública y Privada, en línea.",
+   "citas": [
+    [
+     "CAMPUS",
+     "4",
+     "Campus de Altea: Bellas Artes"
+    ],
+    [
+     "CAMPUS",
+     "4",
+     "Campus de Sant Joan d'Alacant: Enfermería; Farmacia; Fisioterapia; Medicina; Podología; Terapia Ocupacional"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Tiempo completo o parcial",
+   "puntos": [
+    {
+     "t": "Tiempo completo",
+     "l": [
+      "Es lo ordinario",
+      "Primer curso: 60 créditos",
+      "Después: más de 36 y hasta 78"
+     ]
+    },
+    {
+     "t": "Tiempo parcial",
+     "l": [
+      "Hay que justificarlo en primero",
+      "Primer curso: 30 créditos",
+      "Después: de 12 a 36"
+     ]
+    }
+   ],
+   "voz": [
+    "La dedicación la marcan los créditos.",
+    "A tiempo completo, el primer curso son sesenta créditos. Después, más de treinta y seis y hasta setenta y ocho.",
+    "A tiempo parcial, el primer curso son treinta. Después, de doce a treinta y seis."
+   ],
+   "citas": [
+    [
+     "PERM",
+     "1",
+     "debiendo matricularse de 60 créditos o del primer curso completo"
+    ],
+    [
+     "PERM",
+     "1",
+     "La matrícula a tiempo parcial en el primer curso será de 30 ECTS"
+    ],
+    [
+     "PERM",
+     "1",
+     "de un mínimo superior a 36 y un máximo de 78 ECTS"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "¿Me pueden echar?",
+   "puntos": [
+    {
+     "t": "Primer año",
+     "d": "Aprobar 6 créditos"
+    },
+    {
+     "t": "Después",
+     "d": "50 % en dos años, o 75 % en el segundo"
+    },
+    {
+     "t": "Con el 80 % del plan",
+     "d": "Ya no se aplican los límites"
+    }
+   ],
+   "voz": [
+    "Es la pregunta con más nervios.",
+    "El primer año hay que aprobar seis créditos.",
+    "Después, la mitad de lo matriculado en dos años. O el setenta y cinco por ciento en el segundo.",
+    "Y cuando has superado el ochenta por ciento de la carrera, estas normas dejan de aplicarse."
+   ],
+   "ojo": "Quien incumple a tiempo completo pasa a tiempo parcial dos cursos. Quien incumple a tiempo parcial debe dejar esos estudios.",
+   "citas": [
+    [
+     "PERM",
+     "3",
+     "deberá superar durante los dos años académicos siguientes el 50 % de los créditos matriculados"
+    ],
+    [
+     "PERM",
+     "3",
+     "No se aplicarán estas normas de permanencia al estudiantado que haya superado el 80 % de los créditos del plan de estudios"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Reconocer y transferir",
+   "puntos": [
+    {
+     "t": "Reconocer",
+     "l": [
+      "El crédito cuenta para el título nuevo",
+      "Equivalencia mínima del 75 %",
+      "Nunca el trabajo fin de grado, salvo movilidad"
+     ]
+    },
+    {
+     "t": "Transferir",
+     "l": [
+      "El crédito solo se anota en el expediente",
+      "Con el 50 % de la carrera superado",
+      "A petición del estudiante"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos palabras parecidas y muy distintas.",
+    "Reconocer es aprovechar el crédito: cuenta para el título nuevo.",
+    "Transferir es solo anotarlo en el expediente."
+   ],
+   "ojo": "También se reconocen actividades: 25 horas por cada crédito y un mínimo de 10 horas.",
+   "citas": [
+    [
+     "RECON",
+     "3",
+     "la equivalencia que debe darse para poder llevar a cabo el reconocimiento de créditos correspondiente será de al menos el 75 %"
+    ],
+    [
+     "RECON",
+     "8",
+     "una vez que éste haya superado al menos el 50 % de los créditos de la enseñanza en la que está matriculado"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuánto se paga",
+   "puntos": [
+    {
+     "t": "Exento",
+     "d": "Familia numerosa especial, discapacidad del 33 %…",
+     "a": "Paga 0"
+    },
+    {
+     "t": "Mitad",
+     "d": "Familia numerosa o monoparental general",
+     "a": "50 %"
+    },
+    {
+     "t": "Sin docencia",
+     "d": "Solo derecho a examen",
+     "a": "25 % del crédito"
+    },
+    {
+     "t": "Sin residencia",
+     "d": "Estudiantado extranjero no comunitario",
+     "a": "El doble, con excepciones"
+    }
+   ],
+   "voz": [
+    "Los precios los fija el Decreto 101 de 2024, del Consell, para toda la Comunitat.",
+    "No pagan, entre otros, las familias numerosas de categoría especial y quien tiene una discapacidad de al menos el treinta y tres por ciento.",
+    "Paga la mitad la familia numerosa o monoparental de categoría general.",
+    "Una asignatura sin docencia, solo con examen, cuesta el veinticinco por ciento.",
+    "Y el estudiantado extranjero no comunitario y sin residencia paga el doble, salvo excepciones."
+   ],
+   "ojo": "Se paga de una vez, en dos plazos o hasta en ocho. Quien no paga pierde la matrícula y lo ya abonado.",
+   "citas": [
+    [
+     "D101",
+     "12",
+     "Tener la condición de miembro de una familia numerosa de categoría especial"
+    ],
+    [
+     "D101",
+     "13",
+     "una bonificación del cincuenta por ciento (50%)"
+    ],
+    [
+     "D101",
+     "3",
+     "se abonará por cada crédito el veinticinco por ciento (25%)"
+    ],
+    [
+     "D101",
+     "6",
+     "se le aplicará el doble de los precios públicos"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Transferir y reconocer es lo mismo»",
+     "d": "Falso. Transferir solo anota."
+    },
+    {
+     "t": "«La familia numerosa general no paga»",
+     "d": "Falso. Paga la mitad."
+    },
+    {
+     "t": "«El mínimo de primero son 12 créditos»",
+     "d": "Falso. Son 6."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Reconocer cuenta para el título. Transferir solo anota.",
+    "No paga la familia numerosa especial. La general paga la mitad.",
+    "Y el mínimo de primero son seis créditos, una sola asignatura."
+   ],
+   "citas": [
+    [
+     "RECON",
+     "8",
+     "que no hayan conducido a la obtención de un título oficial"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-PERM2-63ff",
+    "q-D10113-aba8",
+    "q-RECON7-f9dd"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Permanencia",
+     "d": "6 en primero; después, 50 % o 75 %"
+    },
+    {
+     "t": "Créditos",
+     "d": "Reconocer cuenta; transferir anota"
+    },
+    {
+     "t": "Precios",
+     "d": "Especial, exenta. General, la mitad"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "Seis créditos en primero.",
+    "Reconocer cuenta y transferir anota.",
+    "Y familia numerosa: especial, no paga; general, la mitad."
+   ],
+   "nota": "La carga de cada grado la fija su plan de estudios. La regla general está en el tema de los títulos universitarios."
+  }
+ ]
+}

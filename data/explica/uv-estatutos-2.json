@@ -1,0 +1,414 @@
+{
+ "tema": "uv-estatutos-2",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Estatutos de la Universitat de València (II)",
+   "sub": "Órganos centrales, estudios, régimen jurídico y Sindicatura",
+   "voz": [
+    "Hola. Segunda parte de los Estatutos de la Universitat de València. Aquí están los órganos centrales, la elección al Rectorado y la Sindicatura de Greuges. Vamos con los números que se preguntan."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el Claustro contra el Rectorado",
+   "puntos": [
+    {
+     "t": "Quién firma",
+     "d": "Un tercio del Claustro"
+    },
+    {
+     "t": "Qué mayoría",
+     "d": "Dos tercios"
+    },
+    {
+     "t": "Qué pasa después",
+     "d": "Elecciones"
+    }
+   ],
+   "voz": [
+    "Una parte del Claustro quiere que la rectora deje el cargo. ¿Puede conseguirlo?",
+    "La moción de censura la debe firmar al menos un tercio de sus miembros.",
+    "Para aprobarla hacen falta dos tercios.",
+    "Si sale, la rectora cesa, queda en funciones y se convocan elecciones. Si no sale, quienes firmaron no pueden presentar otra hasta pasado un año."
+   ],
+   "texto": "Varios claustrales preparan una moción de censura contra la rectora.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "EUV",
+     "104",
+     "firmada, al menos, por un tercio de sus miembros"
+    ],
+    [
+     "EUV",
+     "104",
+     "por las dos terceras partes de sus miembros"
+    ],
+    [
+     "EUV",
+     "104",
+     "ninguna de las personas firmantes podrá presentar otra hasta pasado un año"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El Claustro",
+   "puntos": [
+    {
+     "t": "Tamaño",
+     "d": "300 elegidos",
+     "a": "Más rectora, secretaría y gerencia"
+    },
+    {
+     "t": "Se renueva",
+     "d": "Cada seis años",
+     "a": "El estudiantado, según el reglamento"
+    },
+    {
+     "t": "Se reúne",
+     "d": "Al menos una vez al año",
+     "a": "O si lo pide el 10 %"
+    },
+    {
+     "t": "Se convoca",
+     "d": "Con 15 días naturales",
+     "a": "24 horas si es urgente"
+    }
+   ],
+   "voz": [
+    "El Claustro es el órgano máximo de representación y participación.",
+    "Tiene trescientos miembros elegidos. Treinta y uno son del personal técnico, de gestión y de administración y servicios.",
+    "Se renueva cada seis años.",
+    "Se reúne como mínimo una vez al año, y también si lo pide el diez por ciento.",
+    "Se convoca con quince días naturales. Si hay urgencia, veinticuatro horas."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "81",
+     "Treinta y un miembros elegidos por y entre el personal técnico, de gestión y de administración y servicios"
+    ],
+    [
+     "EUV",
+     "85",
+     "al menos con 15 días naturales de antelación"
+    ],
+    [
+     "EUV",
+     "85",
+     "con una antelación mínima de 24 horas"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Tres órganos, tres papeles",
+   "puntos": [
+    {
+     "t": "Claustro",
+     "l": [
+      "Representa",
+      "Elabora los Estatutos",
+      "Controla"
+     ]
+    },
+    {
+     "t": "Consejo de Gobierno",
+     "l": [
+      "Gobierna",
+      "Dicta la mayoría de los reglamentos",
+      "Convoca elecciones"
+     ]
+    },
+    {
+     "t": "Consejo Social",
+     "l": [
+      "Es la sociedad",
+      "Supervisa la economía",
+      "Atrae financiación"
+     ]
+    }
+   ],
+   "voz": [
+    "Tres órganos que no debes cruzar.",
+    "El Claustro representa, elabora los Estatutos y controla.",
+    "El Consejo de Gobierno gobierna y dicta los reglamentos que no son de otros.",
+    "Y el Consejo Social representa a la sociedad valenciana y supervisa las actividades económicas."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "83",
+     "Elaborar los Estatutos y las modificaciones de los mismos"
+    ],
+    [
+     "EUV",
+     "87",
+     "ejerce la potestad reglamentaria no reservada a otros órganos de la Universitat"
+    ],
+    [
+     "EUV",
+     "118",
+     "Supervisar las actividades económicas y administrativas de la Universitat de València"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Rectora o rector",
+   "puntos": [
+    {
+     "t": "Mandato",
+     "d": "6 años, sin renovación"
+    },
+    {
+     "t": "Requisitos",
+     "d": "3 sexenios, 3 quinquenios y 4 años de gestión"
+    },
+    {
+     "t": "Quién vota",
+     "d": "Toda la comunidad"
+    },
+    {
+     "t": "Quién nombra",
+     "d": "La Generalitat"
+    }
+   ],
+   "voz": [
+    "El Rectorado tiene reglas nuevas.",
+    "Seis años, y no se repite.",
+    "Se piden tres sexenios de investigación, tres quinquenios de docencia y cuatro años de gestión en un cargo.",
+    "Vota toda la comunidad universitaria.",
+    "Y nombra el órgano competente de la Generalitat."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "96",
+     "por un período de seis años, improrrogables y no renovables"
+    ],
+    [
+     "EUV",
+     "96",
+     "tres sexenios de investigación, tres quinquenios docentes y cuatro años de experiencia de gestión universitaria"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuánto pesa cada voto",
+   "puntos": [
+    {
+     "t": "Profesorado permanente",
+     "d": "51 %",
+     "a": "Funcionario o laboral"
+    },
+    {
+     "t": "Estudiantado",
+     "d": "25 %",
+     "a": "Un cuarto"
+    },
+    {
+     "t": "Resto de profesorado",
+     "d": "12,67 %",
+     "a": "No permanente"
+    },
+    {
+     "t": "Administración y servicios",
+     "d": "10 %",
+     "a": "Tu grupo"
+    },
+    {
+     "t": "Predoctoral",
+     "d": "1,33 %",
+     "a": "En formación"
+    }
+   ],
+   "voz": [
+    "El voto es ponderado. Suma cien.",
+    "El profesorado permanente pesa un cincuenta y uno por ciento.",
+    "El estudiantado, un veinticinco.",
+    "El resto del profesorado, un doce con sesenta y siete.",
+    "El personal técnico, de gestión y de administración y servicios, un diez.",
+    "Y el personal predoctoral, el uno con treinta y tres que falta."
+   ],
+   "ojo": "En primera votación hace falta mayoría absoluta de votos ponderados. En la segunda, simple.",
+   "citas": [
+    [
+     "EUV",
+     "101",
+     "tiene el valor de un 51% del total de votos"
+    ],
+    [
+     "EUV",
+     "101",
+     "El voto del estudiantado tiene el valor de un 25%"
+    ],
+    [
+     "EUV",
+     "101",
+     "tiene el valor de un 10%"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Estudios y normas",
+   "puntos": [
+    {
+     "t": "Títulos",
+     "l": [
+      "Los oficiales valen en todo el Estado",
+      "Los otorga la rectora en nombre del jefe del Estado",
+      "Los propios, en nombre de la Universitat"
+     ]
+    },
+    {
+     "t": "Normas y registro",
+     "l": [
+      "Las normas internas se llaman reglamentos",
+      "Hay un Registro Electrónico General",
+      "Y una Oficina General de Asistencia"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos bloques rápidos.",
+    "En los estudios, separa los títulos oficiales de los propios. Los oficiales los otorga la rectora o el rector en nombre del jefe del Estado.",
+    "Y en el régimen jurídico, recuerda que las normas internas se llaman reglamentos, y que hay un registro electrónico con oficinas de asistencia."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "121",
+     "son otorgados por la rectora o el rector en nombre del jefe del Estado"
+    ],
+    [
+     "EUV",
+     "225",
+     "se denominan reglamentos"
+    ],
+    [
+     "EUV",
+     "228",
+     "La Universitat de València cuenta con un Registro Electrónico General"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Sindicatura de Greuges",
+   "puntos": [
+    {
+     "t": "Qué hace",
+     "d": "Vela por los derechos de la comunidad"
+    },
+    {
+     "t": "Quién la elige",
+     "d": "El Claustro"
+    },
+    {
+     "t": "Cuánto dura",
+     "d": "6 años, mandato único"
+    },
+    {
+     "t": "Informes",
+     "d": "15 días para responder"
+    }
+   ],
+   "voz": [
+    "Es la defensoría de la Universitat.",
+    "Vela por los derechos y las libertades frente a los órganos y los servicios, aunque no haya una ilegalidad.",
+    "La elige el Claustro. Tiene dos vicesíndicos, de los otros dos sectores.",
+    "El mandato es único, de seis años.",
+    "Si te pide un informe, tienes quince días. Si no contestas, sigue adelante."
+   ],
+   "ojo": "Cada curso presenta un informe de su actividad al Claustro.",
+   "citas": [
+    [
+     "EUV",
+     "234",
+     "aunque no haya infracción de la legalidad"
+    ],
+    [
+     "EUV",
+     "235",
+     "El mandato de este cargo es único y tiene una duración de seis años"
+    ],
+    [
+     "EUV",
+     "237",
+     "Si en el plazo de 15 días desde la recepción de esta solicitud el informe no fuera emitido, continuará el procedimiento"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«El Consejo Social elabora los Estatutos»",
+     "d": "Falso. Los elabora el Claustro."
+    },
+    {
+     "t": "«La censura necesita mayoría absoluta»",
+     "d": "Falso. Dos tercios."
+    },
+    {
+     "t": "«Al síndico lo nombra el Consejo de Gobierno»",
+     "d": "Falso. Lo elige el Claustro."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Los Estatutos son cosa del Claustro.",
+    "La moción de censura exige dos tercios.",
+    "Y la Sindicatura también sale del Claustro."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "235",
+     "La síndica o el síndico es elegida o elegido por el Claustro"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-EUV81-12910",
+    "q-EUV101-10082",
+    "q-EUV104-84fa"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Claustro",
+     "d": "300 elegidos y dos tercios para censurar"
+    },
+    {
+     "t": "Rectorado",
+     "d": "6 años y tres, tres y cuatro"
+    },
+    {
+     "t": "Sindicatura",
+     "d": "La elige el Claustro"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "El Claustro tiene trescientos elegidos.",
+    "El Rectorado dura seis años y pide tres sexenios, tres quinquenios y cuatro años de gestión.",
+    "Y la Sindicatura la elige el Claustro."
+   ],
+   "nota": "Es el texto con la reforma de julio de 2026. Si tu convocatoria es anterior, comprueba qué versión pide."
+  }
+ ]
+}

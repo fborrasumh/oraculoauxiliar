@@ -1,0 +1,349 @@
+{
+ "tema": "umh-organizacion",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Defensor, representantes y campus",
+   "sub": "La otra organización de la UMH",
+   "voz": [
+    "Hola. Más allá del Rectorado hay personas que te escuchan, que te representan y cuatro campus donde pasa todo. Hoy conocemos la otra organización de la Universidad Miguel Hernández."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: una queja sin firma",
+   "puntos": [
+    {
+     "t": "Queja anónima",
+     "d": "Se rechaza y se archiva"
+    },
+    {
+     "t": "Queja con nombre",
+     "d": "Se registra y se estudia"
+    },
+    {
+     "t": "Sin dar tu nombre",
+     "d": "A través de un representante"
+    }
+   ],
+   "voz": [
+    "Al buzón del Defensor llega una queja sin firma. ¿Se tramita?",
+    "No. El Defensor rechaza y archiva las quejas anónimas.",
+    "Si la persona se identifica, la queja se registra y se estudia.",
+    "Y quien no quiera dar su nombre puede acudir a un miembro de los órganos colegiados que le representen."
+   ],
+   "texto": "En la oficina del Defensor Universitario aparece un escrito sin firma.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "DEFEN",
+     "10",
+     "El Defensor Universitario rechazará y archivará las quejas y reclamaciones anónimas"
+    ],
+    [
+     "DEFEN",
+     "9",
+     "o sin identificar a través de los miembros de los órganos colegiados que le representen"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Defensor Universitario",
+   "puntos": [
+    {
+     "t": "Lo elige",
+     "d": "El Claustro"
+    },
+    {
+     "t": "Lo nombra",
+     "d": "El rector"
+    },
+    {
+     "t": "Quién puede serlo",
+     "d": "Profesorado doctor con 15 años de antigüedad"
+    },
+    {
+     "t": "Rango",
+     "d": "Asimilado a vicerrector"
+    }
+   ],
+   "voz": [
+    "El Defensor protege los derechos de toda la comunidad.",
+    "Lo elige el Claustro.",
+    "Lo nombra el rector, a propuesta del Claustro.",
+    "Tiene que ser profesorado doctor, con quince años en los cuerpos docentes y más de ocho en la UMH.",
+    "Y su cargo se asimila al de vicerrector."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "132",
+     "una antigüedad mínima de 15 años en los cuerpos docentes universitarios"
+    ],
+    [
+     "DEFEN",
+     "6",
+     "estará asimilado al de vicerrector a todos los efectos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cómo trabaja el Defensor",
+   "puntos": [
+    {
+     "t": "De oficio o a petición",
+     "d": "Sin recibir órdenes",
+     "a": "Autonomía e imparcialidad"
+    },
+    {
+     "t": "Informes",
+     "d": "Los pide a los servicios",
+     "a": "Quince días, como máximo"
+    },
+    {
+     "t": "Mediación",
+     "d": "Si nadie contesta en quince días",
+     "a": "No se acepta"
+    },
+    {
+     "t": "Informe anual",
+     "d": "Ante el Claustro y el Consejo de Gobierno",
+     "a": "Se publica en la web"
+    }
+   ],
+   "voz": [
+    "¿Cómo trabaja?",
+    "Actúa por su cuenta o a petición, y no recibe instrucciones de nadie.",
+    "Cuando pide un informe, tú tienes quince días para enviarlo.",
+    "Si propone mediar y la otra parte calla quince días, la mediación no está aceptada.",
+    "Y cada año rinde su informe en una sesión conjunta del Claustro y el Consejo de Gobierno."
+   ],
+   "ojo": "Los acuerdos de la mediación sí son vinculantes para quienes los firman.",
+   "citas": [
+    [
+     "DEFEN",
+     "7",
+     "no recibirá instrucciones de ningún órgano de gobierno y representación de la Universidad"
+    ],
+    [
+     "DEFEN",
+     "13",
+     "le serán remitidos en el plazo máximo de quince días"
+    ],
+    [
+     "DEFEN",
+     "18",
+     "se entenderá que la mediación no ha sido aceptada"
+    ],
+    [
+     "DEFEN",
+     "21",
+     "Anualmente y en una sesión extraordinaria y conjunta del Claustro Universitario y del Consejo de Gobierno"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Quién representa a quién",
+   "puntos": [
+    {
+     "t": "Personal funcionario",
+     "l": [
+      "Junta de Personal"
+     ]
+    },
+    {
+     "t": "Personal laboral",
+     "l": [
+      "Comité de Empresa"
+     ]
+    },
+    {
+     "t": "Estudiantado",
+     "l": [
+      "Delegación de Estudiantes",
+      "Delegado General, nombrado por el rector"
+     ]
+    }
+   ],
+   "voz": [
+    "Cada colectivo tiene su voz.",
+    "El personal funcionario de administración, la Junta de Personal.",
+    "El personal laboral, el Comité de Empresa.",
+    "Y el estudiantado, su Delegación. El Delegado General lo eligen sus miembros y lo nombra el rector."
+   ],
+   "ojo": "Los sindicatos, además, participan en la negociación colectiva.",
+   "citas": [
+    [
+     "EUMH",
+     "68",
+     "la Junta de Personal para el personal funcionario, y el Comité de Empresa para el personal laboral"
+    ],
+    [
+     "EUMH",
+     "76",
+     "Será nombrado por el Rector y elegido de entre y por los miembros de la Delegación de Estudiantes"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La Delegación de Estudiantes",
+   "puntos": [
+    {
+     "t": "Cómo es",
+     "d": "Democrática y apartidista"
+    },
+    {
+     "t": "Grupo",
+     "d": "Delegada o delegado de cada grupo de teoría"
+    },
+    {
+     "t": "Titulación",
+     "d": "Representa a toda la titulación"
+    },
+    {
+     "t": "Centro",
+     "d": "Forma parte de la junta de centro"
+    }
+   ],
+   "voz": [
+    "El estudiantado se organiza por niveles.",
+    "La Delegación funciona de forma democrática y apartidista, y gestiona su presupuesto.",
+    "El primer nivel es el grupo de clase teórica.",
+    "Después, la titulación.",
+    "Y arriba, el centro: quien lo representa es miembro nato de la junta. El pleno del centro se convoca al menos dos veces por semestre."
+   ],
+   "citas": [
+    [
+     "DELEG",
+     "1",
+     "es democrático, apartidista y se basa en el interés general del estudiantado de la UMH"
+    ],
+    [
+     "DELEG",
+     "10",
+     "como mínimo dos veces por semestre lectivo"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los cuatro campus",
+   "puntos": [
+    {
+     "t": "Elche",
+     "d": "Servicios centrales",
+     "a": "Sociales y Jurídicas, Sociosanitarias, Experimentales y EPSE"
+    },
+    {
+     "t": "Orihuela",
+     "d": "Dos sedes: Salesas y Desamparados",
+     "a": "Sociales y Jurídicas, y EPSO"
+    },
+    {
+     "t": "Sant Joan d’Alacant",
+     "d": "Junto al hospital",
+     "a": "Medicina y Farmacia"
+    },
+    {
+     "t": "Altea",
+     "d": "El campus de las artes",
+     "a": "Grado en Bellas Artes"
+    }
+   ],
+   "voz": [
+    "Cuatro campus, y cada uno con su carácter.",
+    "Elche es el central. Tiene tres facultades y la Escuela Politécnica Superior de Elche.",
+    "Orihuela tiene dos sedes. En Salesas, Ciencias Sociales y Jurídicas. En Desamparados, la Escuela Politécnica Superior de Orihuela.",
+    "Sant Joan es el de la salud: Medicina y Farmacia.",
+    "Y Altea es el de Bellas Artes."
+   ],
+   "ojo": "Cada campus tiene su biblioteca y su Centro de Gestión de Campus: el CEGECA.",
+   "citas": [
+    [
+     "CAMPUS",
+     "1",
+     "en el mismo se ubican los servicios centrales de la Universidad Miguel Hernández"
+    ],
+    [
+     "CAMPUS",
+     "2",
+     "En la sede de Desamparados está ubicada la Escuela Politécnica Superior de Orihuela (EPSO)"
+    ],
+    [
+     "CAMPUS",
+     "3",
+     "El campus de Sant Joan d’Alacant acoge la Facultad de Medicina y la de Farmacia"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«El Defensor lo elige el rector»",
+     "d": "Falso. Lo elige el Claustro."
+    },
+    {
+     "t": "«La EPSO está en Salesas»",
+     "d": "Falso. Está en Desamparados."
+    },
+    {
+     "t": "«Al personal laboral lo representa la Junta de Personal»",
+     "d": "Falso. Lo representa el Comité de Empresa."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "El rector nombra, pero elige el Claustro.",
+    "La politécnica de Orihuela está en Desamparados. En Salesas están las ciencias sociales y jurídicas.",
+    "Y la Junta de Personal es de los funcionarios."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "131",
+     "a través de su elección por el Claustro Universitario"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-DEFEN10-5995",
+    "q-EUMH68-6b51",
+    "q-CAMPUS2-13ea0"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Defensor",
+     "d": "Lo elige el Claustro. No admite anónimos"
+    },
+    {
+     "t": "Representantes",
+     "d": "Junta de Personal y Comité de Empresa"
+    },
+    {
+     "t": "Campus",
+     "d": "Elche, Orihuela, Sant Joan y Altea"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "El Defensor es independiente y no tramita quejas anónimas.",
+    "Funcionarios, Junta de Personal. Laborales, Comité de Empresa.",
+    "Y cuatro campus, con los servicios centrales en Elche."
+   ]
+  }
+ ]
+}

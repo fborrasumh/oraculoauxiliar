@@ -1,0 +1,341 @@
+{
+ "tema": "umh-calidad",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Calidad y evaluación en la UMH",
+   "sub": "Plan Director y evaluación del desempeño",
+   "voz": [
+    "Hola. En la Universidad Miguel Hernández tu trabajo se mide dos veces. Una, al servicio entero, con el Plan Director. Otra, a ti, con la evaluación del desempeño. Hoy separamos las dos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: el año de Lucía",
+   "puntos": [
+    {
+     "t": "Su servicio",
+     "d": "Firma el Pacto por la Calidad"
+    },
+    {
+     "t": "Lucía",
+     "d": "Recibe entre 3 y 5 objetivos"
+    },
+    {
+     "t": "Fin de año",
+     "d": "Se evalúan competencias y objetivos"
+    }
+   ],
+   "voz": [
+    "Lucía empieza en un servicio administrativo de la UMH. ¿Qué le espera?",
+    "Su servicio firma un pacto con la Gerencia, con objetivos para el año.",
+    "Su responsable le asigna a ella entre tres y cinco objetivos.",
+    "Y al terminar el año natural se evalúa cómo ha trabajado y qué ha logrado."
+   ],
+   "texto": "Lucía entra en enero en un servicio administrativo de la UMH.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "EVD",
+     "10",
+     "asignará a sus colaboradores hasta 5 objetivos (mínimo 3)"
+    ],
+    [
+     "EVD",
+     "7",
+     "se referirá a periodo anual natural"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El VII Plan Director",
+   "puntos": [
+    {
+     "t": "Cuándo",
+     "d": "De 2026 a 2029"
+    },
+    {
+     "t": "Para qué",
+     "d": "Calidad en la gestión administrativa"
+    },
+    {
+     "t": "Modelo",
+     "d": "EFQM 2025"
+    }
+   ],
+   "voz": [
+    "El Plan Director nació en 2001 y ya va por la séptima edición.",
+    "Cubre de 2026 a 2029. El temario de 2025 cita el sexto, que fue de 2021 a 2025.",
+    "Su objetivo es la excelencia, la eficacia y la eficiencia de la gestión.",
+    "Y se apoya en el modelo europeo EFQM."
+   ],
+   "ojo": "Si tu convocatoria pide el VI Plan, pregunta al tribunal cuál entra. La app explica el VII.",
+   "citas": [
+    [
+     "PD7",
+     "1",
+     "2021-2025 VI Plan Director 2026-2029 VII Plan Director"
+    ],
+    [
+     "PD7",
+     "1",
+     "en torno a la excelencia, eficacia y eficiencia en la gestión"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las cinco áreas del plan",
+   "puntos": [
+    {
+     "t": "Dirección Estratégica",
+     "d": "Pacto por la Calidad",
+     "a": "Cartas de Servicio"
+    },
+    {
+     "t": "Mejora Continua",
+     "d": "Benchmarking y Equipos de Mejora",
+     "a": "Jornada MIB"
+    },
+    {
+     "t": "Innovación en la Gestión",
+     "d": "Semana de la Innovación",
+     "a": "Equipos de Innovación"
+    },
+    {
+     "t": "Percepción de las Personas",
+     "d": "Encuestas y grupos de discusión",
+     "a": "Escuchar al personal"
+    },
+    {
+     "t": "Resultados",
+     "d": "Cuadro de Mando",
+     "a": "Decidir con datos"
+    }
+   ],
+   "voz": [
+    "El plan tiene cinco áreas.",
+    "La primera, Dirección Estratégica: el pacto y las cartas de servicio.",
+    "La segunda, Mejora Continua: aprender de otros y proponer mejoras.",
+    "La tercera, Innovación: ideas nuevas del personal.",
+    "La cuarta, Percepción de las Personas: preguntar cómo está la plantilla.",
+    "Y la quinta, los resultados, en un cuadro de mando."
+   ],
+   "citas": [
+    [
+     "PD7",
+     "1",
+     "Dirección Estratégica, Mejora Continua, Innovación en la Gestión, Percepción de las Personas, y Resultados Operativos y Estratégicos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los números del plan",
+   "puntos": [
+    {
+     "t": "75 %",
+     "d": "Cumplimiento global mínimo para el incentivo"
+    },
+    {
+     "t": "50 %",
+     "d": "Cumplimiento mínimo del plan de mejoras"
+    },
+    {
+     "t": "3 años",
+     "d": "Revisión de las Cartas de Servicio"
+    },
+    {
+     "t": "3 a 10",
+     "d": "Personas en un Equipo de Mejora"
+    }
+   ],
+   "voz": [
+    "Cuatro números que se prestan a pregunta.",
+    "Setenta y cinco por ciento: el cumplimiento global que da derecho al incentivo.",
+    "Cincuenta por ciento: lo mínimo del plan de mejoras.",
+    "Tres años: cada cuánto se revisan las cartas de servicio.",
+    "Y de tres a diez personas en cada Equipo de Mejora, con al menos dos unidades distintas."
+   ],
+   "ojo": "Participar en un Equipo de Mejora es siempre voluntario.",
+   "citas": [
+    [
+     "PD7",
+     "2",
+     "Alcanzar un nivel de cumplimiento de al menos el 75% global"
+    ],
+    [
+     "PD7",
+     "2",
+     "un plan de mejoras de carácter anual con un cumplimiento mínimo del 50%"
+    ],
+    [
+     "PD7",
+     "3",
+     "Es un requisito indispensable la participación de al menos dos unidades administrativas diferentes"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "La evaluación del desempeño",
+   "puntos": [
+    {
+     "t": "Competencias: 30 %",
+     "l": [
+      "Formación: 24 puntos",
+      "Al menos 15 horas al año",
+      "Cuestionario: 6 puntos"
+     ]
+    },
+    {
+     "t": "Objetivos: 70 %",
+     "l": [
+      "De 3 a 5 objetivos",
+      "Los asigna el responsable",
+      "Se calcula la media"
+     ]
+    }
+   ],
+   "voz": [
+    "Ahora, tu evaluación. Tiene dos partes que suman cien.",
+    "Las competencias valen un treinta por ciento. Casi todo es formación: quince horas al año.",
+    "Los objetivos valen el setenta por ciento."
+   ],
+   "citas": [
+    [
+     "EVD",
+     "9",
+     "La valoración de las competencias supondrá un 30 % de la evaluación de desempeño"
+    ],
+    [
+     "EVD",
+     "9",
+     "Formación recibida anual: 24 % (24 puntos). Al menos 15 horas"
+    ],
+    [
+     "EVD",
+     "8",
+     "La evaluación del desempeño de competencias y el cumplimiento de objetivos son los elementos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Quién hace qué",
+   "puntos": [
+    {
+     "t": "Evalúa",
+     "d": "Tu responsable administrativo",
+     "a": "A la jefatura, la Gerencia"
+    },
+    {
+     "t": "Aprueba la calificación",
+     "d": "El Consejo de Gobierno",
+     "a": "La eleva la Gerencia"
+    },
+    {
+     "t": "Asigna el dinero",
+     "d": "El Consejo Social",
+     "a": "Según la calificación"
+    },
+    {
+     "t": "Resuelve reclamaciones",
+     "d": "La Comisión de Garantías",
+     "a": "Tienes 10 días"
+    }
+   ],
+   "voz": [
+    "Cuatro papeles distintos.",
+    "Te evalúa tu responsable. A la jefatura del servicio la evalúa la Gerencia.",
+    "La calificación la aprueba el Consejo de Gobierno.",
+    "El complemento económico lo asigna el Consejo Social.",
+    "¿No estás de acuerdo? Diez días para reclamar ante la Comisión de Garantías."
+   ],
+   "ojo": "Hace falta haber trabajado al menos seis meses dentro del periodo evaluado.",
+   "citas": [
+    [
+     "EVD",
+     "18",
+     "El evaluado dispondrá de 10 días a partir del día siguiente a la comunicación"
+    ],
+    [
+     "EVD",
+     "19",
+     "elevará las propuestas de evaluación al Consejo de Gobierno que aprobará la correspondiente calificación individualizada"
+    ],
+    [
+     "EVD",
+     "19",
+     "la asignación individualizada del componente retributivo por evaluación del desempeño"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Las competencias valen el 70 %»",
+     "d": "Falso. Valen el 30 %."
+    },
+    {
+     "t": "«Se evalúa por cursos académicos»",
+     "d": "Falso. Por años naturales."
+    },
+    {
+     "t": "«Los becarios también se evalúan»",
+     "d": "Falso. Están excluidos."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "El setenta es para los objetivos.",
+    "La evaluación va de enero a diciembre.",
+    "Y los becarios quedan fuera."
+   ],
+   "citas": [
+    [
+     "EVD",
+     "6",
+     "Los becarios"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-PD72-c349",
+    "q-EVD9-118a2",
+    "q-EVD18-103df"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Plan Director",
+     "d": "Mide al servicio"
+    },
+    {
+     "t": "Desempeño",
+     "d": "Te mide a ti: 30 y 70"
+    },
+    {
+     "t": "Reclamación",
+     "d": "10 días, Comisión de Garantías"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "El Plan Director mira al servicio.",
+    "La evaluación del desempeño te mira a ti: treinta de competencias y setenta de objetivos.",
+    "Y si no estás de acuerdo, diez días."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "tema": "uv-presupuesto",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El presupuesto de la Universitat de València",
+   "sub": "Fases del gasto y formas de pago",
+   "voz": [
+    "Hola. Cada euro que gasta la Universitat de València sigue un camino con nombre y letras. El reglamento está en valenciano, pero aquí te lo contamos en castellano. Empezamos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: un proyector",
+   "puntos": [
+    {
+     "t": "Autorizar y comprometer",
+     "d": "El decanato, si no llega a 15.000 euros"
+    },
+    {
+     "t": "Reconocer la obligación",
+     "d": "Con la factura conforme"
+    },
+    {
+     "t": "Proponer, ordenar y pagar",
+     "d": "El final del camino"
+    }
+   ],
+   "voz": [
+    "Una facultad compra un proyector de dos mil euros. ¿Quién lo autoriza?",
+    "Al no llegar a quince mil euros, el decanato, por delegación.",
+    "Cuando llega el proyector y la factura es correcta, se reconoce la obligación.",
+    "Y después se propone el pago, se ordena y se ejecuta."
+   ],
+   "texto": "Una facultad de la Universitat de València necesita un proyector de 2.000 euros.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "RUV",
+     "20",
+     "Per a subministraments i serveis d’import inferior a 15.000 € (IVA exclòs)"
+    ],
+    [
+     "RUV",
+     "20",
+     "rebuda la factura o la certificació corresponent amb tots els requisits legals"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las seis fases",
+   "puntos": [
+    {
+     "t": "A",
+     "d": "Autorización",
+     "a": "Cuantía cierta o aproximada"
+    },
+    {
+     "t": "D",
+     "d": "Disposición o compromiso",
+     "a": "Vincula ante terceros"
+    },
+    {
+     "t": "O",
+     "d": "Reconocimiento de la obligación",
+     "a": "Ya se debe"
+    },
+    {
+     "t": "K",
+     "d": "Propuesta de pago",
+     "a": "Trámite interno"
+    },
+    {
+     "t": "P",
+     "d": "Ordenación del pago",
+     "a": "La orden a la tesorería"
+    },
+    {
+     "t": "—",
+     "d": "Ejecución del pago",
+     "a": "Sale el dinero"
+    }
+   ],
+   "voz": [
+    "El reglamento cuenta seis fases.",
+    "La A autoriza. Todavía no hay terceros.",
+    "La D compromete a la Universitat con alguien, por una cantidad exacta.",
+    "La O reconoce que se debe el dinero.",
+    "La K propone el pago. Es interna.",
+    "La P da la orden a la tesorería.",
+    "Y la última es la ejecución: se paga."
+   ],
+   "ojo": "No se paga antes de recibir la mercancía o el servicio, salvo las excepciones previstas.",
+   "citas": [
+    [
+     "RUV",
+     "20",
+     "calculada de manera certa o aproximada"
+    ],
+    [
+     "RUV",
+     "20",
+     "Constitueix el perfeccionament del compromís davant de tercers"
+    ],
+    [
+     "RUV",
+     "20",
+     "La proposta de pagament (fase K) és l’operació comptable"
+    ],
+    [
+     "RUV",
+     "20",
+     "És l’acte pel qual s’ordena el pagament d’una obligació concreta"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Quién autoriza el gasto",
+   "puntos": [
+    {
+     "t": "Rectorado",
+     "d": "Es el competente",
+     "a": "Puede delegar"
+    },
+    {
+     "t": "Gerencia",
+     "d": "Sin límite de importe",
+     "a": "Por delegación"
+    },
+    {
+     "t": "Decanatos y departamentos",
+     "d": "Menos de 15.000 euros",
+     "a": "Suministros y servicios"
+    },
+    {
+     "t": "Los mismos, en obras",
+     "d": "Menos de 40.000 euros",
+     "a": "Sin IVA"
+    },
+    {
+     "t": "Investigación",
+     "d": "Hasta 50.000 euros",
+     "a": "Algunos conceptos"
+    }
+   ],
+   "voz": [
+    "¿Quién firma?",
+    "El competente es siempre el Rectorado, que puede delegar.",
+    "La Gerencia autoriza sin límite.",
+    "Decanatos, departamentos e institutos, por debajo de quince mil euros en suministros y servicios.",
+    "Y por debajo de cuarenta mil en obras.",
+    "Con dinero de investigación, el límite sube a cincuenta mil para algunos conceptos."
+   ],
+   "ojo": "Si alguien gasta sin autorización, la Universitat puede no asumir el gasto. Responde esa persona.",
+   "citas": [
+    [
+     "RUV",
+     "20",
+     "correspon a la persona titular del Rectorat, que pot delegar la Gerència o altres òrgans de la Universitat"
+    ],
+    [
+     "RUV",
+     "20",
+     "correspon sense límit d’import a la Gerència"
+    ],
+    [
+     "RUV",
+     "20",
+     "per a obres d’un valor estimat inferior a 40.000 € (IVA exclòs)"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Caja fija y pagos a justificar",
+   "puntos": [
+    {
+     "t": "Caja fija",
+     "l": [
+      "Cuenta corriente de un centro o servicio",
+      "La autoriza la Gerencia",
+      "Cuatro personas con acceso, como máximo",
+      "Firman de dos en dos"
+     ]
+    },
+    {
+     "t": "Pagos a justificar",
+     "l": [
+      "Son excepcionales",
+      "Aún no hay documento justificativo",
+      "Se justifican en 3 meses",
+      "6 meses si es en el extranjero"
+     ]
+    }
+   ],
+   "voz": [
+    "Dos sistemas para pagar con agilidad.",
+    "La caja fija es una cuenta de un centro o servicio. La autoriza la Gerencia. Acceden cuatro personas como máximo y firman de dos en dos.",
+    "El pago a justificar es excepcional: se da el dinero antes de tener los justificantes. Tres meses para rendir cuentas, o seis si es un viaje al extranjero."
+   ],
+   "citas": [
+    [
+     "RUV",
+     "21",
+     "El fons es disposen mancomunadament de dos en dos"
+    ],
+    [
+     "RUV",
+     "22",
+     "quan els documents justificatius no puguen aportar-se abans de formular la proposta de pagament"
+    ],
+    [
+     "RUV",
+     "22",
+     "aquest termini màxim serà de sis mesos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Sin crédito no hay gasto",
+   "puntos": [
+    {
+     "t": "Es nulo",
+     "d": "El acuerdo sin crédito suficiente"
+    },
+    {
+     "t": "Extraordinario",
+     "d": "No hay crédito"
+    },
+    {
+     "t": "Suplemento",
+     "d": "El que hay no llega"
+    },
+    {
+     "t": "Transferencia",
+     "d": "Se mueve de un crédito a otro"
+    }
+   ],
+   "voz": [
+    "La regla de oro: solo se autoriza un gasto si hay crédito.",
+    "Un acuerdo sin crédito es nulo de pleno derecho.",
+    "Si no hay crédito, se pide uno extraordinario.",
+    "Si es insuficiente, un suplemento.",
+    "Y si sobra en otra parte, una transferencia. El total no cambia."
+   ],
+   "ojo": "Pasar dinero de operaciones corrientes a operaciones de capital lo aprueba el Consejo Social.",
+   "citas": [
+    [
+     "RUV",
+     "19",
+     "Són nuls de ple dret els acords"
+    ],
+    [
+     "RUV",
+     "10",
+     "d’un crèdit extraordinari en el primer cas, o d’un suplement de crèdit en el segon"
+    ],
+    [
+     "RUV",
+     "12",
+     "sense alteració de la quantia total del pressupost"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los programas de gasto",
+   "puntos": [
+    {
+     "t": "321.B",
+     "d": "Servicios complementarios",
+     "a": "De la enseñanza"
+    },
+    {
+     "t": "422.D",
+     "d": "Enseñanzas universitarias",
+     "a": "La docencia"
+    },
+    {
+     "t": "541.A",
+     "d": "Investigación",
+     "a": "Científica, técnica y aplicada"
+    },
+    {
+     "t": "600.C",
+     "d": "Consejo Social",
+     "a": "Sus propios gastos"
+    }
+   ],
+   "voz": [
+    "Cada gasto lleva un programa. Son cuatro.",
+    "El 321 B, servicios complementarios de la enseñanza.",
+    "El 422 D, las enseñanzas universitarias.",
+    "El 541 A, la investigación.",
+    "Y el 600 C, el Consejo Social."
+   ],
+   "ojo": "Además del programa, el gasto se codifica por su naturaleza económica, por la unidad y por el patrimonio: cuatro criterios.",
+   "citas": [
+    [
+     "RUV",
+     "5",
+     "422.D - Ensenyaments universitaris"
+    ],
+    [
+     "RUV",
+     "5",
+     "600.C - Consell Social"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La fase A vincula ante terceros»",
+     "d": "Falso. Vincula la D."
+    },
+    {
+     "t": "«La K paga la factura»",
+     "d": "Falso. Solo propone."
+    },
+    {
+     "t": "«Sin presupuesto nuevo no se puede gastar»",
+     "d": "Falso. Se prorroga el anterior."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La A es interna. La que obliga ante terceros es la D.",
+    "La K propone y la P ordena.",
+    "Y si el uno de enero no hay presupuesto, el anterior se prorroga solo."
+   ],
+   "citas": [
+    [
+     "RUV",
+     "20",
+     "que encara no implica tercers amb la Universitat"
+    ],
+    [
+     "RUV",
+     "51",
+     "es considerarà automàticament prorrogat el de l’any anterior"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-RUV20-17bce",
+    "q-RUV21-1704c",
+    "q-RUV13-b415"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Fases",
+     "d": "A, D, O, K, P y pago"
+    },
+    {
+     "t": "Firmas",
+     "d": "15.000, 40.000 y 50.000 euros"
+    },
+    {
+     "t": "Cuentas",
+     "d": "3 meses para justificar; 4 personas en caja fija"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "A, D, O, K, P y pago.",
+    "Quince mil, cuarenta mil y cincuenta mil.",
+    "Y tres meses para justificar."
+   ],
+   "nota": "Es el reglamento de 2026. El temario de 2024 cita el de ese año: comprueba qué edición pide tu convocatoria."
+  }
+ ]
+}

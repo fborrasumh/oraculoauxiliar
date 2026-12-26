@@ -1,0 +1,350 @@
+{
+ "tema": "uv-estatutos-1",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Estatutos de la Universitat de València (I)",
+   "sub": "Departamentos, facultades, institutos y servicios",
+   "voz": [
+    "Hola. La Universitat de València se organiza en piezas: departamentos, facultades, institutos y servicios. Cada una se crea de una forma distinta. Ese es el corazón de este tema."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: ¿quién lo crea?",
+   "puntos": [
+    {
+     "t": "Un departamento",
+     "d": "El Consejo de Gobierno"
+    },
+    {
+     "t": "Una facultad",
+     "d": "La Generalitat"
+    },
+    {
+     "t": "Un servicio general",
+     "d": "El Consejo de Gobierno"
+    }
+   ],
+   "voz": [
+    "Tres propuestas llegan el mismo día al Rectorado: un departamento, una facultad y un servicio general. ¿Quién decide?",
+    "El departamento, el Consejo de Gobierno.",
+    "La facultad, la Generalitat, por iniciativa de la Universitat y con informe previo del Consejo Social.",
+    "El servicio general, otra vez el Consejo de Gobierno. Pero si un día se quiere suprimir, hace falta el acuerdo favorable del Claustro."
+   ],
+   "texto": "Al Rectorado llegan tres propuestas de creación en la misma mañana.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "EUV",
+     "17",
+     "La creación, modificación y supresión de departamentos corresponde al Consejo de Gobierno"
+    ],
+    [
+     "EUV",
+     "32",
+     "será acordada por la Generalitat, por iniciativa de la Universitat"
+    ],
+    [
+     "EUV",
+     "77",
+     "Es competencia del Consejo de Gobierno la creación y la modificación de los servicios generales"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Qué es la Universitat",
+   "puntos": [
+    {
+     "t": "Naturaleza",
+     "d": "Institución de derecho público"
+    },
+    {
+     "t": "Misión",
+     "d": "Enseñar e investigar"
+    },
+    {
+     "t": "Compromisos",
+     "d": "Paz, igualdad y sostenibilidad"
+    }
+   ],
+   "voz": [
+    "El título preliminar dice qué es la Universitat.",
+    "Una institución de derecho público, con personalidad jurídica y patrimonio propios.",
+    "Su misión es formar, preparar para la profesión y fomentar la investigación.",
+    "Y se declara al servicio de la paz, de la igualdad entre mujeres y hombres y del medio ambiente."
+   ],
+   "ojo": "El nombre completo es Universitat de València, Estudi General. La forma abreviada vale a todos los efectos.",
+   "citas": [
+    [
+     "EUV",
+     "2",
+     "es una institución de derecho público, con personalidad jurídica y patrimonio propios"
+    ],
+    [
+     "EUV",
+     "4",
+     "de la paz, del fomento de la equidad y de la igualdad entre las mujeres y los hombres"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El departamento",
+   "puntos": [
+    {
+     "t": "Para qué",
+     "d": "Coordina la docencia",
+     "a": "Fomenta la investigación"
+    },
+    {
+     "t": "Para crearlo",
+     "d": "18 docentes a tiempo completo",
+     "a": "8 de los cuerpos docentes"
+    },
+    {
+     "t": "Quién lo dirige",
+     "d": "Director o directora",
+     "a": "Seis años, sin renovación"
+    },
+    {
+     "t": "Sus órganos",
+     "d": "Consejo, dirección y junta permanente",
+     "a": "Gobierno y gestión diaria"
+    }
+   ],
+   "voz": [
+    "El departamento es la unidad básica.",
+    "Coordina las enseñanzas y fomenta la investigación de una o varias áreas.",
+    "Para crearlo hacen falta al menos dieciocho docentes a tiempo completo. Y al menos ocho, de los cuerpos funcionarios.",
+    "Lo dirige una persona elegida por el consejo, durante seis años no renovables.",
+    "Tiene tres órganos: consejo, dirección y junta permanente."
+   ],
+   "ojo": "Dos dedicaciones a tiempo parcial cuentan como una a tiempo completo.",
+   "citas": [
+    [
+     "EUV",
+     "19",
+     "en número igual o superior a 18 o el número superior exigido por la normativa vigente"
+    ],
+    [
+     "EUV",
+     "19",
+     "con ocho miembros pertenecientes a los cuerpos docentes universitarios funcionarios"
+    ],
+    [
+     "EUV",
+     "28",
+     "La duración del cargo es de seis años improrrogables y no renovables"
+    ],
+    [
+     "EUV",
+     "24",
+     "consejo, director o directora y junta permanente"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Quién manda en cada sitio",
+   "puntos": [
+    {
+     "t": "En el departamento",
+     "l": [
+      "El consejo gobierna",
+      "La junta permanente gestiona el día a día"
+     ]
+    },
+    {
+     "t": "En la facultad o escuela",
+     "l": [
+      "El consejo es el máximo órgano",
+      "60 miembros, más quien preside",
+      "Decana o decano, elegido por el consejo"
+     ]
+    }
+   ],
+   "voz": [
+    "No confundas los dos consejos.",
+    "En el departamento, el consejo gobierna y la junta permanente lleva la gestión ordinaria.",
+    "En la facultad, el consejo es el máximo órgano. Tiene hasta sesenta miembros, además de quien lo preside, y elige a la decana o al decano."
+   ],
+   "ojo": "El nombramiento de decanas, decanos y directores corresponde a la rectora o al rector.",
+   "citas": [
+    [
+     "EUV",
+     "25",
+     "El consejo es el órgano de gobierno del departamento"
+    ],
+    [
+     "EUV",
+     "27",
+     "es el órgano encargado de la gestión ordinaria del departamento"
+    ],
+    [
+     "EUV",
+     "36",
+     "y un máximo de 60 miembros"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Los institutos de investigación",
+   "puntos": [
+    {
+     "t": "Propios",
+     "d": "Solo de la Universitat"
+    },
+    {
+     "t": "Interuniversitarios",
+     "d": "Con otras universidades"
+    },
+    {
+     "t": "Mixtos o concertados",
+     "d": "Con entidades públicas o privadas"
+    },
+    {
+     "t": "Adscritos",
+     "d": "De otra institución, vinculados"
+    }
+   ],
+   "voz": [
+    "Los institutos se dedican a investigar, a innovar o a la creación artística. Hay cuatro clases.",
+    "Propios, de la casa.",
+    "Interuniversitarios, con otras universidades.",
+    "Mixtos o concertados, con otra entidad y mediante convenio.",
+    "Y adscritos, que se vinculan a la Universitat sin que eso suponga dinero."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "52",
+     "De carácter interuniversitario"
+    ],
+    [
+     "EUV",
+     "55",
+     "será necesario que el Consejo de Gobierno apruebe un convenio"
+    ],
+    [
+     "EUV",
+     "57",
+     "Esta adscripción no presupone subvenciones económicas"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Servicios generales y servicios centrales",
+   "puntos": [
+    {
+     "t": "Servicios generales",
+     "l": [
+      "Actividades comunes a toda la Universitat",
+      "Los crea el Consejo de Gobierno",
+      "Suprimirlos exige al Claustro"
+     ]
+    },
+    {
+     "t": "Servicios centrales",
+     "l": [
+      "Función administrativa y económica",
+      "Dependen de la Gerencia",
+      "Cumplen los acuerdos de los órganos"
+     ]
+    }
+   ],
+   "voz": [
+    "Aquí puedes acabar trabajando tú.",
+    "Los servicios generales hacen tareas comunes que no son de un departamento ni de un centro.",
+    "Los servicios centrales administrativos y económicos son la gestión centralizada. Dependen de la Gerencia."
+   ],
+   "ojo": "Unidades básicas: Igualdad y Diversidad, Inspección de Servicios y Defensoría Universitaria.",
+   "citas": [
+    [
+     "EUV",
+     "77",
+     "que no son específicas de los departamentos o centros"
+    ],
+    [
+     "EUV",
+     "77",
+     "La supresión de un servicio general requiere el acuerdo favorable"
+    ],
+    [
+     "EUV",
+     "80",
+     "Bajo la dependencia orgánica y funcional de la Gerencia"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La facultad la crea el Consejo de Gobierno»",
+     "d": "Falso. La crea la Generalitat."
+    },
+    {
+     "t": "«Bastan ocho docentes para un departamento»",
+     "d": "Falso. Hacen falta dieciocho."
+    },
+    {
+     "t": "«La dirección de departamento se renueva»",
+     "d": "Falso. Seis años y no más."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "El Consejo de Gobierno aprueba la propuesta, pero la facultad la acuerda la Generalitat.",
+    "Dieciocho en total. Ocho es el mínimo de los cuerpos funcionarios.",
+    "Y seis años, sin renovación."
+   ],
+   "citas": [
+    [
+     "EUV",
+     "32",
+     "mediante propuesta que tiene que ser aprobada por el Consejo de Gobierno, previo informe del Consejo Social"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-EUV17-139f0",
+    "q-EUV32-f34f",
+    "q-EUV77-37e3"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Departamento",
+     "d": "Consejo de Gobierno; 18 docentes"
+    },
+    {
+     "t": "Facultad",
+     "d": "La Generalitat"
+    },
+    {
+     "t": "Servicio general",
+     "d": "Lo suprime solo con el Claustro"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "El departamento lo crea el Consejo de Gobierno, con dieciocho docentes.",
+    "La facultad, la Generalitat.",
+    "Y para suprimir un servicio general, el Claustro tiene que estar de acuerdo."
+   ],
+   "nota": "Es el texto con la reforma de julio de 2026. Si tu convocatoria es anterior, comprueba qué versión pide."
+  }
+ ]
+}

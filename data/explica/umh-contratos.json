@@ -1,0 +1,294 @@
+{
+ "tema": "umh-contratos",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Contratos menores en la UMH",
+   "sub": "Cuándo se puede comprar sin licitación",
+   "voz": [
+    "Hola. Hace falta un ordenador, un arreglo, un servicio pequeño. ¿Se puede comprar directamente? A veces sí: es el contrato menor. Hoy vemos sus límites en la UMH."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: catorce mil euros, dos veces",
+   "puntos": [
+    {
+     "t": "Primera compra",
+     "d": "14.000 euros: contrato menor"
+    },
+    {
+     "t": "Segunda compra igual",
+     "d": "Suma 28.000: supera el límite"
+    },
+    {
+     "t": "Partirla",
+     "d": "Está prohibido"
+    }
+   ],
+   "voz": [
+    "Un servicio compra material por catorce mil euros. Al mes quiere otros catorce mil, del mismo material.",
+    "La primera compra cabe: está por debajo de quince mil.",
+    "Pero la segunda se suma. Veintiocho mil ya no es un contrato menor.",
+    "Y partir la compra para esquivar el límite no se puede. Se llama fraccionar."
+   ],
+   "texto": "Un servicio de la UMH quiere repetir una compra de 14.000 euros, sin IVA.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "CMUMH",
+     "11",
+     "que individual o conjuntamente, son inferiores a los importes que se relacionan"
+    ],
+    [
+     "CMUMH",
+     "15",
+     "no se puede fraccionar el objeto del contrato"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los límites, sin IVA",
+   "puntos": [
+    {
+     "t": "Obras",
+     "d": "Menos de 40.000 euros",
+     "a": "Créditos generales"
+    },
+    {
+     "t": "Servicios",
+     "d": "Menos de 15.000 euros",
+     "a": "Créditos generales"
+    },
+    {
+     "t": "Suministros",
+     "d": "Menos de 15.000 euros",
+     "a": "Créditos generales"
+    },
+    {
+     "t": "Investigación",
+     "d": "Hasta 50.000 euros",
+     "a": "Servicios y suministros"
+    }
+   ],
+   "voz": [
+    "Los números que hay que saber. Siempre sin IVA.",
+    "Obras: menos de cuarenta mil.",
+    "Servicios: menos de quince mil.",
+    "Suministros: también menos de quince mil.",
+    "Y con dinero de investigación, hasta cincuenta mil."
+   ],
+   "ojo": "Lo que se repite cada año no es contrato menor. Hay que planificarlo de otra forma.",
+   "citas": [
+    [
+     "CMUMH",
+     "11",
+     "Generales (funcionales diferentes a 541/542): obra < 40.000; servicio y suministro < 15.000"
+    ],
+    [
+     "CMUMH",
+     "11",
+     "Investigación, según LCSP (funcionales 541/542): ≤ 50.000"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Cómo se paga",
+   "puntos": [
+    {
+     "t": "Caja fija",
+     "l": [
+      "Hasta 5.000 euros",
+      "Se registra el contrato",
+      "Se imputa la factura"
+     ]
+    },
+    {
+     "t": "Pago directo",
+     "l": [
+      "Más de 5.000 euros, o inventariable",
+      "Informe de necesidad",
+      "Justificar que no se fracciona"
+     ]
+    }
+   ],
+   "voz": [
+    "Hay dos caminos, y los separa una cifra: cinco mil euros.",
+    "Hasta cinco mil, caja fija. Se registra el contrato y se imputa la factura.",
+    "Por encima, o si es material inventariable, pago directo. Ahí hace falta un informe que motive la necesidad y justificar que no se fracciona."
+   ],
+   "citas": [
+    [
+     "CMUMH",
+     "15",
+     "Valor estimado del contrato que no exceda de 5.000 euros, IVA excluido"
+    ],
+    [
+     "CMUMH",
+     "15",
+     "motivando la necesidad del mismo"
+    ],
+    [
+     "CMUMH",
+     "15",
+     "Justificación de que no se está alterando el objeto del contrato"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Reglas que no fallan",
+   "puntos": [
+    {
+     "t": "Quién contrata",
+     "d": "El rector"
+    },
+    {
+     "t": "Duración",
+     "d": "Un año, sin prórroga"
+    },
+    {
+     "t": "Contrato escrito",
+     "d": "No hace falta formalizarlo"
+    },
+    {
+     "t": "Publicidad",
+     "d": "Cada trimestre"
+    }
+   ],
+   "voz": [
+    "Cuatro reglas.",
+    "El órgano de contratación es el rector.",
+    "El contrato menor dura un año como máximo, y no se prorroga.",
+    "No hace falta formalizar un contrato como tal: basta la documentación.",
+    "Y al menos cada trimestre se publican en el perfil de contratante. Los de caja fija quedan fuera de esa publicación."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "125",
+     "El Rector es el órgano de contratación de la Universidad"
+    ],
+    [
+     "CMUMH",
+     "15",
+     "no siendo necesaria la formalización de un contrato como tal"
+    ],
+    [
+     "CMUMH",
+     "16",
+     "al menos trimestralmente"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que ni siquiera es contrato menor",
+   "puntos": [
+    {
+     "t": "Acuerdos marco",
+     "d": "Tienen su propia vía"
+    },
+    {
+     "t": "Inscripciones",
+     "d": "Congresos, jornadas y cursos"
+    },
+    {
+     "t": "Tasas y tributos",
+     "d": "Se pagan sin contrato"
+    },
+    {
+     "t": "Gastos mínimos y urgentes",
+     "d": "Menos de 100 euros"
+    }
+   ],
+   "voz": [
+    "Algunos gastos se tramitan sin expediente de contrato menor.",
+    "Las compras de un acuerdo marco van por su vía.",
+    "La inscripción en un congreso o en un curso tampoco lo necesita.",
+    "Ni las tasas.",
+    "Ni un gasto pequeño y urgente de menos de cien euros, como copiar una llave."
+   ],
+   "citas": [
+    [
+     "CMUMH",
+     "12",
+     "Los pagos correspondientes a inscripciones en Congresos, Jornadas, Cursos, Seminarios"
+    ],
+    [
+     "CMUMH",
+     "12",
+     "inferior en todo caso a 100€ IVA excluido"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«El contrato menor se puede prorrogar»",
+     "d": "Falso. Un año y sin prórroga."
+    },
+    {
+     "t": "«El límite de obras es 15.000»",
+     "d": "Falso. Es 40.000."
+    },
+    {
+     "t": "«Los límites incluyen el IVA»",
+     "d": "Falso. Van sin IVA."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Un año, y se acabó.",
+    "Quince mil es para servicios y suministros. Obras, cuarenta mil.",
+    "Y siempre sin IVA."
+   ],
+   "citas": [
+    [
+     "CMUMH",
+     "15",
+     "la duración máxima del contrato menor no sea superior a un año, sin posibilidad de prórroga"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-CMUMH11-ab52",
+    "q-CMUMH15-953d",
+    "q-CMUMH15-f4b1"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Límites",
+     "d": "40.000 obras; 15.000 el resto; 50.000 investigación"
+    },
+    {
+     "t": "Pago",
+     "d": "5.000 separa caja fija y pago directo"
+    },
+    {
+     "t": "Nunca",
+     "d": "Fraccionar ni prorrogar"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "Cuarenta, quince y cincuenta mil.",
+    "Cinco mil separa la caja fija del pago directo.",
+    "Y nunca se fracciona ni se prorroga."
+   ],
+   "nota": "Los procedimientos de licitación, para importes mayores, están en el tema de los contratos del sector público."
+  }
+ ]
+}

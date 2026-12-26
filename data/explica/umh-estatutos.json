@@ -1,0 +1,337 @@
+{
+ "tema": "umh-estatutos",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Los Estatutos de la UMH",
+   "sub": "Quién gobierna la Universidad Miguel Hernández",
+   "voz": [
+    "Hola. Los Estatutos son la norma básica de la Universidad Miguel Hernández. Dicen quién manda, quién vota y quién firma. Hoy los recorremos con ojos de examen."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: un centro nuevo",
+   "puntos": [
+    {
+     "t": "Una facultad",
+     "d": "La acuerda la Comunitat Valenciana"
+    },
+    {
+     "t": "Un centro específico",
+     "d": "Lo acuerda el Consejo de Gobierno"
+    },
+    {
+     "t": "Un instituto de investigación",
+     "d": "Lo propone el Consejo de Gobierno a la Comunitat"
+    }
+   ],
+   "voz": [
+    "En la Gerencia preguntan a Marta quién puede crear un centro nuevo. Depende del centro.",
+    "Una facultad o escuela la acuerda la Comunitat Valenciana, con informe previo favorable del Consejo Social.",
+    "Un centro específico, de apoyo a la docencia o a la gestión, lo acuerda el Consejo de Gobierno a propuesta del Rector.",
+    "Y para los institutos universitarios, el Consejo de Gobierno hace la propuesta a la Comunitat Valenciana."
+   ],
+   "texto": "Marta trabaja en la Gerencia de la UMH y prepara el expediente de un centro nuevo.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "EUMH",
+     "10",
+     "en ambos casos con informe previo favorable del Consejo Social"
+    ],
+    [
+     "EUMH",
+     "13",
+     "Su creación, modificación o supresión será acordada por el Consejo de Gobierno de la Universidad, a propuesta del Rector"
+    ],
+    [
+     "EUMH",
+     "24",
+     "Proponer a la Comunitat Valenciana la creación, modificación o supresión de las Facultades, Escuelas e Institutos Universitarios"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "De qué se compone la UMH",
+   "puntos": [
+    {
+     "t": "Facultades y escuelas",
+     "d": "Organizan las enseñanzas de grado"
+    },
+    {
+     "t": "Departamentos",
+     "d": "Coordinan la docencia de sus áreas"
+    },
+    {
+     "t": "Institutos",
+     "d": "Investigan"
+    },
+    {
+     "t": "Centros específicos",
+     "d": "Dan soporte"
+    }
+   ],
+   "voz": [
+    "La universidad es una entidad de Derecho Público formada por varias piezas.",
+    "Las facultades y las escuelas organizan las enseñanzas que llevan a un título de grado.",
+    "Los departamentos son las unidades de docencia e investigación.",
+    "Los institutos universitarios se dedican a la investigación o a la creación artística.",
+    "Y los centros específicos sirven de soporte."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "8",
+     "La UMH está integrada por Facultades, Escuelas, Departamentos, Institutos Universitarios de Investigación"
+    ],
+    [
+     "EUMH",
+     "11",
+     "Los departamentos son las unidades de docencia e investigación encargadas de coordinar las enseñanzas"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los órganos colegiados",
+   "puntos": [
+    {
+     "t": "Claustro",
+     "d": "Representa a la comunidad",
+     "a": "147 miembros electos, más los natos"
+    },
+    {
+     "t": "Consejo de Gobierno",
+     "d": "Gobierna",
+     "a": "Hasta 40 miembros, más tres natos"
+    },
+    {
+     "t": "Consejo Social",
+     "d": "Representa a la sociedad",
+     "a": "Su reglamento lo aprueba el Consell"
+    },
+    {
+     "t": "Consejo Consultivo",
+     "d": "Asesora al rector",
+     "a": "Al menos, una reunión al año"
+    }
+   ],
+   "voz": [
+    "Cuatro órganos y una palabra para cada uno.",
+    "Claustro: representa. Tiene ciento cuarenta y siete miembros elegidos, además de los natos.",
+    "Consejo de Gobierno: gobierna. Fija las líneas estratégicas y elabora los presupuestos.",
+    "Consejo Social: es la voz de la sociedad.",
+    "Consejo Consultivo: asesora. Se reúne como mínimo una vez al año."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "25",
+     "El Claustro Universitario es el máximo órgano de representación de la comunidad universitaria"
+    ],
+    [
+     "EUMH",
+     "23",
+     "por un máximo de 40 miembros más"
+    ],
+    [
+     "EUMH",
+     "26",
+     "es el órgano de asesoramiento del rector y de otros órganos de gobierno"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los cargos",
+   "puntos": [
+    {
+     "t": "Rector",
+     "d": "Máxima autoridad académica",
+     "a": "Representa a la UMH"
+    },
+    {
+     "t": "Vicerrectores",
+     "d": "Los nombra el rector",
+     "a": "Doce, como máximo"
+    },
+    {
+     "t": "Secretario general",
+     "d": "Custodia registros y archivos",
+     "a": "Lo nombra el rector"
+    },
+    {
+     "t": "Gerente",
+     "d": "Servicios administrativos y económicos",
+     "a": "No puede dar clase"
+    }
+   ],
+   "voz": [
+    "Ahora, los cargos.",
+    "El rector es la máxima autoridad académica y representa a la universidad.",
+    "Los vicerrectores son doce como máximo.",
+    "El secretario general custodia los registros y los archivos, y da fe con sus certificaciones.",
+    "El gerente organiza los servicios administrativos y económicos. Dedicación completa, y sin docencia."
+   ],
+   "ojo": "Los Estatutos dicen que el rector puede ser reelegido una vez. La LOSU, que es posterior y de rango superior, fija seis años no renovables.",
+   "citas": [
+    [
+     "EUMH",
+     "33",
+     "El Rector es la máxima autoridad académica de la Universidad y ostenta la representación de ésta"
+    ],
+    [
+     "EUMH",
+     "35",
+     "Ostentar la custodia de los Registros y Archivos de la Universidad"
+    ],
+    [
+     "EUMH",
+     "36",
+     "no podrá desempeñar funciones docentes"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Acuerdos y resoluciones",
+   "puntos": [
+    {
+     "t": "Acuerdos",
+     "l": [
+      "De los órganos colegiados",
+      "Claustro, consejos, juntas"
+     ]
+    },
+    {
+     "t": "Resoluciones",
+     "l": [
+      "De los órganos unipersonales",
+      "Rector, gerente, decanos"
+     ]
+    }
+   ],
+   "voz": [
+    "Un detalle que usarás cada día.",
+    "Si decide un grupo, es un acuerdo.",
+    "Si decide una persona, es una resolución."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "7",
+     "Las decisiones de los órganos colegiados de la Universidad adoptarán la forma de acuerdos, y las de los órganos unipersonales la de resoluciones"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El presupuesto, paso a paso",
+   "puntos": [
+    {
+     "t": "Gerente",
+     "d": "Confecciona el anteproyecto"
+    },
+    {
+     "t": "Rector",
+     "d": "Lo presenta al Consejo de Gobierno"
+    },
+    {
+     "t": "Consejo Social",
+     "d": "Lo aprueba definitivamente"
+    }
+   ],
+   "voz": [
+    "El presupuesto es anual, único, público y equilibrado. Sigue tres pasos.",
+    "El gerente confecciona el anteproyecto.",
+    "El rector lo presenta ante el Consejo de Gobierno.",
+    "Y el Consejo Social da la aprobación definitiva."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "123",
+     "La Universidad contará con un presupuesto anual, único, público y equilibrado"
+    ],
+    [
+     "EUMH",
+     "123",
+     "será propuesto al Consejo Social para su aprobación definitiva"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La UMH crea sus facultades»",
+     "d": "Falso. Las acuerda la Comunitat Valenciana."
+    },
+    {
+     "t": "«El Claustro tiene 300 electos»",
+     "d": "Falso. Tiene 147."
+    },
+    {
+     "t": "«Los Estatutos se pueden cambiar cada año»",
+     "d": "Falso. Hay que esperar dos años."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La universidad propone, pero la facultad la acuerda la Comunitat Valenciana.",
+    "Trescientos son los de la Universitat de València. Aquí son ciento cuarenta y siete.",
+    "Y entre una reforma de los Estatutos y la siguiente deben pasar dos años."
+   ],
+   "citas": [
+    [
+     "EUMH",
+     "25",
+     "por 147 miembros más"
+    ],
+    [
+     "EUMH",
+     "134",
+     "no podrán modificarse hasta que hayan transcurrido dos años"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-EUMH7-2f93",
+    "q-EUMH13-12d63",
+    "q-EUMH123-10cca"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Claustro",
+     "d": "Representa: 147 electos"
+    },
+    {
+     "t": "Consejo de Gobierno",
+     "d": "Gobierna"
+    },
+    {
+     "t": "Consejo Social",
+     "d": "Aprueba el presupuesto"
+    }
+   ],
+   "voz": [
+    "Tres ideas para cerrar.",
+    "El Claustro representa.",
+    "El Consejo de Gobierno gobierna.",
+    "El Consejo Social aprueba el dinero. Y recuerda: donde los Estatutos choquen con la LOSU, manda la ley."
+   ],
+   "nota": "Estos Estatutos son de 2004, reformados en 2012. Comprueba si la UMH ha aprobado otros."
+  }
+ ]
+}

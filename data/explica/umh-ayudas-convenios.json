@@ -1,0 +1,349 @@
+{
+ "tema": "umh-ayudas-convenios",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "Subvenciones y convenios en la UMH",
+   "sub": "Quién decide, qué plazos y dónde se publica",
+   "voz": [
+    "Hola. La universidad da ayudas y firma acuerdos con otras entidades. Son dos trámites que pasarán por tu mesa. Hoy vemos sus pasos y sus plazos."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: una beca de transporte",
+   "puntos": [
+    {
+     "t": "Convoca",
+     "d": "El rector"
+    },
+    {
+     "t": "Se publica",
+     "d": "En el BOUMH y en el DOGV"
+    },
+    {
+     "t": "Falta un papel",
+     "d": "10 días hábiles para subsanar"
+    }
+   ],
+   "voz": [
+    "La UMH quiere dar becas de transporte. Irene lleva el expediente.",
+    "La convocatoria la aprueba el rector.",
+    "Se publica en el Boletín Oficial de la UMH. Después se registra en la base nacional de subvenciones y se pide su publicación en el DOGV.",
+    "Y a quien le falte un documento, diez días hábiles. Si no responde, se entiende que desiste."
+   ],
+   "texto": "Irene tramita una convocatoria de becas de transporte de la UMH.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "SUBV",
+     "5",
+     "El Rector es el órgano competente para convocar y conceder subvenciones"
+    ],
+    [
+     "SUBV",
+     "5",
+     "solicitando la publicación en el DOGV"
+    ],
+    [
+     "SUBV",
+     "5",
+     "indicándole que si no lo hiciese se tendrá por desistida su solicitud"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos formas de conceder",
+   "puntos": [
+    {
+     "t": "Concurrencia competitiva",
+     "l": [
+      "Es lo ordinario",
+      "Se comparan las solicitudes",
+      "Gana la mejor valorada"
+     ]
+    },
+    {
+     "t": "Concesión directa",
+     "l": [
+      "Es la excepción",
+      "Nominativas en el presupuesto",
+      "O por interés público justificado"
+     ]
+    }
+   ],
+   "voz": [
+    "¿Cómo se elige a quién se le da?",
+    "Lo normal es competir: se comparan las solicitudes con criterios fijados antes.",
+    "Y la excepción es darla directamente. Por ejemplo, porque el presupuesto ya pone el nombre. Lo habitual es hacerlo con un convenio."
+   ],
+   "citas": [
+    [
+     "SUBV",
+     "3",
+     "a fin de establecer una prelación entre las mismas de acuerdo con los criterios de valoración previamente fijados"
+    ],
+    [
+     "SUBV",
+     "4",
+     "Los convenios serán el instrumento habitual para canalizar estas subvenciones"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Los plazos de una subvención",
+   "puntos": [
+    {
+     "t": "Subsanar la solicitud",
+     "d": "10 días hábiles",
+     "a": "Sin prórroga"
+    },
+    {
+     "t": "Alegar a la propuesta",
+     "d": "10 días hábiles",
+     "a": "Tras la resolución provisional"
+    },
+    {
+     "t": "Resolver y notificar",
+     "d": "6 meses",
+     "a": "Desde que se publica la convocatoria"
+    },
+    {
+     "t": "Justificar",
+     "d": "3 meses, como máximo",
+     "a": "Desde que acaba el plazo de la actividad"
+    },
+    {
+     "t": "Si no justifica",
+     "d": "15 días hábiles más",
+     "a": "Con requerimiento"
+    }
+   ],
+   "voz": [
+    "Los plazos son materia de examen.",
+    "Subsanar: diez días hábiles.",
+    "Alegar contra la propuesta provisional: otros diez.",
+    "Resolver y notificar: seis meses como máximo.",
+    "Justificar el gasto: tres meses como máximo.",
+    "Y si no se justifica, un requerimiento con quince días hábiles. Después, se revoca y se devuelve."
+   ],
+   "citas": [
+    [
+     "SUBV",
+     "5",
+     "El plazo máximo para resolver y notificar la resolución del procedimiento no podrá exceder de 6 meses"
+    ],
+    [
+     "SUBV",
+     "6",
+     "en el plazo improrrogable de 15 días hábiles"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El Plan Estratégico de Subvenciones",
+   "puntos": [
+    {
+     "t": "Qué es",
+     "d": "El programa de las ayudas"
+    },
+    {
+     "t": "Cuándo se aprueba",
+     "d": "Con el presupuesto anual"
+    },
+    {
+     "t": "Qué no hace",
+     "d": "No crea derechos"
+    },
+    {
+     "t": "Quién lo modifica",
+     "d": "El Consejo Social"
+    }
+   ],
+   "voz": [
+    "Antes de dar ayudas hay que planificarlas.",
+    "Eso es el plan estratégico: qué líneas hay y para qué.",
+    "Se aprueba junto al presupuesto.",
+    "Es programático. Que una ayuda esté en el plan no te da derecho a cobrarla.",
+    "Y sus cambios los aprueba el Consejo Social, a propuesta del Consejo de Gobierno."
+   ],
+   "citas": [
+    [
+     "PES",
+     "2",
+     "El PES tiene carácter programático, sus contenidos no son vinculantes"
+    ],
+    [
+     "PES",
+     "2",
+     "deberán ser aprobadas por el Consejo Social, a propuesta del Consejo de Gobierno"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "El camino de un convenio",
+   "puntos": [
+    {
+     "t": "Promotor",
+     "d": "Cualquier persona de la plantilla",
+     "a": "Tiene interés en firmarlo"
+    },
+    {
+     "t": "Proponente",
+     "d": "Rector, vicerrectores, Gerencia o Secretaría General",
+     "a": "Lo propone y lo suscribe"
+    },
+    {
+     "t": "Servicio de Modernización",
+     "d": "Lo tramita",
+     "a": "Pide los informes"
+    },
+    {
+     "t": "Consejo Social",
+     "d": "Aprueba antes",
+     "a": "Si supera 100.000 euros"
+    }
+   ],
+   "voz": [
+    "Ahora, los convenios. Hay dos palabras que se confunden.",
+    "Promotor es quien tiene la idea. Puede ser cualquiera de la plantilla.",
+    "Proponente es el órgano que puede firmar: el rector, los vicerrectores, la Gerencia o la Secretaría General.",
+    "Lo tramita el Servicio de Modernización y Coordinación Administrativa, que pide el informe jurídico.",
+    "Y si pasa de cien mil euros, antes lo aprueba el Consejo Social."
+   ],
+   "ojo": "Si usas un modelo ya informado por el Servicio Jurídico, no hace falta un informe nuevo.",
+   "citas": [
+    [
+     "CONV",
+     "5",
+     "Podrán actuar como proponentes el Rector, los Vicerrectores, Gerencia y Secretaría General"
+    ],
+    [
+     "CONV",
+     "6",
+     "corresponderá al Servicio de Modernización y Coordinación Administrativa"
+    ],
+    [
+     "CONV",
+     "7",
+     "deberán ser previamente aprobados por el Consejo Social"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "La vida del convenio",
+   "puntos": [
+    {
+     "t": "Firma",
+     "d": "Electrónica"
+    },
+    {
+     "t": "Duración",
+     "d": "Hasta 4 años"
+    },
+    {
+     "t": "Prórroga",
+     "d": "Hasta 4 más, por unanimidad"
+    },
+    {
+     "t": "Cambios",
+     "d": "Con una adenda"
+    }
+   ],
+   "voz": [
+    "Un convenio nace, vive y termina.",
+    "Se firma por medios electrónicos y se inscribe en el registro.",
+    "Dura cuatro años como máximo.",
+    "Se puede prorrogar hasta otros cuatro, si todos están de acuerdo.",
+    "Y para cambiarlo se firma una adenda."
+   ],
+   "citas": [
+    [
+     "CONV",
+     "10",
+     "por un periodo de hasta cuatro años adicionales o su extinción"
+    ],
+    [
+     "CONV",
+     "9",
+     "requerirá acuerdo unánime de los firmantes mediante la suscripción de un documento de adenda"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Un acuerdo marco es un convenio»",
+     "d": "Falso. Solo declara intenciones."
+    },
+    {
+     "t": "«El plan estratégico da derecho a la ayuda»",
+     "d": "Falso. Es programático."
+    },
+    {
+     "t": "«La comisión de valoración concede»",
+     "d": "Falso. Concede el rector."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "El acuerdo marco expresa intenciones, sin compromisos exigibles. No es un convenio.",
+    "El plan no crea derechos.",
+    "Y la comisión valora, pero concede el rector."
+   ],
+   "citas": [
+    [
+     "CONV",
+     "1",
+     "sin que supongan la formalización de compromisos jurídicos concretos y exigibles"
+    ],
+    [
+     "PES",
+     "2",
+     "no se derivan derechos ni obligaciones"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-SUBV3-c639",
+    "q-SUBV5-ea0c",
+    "q-CONV7-1812a"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Subvención",
+     "d": "Concurrencia, rector y 6 meses"
+    },
+    {
+     "t": "Justificación",
+     "d": "3 meses, y 15 días de requerimiento"
+    },
+    {
+     "t": "Convenio",
+     "d": "4 años; Consejo Social si pasa de 100.000 euros"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "Las subvenciones se dan compitiendo y las concede el rector.",
+    "Se justifican en tres meses.",
+    "Y los convenios duran cuatro años, con el Consejo Social por encima de cien mil euros."
+   ]
+  }
+ ]
+}

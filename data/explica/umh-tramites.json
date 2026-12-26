@@ -1,0 +1,245 @@
+{
+ "tema": "umh-tramites",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El Boletín Oficial de la UMH",
+   "sub": "Qué se publica, quién lo lleva y desde cuándo vale",
+   "voz": [
+    "Hola. La Universidad Miguel Hernández tiene su propio diario oficial. Lo verás escrito con sus siglas. Es un reglamento corto y muy preguntable. En unos minutos lo tienes."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: ¿desde cuándo vale?",
+   "puntos": [
+    {
+     "t": "Lunes",
+     "d": "Se publica una normativa en el BOUMH"
+    },
+    {
+     "t": "No dice nada",
+     "d": "Entra en vigor ese mismo lunes"
+    },
+    {
+     "t": "Si pone una fecha",
+     "d": "Entra en vigor ese día"
+    }
+   ],
+   "voz": [
+    "El lunes sale en el boletín una normativa de la UMH. Te preguntan desde cuándo se aplica.",
+    "Miras el texto.",
+    "Si no dice nada, entra en vigor el día de su publicación: el mismo lunes.",
+    "Y si el texto fija otra fecha, vale esa."
+   ],
+   "texto": "Un lunes se publica en el BOUMH una normativa que no dice cuándo entra en vigor.",
+   "nota": "Caso inventado para explicar el tema.",
+   "ojo": "No lo confundas con el BOE. Las leyes, si no dicen otra cosa, entran en vigor a los veinte días.",
+   "citas": [
+    [
+     "BOUMH",
+     "8",
+     "entrarán en vigor en el momento en que en ellas se determine o, en su defecto, el día de su publicación"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Qué es el BOUMH",
+   "puntos": [
+    {
+     "t": "Es",
+     "d": "El diario oficial de la universidad"
+    },
+    {
+     "t": "Publica",
+     "d": "Normas y actos de interés general"
+    },
+    {
+     "t": "No sustituye",
+     "d": "Al BOE ni al DOGV, cuando hagan falta"
+    }
+   ],
+   "voz": [
+    "Empecemos por la definición.",
+    "Es el diario oficial de la universidad.",
+    "Publica las disposiciones generales y los actos que deban ser públicos.",
+    "Y si la ley pide publicar en el BOE o en el DOGV, hay que hacerlo también."
+   ],
+   "citas": [
+    [
+     "BOUMH",
+     "1",
+     "es el diario oficial de la Universidad"
+    ],
+    [
+     "BOUMH",
+     "1",
+     "sin perjuicio de su publicación en otros boletines o diarios oficiales"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las cinco secciones",
+   "puntos": [
+    {
+     "t": "I",
+     "d": "Disposiciones generales",
+     "a": "Normas"
+    },
+    {
+     "t": "II",
+     "d": "Nombramientos",
+     "a": "Órganos de gobierno"
+    },
+    {
+     "t": "III",
+     "d": "Convocatorias",
+     "a": "Becas, subvenciones y ayudas"
+    },
+    {
+     "t": "IV",
+     "d": "Otros anuncios",
+     "a": "Actos y comunicaciones"
+    },
+    {
+     "t": "V",
+     "d": "Otros boletines",
+     "a": "BOE, DOGV y DOUE"
+    }
+   ],
+   "voz": [
+    "El boletín se ordena en cinco secciones.",
+    "La primera, las normas.",
+    "La segunda, los nombramientos.",
+    "La tercera, becas, subvenciones y ayudas.",
+    "La cuarta, otros anuncios.",
+    "Y la quinta, lo que ha salido en otros boletines."
+   ],
+   "citas": [
+    [
+     "BOUMH",
+     "4",
+     "III. Convocatorias becas, subvenciones y ayudas"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Quién y cómo",
+   "puntos": [
+    {
+     "t": "Quién lo lleva",
+     "l": [
+      "La Secretaría General",
+      "Coordina y controla el orden"
+     ]
+    },
+    {
+     "t": "Cómo se envía",
+     "l": [
+      "Solo por tramitación electrónica",
+      "Nunca en papel"
+     ]
+    },
+    {
+     "t": "Cómo se consulta",
+     "l": [
+      "Libre y gratuito",
+      "En la sede o en boumh.umh.es"
+     ]
+    }
+   ],
+   "voz": [
+    "¿Quién lo hace funcionar?",
+    "La Secretaría General.",
+    "Los órganos le mandan los documentos única y exclusivamente por la tramitación electrónica.",
+    "Y cualquiera puede leerlo, gratis, en la sede electrónica o en su propia dirección."
+   ],
+   "citas": [
+    [
+     "BOUMH",
+     "3",
+     "Corresponde a la Secretaría General de la Universidad coordinar el funcionamiento del BOUMH"
+    ],
+    [
+     "BOUMH",
+     "7",
+     "única y exclusivamente a través del sistema de tramitación electrónica"
+    ],
+    [
+     "BOUMH",
+     "5",
+     "Se garantizará el acceso libre y gratuito"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«Una norma vale desde que la firma el rector»",
+     "d": "Falso. Solo tras publicarse."
+    },
+    {
+     "t": "«El BOUMH lo lleva la Gerencia»",
+     "d": "Falso. La Secretaría General."
+    },
+    {
+     "t": "«Tiene cuatro secciones»",
+     "d": "Falso. Tiene cinco."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "Las disposiciones generales solo son eficaces tras su publicación.",
+    "El boletín es de la Secretaría General.",
+    "Y las secciones son cinco."
+   ],
+   "citas": [
+    [
+     "BOUMH",
+     "8",
+     "Las disposiciones generales solo serán eficaces tras su publicación en el BOUMH"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-BOUMH3-5866",
+    "q-BOUMH5-d7f",
+    "q-BOUMH8-448a"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Secretaría General",
+     "d": "Lo coordina"
+    },
+    {
+     "t": "Cinco secciones",
+     "d": "De normas a otros boletines"
+    },
+    {
+     "t": "El mismo día",
+     "d": "Si la norma no dice otra cosa"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "Lo coordina la Secretaría General.",
+    "Tiene cinco secciones.",
+    "Y lo publicado vale desde ese mismo día, salvo que diga otra cosa."
+   ],
+   "nota": "La sede electrónica y el registro se rigen por las leyes 39 y 40 de 2015: están en el tema de administración electrónica."
+  }
+ ]
+}

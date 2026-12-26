@@ -1,0 +1,357 @@
+{
+ "tema": "umh-presupuesto",
+ "revisado": "20261226",
+ "diapos": [
+  {
+   "tipo": "portada",
+   "titulo": "El presupuesto de la UMH",
+   "sub": "Bases de ejecución: del crédito al pago",
+   "voz": [
+    "Hola. Las bases de ejecución son el manual de instrucciones del dinero de la universidad. Dicen quién gasta, cuánto, con qué papel y hasta cuándo. Hoy seguimos un gasto de principio a fin."
+   ]
+  },
+  {
+   "tipo": "caso",
+   "titulo": "El caso: comprar sillas",
+   "puntos": [
+    {
+     "t": "RC",
+     "d": "Se reserva el crédito"
+    },
+    {
+     "t": "A, D y O",
+     "d": "Se autoriza, se compromete y se reconoce"
+    },
+    {
+     "t": "Pago",
+     "d": "Se ordena y se paga"
+    }
+   ],
+   "voz": [
+    "Un departamento quiere sillas nuevas. ¿Qué camino sigue el gasto?",
+    "Primero se retiene el crédito. El documento se llama RC.",
+    "Después vienen tres letras: A de autorizar, D de disponer y O de obligación.",
+    "Y al final se ordena el pago. Esa firma es del rector, o de la persona en quien delegue."
+   ],
+   "texto": "Un departamento de la UMH quiere comprar sillas para un aula.",
+   "nota": "Caso inventado para explicar el tema.",
+   "citas": [
+    [
+     "BUMH",
+     "17",
+     "para la autorización de un gasto por una cuantía determinada, produciéndose por el mismo importe una reserva para dicho gasto"
+    ],
+    [
+     "BUMH",
+     "29",
+     "es competencia del Rector, o de la persona en quien delegue, la ordenación de pagos"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Las fases del gasto",
+   "puntos": [
+    {
+     "t": "A · Autorización",
+     "d": "Cuantía cierta o aproximada",
+     "a": "Reserva el crédito"
+    },
+    {
+     "t": "D · Disposición",
+     "d": "Importe exacto",
+     "a": "Vincula ante terceros"
+    },
+    {
+     "t": "O · Obligación",
+     "d": "La universidad debe el dinero",
+     "a": "Hay un crédito exigible"
+    },
+    {
+     "t": "AD y ADO",
+     "d": "Fases acumuladas",
+     "a": "Cuando ya se sabe todo"
+    }
+   ],
+   "voz": [
+    "Tres letras, tres significados.",
+    "La A autoriza. La cuantía puede ser aproximada.",
+    "La D compromete. El importe ya es exacto y la universidad queda obligada ante el proveedor.",
+    "La O reconoce la deuda: el gasto está hecho.",
+    "Y si conoces la cuantía exacta y el perceptor, puedes unir fases: AD, o incluso ADO."
+   ],
+   "ojo": "Un acuerdo sin crédito suficiente es nulo.",
+   "citas": [
+    [
+     "BUMH",
+     "16",
+     "por una cuantía cierta o aproximada"
+    ],
+    [
+     "BUMH",
+     "16",
+     "Es un acto con relevancia jurídica para con terceros"
+    ],
+    [
+     "BUMH",
+     "20",
+     "podrán acumular las fases de autorización, disposición y reconocimiento de la obligación"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "El crédito tiene límites",
+   "puntos": [
+    {
+     "t": "De finalidad",
+     "d": "Solo para lo que se aprobó"
+    },
+    {
+     "t": "De cantidad",
+     "d": "No se puede gastar más"
+    },
+    {
+     "t": "De tiempo",
+     "d": "Año natural"
+    },
+    {
+     "t": "De ritmo",
+     "d": "40 % como máximo en el último trimestre"
+    }
+   ],
+   "voz": [
+    "Un crédito no es una hucha libre. Tiene cuatro límites.",
+    "Se usa para la finalidad aprobada.",
+    "No se puede superar.",
+    "Vale para el año natural.",
+    "Y en el último trimestre no se puede gastar más del cuarenta por ciento. El uno de octubre se retiene lo que sobra."
+   ],
+   "citas": [
+    [
+     "BUMH",
+     "4",
+     "a la finalidad específica para la que hayan sido aprobados inicialmente en el Presupuesto"
+    ],
+    [
+     "BUMH",
+     "5",
+     "no podrán ser superiores al 40% del crédito de financiación general definitivo"
+    ]
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "titulo": "Cuando falta dinero",
+   "puntos": [
+    {
+     "t": "Crédito extraordinario",
+     "d": "No existe crédito",
+     "a": "Se crea"
+    },
+    {
+     "t": "Suplemento de crédito",
+     "d": "Existe, pero no llega",
+     "a": "Se aumenta"
+    },
+    {
+     "t": "Transferencia",
+     "d": "Pasa de una partida a otra",
+     "a": "El total no cambia"
+    },
+    {
+     "t": "Generación",
+     "d": "Llegan ingresos mayores o no previstos",
+     "a": "El total crece"
+    },
+    {
+     "t": "Incorporación",
+     "d": "Sobró del año anterior",
+     "a": "Pasa al nuevo"
+    }
+   ],
+   "voz": [
+    "Si falta dinero hay que modificar el presupuesto. Cinco nombres.",
+    "No existe el crédito: crédito extraordinario.",
+    "Existe, pero es insuficiente: suplemento.",
+    "Lo muevo de otra partida: transferencia. El total no cambia.",
+    "Han llegado ingresos con los que no contaba: generación.",
+    "Y sobró del año pasado: incorporación de remanentes."
+   ],
+   "ojo": "Remanente es lo que no llegó a la fase O.",
+   "citas": [
+    [
+     "BUMH",
+     "7",
+     "la concesión de un crédito extraordinario, en el primer caso, o de un suplemento de crédito, en el segundo"
+    ],
+    [
+     "BUMH",
+     "11",
+     "sin alterar la cuantía total del mismo"
+    ],
+    [
+     "BUMH",
+     "12",
+     "los remanentes de crédito (créditos no gastados) procedentes del ejercicio anterior"
+    ]
+   ]
+  },
+  {
+   "tipo": "compara",
+   "titulo": "Dos formas de adelantar dinero",
+   "puntos": [
+    {
+     "t": "Pago a justificar",
+     "l": [
+      "Gastos esporádicos",
+      "5.000 euros por orden",
+      "Se justifica en 3 meses"
+     ]
+    },
+    {
+     "t": "Caja fija",
+     "l": [
+      "Gastos corrientes y repetitivos",
+      "Facturas de hasta 5.000 euros",
+      "Nunca material inventariable"
+     ]
+    }
+   ],
+   "voz": [
+    "A veces hay que pagar antes de tener la factura, o pagar muchas cosas pequeñas.",
+    "El pago a justificar es para lo esporádico. Cinco mil euros por orden y tres meses para justificar.",
+    "La caja fija es para lo que se repite: gastos corrientes de cada mes. Nunca para comprar material inventariable."
+   ],
+   "ojo": "La cuenta de caja fija necesita dos firmas mancomunadas. La Gerencia tiene, además, una tercera.",
+   "citas": [
+    [
+     "BUMH",
+     "52",
+     "irán destinados a aquellas operaciones de carácter esporádico y accidental"
+    ],
+    [
+     "BUMH",
+     "53",
+     "para la atención inmediata de GASTOS CORRIENTES de funcionamiento de carácter periódico o repetitivo"
+    ],
+    [
+     "BUMH",
+     "59",
+     "En ningún caso con cargo a las cajas fijas podrán realizarse gastos en material inventariable"
+    ]
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Dinero que viene con destino",
+   "puntos": [
+    {
+     "t": "PAR",
+     "d": "Remanentes de proyectos: hasta 4 años"
+    },
+    {
+     "t": "CAR",
+     "d": "Remanentes de cursos: 1 año"
+    },
+    {
+     "t": "Cuándo se pide",
+     "d": "En septiembre"
+    },
+    {
+     "t": "Qué no se puede",
+     "d": "Pagar a personal propio"
+    }
+   ],
+   "voz": [
+    "Los proyectos y los cursos traen dinero finalista. ¿Y si sobra?",
+    "Puede seguir vivo en una actividad PAR, de hasta cuatro anualidades.",
+    "O en una CAR, de un año como regla.",
+    "La solicitud se hace en septiembre.",
+    "Y ese dinero no sirve para pagar al personal propio."
+   ],
+   "citas": [
+    [
+     "ARUMH",
+     "9",
+     "a lo largo del mes de septiembre del ejercicio en curso"
+    ],
+    [
+     "ARUMH",
+     "10",
+     "Periodo de Ejecución: máximo de 4 anualidades"
+    ],
+    [
+     "ARUMH",
+     "12",
+     "No se podrá proponer pagos a personal propio con cargo al PAR o CAR"
+    ]
+   ]
+  },
+  {
+   "tipo": "trampas",
+   "titulo": "Tres trampas de examen",
+   "puntos": [
+    {
+     "t": "«La fase D reserva una cuantía aproximada»",
+     "d": "Falso. Eso es la A."
+    },
+    {
+     "t": "«Una transferencia aumenta el presupuesto»",
+     "d": "Falso. El total no cambia."
+    },
+    {
+     "t": "«La comisión de servicio se justifica en un mes»",
+     "d": "Falso. En 5 días."
+    }
+   ],
+   "voz": [
+    "Tres trampas.",
+    "La aproximada es la A. La D es exacta.",
+    "La transferencia mueve, no suma.",
+    "Y el anticipo de una comisión de servicio se justifica en cinco días. Los demás anticipos, en treinta."
+   ],
+   "citas": [
+    [
+     "BUMH",
+     "71",
+     "dentro de los 5 días siguientes a la finalización de la Comisión"
+    ]
+   ]
+  },
+  {
+   "tipo": "quiz",
+   "titulo": "Compruébalo",
+   "preguntas": [
+    "q-BUMH16-57f4",
+    "q-BUMH7-5404",
+    "q-BUMH59-85bb"
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Lo que te llevas",
+   "puntos": [
+    {
+     "t": "Fases",
+     "d": "RC, A, D, O y pago"
+    },
+    {
+     "t": "Modificaciones",
+     "d": "Extraordinario: no existe. Suplemento: no llega"
+    },
+    {
+     "t": "Adelantos",
+     "d": "A justificar: esporádico. Caja fija: repetitivo"
+    }
+   ],
+   "voz": [
+    "Tres ideas.",
+    "El gasto camina: reserva, A, D, O y pago.",
+    "Si no existe crédito, extraordinario. Si no llega, suplemento.",
+    "Y lo esporádico va a justificar; lo repetitivo, a caja fija."
+   ],
+   "nota": "Las cantidades son de las bases de 2027. Cambian con cada presupuesto: comprueba el año que pide tu convocatoria."
+  }
+ ]
+}
