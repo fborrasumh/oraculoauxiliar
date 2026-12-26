@@ -1,0 +1,52 @@
+N Llega al buzón una queja contra un servicio. Está muy bien escrita, pero no lleva firma. ¿Qué hace el Defensor Universitario?
+D La rechaza y la archiva. Las quejas anónimas no se tramitan.
+C DEFEN 10 rechazará y archivará las quejas y reclamaciones anónimas
+N ¿Y si la persona tiene miedo a dar su nombre?
+D Puede acudir a un miembro de los órganos colegiados que la represente, y que sea él quien lo lleve.
+P
+N ¿Quién es el Defensor?
+D La persona que protege los derechos de toda la comunidad: estudiantes, profesorado y personal de administración. La elige el Claustro y la nombra el rector.
+N Elige uno y nombra otro. Eso suena a trampa.
+D Lo es. Y puede serlo un profesor doctor con quince años de antigüedad y más de ocho en la casa.
+C EUMH 132 una antigüedad mínima de 15 años en los cuerpos docentes universitarios
+N ¿Recibe órdenes del rector?
+D De nadie. Trabaja con autonomía. Su cargo se asimila al de vicerrector.
+P
+N Imagina que me llega un escrito suyo pidiendo un informe.
+D Tienes quince días como máximo.
+C DEFEN 13 en el plazo máximo de quince días
+N ¿Y si propone una mediación y la otra parte no contesta?
+D También son quince días. El silencio aquí significa que no.
+C DEFEN 18 se entenderá que la mediación no ha sido aceptada
+N Dos plazos, el mismo número. Eso me lo quedo.
+P
+N Vamos con los representantes. ¿Quién habla por mí?
+D Depende. Si eres funcionario de administración, la Junta de Personal. Si eres laboral, el Comité de Empresa.
+C EUMH 68 la Junta de Personal para el personal funcionario, y el Comité de Empresa para el personal laboral
+N ¿Y por el estudiantado?
+D La Delegación de Estudiantes. Se organiza por grupo, por titulación y por centro. Arriba está el Delegado General: lo eligen sus miembros y lo nombra el rector.
+P
+N Y ahora, el mapa. Cuatro campus.
+D Elche es el central, el de los servicios centrales y la oferta más variada.
+C CAMPUS 1 en el mismo se ubican los servicios centrales de la Universidad Miguel Hernández
+N Sant Joan.
+D Al lado del hospital. Medicina y Farmacia.
+N Altea.
+D Bellas Artes.
+N Y Orihuela, que tiene dos sedes.
+D Salesas, con las ciencias sociales y jurídicas. Y Desamparados, con la Escuela Politécnica Superior.
+C CAMPUS 2 En la sede de Desamparados está ubicada la Escuela Politécnica Superior de Orihuela (EPSO)
+N Un truco: en Desamparados, los campos.
+D Vale. Allí se estudia lo agrario.
+P
+N Pregúntame.
+D Primera. ¿Quién elige al Defensor Universitario?
+P 4
+N El Claustro.
+D Segunda. ¿Quién representa al personal laboral?
+P 4
+N El Comité de Empresa.
+D Tercera. ¿En qué sede está la Escuela Politécnica de Orihuela?
+P 4
+N En Desamparados.
+D Muy bien. Para el camino: el Defensor no admite anónimos, y quince días es su número.

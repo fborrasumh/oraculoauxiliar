@@ -1,0 +1,53 @@
+N Irene tramita unas becas de transporte de la universidad. Llega una solicitud sin el certificado. ¿La tira?
+D No. Le da diez días hábiles para arreglarlo. Si no contesta, se entiende que desiste.
+C SUBV 5 en el plazo máximo e improrrogable de 10 días hábiles
+N ¿Y quién concede la beca? ¿La comisión que las valora?
+D La comisión valora. Conceder, concede el rector.
+C SUBV 5 El Rector es el órgano competente para convocar y conceder subvenciones
+P
+N ¿Cómo se elige a quién se le da?
+D Lo normal es competir. Se comparan las solicitudes con unos criterios fijados antes. Se llama concurrencia competitiva.
+N ¿Y se puede dar a dedo?
+D Se puede dar directamente, pero es la excepción. Por ejemplo, cuando el presupuesto ya pone el nombre de la entidad. Y lo habitual es firmar un convenio.
+P
+N Los plazos. Seguro que caen.
+D Seis meses, como máximo, para resolver y notificar.
+C SUBV 5 no podrá exceder de 6 meses
+N ¿Y quien cobra tiene que demostrar en qué lo gastó?
+D Sí. Tiene tres meses como máximo. Si no lo hace, le requieren con quince días hábiles más.
+N ¿Y si tampoco?
+D Devuelve el dinero.
+P
+N He visto que hay un Plan Estratégico de Subvenciones. Si mi ayuda sale en el plan, ¿ya es mía?
+D No. El plan solo programa. No da derechos.
+C PES 2 no se derivan derechos ni obligaciones
+N Es una lista de intenciones.
+D Con dinero al lado, pero sí. Se aprueba con el presupuesto.
+P
+N Pasemos a los convenios. Una profesora quiere firmar uno con un ayuntamiento. ¿Puede?
+D Puede promoverlo. Promotor puede ser cualquiera de la plantilla.
+C CONV 5 Puede ser promotor cualquier miembro del personal de la Universidad, PAS o PDI
+N ¿Pero firmar?
+D Eso lo hace el proponente: el rector, los vicerrectores, la Gerencia o la Secretaría General.
+N Promotor, la idea. Proponente, la firma.
+D Justo. Y si pasa de cien mil euros, antes lo aprueba el Consejo Social.
+C CONV 7 Los convenios de contenido económico superior a 100.000 euros
+N Dinero gordo, Consejo Social.
+P
+N ¿Cuánto dura un convenio?
+D Cuatro años como máximo. Y se puede alargar hasta otros cuatro, si todos quieren.
+C CONV 10 no podrá ser superior a cuatro años
+N ¿Y para cambiar algo a mitad?
+D Se firma una adenda. También por unanimidad.
+P
+N Pregúntame.
+D Primera. ¿Quién concede las subvenciones?
+P 4
+N El rector.
+D Segunda. ¿Cuál es el plazo máximo para resolver?
+P 4
+N Seis meses.
+D Tercera. ¿Desde qué cantidad pasa un convenio por el Consejo Social?
+P 4
+N Por encima de cien mil euros.
+D Muy bien. Para el camino: el plan programa, el rector concede y el convenio dura cuatro años.

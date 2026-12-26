@@ -1,0 +1,51 @@
+N En la Universitat de València, un grupo del Claustro quiere que la rectora se vaya. ¿Puede echarla?
+D Puede intentarlo, con una moción de censura. La firma, al menos, un tercio de los miembros.
+N ¿Y para que salga?
+D Dos tercios.
+C EUV 104 por las dos terceras partes de sus miembros
+N Un tercio para pedirla, y dos para ganarla.
+D Si la pierden, quienes firmaron esperan un año para volver a presentar otra.
+P
+N ¿Cuánta gente hay en ese Claustro?
+D Trescientos miembros elegidos. Treinta y uno son del personal técnico, de gestión y de administración y servicios.
+C EUV 81 por trescientos miembros elegidos
+N ¿Se reúnen mucho?
+D Al menos una vez al año. O si lo pide el diez por ciento. Se avisa con quince días naturales, y con veinticuatro horas si es urgente.
+C EUV 85 como mínimo una vez al año
+P
+N Me presento a rectora. ¿Qué me piden?
+D Tres, tres y cuatro. Tres sexenios de investigación, tres quinquenios de docencia y cuatro años de gestión.
+C EUV 96 tres sexenios de investigación, tres quinquenios docentes y cuatro años de experiencia de gestión universitaria
+N ¿Y si gano?
+D Seis años, y no se repite. Te nombra la Generalitat.
+N ¿Vota todo el mundo?
+D Todo el mundo, pero no pesa igual. El profesorado permanente, un cincuenta y uno por ciento. El estudiantado, un veinticinco. Tu grupo, un diez.
+C EUV 101 tiene el valor de un 10%
+N Diez por ciento. Me lo apunto, que es lo mío.
+P
+N ¿Qué diferencia hay entre el Claustro y el Consejo de Gobierno?
+D El Claustro representa y elabora los Estatutos. El Consejo de Gobierno gobierna y aprueba la mayoría de los reglamentos.
+C EUV 87 El Consejo de Gobierno es el máximo órgano colegiado de gobierno de la Universitat de València
+N ¿Y el Consejo Social?
+D Representa a la sociedad valenciana y vigila la economía de la casa.
+P
+N Hay una palabra que no conocía: Sindicatura de Greuges.
+D Es la defensoría de la Universitat. Greuge significa agravio. Vela por los derechos de toda la comunidad.
+N ¿Solo si alguien incumple la ley?
+D No hace falta. Puede actuar aunque no haya una ilegalidad.
+C EUV 234 aunque no haya infracción de la legalidad
+N ¿Quién la elige?
+D El Claustro. Un mandato de seis años, y único. Y si te pide un informe, tienes quince días.
+C EUV 237 Si en el plazo de 15 días desde la recepción de esta solicitud el informe no fuera emitido
+P
+N Pregúntame.
+D Primera. ¿Qué mayoría hace falta para la moción de censura?
+P 4
+N Dos tercios.
+D Segunda. ¿Cuánto pesa el voto del personal de administración?
+P 4
+N Un diez por ciento.
+D Tercera. ¿Quién elige a la Sindicatura de Greuges?
+P 4
+N El Claustro.
+D Perfecto. Para el camino: trescientos en el Claustro, seis años en el Rectorado, y tres, tres y cuatro para presentarse.

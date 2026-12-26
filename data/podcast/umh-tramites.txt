@@ -1,0 +1,45 @@
+N Lunes por la mañana. Se publica una normativa nueva de la universidad. Alguien llama y pregunta: ¿ya se aplica?
+D Miras el texto. Si dice una fecha, esa. Si no dice nada, se aplica desde hoy mismo.
+C BOUMH 8 en su defecto, el día de su publicación
+N ¿Hoy? Yo pensaba en los veinte días.
+D Eso es para las leyes en el boletín del Estado. Aquí, el mismo día. Es la trampa del tema.
+P
+N ¿Y dónde se publica?
+D En el Boletín Oficial de la universidad. Es su diario oficial.
+C BOUMH 1 es el diario oficial de la Universidad
+N ¿Sustituye al boletín del Estado o al de la Generalitat?
+D No. Si la ley pide publicar también allí, se publica también allí.
+P
+N ¿Quién se encarga de él?
+D La Secretaría General. Coordina el funcionamiento y vigila el orden de lo que se publica.
+C BOUMH 3 Corresponde a la Secretaría General de la Universidad coordinar el funcionamiento del BOUMH
+N Tiene lógica: es quien guarda los registros y las actas.
+D Muy bien traído.
+N Si trabajo en un servicio y quiero publicar un anuncio, ¿lo llevo en mano?
+D Nunca. Única y exclusivamente por la tramitación electrónica.
+C BOUMH 7 única y exclusivamente a través del sistema de tramitación electrónica
+P
+N ¿Cómo está ordenado por dentro?
+D Cinco secciones. Primera, las normas. Segunda, los nombramientos.
+N Norma y nombre.
+D Tercera, becas, subvenciones y ayudas. Cuarta, otros anuncios. Y quinta, lo que ha salido en otros boletines.
+N Norma, nombre, beca, anuncio y otros.
+D Te la has inventado en un momento, y funciona.
+P
+N ¿Hay que pagar o registrarse para leerlo?
+D No. Es libre y gratuito, en la sede electrónica y en su propia web.
+C BOUMH 5 Se garantizará el acceso libre y gratuito
+N ¿Y cómo sé que nadie lo ha cambiado?
+D Porque va firmado electrónicamente. Eso da garantía de que es auténtico.
+P
+N Pregúntame.
+D Primera. ¿Cuántas secciones tiene?
+P 4
+N Cinco.
+D Segunda. ¿Qué órgano lo coordina?
+P 4
+N La Secretaría General.
+D Tercera. Una norma no dice cuándo entra en vigor. ¿Cuándo?
+P 4
+N El mismo día de su publicación.
+D Perfecto. Para el camino: Secretaría General, cinco secciones y el mismo día.

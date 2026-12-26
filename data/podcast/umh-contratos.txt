@@ -1,0 +1,50 @@
+N Un servicio compra material por catorce mil euros. Al mes, quiere otros catorce mil de lo mismo. ¿Dos contratos menores?
+D No. Se suman. Son veintiocho mil, y el límite para suministros es quince mil.
+N ¿Y si hago dos facturas y no digo nada?
+D Eso es fraccionar, y está prohibido.
+C CMUMH 15 no se puede fraccionar el objeto del contrato
+P
+N Empecemos por el principio. ¿Qué es un contrato menor?
+D Una compra pequeña que puede hacerse sin licitación. Y pequeña tiene números. Siempre sin contar el impuesto.
+N Dime.
+D Obras, menos de cuarenta mil euros. Servicios y suministros, menos de quince mil.
+C CMUMH 11 obra < 40.000; servicio y suministro < 15.000
+N ¿Y en investigación?
+D Hasta cincuenta mil, en servicios y suministros.
+N Cuarenta, quince y cincuenta.
+P
+N Cada año compramos lo mismo, por poco dinero. ¿Vale como contrato menor?
+D No. Lo que se repite año tras año hay que planificarlo de otra forma.
+C CMUMH 11 No se pueden considerar contratos menores los recurrentes en el tiempo
+P
+N Tengo mi compra pequeña. ¿Cómo la pago?
+D Mira otra cifra: cinco mil euros. Hasta ahí, puede ir por caja fija.
+C CMUMH 15 Valor estimado del contrato que no exceda de 5.000 euros, IVA excluido
+N ¿Y si pasa?
+D Pago directo. Y también si es material inventariable, aunque cueste menos. Ahí hace falta un informe que explique por qué se necesita.
+N Informe de necesidad. Y nada de partirlo.
+D Eso también se justifica en el expediente.
+P
+N ¿Cuánto puede durar?
+D Un año. Sin prórroga.
+C CMUMH 15 sin posibilidad de prórroga
+N ¿Y quién contrata, en nombre de la universidad?
+D El rector. Es el órgano de contratación.
+C EUMH 125 El Rector es el órgano de contratación de la Universidad
+N ¿Se entera alguien de fuera?
+D Sí. Se publican en el perfil de contratante, al menos cada tres meses. Menos los de caja fija.
+P
+N ¿Y la inscripción en un congreso? ¿También es contrato menor?
+D Está excluida. Se tramita sin ese expediente. Igual que las tasas, o que un gasto urgente de menos de cien euros, como copiar una llave.
+P
+N Pregúntame.
+D Primera. ¿Límite de un contrato menor de obras?
+P 4
+N Menos de cuarenta mil euros, sin impuesto.
+D Segunda. ¿Cuánto puede durar?
+P 4
+N Un año, sin prórroga.
+D Tercera. ¿Hasta qué importe puede ir por caja fija?
+P 4
+N Cinco mil euros.
+D Muy bien. Para el camino: no se parte, no se prorroga y no se repite cada año.

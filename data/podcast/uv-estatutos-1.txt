@@ -1,0 +1,50 @@
+N Tres carpetas sobre la mesa del Rectorado, en la Universitat de València. Una pide crear un departamento. Otra, una facultad. Y la tercera, un servicio general. ¿Las decide la misma persona?
+D No. Y ese es el tema entero. El departamento lo crea el Consejo de Gobierno.
+C EUV 17 La creación, modificación y supresión de departamentos corresponde al Consejo de Gobierno
+N ¿Y la facultad?
+D La Generalitat. La universidad tiene la iniciativa, el Consejo de Gobierno aprueba la propuesta y antes informa el Consejo Social.
+C EUV 32 será acordada por la Generalitat, por iniciativa de la Universitat
+N Facultad, fuera. Departamento, dentro.
+D Y el servicio general, dentro también. Lo crea el Consejo de Gobierno. Pero ojo: para suprimirlo hace falta el Claustro.
+C EUV 77 La supresión de un servicio general requiere el acuerdo favorable
+P
+N Hablemos del departamento. ¿Bastan cuatro profesores y una cafetera?
+D Hacen falta dieciocho a tiempo completo, como mínimo. Y de ellos, al menos ocho de los cuerpos docentes.
+C EUV 19 en número igual o superior a 18
+N Dieciocho en total, y ocho de cuerpo.
+D Dos personas a tiempo parcial cuentan como una a tiempo completo.
+N ¿Quién manda ahí dentro?
+D El consejo es el órgano de gobierno. La junta permanente lleva el día a día. Y hay una directora o un director, elegido por el consejo.
+N ¿Por cuánto tiempo?
+D Seis años, y no se renueva.
+C EUV 28 La duración del cargo es de seis años improrrogables y no renovables
+P
+N Subimos a la facultad.
+D Su máximo órgano es el consejo de facultad. Tiene hasta sesenta miembros, sin contar a quien preside. Y elige a la decana o al decano.
+C EUV 36 y un máximo de 60 miembros
+N Elige el consejo. ¿Y quién nombra?
+D La rectora o el rector. Como casi siempre, elige uno y nombra otro.
+P
+N Los institutos de investigación.
+D Cuatro clases. Propios, interuniversitarios, mixtos y adscritos.
+N Míos, con otras universidades, a medias con alguien, y vinculados.
+D Mejor explicado que en los Estatutos. Y un detalle: adscribir un instituto no significa darle dinero.
+C EUV 57 Esta adscripción no presupone subvenciones económicas
+P
+N ¿Y yo? ¿Dónde trabajaría?
+D Quizá en los servicios centrales, los administrativos y económicos. Dependen de la Gerencia.
+C EUV 80 Bajo la dependencia orgánica y funcional de la Gerencia
+N Generales y centrales. No es lo mismo.
+D No. Los generales hacen tareas comunes para toda la universidad. Los centrales son la gestión administrativa y económica.
+P
+N Pregúntame.
+D Primera. ¿Quién acuerda crear una facultad?
+P 4
+N La Generalitat.
+D Segunda. ¿Cuánto profesorado a tiempo completo pide un departamento?
+P 4
+N Dieciocho, como mínimo.
+D Tercera. ¿Qué órgano debe estar de acuerdo para suprimir un servicio general?
+P 4
+N El Claustro.
+D Muy bien. Es el texto reformado en julio de dos mil veintiséis. Para el camino: departamento, dentro; facultad, Generalitat.

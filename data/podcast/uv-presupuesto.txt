@@ -1,0 +1,52 @@
+N Una facultad de la Universitat de València necesita un proyector de dos mil euros. ¿Tiene que subir el papel hasta el Rectorado?
+D No. El competente es el Rectorado, pero ha delegado. Por debajo de quince mil euros, en suministros y servicios, puede autorizarlo el decanato.
+C RUV 20 inferior a 15.000 € (IVA exclòs)
+N ¿Y si es una obra?
+D Por debajo de cuarenta mil.
+N ¿Y por encima?
+D La Gerencia. Ella no tiene límite de importe.
+C RUV 20 correspon sense límit d’import a la Gerència
+P
+N Una pregunta. El reglamento está en valenciano. ¿Me lo tengo que saber así?
+D Aquí te lo contamos en castellano. Pero mira las palabras clave en el texto original: algunas letras no coinciden con la inicial.
+N Vamos con esas letras.
+D Seis pasos. A, autorizar. D, comprometer. O, reconocer que se debe. K, proponer el pago. P, ordenarlo. Y por último, pagar.
+N La K no la había visto nunca.
+D Es la propuesta de pago. Un trámite interno.
+C RUV 20 La proposta de pagament (fase K)
+N ¿Cuál es la que obliga con el proveedor?
+D La D. Antes, en la A, todavía no hay nadie enfrente.
+C RUV 20 Constitueix el perfeccionament del compromís davant de tercers
+P
+N Y si alguien compra sin tener crédito.
+D El acuerdo es nulo de pleno derecho.
+C RUV 19 Són nuls de ple dret els acords
+N Nulo, no anulable.
+D Bien visto. Y si alguien gasta sin autorización, la universidad puede no asumirlo.
+P
+N ¿Cómo se pagan las cosas pequeñas del día a día?
+D Con la caja fija. Es una cuenta de un centro o de un servicio. La autoriza la Gerencia. Acceden cuatro personas como mucho, y firman de dos en dos.
+C RUV 21 com a màxim quatre persones
+N Cuatro con llave, y dos para abrir.
+D Buena imagen. Y luego está el pago a justificar: te dan el dinero antes de tener los papeles.
+N ¿Y cuánto tiempo tengo para llevarlos?
+D Tres meses. Si es un viaje al extranjero, seis.
+C RUV 22 en un termini màxim de tres mesos
+P
+N Llega el uno de enero y no hay presupuesto nuevo. ¿Se cierra la universidad?
+D No. Se prorroga solo el del año anterior.
+C RUV 51 es considerarà automàticament prorrogat el de l’any anterior
+N Menos mal.
+D Y recuerda al Consejo Social: es quien aprueba pasar dinero de gasto corriente a inversiones.
+P
+N Pregúntame.
+D Primera. ¿Qué fase compromete a la universidad con el proveedor?
+P 4
+N La D.
+D Segunda. ¿Cuántas personas pueden acceder a una caja fija?
+P 4
+N Cuatro, como máximo.
+D Tercera. ¿Cuánto tiempo hay para rendir un pago a justificar, sin viaje al extranjero?
+P 4
+N Tres meses.
+D Muy bien. Es el reglamento de dos mil veintiséis: comprueba el año de tu convocatoria. Para el camino: A, D, O, K, P y a pagar.

@@ -1,0 +1,50 @@
+N Imagina que entras a trabajar en la Universidad Miguel Hernández. Primer día, primera llamada: ¿quién puede crear una facultad nueva?
+D Buena para empezar. La universidad, sola, no. La acuerda la Comunitat Valenciana.
+N ¿Y la universidad qué hace?
+D Propone. Y el Consejo Social tiene que informar a favor antes.
+C EUMH 10 en ambos casos con informe previo favorable del Consejo Social
+N ¿Siempre es así?
+D No. Un centro específico, de esos que dan soporte, se queda en casa. Lo acuerda el Consejo de Gobierno, a propuesta del rector.
+P
+N Vamos a los órganos. Me lío con tantos consejos.
+D Una palabra para cada uno. El Claustro representa. Y aquí tiene un número: ciento cuarenta y siete miembros elegidos.
+C EUMH 25 por 147 miembros más
+N Ciento cuarenta y siete, más los que están por su cargo.
+D Eso es: el rector, el secretario general, el gerente y alguno más.
+N ¿Y el Consejo de Gobierno?
+D Gobierna. Fija las líneas estratégicas y elabora los presupuestos. Como mucho, cuarenta miembros, además del rector, el secretario general y el gerente.
+C EUMH 23 por un máximo de 40 miembros más
+N Me falta el Consejo Social.
+D La voz de la sociedad. Y luego hay uno que se olvida siempre: el Consejo Consultivo. Asesora al rector y se reúne, al menos, una vez al año.
+P
+N Ahora, las personas.
+D El rector es la máxima autoridad académica. Los vicerrectores los nombra él, y son doce como máximo.
+C EUMH 34 en un número máximo de doce
+N ¿Quién guarda los papeles?
+D El secretario general. Registros, archivos y actas.
+N ¿Y quién lleva los servicios administrativos?
+D El gerente. Dedicación completa, y no puede dar clase.
+C EUMH 36 no podrá desempeñar funciones docentes
+P
+N Una duda. He leído en los Estatutos que el rector puede ser reelegido.
+D Lo dicen. Pero son anteriores a la ley de universidades de dos mil veintitrés. Esa ley fija seis años, sin renovación. Y la ley está por encima.
+N Entonces, si me preguntan por la ley, seis años y no se repite.
+D Exacto. Lee bien por qué norma te preguntan.
+P
+N ¿Cómo se llaman las decisiones? ¿Acuerdos, resoluciones?
+D Si decide un grupo, acuerdo. Si decide una persona, resolución.
+C EUMH 7 adoptarán la forma de acuerdos, y las de los órganos unipersonales la de resoluciones
+N El Claustro toma acuerdos, y el rector dicta resoluciones.
+D Perfecto. Y el presupuesto, en tres pasos: el gerente lo confecciona, el rector lo presenta al Consejo de Gobierno y el Consejo Social lo aprueba.
+P
+N Pregúntame.
+D Primera. ¿Cuántos vicerrectores puede haber, como máximo?
+P 4
+N Doce.
+D Segunda. ¿Quién confecciona el anteproyecto de presupuesto?
+P 4
+N El gerente.
+D Tercera. ¿Cuánto hay que esperar para volver a reformar los Estatutos?
+P 4
+N Dos años.
+D Muy bien. Para el camino: el Claustro representa, el Consejo de Gobierno gobierna y el Consejo Social aprueba el dinero.

@@ -1,0 +1,49 @@
+N Un departamento quiere comprar sillas. Parece fácil: se piden, se pagan y ya está.
+D Pues hay un camino con letras. Primero, comprobar que hay dinero y apartarlo. Eso es la retención de crédito.
+N Apartado. ¿Y luego?
+D Tres letras. A, de autorizar. D, de disponer. O, de obligación.
+N Despacio.
+D La A reserva el gasto, y la cantidad puede ser aproximada. La D ya es exacta, y te compromete con el proveedor. La O dice: las sillas han llegado, debemos este dinero.
+C BUMH 16 por una cuantía cierta o aproximada
+N Reservo, me comprometo, debo.
+D Y al final se ordena el pago. Eso es del rector, o de quien él delegue.
+P
+N ¿Hay que hacer siempre las tres por separado?
+D No. Si sabes la cantidad exacta y a quién vas a pagar, juntas la A y la D. Incluso puedes juntar las tres.
+P
+N ¿Y si no queda dinero?
+D Sin crédito no hay gasto. Pero se puede modificar el presupuesto. Dos nombres que siempre preguntan.
+N A ver.
+D No existe el crédito: crédito extraordinario. Existe, pero no llega: suplemento.
+C BUMH 7 la concesión de un crédito extraordinario, en el primer caso, o de un suplemento de crédito, en el segundo
+N No existe, extraordinario. No llega, suplemento.
+D Y si pasas dinero de una partida a otra, es una transferencia. El total no cambia.
+C BUMH 11 sin alterar la cuantía total del mismo
+P
+N ¿Puedo dejar todas las compras para diciembre?
+D No. En el último trimestre se puede gastar como máximo el cuarenta por ciento. Y el uno de octubre te retienen lo que pase de ahí.
+C BUMH 5 no podrán ser superiores al 40%
+N Vaya. Me han pillado.
+P
+N A veces hay que pagar algo rápido. ¿Cómo se hace?
+D Dos sistemas. Para lo que se repite cada mes, la caja fija. Para algo suelto, el pago a justificar.
+N Repetitivo, caja fija. Suelto, a justificar.
+D El pago a justificar es de cinco mil euros por orden, como mucho. Y hay que presentar los papeles en tres meses.
+C BUMH 52 El importe máximo de pagos a justificar será de 5.000 Euros por cada orden
+N ¿Puedo comprar un ordenador con la caja fija?
+D No. Nada inventariable.
+C BUMH 59 En ningún caso con cargo a las cajas fijas podrán realizarse gastos en material inventariable
+N ¿Y si me adelantan dinero para un viaje de trabajo?
+D Cinco días desde que vuelves para justificarlo.
+P
+N Pregúntame.
+D Primera. ¿Qué fase compromete a la universidad con el proveedor?
+P 4
+N La D.
+D Segunda. Existe crédito, pero no llega. ¿Qué pides?
+P 4
+N Un suplemento de crédito.
+D Tercera. ¿Cuánto tiempo hay para rendir un pago a justificar?
+P 4
+N Tres meses.
+D Perfecto. Son cantidades del presupuesto de dos mil veintisiete: comprueba el año de tu convocatoria. Para el camino: reservo, me comprometo, debo y pago.

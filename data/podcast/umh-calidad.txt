@@ -1,0 +1,52 @@
+N Es diciembre. Mi responsable me llama y me dice: toca evaluar tu año. ¿Qué me va a mirar?
+D Dos cosas. Cómo trabajas, y qué has conseguido. Lo primero son las competencias. Lo segundo, los objetivos.
+N ¿Pesan igual?
+D No. Las competencias, un treinta por ciento. Los objetivos, un setenta.
+C EVD 9 La valoración de las competencias supondrá un 30 % de la evaluación de desempeño
+N Treinta y setenta.
+D Y dentro del treinta, casi todo es formación. Al menos quince horas al año.
+C EVD 9 Al menos 15 horas
+P
+N ¿Cuántos objetivos me pueden poner?
+D Entre tres y cinco. Te los asigna tu responsable.
+C EVD 10 hasta 5 objetivos (mínimo 3)
+N ¿Y a mi jefa quién la evalúa?
+D La Gerencia.
+N Entré en octubre. ¿Me evalúan este año?
+D No. Hace falta haber trabajado al menos seis meses dentro del periodo. Y el periodo es el año natural, de enero a diciembre.
+C EVD 7 se referirá a periodo anual natural
+P
+N Supón que no estoy de acuerdo con mi nota.
+D Reclamas. Diez días, ante la Comisión de Garantías y Seguimiento del Plan de Carrera Profesional.
+C EVD 18 El evaluado dispondrá de 10 días
+N Nombre largo.
+D Quédate con garantías. Después, el Consejo de Gobierno aprueba la calificación, y el Consejo Social asigna el dinero.
+N Otra vez el Consejo Social y el dinero.
+D Siempre van juntos.
+P
+N Eso me mide a mí. ¿Y al servicio?
+D Al servicio lo mide el Plan Director. Va por la séptima edición: de dos mil veintiséis a dos mil veintinueve.
+C PD7 1 2026-2029 VII Plan Director
+N Pero mi temario habla del sexto.
+D Aquí contamos el séptimo, que es el vigente. Si tu convocatoria pide el sexto, pregunta al tribunal.
+N ¿Cómo funciona?
+D Cada servicio firma con la Gerencia un Pacto por la Calidad, con objetivos para el año. Si cumple al menos el setenta y cinco por ciento, puede optar al incentivo.
+C PD7 2 Alcanzar un nivel de cumplimiento de al menos el 75% global
+P
+N También he oído hablar de los Equipos de Mejora.
+D Grupos de tres a diez personas, de al menos dos unidades distintas, que arreglan algo que no funciona. Son voluntarios.
+C PD7 3 sin ser inferior a 3 ni superior a 10
+N ¿Y las Cartas de Servicio?
+D Son los compromisos del servicio con sus usuarios. Se revisan cada tres años.
+P
+N Pregúntame.
+D Primera. ¿Cuánto pesan los objetivos en tu evaluación?
+P 4
+N El setenta por ciento.
+D Segunda. ¿Cuántos días tienes para reclamar?
+P 4
+N Diez.
+D Tercera. ¿Cada cuánto se revisan las Cartas de Servicio?
+P 4
+N Cada tres años.
+D Perfecto. Para el camino: el Plan Director mide al servicio, y el desempeño te mide a ti.

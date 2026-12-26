@@ -1,0 +1,47 @@
+N Estás en la ventanilla de una secretaría. Llega Hugo, de primero, muy nervioso. Ha aprobado una sola asignatura. ¿Lo echan?
+D Una asignatura suele ser de seis créditos. Y seis es justo el mínimo del primer año. Así que se queda.
+C PERM 2 deberá superar, como mínimo, 6 créditos ECTS
+N Qué alivio.
+D De momento. Después hay que aprobar la mitad de lo matriculado en los dos años siguientes. O el setenta y cinco por ciento en el segundo.
+N ¿Y eso dura toda la carrera?
+D No. Cuando superas el ochenta por ciento de los créditos, estas normas dejan de aplicarse.
+C PERM 3 haya superado el 80 % de los créditos del plan de estudios
+P
+N Hugo pregunta si puede ir más despacio. Trabaja por las tardes.
+D Puede pedir el tiempo parcial. En primero son treinta créditos, en vez de sesenta. Y tiene que justificarlo.
+C PERM 1 La matrícula a tiempo parcial en el primer curso será de 30 ECTS
+N Sesenta a tiempo completo, treinta a tiempo parcial.
+P
+N Ahora dice que se quiere cambiar de carrera. ¿Le guardan lo aprobado?
+D Puede pedir el reconocimiento. Reconocer es que esos créditos cuenten para el título nuevo.
+N ¿Es lo mismo que transferir?
+D No, y es la gran trampa. Transferir es solo anotarlos en el expediente. No cuentan para el título.
+N Reconocer cuenta. Transferir anota.
+D Eso es. Y reconocer cuesta: el veinticinco por ciento del precio del crédito.
+C RECON 7 el coste del crédito reconocido es del 25 % del precio del crédito en primera matrícula
+N ¿También por hacer voluntariado me dan créditos?
+D Sí, con límites. Veinticinco horas por cada crédito. Y por debajo de diez horas, nada.
+P
+N Hablemos de dinero. ¿Quién pone los precios?
+D El Consell, con un decreto para todas las universidades públicas valencianas: el ciento uno de dos mil veinticuatro.
+N Mi familia es numerosa. ¿Pago?
+D Depende. Categoría especial, no pagas. Categoría general, la mitad.
+C D101 13 una bonificación del cincuenta por ciento (50%)
+N ¿Y puedo pagar a plazos?
+D Sí. De una vez, en dos plazos o hasta en ocho. Pero si dejas de pagar, se anula la matrícula y no te devuelven lo pagado.
+C D101 8 comportará la anulación automática de la correspondiente matrícula
+P
+N Y para terminar, ¿qué se estudia en cada campus?
+D Bellas Artes, en Altea. La salud, en Sant Joan: medicina, farmacia, enfermería. En Orihuela, empresa, políticas y alimentos. Y en Elche, casi todo lo demás.
+P
+N Pregúntame.
+D Primera. ¿Cuántos créditos hay que aprobar en primero para seguir?
+P 4
+N Seis.
+D Segunda. ¿Qué diferencia hay entre reconocer y transferir?
+P 4
+N Reconocer cuenta para el título. Transferir solo anota.
+D Tercera. ¿Cuánto paga una familia numerosa de categoría general?
+P 4
+N La mitad.
+D Muy bien. Para el camino: seis en primero, reconocer cuenta y la especial no paga.
