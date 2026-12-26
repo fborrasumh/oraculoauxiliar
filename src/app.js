@@ -9,7 +9,7 @@ const cuantas = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 const fecha = f => new Date(f + 'T12:00:00').toLocaleDateString('es-ES', {day: 'numeric', month: 'long', year: 'numeric'});
 const restan = p => p ? `cada fallo resta ${p === .25 ? 'un cuarto de' : p === .5 ? 'medio' : p > .3 && p < .34 ? 'un tercio de' : p.toLocaleString('es-ES')} acierto` : 'los fallos no restan';
 const fechaLey = f => fecha(`${f.slice(0, 4)}-${f.slice(4, 6)}-${f.slice(6, 8)}`);
-const urlLey = (ley, b) => `https://www.boe.es/buscar/act.php?id=${D.leyes[ley].boe}${b ? '#' + b : ''}`;
+const urlLey = (ley, b) => D.leyes[ley].url || `https://www.boe.es/buscar/act.php?id=${D.leyes[ley].boe}${b ? '#' + b : ''}`;
 
 /* ── catálogo de oposiciones ── */
 const UNIS = {umh: 'Universidad Miguel Hernández de Elche', ua: 'Universidad de Alicante', uv: 'Universitat de València', upv: 'Universitat Politècnica de València', uji: 'Universitat Jaume I'};
@@ -136,7 +136,7 @@ const VISTAS = {
     <h3>Temarios</h3><p>Son oficiales los del Estado (BOE), la Generalitat (DOGV), ${OPS.filter(o => o.nivel === 'Provincial' && D.temarios[o.tem].oficial).length} entidades provinciales, ${OPS.filter(o => o.nivel === 'Universitaria').length} universidades (DOGV) y ${Object.entries(PROVS).map(([k, n]) => `${D.municipios.filter(m => m.id.startsWith(k) && D.temarios[norm(m.nombre)]).length} municipios de ${n}`).join(', ')} (sus bases, casi todas en el BOP de su provincia). El vínculo de cada uno lleva a su boletín. Si esa convocatoria ya terminó, sirve de referencia: la siguiente puede cambiar. Los demás municipios usan un temario orientativo de elaboración propia.</p>
     <h3>Convocatorias</h3><p>Se rastrean en el BOE los anuncios de Alicante, Castellón y Valencia, y los de sus cinco universidades públicas, desde el ${fecha(D.conv.desde)} hasta el ${fecha(D.conv.hasta)}. Puede faltar alguna que no se anunciara allí, como las bolsas de empleo.</p>
     <h3>Preguntas</h3><p>${D.preguntas.filter(q => q.origen.tipo === 'age').length} son de exámenes oficiales del Estado de 2022 a 2026, con la respuesta de la plantilla publicada. Una ley o un programa pueden haber cambiado desde entonces.</p>
-    <p>${D.preguntas.filter(q => q.origen.tipo === 'ley').length} están redactadas con IA y contrastadas automáticamente: un programa comprueba que la frase de la ley que justifica cada respuesta sigue, literal, en el texto vigente del BOE. Último contraste: ${fecha(D.contrastado)}. No las ha revisado una persona experta, y el control no detecta una pregunta mal planteada.</p>
+    <p>${D.preguntas.filter(q => q.origen.tipo === 'ley').length} están redactadas con IA y contrastadas automáticamente: un programa comprueba que la frase de la ley que justifica cada respuesta sigue, literal, en el texto vigente del BOE. Último contraste: ${fecha(D.contrastado)}. Las normas propias de las universidades no están en el BOE: su texto se extrajo de los documentos oficiales, y cada tema indica qué versión usa. No las ha revisado una persona experta, y el control no detecta una pregunta mal planteada.</p>
     <h3>Predicción</h3><p>Solo el Estado tiene bastantes exámenes publicados para estimar cuántas preguntas caerán de cada tema. Nunca predice preguntas concretas.</p></div>`
 };
 
@@ -174,13 +174,14 @@ async function cargaAudio(id) {   // igual con el pódcast
   } catch { /* sin conexión o sin audios */ }
 }
 async function textos(id) { const r = await fetch(`data/textos/${id}.json`); if (!r.ok) throw new Error('No se pudo cargar el articulado.'); return r.json(); }
+const rotulo = a => /^(Artículo|Article) \S+$/.test(a.titulo) && a.p[0] ? `${a.titulo.replace(/\.$/, '')}. ${a.p[0].slice(0, 80).replace(/^\d+\. /, '')}…` : a.titulo;   // artículos sin título: las primeras palabras
 async function cargaLey(id) {
   const box = $('ley'); if (!box) return;
   try {
     const con = new Set(D.preguntas.filter(q => q.origen.tipo === 'ley').map(q => `${q.origen.ley}:${q.origen.art}`)), ls = await textos(id);
     if (arg !== id) return;
-    box.innerHTML = ls.map(l => `<div class="card"><h3>${esc(D.leyes[l.ley].nombre)}</h3><p class="oa-mini">Texto vigente del BOE a ${fecha(D.contrastado)}. <a href="${urlLey(l.ley)}" target="_blank" rel="noopener">Ver la norma completa</a></p>${l.arts.map(a => `<details><summary>${esc(a.titulo)}${con.has(l.ley + ':' + a.n) ? ' <span class="oa-tag of">Con preguntas</span>' : ''}</summary>${a.p.map(p => `<p>${esc(p)}</p>`).join('')}<p class="oa-mini">Redacción en vigor desde el ${fechaLey(a.desde)}</p></details>`).join('')}</div>`).join('');
-  } catch { box.innerHTML = `<div class="card"><p>No se pudo cargar el articulado. Comprueba la conexión o léelo en el BOE:</p><ul>${TEMA[id].preceptos.map(p => `<li><a href="${urlLey(p.ley)}" target="_blank" rel="noopener">${esc(D.leyes[p.ley].nombre)}</a>, art. ${p.arts}</li>`).join('')}</ul></div>`; }
+    box.innerHTML = ls.map(l => `<div class="card"><h3>${esc(D.leyes[l.ley].nombre)}</h3><p class="oa-mini">${D.leyes[l.ley].norma ? `Versión: ${esc(D.leyes[l.ley].version)}. Texto extraído con un programa del documento oficial: puede tener algún defecto de formato.` : `Texto vigente del BOE a ${fecha(D.contrastado)}.`} <a href="${urlLey(l.ley)}" target="_blank" rel="noopener">Ver ${D.leyes[l.ley].norma ? 'el documento oficial' : 'la norma completa'}</a></p>${l.arts.map(a => `<details><summary>${esc(rotulo(a))}${con.has(l.ley + ':' + a.n) ? ' <span class="oa-tag of">Con preguntas</span>' : ''}</summary>${a.p.map(p => `<p>${esc(p)}</p>`).join('')}${D.leyes[l.ley].norma ? '' : `<p class="oa-mini">Redacción en vigor desde el ${fechaLey(a.desde)}</p>`}</details>`).join('')}</div>`).join('');
+  } catch { box.innerHTML = `<div class="card"><p>No se pudo cargar el articulado. Comprueba la conexión o léelo en su fuente oficial:</p><ul>${TEMA[id].preceptos.map(p => `<li><a href="${urlLey(p.ley)}" target="_blank" rel="noopener">${esc(D.leyes[p.ley].nombre)}</a>, ${D.leyes[p.ley].parte || 'art.'} ${p.arts}</li>`).join('')}</ul></div>`; }
 }
 
 /* ── sesiones de preguntas ── */
@@ -207,7 +208,7 @@ const deSes = () => S.ses.qs.map(x => porId(x.id));
 const origenTxt = q => q.origen.tipo === 'age' ? `Examen oficial del Estado de ${q.origen.anio}, pregunta ${q.origen.n}${q.origen.prov ? ' (plantilla provisional)' : ''}` : q.origen.tipo === 'ley' ? 'Redactada con IA y contrastada automáticamente con la ley' : 'Generada con tu IA, sin revisar';
 function explica(q) {
   const o = q.origen;
-  return `<div class="oa-exp">${o.cita ? `<b>${esc(D.leyes[o.ley].corto)}, artículo ${o.art}</b><blockquote>«${esc(o.cita)}»</blockquote><a href="${urlLey(o.ley)}" target="_blank" rel="noopener">Ver en el BOE</a>` : `<b>Respuesta ${o.tipo === 'age' ? 'de la plantilla oficial' : 'propuesta por la IA'}.</b> Repasa el tema: <button class="oa-link" type="button" data-tema="${q.temas[0]}">${esc(TEMA[q.temas[0]].nombre)}</button>`}
+  return `<div class="oa-exp">${o.cita ? `<b>${esc(D.leyes[o.ley].corto)}, ${D.leyes[o.ley].parte || 'artículo'} ${o.art}</b><blockquote>«${esc(o.cita)}»</blockquote><a href="${urlLey(o.ley)}" target="_blank" rel="noopener">${D.leyes[o.ley].norma ? 'Ver el documento oficial' : 'Ver en el BOE'}</a>` : `<b>Respuesta ${o.tipo === 'age' ? 'de la plantilla oficial' : 'propuesta por la IA'}.</b> Repasa el tema: <button class="oa-link" type="button" data-tema="${q.temas[0]}">${esc(TEMA[q.temas[0]].nombre)}</button>`}
   ${o.tipo === 'age' ? `<p class="oa-mini">Comprueba que la norma o el programa no hayan cambiado desde ${o.anio}.</p>` : ''}
   <p class="oa-mini"><a href="https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Error en la pregunta ' + q.id)}&body=${encodeURIComponent(q.enunciado + '\n\nQué está mal:\n')}" target="_blank" rel="noopener">Avisar de un error</a></p></div>`;
 }
