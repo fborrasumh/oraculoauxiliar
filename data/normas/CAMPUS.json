@@ -1,0 +1,38 @@
+{
+"1": {
+"titulo": "1. Campus de Elche",
+"parrafos": [
+"En este campus se ubica la Facultad de Ciencias Sociales y Jurídicas de Elche, la de Ciencias Sociosanitarias y la Facultad de Ciencias Experimentales, así como la Escuela Politécnica Superior de Elche (EPSE). La Facultad de Ciencias Sociales y Jurídicas de este campus de la UMH oferta los grados en Administración y Dirección de Empresas (ADE), Comunicación Audiovisual, Derecho, Estadística Empresarial, Periodismo, Relaciones Laborales y Recursos Humanos, así como el doble grado en ADE y Derecho (DADE). Por su parte, en la Facultad de Ciencias Experimentales se imparte el Grado en Biotecnología y el Grado en Ciencias Ambientales, mientras que la Facultad de Ciencias Sociosanitarias integra los Grados en Psicología y en Ciencias de la Actividad Física y del Deporte (CAFD).",
+"La EPSE recoge los grados relacionados con la ingeniería industrial y de telecomunicación. En concreto, la Escuela Politécnica Superior de Elche oferta los Grados en Ingeniería de Tecnologías de Telecomunicación, Ingeniería Eléctrica, Ingeniería Electrónica y Automática Industrial, Ingeniería Informática en Tecnologías de la Información e Ingeniería Mecánica.",
+"El campus de Elche recoge la oferta de grados más variada y en el mismo se ubican los servicios centrales de la Universidad Miguel Hernández. Un pabellón de deportes, un circuito BMX, la piscina, el plató audiovisual, un estudio de radio con gradas y un sinfín de laboratorios y equipos de investigación hacen de este campus un enclave idóneo para cursar multitud de disciplinas.",
+"Cada uno de los campus dispone de su propia biblioteca y un Centro de Gestión de Campus o CEGECA. Estas instalaciones les confieren la autonomía necesaria para que los estudiantes no tengan la obligación de desplazarse al campus central de Elche."
+]
+},
+"2": {
+"titulo": "2. Campus de Orihuela",
+"parrafos": [
+"Capital de la comarca de la Vega Baja del Segura, enclave del nacimiento del poeta Miguel Hernández que da nombre a esta institución académica. El campus de Orihuela destaca por sus dos sedes, Salesas y Desamparados, en las que cohabitan enseñanzas tan dispares como el Grado en Ciencias Políticas y Gestión Pública y el Grado en Ciencia y Tecnología de los Alimentos.",
+"En la sede de Desamparados está ubicada la Escuela Politécnica Superior de Orihuela (EPSO), que integra el Grado en Ciencia y Tecnología de los Alimentos y el Grado en Ingeniería Agroalimentaria y Agroambiental.",
+"Por su parte, en la sede de Salesas está ubicada la Facultad de Ciencias Sociales y Jurídicas de Orihuela, donde la UMH oferta el Grado en Administración y Dirección de Empresas (ADE) y el Grado en Ciencias Políticas y Gestión Pública.",
+"El campus de Orihuela destaca por sus dos sedes, Salesas y Desamparados, donde se imparten varias titulaciones dependientes de la Facultad de Ciencias Sociales y Jurídicas de esta localidad y la Escuela Politécnica Superior de Orihuela (EPSO). En concreto, la sede de Salesas está situada en el centro de la ciudad y combina un entorno rico en cultura y tradiciones con modernas instalaciones. Por su parte, la sede de Desamparados se encuentra en un entorno privilegiado, dotado con instalaciones modernas que permiten a los estudiantes poner en práctica lo aprendido en clase. La EPSO cuenta, entre otras infraestructuras, con una granja, laboratorios y un huerto de prácticas. Asimismo, en esta sede se ubica el Museo Didáctico e Interactivo de Ciencias de la Vega Baja (MUDIC)."
+]
+},
+"3": {
+"titulo": "3. Campus de Sant Joan d’Alacant",
+"parrafos": [
+"Estrechamente ligado a los Grados de las Ciencias de la Salud y ubicado junto al Hospital Universitari de esta localidad, este campus es el conocido como el de la Salud. El campus de Sant Joan d’Alacant acoge la Facultad de Medicina y la de Farmacia.",
+"En la Facultad de Medicina se imparten, además del Grado en Medicina, el Grado en Fisioterapia, el Grado en Podología y el Grado en Terapia Ocupacional. Por su parte, la Facultad de Farmacia acoge el Grado en Farmacia.",
+"El campus de Sant Joan d’Alacant, conocido como el de salud y ubicado junto al Hospital Universitari de esta localidad, está dotado con multitud de instalaciones que permiten a los estudiantes realizar las prácticas de las titulaciones que cursan y poner en práctica lo aprendido en las aulas. Asimismo, en este campus se ubican, entre otros, el Instituto de Neurociencias, centro mixto de la UMH y el Consejo Superior de Investigaciones Científicas (CSIC), el Instituto de Investigación de Drogodependencias (INID) y un estudio de Radio UMH."
+]
+},
+"4": {
+"titulo": "4. Grados del curso 2026/2027, por campus",
+"parrafos": [
+"Campus de Elche: Admin. y Dirección de Empresas; Biotecnología; Ciencia de Datos e Inteligencia Artificial; Ciencias Ambientales; Ciencias Actividad Física y del Deporte; Comunicación Audiovisual; Derecho; Derecho semipresencial; DADE; Com. Audiovisual y Periodismo; Educación Social; Estadística Empresarial; Gestión, Tecnología y Moda; Ing. Biomédica; Ing. Tecnologías Industriales; Ing. Telecomunicación; Ing. Eléctrica; Ing. Electrónica y Automática Industrial; Ing. Informática; Ing. Mecánica; Periodismo; Psicología; Relaciones Laborales y Recursos Humanos.",
+"Campus de Orihuela: Admin. y Dirección de Empresas; Ciencia y Tecnología de los Alimentos; Ciencias Políticas y Gestión Pública; C. Políticas y Gestión Pública y ADE; C. Políticas y Gestión Pública y Derecho; Gestión Comercial y Marketing; Ing. Agroalimentaria y Agroambiental; Ing. Agroalimentaria y Agroambiental y Ciencia y Tecnología de los Alimentos.",
+"Campus de Altea: Bellas Artes.",
+"Campus de Sant Joan d'Alacant: Enfermería; Farmacia; Fisioterapia; Medicina; Podología; Terapia Ocupacional.",
+"Online: Seguridad Pública y Privada."
+]
+}
+}
