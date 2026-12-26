@@ -28,6 +28,9 @@ const srv = http.createServer((q, r) => { const f = path.join(R, decodeURICompon
   // universidades: apartado propio, sus convocatorias del BOE y la segunda parte del examen sobre todo el temario
   assert.deepEqual(await p.evaluate(() => OPS.filter(o => o.nivel === 'Universitaria').map(o => [o.nombre, o.prov, o.conv.length > 0])), [['Universidad Miguel Hernández de Elche', '03', true], ['Universitat de València', '46', true]]);
   assert(await p.evaluate(() => { const x = D.temarios['universidad miguel hernandez de elche']; return Math.abs(Object.values(PESOS['universidad miguel hernandez de elche']).reduce((a, b) => a + b, 0) - 1) < 1e-9 && PESOS['universidad miguel hernandez de elche'].eacv > 0 && x.temas.length === 27; }), 'pesos de la UMH');
+  // las normas propias de las universidades enlazan a su documento, y cada tema suyo tiene preguntas
+  assert.deepEqual(await p.evaluate(() => D.temas.filter(t => /^(umh|uv)-/.test(t.id) && D.preguntas.filter(q => q.temas.includes(t.id)).length < 5).map(t => t.id)), [], 'temas de universidad sin preguntas');
+  assert.deepEqual(await p.evaluate(() => ['EUMH', 'BUMH', 'EUV', 'RUV', 'D101'].map(l => urlLey(l, '1')).filter(u => !/^https:\/\/[^/]*(umh|uv|gva)\.es\//.test(u))), [], 'enlaces de las normas de universidad');
   // con el banco completo, todos los simulacros salen con su número de preguntas
   assert.deepEqual(await p.evaluate(() => Object.entries(D.temarios).map(([k, x]) => [k, x.examen.bloques.reduce((a, b) => a + b.n, 0), montaExamen(x, PESOS[k], D.preguntas, x.examen.bloques.reduce((a, b) => a + b.n, 0), 's').length]).filter(([, a, b]) => a !== b)), [], 'simulacros incompletos');
   // simulacros: tamaño exacto y respuestas aciertas/falladas
